@@ -3,7 +3,7 @@ title: "LLM vs SLM: aký je rozdiel a kedy použiť ktorý?"
 description: "LLM alebo SLM? Praktický sprievodca výberom medzi veľkými a malými jazykovými modelmi podľa nákladov, rýchlosti, ochrany dát a infraštruktúry."
 tags: [ai, llm, slm, privacy, automation]
 date: 2026-10-19 08:00
-image: /articles/llm-vs-slm/share.jpg
+image: /articles/llm-vs-slm/share-sk.jpg
 ---
 
 ## Väčší neznamená vždy lepší

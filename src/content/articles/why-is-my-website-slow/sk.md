@@ -3,7 +3,7 @@ title: "Prečo je môj web pomalý? Najčastejšie technické príčiny"
 description: "Je váš web pomalý? Najčastejšie technické príčiny – od hostingu a obrázkov cez JavaScript a databázy až po cache a CDN."
 tags: [website, performance, pagespeed, development, seo]
 date: 2026-10-04 08:00
-image: /articles/why-is-my-website-slow/share.jpg
+image: /articles/why-is-my-website-slow/share-sk.jpg
 ---
 
 Keď sa web zdá pomalý, je lákavé zvaliť vinu na hostingovú spoločnosť alebo jednoducho povedať, že je na stránke „priveľa vecí“.

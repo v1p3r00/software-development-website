@@ -3,7 +3,7 @@ title: "MCP vs. API vs. function calling: aký je medzi nimi rozdiel?"
 description: "API, function calling a MCP sa v AI systémoch často objavujú spolu. Vysvetľujeme, čo každé z nich robí, ako sa líšia a ako do seba zapadajú."
 tags: [mcp, api, function-calling, ai, development]
 date: 2026-10-29 08:00
-image: /articles/mcp-vs-api-vs-function-calling/share.jpg
+image: /articles/mcp-vs-api-vs-function-calling/share-sk.jpg
 ---
 
 ## Tri pojmy, ktoré sa ľahko zamieňajú

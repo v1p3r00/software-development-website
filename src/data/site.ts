@@ -31,7 +31,7 @@ export const site = {
     { label: 'LinkedIn', short: 'IN', href: 'https://www.linkedin.com/in/meszdav' },
     { label: 'Email', short: 'EM', href: 'mailto:meszarosdavid@softwaredevelopment.hu' },
   ],
-  sections: ['home', 'interactive', 'projects', 'services', 'stack', 'about', 'contact'] as const,
+  sections: ['home', 'projects', 'services', 'interactive', 'about', 'stack', 'contact'] as const,
 };
 
 export type SectionId = (typeof site.sections)[number];

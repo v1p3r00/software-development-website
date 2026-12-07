@@ -8,6 +8,7 @@ import { loadLanding, prepareLanding } from '../data/landingLoaders';
 import type { Landing } from '../data/landings';
 import { useGoToSection } from '../hooks/useGoToSection';
 import { pauseOffscreenAnimations } from '../lib/pauseOffscreen';
+import { PORTFOLIO } from '../lib/routes';
 
 const MIN_LOADER_MS = 650;
 const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -171,7 +172,7 @@ function ContactCta() {
     <aside className={`landing-cta ${shown ? 'is-on' : ''}`} aria-label={tl.ctaAsk}>
       <span className="landing-cta-dot" aria-hidden />
       <span className="landing-cta-ask">{tl.ctaAsk}</span>
-      <a href={`${lp('/')}#contact`} onClick={goTo('contact')} className="landing-cta-btn">
+      <a href={`${lp(PORTFOLIO)}#contact`} onClick={goTo('contact')} className="landing-cta-btn">
         <span className="landing-cta-long">{tl.ctaBtn}</span>
         <span className="landing-cta-short">{tl.ctaShort}</span>
         <svg viewBox="0 0 16 16" aria-hidden>

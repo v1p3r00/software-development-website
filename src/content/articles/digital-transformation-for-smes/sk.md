@@ -3,7 +3,7 @@ title: "Digitálna transformácia pre MSP: kde začať?"
 description: "Praktický plán digitálnej transformácie malých a stredných firiem – od webu a automatizácie po integrácie, AI a softvér na mieru."
 tags: [digitalisation, sme, automation, artificial-intelligence, business-software]
 date: 2026-10-17 08:00
-image: /articles/digital-transformation-for-smes/share.jpg
+image: /articles/digital-transformation-for-smes/share-sk.jpg
 ---
 
 ## Digitálna transformácia nie je jeden obrovský projekt

@@ -3,7 +3,7 @@ title: "Embeddingy: ako AI „vie“, že dva texty znamenajú niečo podobné?"
 description: "Embeddingy menia význam na vektory. Zistite, ako sémantická a kosínusová podobnosť poháňajú vyhľadávanie, odporúčania a hľadanie duplikátov."
 tags: [ai, embeddings, vectors, semantic-search, machine-learning]
 date: 2026-10-23 08:00
-image: /articles/embeddings-explained/share.jpg
+image: /articles/embeddings-explained/share-sk.jpg
 ---
 
 ## Čo znamená, že sú dva texty podobné?

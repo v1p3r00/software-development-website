@@ -3,7 +3,7 @@ title: "SEO alebo Google Ads? Čo firma naozaj potrebuje?"
 description: "SEO alebo Google Ads? Porovnanie nákladov, rýchlosti, prínosov a obmedzení oboch prístupov – a kedy dáva zmysel ich kombinácia."
 tags: [seo, google-ads, marketing, website, business]
 date: 2026-10-05 08:00
-image: /articles/seo-or-google-ads/share.jpg
+image: /articles/seo-or-google-ads/share-sk.jpg
 ---
 
 Ak chcete, aby vašu firmu cez Google našlo viac potenciálnych zákazníkov, skôr či neskôr narazíte na dve zjavné možnosti: SEO a Google Ads.

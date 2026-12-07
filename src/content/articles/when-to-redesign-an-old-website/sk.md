@@ -3,7 +3,7 @@ title: "Kedy je čas na redizajn starého webu?"
 description: "Ako zistiť, či váš starý web potrebuje redizajn, alebo úplne nové riešenie? Praktický sprievodca UX, SEO, technológiami a presmerovaniami."
 tags: [website, redesign, seo, development, ux]
 date: 2026-10-03 08:00
-image: /articles/when-to-redesign-an-old-website/share.jpg
+image: /articles/when-to-redesign-an-old-website/share-sk.jpg
 ---
 
 Skôr či neskôr si takmer každý majiteľ firmy položí rovnakú otázku:

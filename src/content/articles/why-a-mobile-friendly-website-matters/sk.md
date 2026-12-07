@@ -3,7 +3,7 @@ title: "Prečo je dôležitý web prispôsobený mobilom: problémy webov len pr
 description: "Prečo môže web, ktorý dobre funguje na počítači, strácať návštevníkov na mobile? UX, rýchlosť, konverzie a vyhľadávanie Google zrozumiteľne."
 tags: [mobile-friendly, website, ux, seo, performance]
 date: 2026-10-06 08:00
-image: /articles/why-a-mobile-friendly-website-matters/share.jpg
+image: /articles/why-a-mobile-friendly-website-matters/share-sk.jpg
 ---
 
 ## Váš web môže na počítači vyzerať dokonale, a na mobile napriek tomu zlyhávať

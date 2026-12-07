@@ -3,7 +3,7 @@ title: "Kedy sa oplatí vybudovať vlastný zákaznícky portál?"
 description: "Dokumenty, stavy, faktúry, objednávky a komunikácia na jednom mieste. Kedy by si mala firma vybudovať vlastný zákaznícky portál?"
 tags: [customer-portal, web-development, crm, gdpr, digitalisation]
 date: 2026-10-13 08:00
-image: /articles/when-to-build-a-customer-portal/share.jpg
+image: /articles/when-to-build-a-customer-portal/share-sk.jpg
 ---
 
 Zákazník pošle e-mail.

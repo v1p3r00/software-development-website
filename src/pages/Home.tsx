@@ -5,6 +5,7 @@ import { Suspense, lazy, useEffect } from 'react';
 import { scrollToSection } from '../lib/scrollToSection';
 import { AppIcons, AppTabBar } from '../landing/appKit';
 import './homeApp.css';
+import { useGrowth } from '../i18n/growth';
 
 // the sections below the hero load as one chunk, requested as soon as this module runs;
 // on a prerendered page their HTML is already there and hydrates when it arrives
@@ -14,7 +15,7 @@ if (typeof window !== 'undefined') void loadSections();
 
 export default function Home() {
   const { t } = useI18n();
-  useSeo({ title: t.seo.homeTitle, description: t.seo.homeDescription, path: '/' });
+  useSeo({ title: t.seo.homeTitle, description: t.seo.homeDescription, path: '/portfolio/' });
   // a link like /hu/#contact or /sk/#contact (from another page or shared) lands on that section
   useEffect(() => {
     const id = decodeURIComponent(window.location.hash.slice(1));
@@ -35,7 +36,7 @@ export default function Home() {
 
 /** phones only: the bottom tab bar, with "Let's talk" as its raised action */
 function HomeTabBar() {
-  const { t } = useI18n();
+  const g = useGrowth();
   const go = (id: string) => {
     scrollToSection(id);
     history.replaceState(null, '', id === 'home' ? window.location.pathname : `#${id}`);
@@ -45,12 +46,12 @@ function HomeTabBar() {
       className="home-tabbar"
       onSelect={go}
       tabs={[
-        { id: 'home', label: t.nav.home, icon: <AppIcons.home /> },
-        { id: 'interactive', label: t.nav.labs, icon: <AppIcons.play /> },
-        { id: 'projects', label: t.nav.projects, icon: <AppIcons.grid /> },
-        { id: 'services', label: t.nav.services, icon: <AppIcons.list /> },
+        { id: 'home', label: g.nav.portfolio, icon: <AppIcons.home /> },
+        { id: 'projects', label: g.nav.work, icon: <AppIcons.grid /> },
+        { id: 'services', label: g.nav.services, icon: <AppIcons.list /> },
+        { id: 'interactive', label: g.demos.title, icon: <AppIcons.play /> },
       ]}
-      action={{ label: t.nav.talkShort, icon: <AppIcons.chat />, onClick: () => go('contact') }}
+      action={{ label: g.nav.ctaShort, icon: <AppIcons.chat />, onClick: () => go('contact') }}
     />
   );
 }

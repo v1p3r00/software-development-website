@@ -13,9 +13,6 @@ import './support.css';
 const loadPanel = () => import('./SupportPanel');
 const SupportPanel = lazy(loadPanel);
 
-const TEASER_KEY = 'dm.support.teaser';
-/** set once the visitor has opened the chat: the "1 new message" badge stays until then */
-const SEEN_KEY = 'dm.support.seen';
 const OPEN_KEY = 'dm.support.open';
 
 /** pages that are full-screen tools: the button would sit on top of their controls */
@@ -47,9 +44,9 @@ const session = {
 };
 
 /**
- * The round button in the bottom-right corner, its one-time teaser bubble and the chat
- * panel. The panel stays mounted once opened, so the conversation survives closing it
- * and moving between pages.
+ * The round button in the bottom-right corner and the chat panel. No unread badge and no
+ * pop-up teaser: the chat only opens when the visitor asks for it. The panel stays
+ * mounted once opened, so the conversation survives closing it and moving between pages.
  */
 export default function SupportBot() {
   const { lang } = useI18n();
@@ -58,21 +55,6 @@ export default function SupportBot() {
   const hidden = supportHidden(path);
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
-  const [teaser, setTeaser] = useState(false);
-  const [unread, setUnread] = useState(false);
-
-  // the greeting waits as "1 new message" until the chat is first opened
-  useEffect(() => {
-    let seen: string | null = null;
-    try {
-      seen = window.localStorage.getItem(SEEN_KEY);
-    } catch {
-      /* ignore */
-    }
-    if (seen) return;
-    const id = window.setTimeout(() => setUnread(true), 3500);
-    return () => window.clearTimeout(id);
-  }, []);
 
   // reopen after a reload if it was open
   useEffect(() => {
@@ -83,28 +65,6 @@ export default function SupportBot() {
   }, []);
   useEffect(() => session.set(OPEN_KEY, open ? '1' : '0'), [open]);
 
-  // a single teaser per visit, after the visitor has looked around a little
-  useEffect(() => {
-    if (hidden || mounted) return;
-    let seen: string | null = null;
-    try {
-      seen = window.localStorage.getItem(TEASER_KEY);
-    } catch {
-      /* ignore */
-    }
-    if (seen) return;
-    const id = window.setTimeout(() => setTeaser(true), 25000);
-    return () => window.clearTimeout(id);
-  }, [hidden, mounted]);
-  const dismissTeaser = useCallback(() => {
-    setTeaser(false);
-    try {
-      window.localStorage.setItem(TEASER_KEY, String(Date.now()));
-    } catch {
-      /* ignore */
-    }
-  }, []);
-
   // warm the panel up in idle time, so the first open is instant
   useEffect(() => {
     const id = window.setTimeout(() => void loadPanel(), 9000);
@@ -112,15 +72,6 @@ export default function SupportBot() {
   }, []);
 
   const toggle = () => {
-    dismissTeaser();
-    if (unread) {
-      setUnread(false);
-      try {
-        window.localStorage.setItem(SEEN_KEY, String(Date.now()));
-      } catch {
-        /* ignore */
-      }
-    }
     setMounted(true);
     setOpen((v) => !v);
   };
@@ -133,7 +84,6 @@ export default function SupportBot() {
       const d = (e as CustomEvent<SupportRequest>).detail ?? {};
       setMounted(true);
       setOpen(true);
-      setUnread(false);
       setRequest((r) => ({ n: (r?.n ?? 0) + 1, interest: d.interest }));
     };
     window.addEventListener(SUPPORT_EVENT, on);
@@ -143,26 +93,12 @@ export default function SupportBot() {
   if (hidden) return null;
   return (
     <>
-      {teaser && !open && (
-        <div className="support-teaser fixed bottom-5 right-[84px] z-[45] w-[250px] border border-line-strong bg-bg p-3 pr-8 shadow-lg sm:bottom-6 sm:right-[92px]" role="status">
-          <button type="button" onClick={toggle} className="text-left text-[13px] leading-snug text-text" data-cursor="follow">
-            {T.teaser}
-          </button>
-          <button type="button" onClick={dismissTeaser} aria-label={T.teaserClose} className="absolute right-1.5 top-1.5 grid h-6 w-6 place-items-center text-muted hover:text-accent" data-cursor="follow">
-            <svg viewBox="0 0 16 16" className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden>
-              <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" />
-            </svg>
-          </button>
-          <i aria-hidden className="absolute -right-[7px] bottom-5 h-3 w-3 -rotate-45 border-b border-r border-line-strong bg-bg" />
-        </div>
-      )}
-
       <button
         type="button"
         onClick={toggle}
         onPointerEnter={() => void loadPanel()}
         aria-expanded={open}
-        aria-label={open ? T.close : unread ? `${T.launcher} · ${T.unread}` : T.launcher}
+        aria-label={open ? T.close : T.launcher}
         title={open ? T.close : T.launcher}
         data-cursor="follow"
         className={cx(
@@ -181,17 +117,6 @@ export default function SupportBot() {
             <path d="M8 9.5l2 1.5-2 1.5" strokeLinecap="round" strokeLinejoin="round" />
             <path className="support-caret" d="M12.5 12.5h3.5" strokeLinecap="round" />
           </svg>
-        )}
-        {unread && !open ? (
-          <>
-            {/* "1 new message" */}
-            <span aria-hidden className="support-ping absolute -right-1 -top-1 h-5 w-5 rounded-full bg-accent" />
-            <span aria-hidden className="support-badge absolute -right-1 -top-1 grid h-5 min-w-5 place-items-center rounded-full border-2 border-bg bg-accent px-1 font-mono text-[10.5px] font-bold leading-none text-onaccent">
-              1
-            </span>
-          </>
-        ) : (
-          <i aria-hidden className="absolute right-[7px] top-[7px] h-2 w-2 bg-accent" />
         )}
       </button>
 

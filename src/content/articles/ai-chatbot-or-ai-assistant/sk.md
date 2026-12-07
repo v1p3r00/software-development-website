@@ -3,7 +3,7 @@ title: "AI chatbot, alebo skutočný AI asistent? Aký je medzi nimi rozdiel?"
 description: "Aký je rozdiel medzi jednoduchým FAQ chatbotom a AI asistentom prepojeným s CRM, rezerváciami, objednávkami a ďalšími firemnými systémami?"
 tags: [ai, chatbot, ai-assistant, automation, data-protection]
 date: 2026-10-08 08:00
-image: /articles/ai-chatbot-or-ai-assistant/share.jpg
+image: /articles/ai-chatbot-or-ai-assistant/share-sk.jpg
 ---
 
 ## Nie každý chatbot je AI asistent

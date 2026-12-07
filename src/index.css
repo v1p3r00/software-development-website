@@ -3,39 +3,39 @@
 @tailwind utilities;
 
 :root,
-[data-theme='dark'] {
-  --c-bg: 8 8 9;
-  --c-surface: 14 15 17;
-  --c-surface-2: 20 21 24;
-  --c-line: 38 40 44;
-  --c-line-strong: 62 65 70;
-  --c-text: 226 224 218;
-  --c-muted: 164 164 158;
-  --c-dim: 128 129 133;
-  --c-accent: 255 95 31;
-  --c-on-accent: 11 11 12;
-  --c-sand: 184 168 142;
-  --grid-alpha: 0.055;
-  --img-bright: 0.82;
+[data-theme='light'] {
+  /* newspaper: white paper, ink black, one editorial blue.
+     Every grey tier and the blue stay at AA contrast or better on the paper. */
+  --c-bg: 252 252 250;
+  --c-surface: 255 255 255;
+  --c-surface-2: 242 242 238;
+  --c-line: 224 223 218;
+  --c-line-strong: 160 158 152;
+  --c-text: 18 18 20;
+  --c-muted: 62 62 66;
+  --c-dim: 98 98 104;
+  --c-accent: 0 82 156;
+  --c-on-accent: 255 255 255;
+  --c-sand: 0 82 156;
+  --grid-alpha: 0.035;
+  --img-bright: 1.02;
 }
 
-[data-theme='light'] {
-  /* daylight: warm cream paper, ink black, one signal red.
-     Yellowish greys so nothing reads cold or blue; the red and the
-     grey tiers stay at AA contrast or better on the paper background. */
-  --c-bg: 250 245 228;
-  --c-surface: 255 251 239;
-  --c-surface-2: 243 236 214;
-  --c-line: 228 219 193;
-  --c-line-strong: 172 160 130;
-  --c-text: 22 19 18;
-  --c-muted: 64 57 54;
-  --c-dim: 98 90 86;
-  --c-accent: 210 28 36;
-  --c-on-accent: 255 255 255;
-  --c-sand: 140 30 34;
-  --grid-alpha: 0.05;
-  --img-bright: 1.04;
+[data-theme='dark'] {
+  /* night edition: the same layout on near-black, the blue lifted for contrast */
+  --c-bg: 12 13 16;
+  --c-surface: 18 19 23;
+  --c-surface-2: 25 27 32;
+  --c-line: 40 43 50;
+  --c-line-strong: 70 74 84;
+  --c-text: 232 232 228;
+  --c-muted: 176 176 172;
+  --c-dim: 140 141 146;
+  --c-accent: 110 168 255;
+  --c-on-accent: 8 10 14;
+  --c-sand: 150 190 255;
+  --grid-alpha: 0.04;
+  --img-bright: 0.86;
 }
 
 @layer base {
@@ -74,7 +74,7 @@
   h2,
   h3,
   h4 {
-    font-family: 'Archivo Variable', Archivo, sans-serif;
+    font-family: 'Fraunces Variable', Fraunces, Georgia, 'Times New Roman', serif;
   }
   ::-webkit-scrollbar {
     width: 9px;
@@ -190,10 +190,10 @@
     @apply flex-1 text-sm text-muted transition-colors group-hover:text-text;
   }
   .label {
-    @apply font-mono text-2xs uppercase tracking-tech text-dim;
+    @apply font-sans text-[12px] font-semibold uppercase tracking-[0.06em] text-dim;
   }
   .label-a {
-    @apply font-mono text-2xs uppercase tracking-tech text-accent;
+    @apply font-sans text-[12px] font-semibold uppercase tracking-[0.06em] text-accent;
   }
   .rule {
     @apply h-px w-full bg-line;
@@ -202,11 +202,11 @@
     @apply border border-line bg-surface;
   }
   .display {
-    font-family: 'Archivo Variable', Archivo, sans-serif;
-    font-weight: 800;
-    letter-spacing: -0.035em;
-    line-height: 0.86;
-    text-transform: uppercase;
+    font-family: 'Fraunces Variable', Fraunces, Georgia, 'Times New Roman', serif;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.02;
+    font-variation-settings: 'opsz' 96;
   }
 }
 
@@ -234,7 +234,7 @@
   inset: 0;
   z-index: 60;
   pointer-events: none;
-  opacity: 0.07;
+  opacity: 0.035;
   background: url('./assets/grain.png') repeat;
   background-size: 128px 128px;
 }
@@ -257,9 +257,7 @@
   -webkit-font-smoothing: subpixel-antialiased;
   -moz-osx-font-smoothing: auto;
 }
-[data-theme='light'] .font-mono,
-[data-theme='light'] .label,
-[data-theme='light'] .label-a {
+[data-theme='light'] .font-mono {
   font-weight: 450;
 }
 /* long-form text: a comfortable measure, full-strength ink, a slightly larger size */
@@ -287,26 +285,11 @@
 }
 
 /* ---- light mode: crisp, neutral surfaces ---- */
-/* the footer inverts to ink, closing the white page on a solid black band */
-[data-theme='light'] footer {
-  --c-bg: 12 10 10;
-  --c-surface: 20 17 17;
-  --c-line: 44 40 39;
-  --c-line-strong: 82 76 74;
-  --c-text: 247 245 244;
-  --c-muted: 172 165 162;
-  --c-dim: 132 125 122;
-  --c-accent: 255 82 82;
-  --c-on-accent: 255 255 255;
-  background-color: rgb(var(--c-bg));
-  color: rgb(var(--c-text));
-}
 [data-theme='light'] .lift:hover {
-  box-shadow: 0 18px 40px -22px rgb(140 20 24 / 0.35);
+  box-shadow: 0 18px 40px -22px rgb(0 40 90 / 0.25);
 }
 [data-theme='light'] .tech-grid {
-  background-image: linear-gradient(rgb(var(--c-accent) / 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(var(--c-accent) / 0.07) 1px, transparent 1px);
+  background-image: none;
 }
 
 /* ---- crosshair marks ---- */
@@ -348,16 +331,15 @@
 }
 .prose-article h2,
 .prose-article h3 {
-  font-family: 'Archivo Variable', Archivo, sans-serif;
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  font-family: 'Fraunces Variable', Fraunces, Georgia, serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
   line-height: 1.15;
   color: rgb(var(--c-text));
 }
 .prose-article h2 {
   margin-top: 2.2em;
   font-size: 1.75rem;
-  text-transform: uppercase;
 }
 .prose-article h3 {
   margin-top: 1.8em;
@@ -1851,4 +1833,265 @@ html[data-vt='collapse']::view-transition-new(root) {
     pointer-events: none;
     transform: scale(0.8);
   }
+}
+
+
+/* ---- newspaper typography ----
+   Headlines are set in a serif, in sentence case: the old uppercase display style
+   is switched off wherever a component still asks for it. */
+.font-display.uppercase,
+.display.uppercase {
+  text-transform: none;
+}
+.font-display.font-extrabold {
+  font-weight: 700;
+}
+.font-display {
+  font-variation-settings: 'opsz' 72;
+}
+
+/* ---- news pages: front page, archive, article listings ---- */
+.nw-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.5rem;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgb(var(--c-dim));
+}
+.nw-rubric {
+  color: rgb(var(--c-accent));
+  font-weight: 700;
+}
+.nw-media {
+  overflow: hidden;
+  aspect-ratio: 1200 / 630;
+  background: rgb(var(--c-surface-2));
+}
+.nw-media img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.group:hover .nw-media img {
+  transform: scale(1.025);
+}
+.nw-body {
+  margin-top: 0.85rem;
+}
+.nw-lead .nw-body {
+  margin-top: 1.1rem;
+}
+.nw-h-lead,
+.nw-h-feature,
+.nw-h-card,
+.nw-h-compact,
+.nw-h-line {
+  font-family: 'Fraunces Variable', Fraunces, Georgia, 'Times New Roman', serif;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  color: rgb(var(--c-text));
+  transition: color 0.2s;
+  text-wrap: balance;
+}
+.group:hover :is(.nw-h-lead, .nw-h-feature, .nw-h-card, .nw-h-compact, .nw-h-line) {
+  color: rgb(var(--c-accent));
+}
+.nw-h-lead {
+  margin-top: 0.5rem;
+  font-size: clamp(1.75rem, 4.2vw, 2.75rem);
+  line-height: 1.08;
+  font-variation-settings: 'opsz' 120;
+}
+.nw-h-feature {
+  margin-top: 0.4rem;
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+.nw-h-card {
+  margin-top: 0.4rem;
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+.nw-h-compact {
+  margin-top: 0.35rem;
+  font-size: 1.08rem;
+  line-height: 1.28;
+}
+.nw-h-line {
+  margin-top: 0.25rem;
+  font-size: 0.98rem;
+  line-height: 1.3;
+}
+.nw-dek {
+  margin-top: 0.55rem;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: rgb(var(--c-muted));
+}
+.nw-lead .nw-dek {
+  font-size: 1.1rem;
+  max-width: 62ch;
+}
+.nw-dek-sm {
+  font-size: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.nw-line {
+  display: block;
+}
+.nw-sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 3px solid rgb(var(--c-text));
+  padding-top: 0.6rem;
+  margin-bottom: 1.25rem;
+}
+.nw-sec-title {
+  font-family: 'Fraunces Variable', Fraunces, Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.nw-sec-title a:hover,
+.nw-sec-more:hover {
+  color: rgb(var(--c-accent));
+}
+.nw-sec-more {
+  font-size: 1.25rem;
+  color: rgb(var(--c-dim));
+}
+.nw-box-title {
+  border-top: 3px solid rgb(var(--c-text));
+  padding-top: 0.55rem;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgb(var(--c-text));
+}
+.nw-box {
+  background: rgb(var(--c-surface));
+  border: 1px solid rgb(var(--c-line));
+  padding: 1.25rem;
+}
+.nw-box .nw-box-title {
+  border-top: 0;
+  padding-top: 0;
+  color: rgb(var(--c-accent));
+}
+.nw-btn,
+.nw-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  padding: 0.6rem 1.1rem;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+.nw-btn {
+  background: rgb(var(--c-accent));
+  color: rgb(var(--c-on-accent));
+}
+.nw-btn:hover {
+  background: rgb(var(--c-text));
+  color: rgb(var(--c-bg));
+}
+.nw-btn-ghost {
+  border: 1px solid rgb(var(--c-line-strong));
+  color: rgb(var(--c-text));
+}
+.nw-btn-ghost:hover {
+  border-color: rgb(var(--c-accent));
+  color: rgb(var(--c-accent));
+}
+
+/* ---- newspaper header ---- */
+.nh-link {
+  position: relative;
+  padding: 0.55rem 0.7rem;
+  font-size: 14.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: rgb(var(--c-text));
+  transition: color 0.2s;
+}
+.nh-link:hover {
+  color: rgb(var(--c-accent));
+}
+.nh-link.is-on {
+  color: rgb(var(--c-accent));
+}
+.nh-link.is-on::after {
+  content: '';
+  position: absolute;
+  left: 0.7rem;
+  right: 0.7rem;
+  bottom: 0.15rem;
+  height: 2px;
+  background: rgb(var(--c-accent));
+}
+.nh-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  color: rgb(var(--c-muted));
+  border: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.nh-icon:hover {
+  color: rgb(var(--c-accent));
+  border-color: rgb(var(--c-line));
+}
+.nh-strip > div {
+  scrollbar-width: none;
+}
+.nh-strip > div::-webkit-scrollbar {
+  display: none;
+}
+.nh-strip .nh-link {
+  font-size: 14px;
+  padding: 0.6rem 0.65rem;
+}
+
+/* the one related-reading note placed inside a long article */
+.prose-article .prose-related {
+  margin: 2.2em 0 0;
+  border-top: 1px solid rgb(var(--c-line));
+  border-bottom: 1px solid rgb(var(--c-line));
+  padding: 0.9em 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.prose-article .prose-related span {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgb(var(--c-dim));
+}
+.prose-article .prose-related a {
+  font-family: 'Fraunces Variable', Fraunces, Georgia, serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+.prose-article .prose-related a:hover {
+  text-decoration: underline;
 }

@@ -3,7 +3,7 @@ title: "AI-native weby: ako sa mení webstránka, keď ju používajú aj AI age
 description: "Čo je AI-native web? Strojovo čitateľný obsah, štruktúrované dáta, API, MCP, UX priateľské k agentom a nastupujúci agentický web."
 tags: [ai-native, ai-agents, mcp, web-development, structured-data]
 date: 2026-11-06 08:00
-image: /articles/ai-native-websites/share.jpg
+image: /articles/ai-native-websites/share-sk.jpg
 ---
 
 ## Web bol navrhnutý predovšetkým pre ľudí

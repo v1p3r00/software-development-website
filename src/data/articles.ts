@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { articlePath, isoDate, isPublished } from '../content/frontmatter';
+import { useHydrated } from '../hooks/useHydrated';
+import { articlePath, isoDate, isPublished, nowIso } from '../content/frontmatter';
 import type { ArticleMeta } from '../content/frontmatter';
 import type { Lang } from './projects';
 
@@ -93,7 +94,21 @@ export const articles: Article[] = [...bySlug.values()].sort(
  * Article.tsx) but are only listed once their date has passed. Checked in the
  * browser, so an article appears on time even before the next rebuild.
  */
-export const listedArticles = () => articles.filter((a) => isPublished(a.date));
+export const listedArticles = (now = nowIso()) => articles.filter((a) => isPublished(a.date, now));
+
+declare const __BUILD_NOW__: string;
+/** the site clock at build time: what the prerendered pages were rendered with */
+export const BUILD_NOW = nowIso(new Date(typeof __BUILD_NOW__ === 'string' ? __BUILD_NOW__ : Date.now()));
+
+/**
+ * The listed articles for rendering: the build-time list during prerendering and
+ * hydration (so the markup matches), then the live list, which may hold news
+ * published since the last build.
+ */
+export function useListedArticles(): Article[] {
+  const hydrated = useHydrated();
+  return listedArticles(hydrated ? nowIso() : BUILD_NOW);
+}
 
 /** the version in the reader's language, falling back to whichever exists */
 export function inLang(article: Article, lang: Lang): ArticleVersion {

@@ -3,10 +3,11 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { useI18n } from '../i18n';
 import { stripLang } from '../i18n/paths';
 import { scrollToSection } from '../lib/scrollToSection';
+import { PORTFOLIO } from '../lib/routes';
 
 /**
- * Anchor navigation that also works from a case-study route:
- * routes back to the home page first, then scrolls to the section.
+ * Anchor navigation to a section of the portfolio page (#projects, #contact …):
+ * from any other page it routes there first, then scrolls to the section.
  */
 export function useGoToSection() {
   const navigate = useNavigate();
@@ -16,12 +17,13 @@ export function useGoToSection() {
   return useCallback(
     (id: string) => (e: React.MouseEvent) => {
       e.preventDefault();
-      if (stripLang(pathname) === '/') {
+      const here = stripLang(pathname);
+      if (here === PORTFOLIO || here === PORTFOLIO.slice(0, -1)) {
         scrollToSection(id);
-        history.replaceState(null, '', id === 'home' ? lp('/') : `#${id}`);
+        history.replaceState(null, '', id === 'home' ? lp(PORTFOLIO) : `#${id}`);
       } else {
-        // from another page (e.g. /modernization/): go to the home page, then to the section
-        navigate(id === 'home' ? lp('/') : `${lp('/')}#${id}`);
+        // from another page (e.g. an article): go to the portfolio page, then to the section
+        navigate(id === 'home' ? lp(PORTFOLIO) : `${lp(PORTFOLIO)}#${id}`);
         scrollToSection(id, false);
       }
     },

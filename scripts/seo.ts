@@ -33,6 +33,8 @@ const LANGS = ['en', 'hu', 'sk'] as const;
 const DICTS = { en, hu, sk };
 const OG_LOCALE: Record<Lang, string> = { en: 'en_GB', hu: 'hu_HU', sk: 'sk_SK' };
 const FEED_LANG: Record<Lang, string> = { en: 'en-GB', hu: 'hu-HU', sk: 'sk-SK' };
+/** tags of the daily news briefs (src/data/news.ts) */
+const NEWS_TAGS = new Set(['ai-news', 'it-news', 'ai-hírek', 'it-hírek', 'ai-správy', 'it-správy', 'news', 'hírek', 'správy']);
 const ARTICLES_WORD: Record<Lang, string> = { en: 'Articles', hu: 'Cikkek', sk: 'Články' };
 const feedPath = (lang: Lang) => (lang === 'en' ? '/feed.xml' : `/${lang}/feed.xml`);
 
@@ -117,7 +119,7 @@ const both = (bare: string) => ({ en: bare, hu: localePath(bare, 'hu'), sk: loca
 const whereExists = (bare: string, exists: (l: Lang) => boolean) =>
   Object.fromEntries(LANGS.filter(exists).map((l) => [l, localePath(bare, l)])) as Partial<Record<Lang, string>>;
 
-const home: Page = { path: '/', lang: 'en', alternates: both('/'), title: en.seo.homeTitle, description: en.seo.homeDescription };
+const home: Page = { path: '/', lang: 'en', alternates: both('/'), title: en.seo.frontTitle, description: en.seo.frontDescription };
 
 function readArticles(root: string) {
   const dir = path.join(root, 'src/content/articles');
@@ -156,7 +158,9 @@ function pages(root: string): Page[] {
     const og = (base: string) => ogFor(root, base, lang);
     const at = (bare: string) => localePath(bare, lang);
 
-    list.push({ path: at('/'), lang, alternates: both('/'), title: t.seo.homeTitle, description: t.seo.homeDescription });
+    // the news front page, and the portfolio (work, services, contact) on its own page
+    list.push({ path: at('/'), lang, alternates: both('/'), title: t.seo.frontTitle, description: t.seo.frontDescription, image: og('front') });
+    list.push({ path: at('/portfolio/'), lang, alternates: both('/portfolio/'), title: t.seo.homeTitle, description: t.seo.homeDescription, image: og('portfolio') });
 
     for (const p of projects) {
       const bare = `/project/${p.id}/`;
@@ -257,7 +261,10 @@ function pages(root: string): Page[] {
       const bare = `/articles/${a.slug}/`;
       const url = site.url + at(bare);
       // each language can have its own picture; otherwise use the other one's
-      const image = meta.image ?? a.versions.en?.meta.image ?? a.versions.hu?.meta.image ?? a.versions.sk?.meta.image;
+      const own = meta.image ?? a.versions.en?.meta.image ?? a.versions.hu?.meta.image ?? a.versions.sk?.meta.image;
+      // news briefs have no picture of their own: they share with the news rubric's card
+      const brief = !own && meta.tags.some((tag) => NEWS_TAGS.has(tag.trim().toLowerCase()));
+      const image = own ?? (brief ? og('news') : undefined);
       list.push({
         path: at(bare),
         lang,
@@ -269,7 +276,7 @@ function pages(root: string): Page[] {
         // search and the sitemap until the daily rebuild after their date
         noindex: !isPublished(articleDate(a)),
         image,
-        imageAlt: image ? meta.title : undefined,
+        imageAlt: own ? meta.title : undefined,
         lastmod: isoDate(meta.updated ?? meta.date).slice(0, 10),
         jsonLd: {
           '@context': 'https://schema.org',

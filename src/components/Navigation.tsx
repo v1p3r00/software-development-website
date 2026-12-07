@@ -12,22 +12,15 @@ import { ArticlesPage, labPreload } from '../pages/lazy';
 import { labFor, labs } from '../data/labs';
 import { isLandingStage, readyLandings } from '../data/landings';
 import { Arrow, cx } from './ui';
+import { PORTFOLIO } from '../lib/routes';
+import LogoMark from './news/LogoMark';
 
 function Monogram({ compact }: { compact: boolean }) {
-  const goTo = useGoToSection();
   const { lp } = useI18n();
   return (
-    <a href={lp('/')} onClick={goTo('home')} data-cursor="follow" className="group flex shrink-0 items-center gap-3" aria-label={site.name}>
-      <span
-        className={cx(
-          'relative grid place-items-center border border-line-strong font-display font-extrabold leading-none transition-all duration-300 ease-tech',
-          compact ? 'h-8 w-8 text-sm' : 'h-10 w-10 text-lg',
-        )}
-      >
-        <span className="text-text transition-colors group-hover:text-accent">DM</span>
-        <span className="absolute -bottom-px -right-px h-1.5 w-1.5 bg-accent" />
-      </span>
-    </a>
+    <Link to={lp('/')} data-cursor="follow" className="group flex shrink-0 items-center gap-3" aria-label={site.name}>
+      <LogoMark className={cx('transition-all duration-300 ease-tech', compact ? 'h-8 w-8' : 'h-10 w-10')} />
+    </Link>
   );
 }
 
@@ -141,7 +134,7 @@ function ProjectsMenu({ active, onAll }: { active: boolean; onAll: (e: React.Mou
             ))}
           </ul>
           <a
-            href={`${lp('/')}#interactive`}
+            href={`${lp(PORTFOLIO)}#interactive`}
             onClick={(e) => {
               setOpen(false);
               onAll(e);
@@ -348,7 +341,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
             return (
               <a
                 key={item.id}
-                href={`${lp('/')}#${item.id}`}
+                href={`${lp(PORTFOLIO)}#${item.id}`}
                 onClick={goTo(item.id)}
                 data-cursor="follow"
                 className="group nv-link"
@@ -388,7 +381,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
             return (
               <a
                 key={item.id}
-                href={`${lp('/')}#${item.id}`}
+                href={`${lp(PORTFOLIO)}#${item.id}`}
                 onClick={goTo(item.id)}
                 data-cursor="follow"
                 className="group nv-link"
@@ -445,7 +438,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
           <LanguageSwitcher />
 
           <a
-            href={`${lp('/')}#contact`}
+            href={`${lp(PORTFOLIO)}#contact`}
             onClick={goTo('contact')}
             data-cursor="follow"
             className="hero-cta group hidden items-center gap-3 bg-accent px-5 py-2.5 font-mono text-[13.5px] font-semibold uppercase tracking-tech text-onaccent transition-[transform,background-color] duration-300 hover:-translate-y-px hover:bg-text sm:flex"
@@ -596,7 +589,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
           </a>
           <div className="border-b border-line py-4">
             <a
-              href={`${lp('/')}#interactive`}
+              href={`${lp(PORTFOLIO)}#interactive`}
               onClick={(e) => {
                 setOpen(false);
                 goTo('interactive')(e);
@@ -650,7 +643,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
           {items.map((item, i) => (
             <a
               key={item.id}
-              href={`${lp('/')}#${item.id}`}
+              href={`${lp(PORTFOLIO)}#${item.id}`}
               onClick={(e) => {
                 setOpen(false);
                 goTo(item.id)(e);

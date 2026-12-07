@@ -3,7 +3,7 @@ title: "Vektorové databázy: prečo klasická SQL databáza pre AI nestačí?"
 description: "Čo dokáže vektorová databáza, čo klasické SQL nie? Vektorové vyhľadávanie, filtrovanie, hybridné vyhľadávanie a pgvector zrozumiteľne."
 tags: [ai, vectordatabase, vectors, postgresql, semantic-search]
 date: 2026-10-24 08:00
-image: /articles/vector-databases/share.jpg
+image: /articles/vector-databases/share-sk.jpg
 ---
 
 ## Prečo by AI potrebovala iný druh databázy?

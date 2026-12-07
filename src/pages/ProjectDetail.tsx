@@ -1,37 +1,24 @@
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
+import type { MouseEvent } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { projects } from '../data/projects';
 import { useI18n } from '../i18n';
 import ProjectVisual from '../components/ProjectVisual';
-import { usePrefersReducedMotion } from '../hooks/useMisc';
-import { Arrow, CornerMarks, cx } from '../components/ui';
+import { Arrow } from '../components/ui';
+import StatusBadge from '../components/StatusBadge';
+import { featuredWork, projectStatus, serviceGroups } from '../data/growth';
+import { useGrowth } from '../i18n/growth';
+import { setContactOrigin, track } from '../lib/track';
 import { clip, useSeo } from '../hooks/useSeo';
 import { site } from '../data/site';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { useGoToSection } from '../hooks/useGoToSection';
-
-function Loader({ num, label, progress }: { num: string; label: string; progress: number }) {
-  const cells = 20;
-  const filled = Math.round((progress / 100) * cells);
-  return (
-    <div className="fixed inset-0 z-[55] grid place-items-center bg-bg px-6">
-      <div className="w-full max-w-[420px]">
-        <div className="label-a mb-2">Project {num}</div>
-        <div className="mb-4 font-mono text-sm uppercase tracking-tech text-text">{label}…</div>
-        <div className="font-mono text-sm tracking-[0.05em] text-accent">
-          {'█'.repeat(filled)}
-          <span className="text-line-strong">{'█'.repeat(cells - filled)}</span>
-          <span className="ml-3 text-muted">{String(progress).padStart(3, ' ')}%</span>
-        </div>
-      </div>
-    </div>
-  );
-}
+import { PORTFOLIO } from '../lib/routes';
 
 export default function ProjectDetail() {
   const { id } = useParams();
   const { t, pick, lp } = useI18n();
-  const reduced = usePrefersReducedMotion();
+  const g = useGrowth();
   const goTo = useGoToSection();
   const project = projects.find((p) => p.id === id);
   const idx = projects.findIndex((p) => p.id === id);
@@ -47,24 +34,9 @@ export default function ProjectDetail() {
       : { title: t.seo.notFoundTitle, description: t.seo.homeDescription, path: '/', noindex: true },
   );
 
-  const [progress, setProgress] = useState(reduced ? 100 : 0);
-  const done = progress >= 100;
-
   useEffect(() => {
     window.scrollTo(0, 0);
-    if (reduced) {
-      setProgress(100);
-      return;
-    }
-    setProgress(0);
-    let p = 0;
-    const id2 = window.setInterval(() => {
-      p = Math.min(100, p + Math.round(8 + Math.random() * 22));
-      setProgress(p);
-      if (p >= 100) window.clearInterval(id2);
-    }, 70);
-    return () => window.clearInterval(id2);
-  }, [id, reduced]);
+  }, [id]);
 
   if (!project) {
     return (
@@ -79,117 +51,111 @@ export default function ProjectDetail() {
     );
   }
 
+  const feature = featuredWork.find((f) => f.projectId === project.id);
+  const service = serviceGroups.find((sg) => sg.projectId === project.id || sg.id === feature?.service);
   const blocks = [
     { label: t.projects.detail.context, body: pick(project.context) },
     { label: t.projects.detail.approach, body: pick(project.approach) },
+    ...(feature ? [{ label: g.work.decision, body: pick(feature.decision) }] : []),
     { label: t.projects.detail.outcome, body: pick(project.outcome) },
   ];
 
+  const ask = (e: MouseEvent<HTMLAnchorElement>) => {
+    track('contact_cta_click', { from: 'case_study', project: project.id });
+    setContactOrigin(null);
+    goTo('contact')(e);
+  };
+
   return (
-    <>
-      {!done && <Loader num={project.num} label={t.projects.loading} progress={progress} />}
+    <article className="relative pt-32 sm:pt-36">
+      <div className="relative mx-auto w-full max-w-[1200px] px-5 sm:px-8 lg:px-12">
+        <Breadcrumbs items={[{ label: t.ux.home, to: lp('/') }, { label: t.ux.projects, to: `${lp(PORTFOLIO)}#projects`, onClick: goTo('projects') }, { label: project.title }]} />
 
-      <article
-        className={cx('relative pt-28 transition-opacity duration-700', done ? 'opacity-100' : 'opacity-0')}
-      >
-        <div className="tech-grid pointer-events-none absolute inset-x-0 top-0 h-[420px] opacity-50" aria-hidden />
-
-        <div className="relative mx-auto w-full max-w-[1500px] px-5 sm:px-8 lg:px-12">
-          <Breadcrumbs items={[{ label: t.ux.home, to: lp('/') }, { label: t.ux.projects, to: `${lp('/')}#projects`, onClick: goTo('projects') }, { label: project.title }]} />
-
-          <header className="mt-8 border-b border-line pb-8">
-            <div className="flex flex-wrap items-baseline gap-4">
-              <span className="display text-accent text-[2.6rem] leading-none">{project.num}</span>
-              <h1 className="display text-[clamp(2.4rem,7vw,5rem)]">{project.title}</h1>
-            </div>
-            <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1">
-              {project.kind && <span className="text-base text-muted sm:text-lg">{pick(project.kind)}</span>}
-              {project.kind && project.client && <span className="h-1 w-1 bg-line-strong" aria-hidden />}
-              {project.client && <span className="label-a">{project.client}</span>}
-            </div>
-            <p className="mt-5 max-w-[62ch] text-lg leading-relaxed text-muted">{pick(project.summary)}</p>
-          </header>
-
-          <div className="grid grid-cols-1 gap-10 py-10 lg:grid-cols-12 lg:gap-8">
-            {/* meta */}
-            <aside className="lg:col-span-4 lg:order-2 lg:border-l lg:border-line lg:pl-8">
-              <dl className="border-t border-line">
-                {[
-                  [t.projects.detail.category, t.projects.categories[project.category]],
-                  [t.projects.detail.role, pick(project.role)],
-                  ...(project.period ? [[t.projects.detail.period, project.period.replace('present', t.ui.present)]] : []),
-                  ...(project.client ? [[t.ui.client, project.client]] : []),
-                ].map(([k, v]) => (
-                  <div key={k} className="flex items-baseline justify-between gap-4 border-b border-line py-3">
-                    <dt className="label">{k}</dt>
-                    <dd className="text-right font-mono text-[12px] uppercase tracking-tech text-text">{v}</dd>
-                  </div>
-                ))}
-              </dl>
-
-              <div className="mt-6">
-                <div className="label mb-3">{t.projects.detail.stack}</div>
-                <div className="flex flex-wrap gap-1.5">
-                  {project.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="border border-line px-2 py-1 font-mono text-2xs uppercase tracking-tech text-muted"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <p className="mt-8 border border-line p-4 text-[13px] leading-relaxed text-dim">
-                {t.projects.detail.confidential}
-              </p>
-            </aside>
-
-            {/* body */}
-            <div className="lg:col-span-8 lg:order-1">
-              <div className="relative border border-line" data-cursor="inspect">
-                <CornerMarks />
-                <div className="flex items-center justify-between border-b border-line px-4 py-2">
-                  <span className="label-a">schematic / {project.visual}</span>
-                  <span className="label">{project.id}</span>
-                </div>
-                <div className="mx-auto w-full max-w-[720px]">
-                  <ProjectVisual variant={project.visual} />
-                </div>
-              </div>
-
-              <div className="mt-10 space-y-8">
-                {blocks.map((b, i) => (
-                  <section key={b.label}>
-                    <div className="mb-3 flex items-center gap-3">
-                      <span className="label-a">{String(i + 1).padStart(2, '0')}</span>
-                      <h2 className="font-mono text-[12.5px] uppercase tracking-tech text-text">{b.label}</h2>
-                      <span className="h-px flex-1 bg-line" />
-                    </div>
-                    <p className="max-w-[68ch] text-[15px] leading-relaxed text-muted">{b.body}</p>
-                  </section>
-                ))}
-              </div>
-            </div>
+        <header className="mt-6 border-b border-line pb-8">
+          <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2">
+            <StatusBadge status={projectStatus[project.id]} />
+            {project.kind && <span className="text-[15px] text-muted">{pick(project.kind)}</span>}
           </div>
+          <h1 className="display text-[clamp(2.2rem,6vw,4.2rem)] leading-[1.04]">{project.title}</h1>
+          <p className="mt-5 max-w-[62ch] font-serif text-[1.2rem] leading-relaxed text-muted sm:text-[1.3rem]">{pick(project.summary)}</p>
+        </header>
 
-          {/* next */}
-          <Link
-            to={lp(`/project/${next.id}`)}
-            data-cursor="open"
-            className="group mb-20 flex items-center justify-between gap-6 border-t border-line py-10"
-          >
-            <div>
-              <div className="label mb-2">{t.projects.next}</div>
-              <div className="display text-[clamp(1.8rem,5vw,3.4rem)] transition-colors group-hover:text-accent">
-                {next.num} — {next.title}
+        <div className="grid grid-cols-1 gap-10 py-10 lg:grid-cols-12 lg:gap-10">
+          {/* facts */}
+          <aside className="lg:order-2 lg:col-span-4 lg:border-l lg:border-line lg:pl-8">
+            <dl className="border-t border-line">
+              {[
+                [t.projects.detail.category, t.projects.categories[project.category]],
+                [t.projects.detail.role, pick(project.role)],
+                ...(project.period ? [[t.projects.detail.period, project.period.replace('present', t.ui.present)]] : []),
+                ...(project.client ? [[t.ui.client, project.client]] : []),
+              ].map(([k, v]) => (
+                <div key={k} className="grid grid-cols-[minmax(0,0.9fr)_minmax(0,1.4fr)] gap-4 border-b border-line py-3">
+                  <dt className="text-[13px] text-dim">{k}</dt>
+                  <dd className="text-[14px] text-text">{v}</dd>
+                </div>
+              ))}
+            </dl>
+
+            <div className="mt-6">
+              <div className="mb-3 text-[13px] text-dim">{t.projects.detail.stack}</div>
+              <div className="flex flex-wrap gap-1.5">
+                {project.tags.map((tag) => (
+                  <span key={tag} className="border border-line px-2 py-1 text-[12px] text-muted">
+                    {tag}
+                  </span>
+                ))}
               </div>
             </div>
-            <Arrow className="h-4 w-12 shrink-0 text-dim transition-all duration-300 group-hover:translate-x-2 group-hover:text-accent" />
-          </Link>
+
+            <p className="mt-8 border-l-2 border-line-strong pl-4 text-[13px] leading-relaxed text-dim">{t.projects.detail.confidential}</p>
+          </aside>
+
+          {/* story */}
+          <div className="lg:order-1 lg:col-span-8">
+            <figure className="border border-line bg-surface">
+              <div className="mx-auto w-full max-w-[720px]">
+                <ProjectVisual variant={project.visual} />
+              </div>
+              <figcaption className="border-t border-line px-4 py-2 text-[13px] text-dim">{g.work.illustration}</figcaption>
+            </figure>
+
+            <div className="mt-10 space-y-9">
+              {blocks.map((b) => (
+                <section key={b.label}>
+                  <h2 className="mb-3 font-serif text-[1.45rem] font-semibold leading-snug text-text">{b.label}</h2>
+                  <p className="max-w-[68ch] text-[16.5px] leading-[1.75] text-muted">{b.body}</p>
+                </section>
+              ))}
+            </div>
+
+            {/* what to do next */}
+            <section className="mt-12 border-t-2 border-text pt-6">
+              <h2 className="font-serif text-[1.6rem] font-semibold leading-snug">{g.work.ctaTitle}</h2>
+              <p className="mt-2 max-w-[58ch] text-[16px] leading-relaxed text-muted">{g.work.ctaText}</p>
+              <div className="mt-5 flex flex-wrap items-center gap-3">
+                <a href={`${lp(PORTFOLIO)}#contact`} onClick={ask} className="nw-btn">
+                  {g.hero.primary}
+                </a>
+                {service && (
+                  <a href={`${lp(PORTFOLIO)}#services`} onClick={goTo('services')} className="nw-btn-ghost">
+                    {g.services.subtitle}: {pick(service.title)}
+                  </a>
+                )}
+              </div>
+            </section>
+          </div>
         </div>
-      </article>
-    </>
+
+        {/* next case study */}
+        <Link to={lp(`/project/${next.id}`)} className="group mb-20 flex items-center justify-between gap-6 border-t border-line py-8">
+          <div>
+            <div className="mb-1 text-[13px] text-dim">{t.projects.next}</div>
+            <div className="font-serif text-[clamp(1.5rem,4vw,2.4rem)] font-semibold leading-tight transition-colors group-hover:text-accent">{next.title}</div>
+          </div>
+          <Arrow className="h-4 w-12 shrink-0 text-dim transition-all duration-300 group-hover:translate-x-2 group-hover:text-accent" />
+        </Link>
+      </div>
+    </article>
   );
 }

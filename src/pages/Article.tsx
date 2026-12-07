@@ -1,63 +1,78 @@
 import { useEffect, useMemo } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import { marked } from 'marked';
-import { articles, formatDate, inLang, listedArticles, loadBody, useArticleBody } from '../data/articles';
+import { articles, formatDate, inLang, useArticleBody, useListedArticles } from '../data/articles';
+import type { Article as ArticleT } from '../data/articles';
 import { isoDate, isPublished } from '../content/frontmatter';
 import { site } from '../data/site';
-import { LANGS } from '../data/projects';
+import { LANGS, projects } from '../data/projects';
+import { labs } from '../data/labs';
+import { serviceById, topicLab, topicProject, topicService } from '../data/growth';
+import { imageOf, isNews, rubricOf } from '../data/news';
 import { useI18n } from '../i18n';
+import { useGrowth } from '../i18n/growth';
 import { useSeo } from '../hooks/useSeo';
 import { useGoToSection } from '../hooks/useGoToSection';
-import { Arrow } from '../components/ui';
 import { usePageTransition } from '../lib/pageTransition';
-import { ArticlePage, ArticlesPage } from './lazy';
+import { PORTFOLIO } from '../lib/routes';
+import { setContactOrigin, track } from '../lib/track';
+import { ArticlesPage } from './lazy';
 import Breadcrumbs from '../components/Breadcrumbs';
 import TableOfContents from '../components/TableOfContents';
 import ShareButtons from '../components/ShareButtons';
+import Teaser, { useRubricName } from '../components/news/Teaser';
+import AuthorBox, { Avatar } from '../components/news/AuthorBox';
+
+const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export default function Article() {
   const { slug } = useParams();
   const { t, lang, lp } = useI18n();
+  const g = useGrowth();
+  const rubricName = useRubricName();
   const goTo = useGoToSection();
   const { link } = usePageTransition();
+  const listed = useListedArticles();
+  const navigate = useNavigate();
   const article = articles.find((a) => a.slug === slug);
   const v = article ? inLang(article, lang) : null;
-  // the share picture of the language shown, else the other language's
-  const image = v?.image ?? article?.versions.en?.image ?? article?.versions.hu?.image ?? article?.versions.sk?.image;
-  // links to other sites (sources, references) open in a new tab
-  const body = useArticleBody(article?.slug, lang);
-  const html = useMemo(
-    () =>
-      body !== null
-        ? (marked.parse(body, { async: false }) as string).replace(
-            /<a href="(https?:\/\/(?!softwaredevelopment\.hu)[^"]+)"/g,
-            '<a href="$1" target="_blank" rel="noopener noreferrer"',
-          )
-        : '',
-    [body],
-  );
+  const image = article ? imageOf(article, lang) : undefined;
+  const news = article ? isNews(article) : false;
+  const rubric = article ? rubricOf(article) : 'news';
+  const topic = rubric === 'news' ? null : rubric;
 
-  // newer / older neighbours in the list, and up to three articles sharing the most topics
-  const listed = listedArticles();
-  const pos = article ? listed.findIndex((a) => a.slug === article.slug) : -1;
-  const newer = pos > 0 ? listed[pos - 1] : undefined;
-  const older = pos >= 0 && pos < listed.length - 1 ? listed[pos + 1] : undefined;
+  // up to three articles from the same rubric that share the most tags, newest first among equals
   const related = useMemo(() => {
-    if (!article || !v) return [];
+    if (!article || !v) return [] as ArticleT[];
     const mine = new Set(v.tags.map((x) => x.toLowerCase()));
     return listed
-      .filter((a) => a.slug !== article.slug)
+      .filter((a) => a.slug !== article.slug && rubricOf(a) === rubric)
       .map((a) => ({ a, score: inLang(a, lang).tags.filter((x) => mine.has(x.toLowerCase())).length }))
-      .filter((x) => x.score > 0)
       .sort((x, y) => y.score - x.score)
       .slice(0, 3)
       .map((x) => x.a);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [article, lang]);
-  const openArticle = (slug: string) => {
-    const to = lp(`/articles/${slug}/`);
-    return link(to, 'slide', { prepare: () => Promise.all([ArticlePage.preload(), loadBody(slug, lang)]) });
-  };
+  }, [article, v, listed, rubric, lang]);
+
+  // links to other sites open in a new tab; one quiet "related reading" note goes in before the
+  // second subheading of a long article, so the text itself points somewhere useful on this site
+  const body = useArticleBody(article?.slug, lang);
+  const html = useMemo(() => {
+    if (body === null) return '';
+    let out = (marked.parse(body, { async: false }) as string).replace(
+      /<a href="(https?:\/\/(?!softwaredevelopment\.hu)[^"]+)"/g,
+      '<a href="$1" target="_blank" rel="noopener noreferrer"',
+    );
+    const inline = related[0];
+    if (!news && inline) {
+      const at = out.indexOf('<h2', out.indexOf('<h2') + 1);
+      if (at > 0) {
+        const r = inLang(inline, lang);
+        const note = `<aside class="prose-related"><span>${escapeHtml(g.article.alsoRead)}</span><a href="${lp(`/articles/${inline.slug}/`)}" data-internal>${escapeHtml(r.title)}</a></aside>`;
+        out = out.slice(0, at) + note + out.slice(at);
+      }
+    }
+    return out;
+  }, [body, related, news, lang, lp, g.article.alsoRead]);
 
   useEffect(() => window.scrollTo(0, 0), [slug]);
 
@@ -66,7 +81,7 @@ export default function Article() {
       article && v
         ? {
             '@context': 'https://schema.org',
-            '@type': 'BlogPosting',
+            '@type': news ? 'NewsArticle' : 'BlogPosting',
             headline: v.title,
             description: v.description,
             datePublished: isoDate(v.date),
@@ -80,7 +95,7 @@ export default function Article() {
             publisher: { '@id': `${site.url}/#person` },
           }
         : undefined,
-    [article, v, lang, image, lp],
+    [article, v, lang, image, lp, news],
   );
 
   useSeo(
@@ -103,9 +118,9 @@ export default function Article() {
     return (
       <div className="grid min-h-[80vh] place-items-center px-6 text-center">
         <div>
-          <div className="display text-5xl">404</div>
-          <p className="mt-4 text-sm text-muted">{t.articles.notFound}</p>
-          <Link to={lp('/articles/')} className="label-a mt-6 inline-block">
+          <div className="font-serif text-5xl font-bold">404</div>
+          <p className="mt-4 text-[15px] text-muted">{t.articles.notFound}</p>
+          <Link to={lp('/articles/')} className="mt-6 inline-block font-medium text-accent hover:underline">
             ← {t.articles.back}
           </Link>
         </div>
@@ -113,133 +128,229 @@ export default function Article() {
     );
   }
 
-  return (
-    <article className="relative mx-auto w-full max-w-[1500px] px-5 pb-24 pt-32 sm:px-8 lg:px-12 lg:pt-36">
-      <div className="mx-auto max-w-[760px]">
-        <Breadcrumbs
-          items={[
-            { label: t.ux.home, to: lp('/') },
-            { label: t.articles.title, to: lp('/articles/'), onClick: link(lp('/articles/'), 'collapse', { slug: article.slug, prepare: ArticlesPage.preload }) },
-            { label: v.title },
-          ]}
-        />
+  const rubricHref = `${lp('/articles/')}?topic=${rubric}`;
+  const service = topic ? serviceById(topicService[topic]) : null;
+  const project = topic ? projects.find((p) => p.id === topicProject[topic]) : undefined;
+  const lab = topic && topicLab[topic] ? labs.find((l) => l.id === topicLab[topic]) : undefined;
+  const from = { slug: article.slug, topic: topic ?? 'news' };
 
-        {/* .vt-article / .vt-media: the card on the index grows into this header (see pageTransition.ts) */}
-        <header className="vt-article mt-8 border-b border-line pb-8">
-          {image && (
-            <div className="mb-8 aspect-[1200/630] overflow-hidden border border-line bg-surface2">
-              <img src={image} alt={v.title} width={1200} height={630} decoding="async" className="vt-media h-full w-full object-cover" />
+  const nextSteps = [
+    service && {
+      key: 'service',
+      label: g.article.service,
+      title: service.title[lang],
+      text: service.offer[lang],
+      href: `${lp(PORTFOLIO)}#services`,
+      onClick: (e: React.MouseEvent) => {
+        track('article_to_service', { ...from, service: service.id });
+        goTo('services')(e);
+      },
+    },
+    project && {
+      key: 'work',
+      label: g.article.work,
+      title: project.client ? `${project.client}: ${project.kind?.[lang] ?? project.title}` : (project.kind?.[lang] ?? project.title),
+      text: project.summary[lang],
+      to: lp(`/project/${project.id}/`),
+      onClick: () => track('article_to_case_study', { ...from, project: project.id }),
+    },
+    lab && {
+      key: 'demo',
+      label: g.article.demo,
+      title: lab.title[lang],
+      text: lab.tagline[lang],
+      to: lp(lab.path),
+      onClick: () => track('article_to_demo', { ...from, demo: lab.id }),
+    },
+  ].filter(Boolean) as { key: string; label: string; title: string; text: string; href?: string; to?: string; onClick: (e: React.MouseEvent) => void }[];
+
+  const askContact = (e: React.MouseEvent) => {
+    track('article_contact_click', from);
+    setContactOrigin({ slug: article.slug, title: v.title, topic: topic ?? 'news' });
+    goTo('contact')(e);
+  };
+
+  return (
+    <article className="news-page relative mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36">
+      <div className="grid grid-cols-1 gap-x-12 xl:grid-cols-[minmax(0,1fr)_260px]">
+        <div className="mx-auto w-full max-w-[740px] xl:mx-0 xl:ml-auto">
+          <Breadcrumbs
+            items={[
+              { label: g.front.frontPage, to: lp('/') },
+              { label: rubricName(rubric), to: rubricHref, onClick: link(rubricHref, 'collapse', { slug: article.slug, prepare: ArticlesPage.preload }) },
+              { label: v.title },
+            ]}
+          />
+
+          <header className="vt-article mt-6">
+            <div className="nw-kicker">
+              <Link to={rubricHref} className="nw-rubric hover:underline">
+                {rubricName(rubric)}
+              </Link>
+              {!news && (
+                <>
+                  <span aria-hidden>·</span>
+                  <span>
+                    {v.minutes} {t.articles.minutes}
+                  </span>
+                </>
+              )}
             </div>
+            <h1 className="mt-3 font-serif text-[clamp(2rem,5.2vw,3.25rem)] font-bold leading-[1.08] tracking-[-0.015em] [text-wrap:balance]">{v.title}</h1>
+            {v.description && <p className="mt-4 font-serif text-[1.25rem] leading-[1.5] text-muted sm:text-[1.35rem]">{v.description}</p>}
+
+            {/* byline */}
+            <div className="mt-6 flex flex-col gap-4 border-y border-line py-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-center gap-3">
+                <Avatar size={44} />
+                <div className="text-[14px] leading-snug">
+                  <div>
+                    {g.article.by}{' '}
+                    <a href={`${lp(PORTFOLIO)}#about`} onClick={goTo('about')} className="font-semibold text-text hover:text-accent">
+                      {t.ui.fullName}
+                    </a>
+                    <span className="text-muted">, {g.article.role}</span>
+                  </div>
+                  <div className="text-dim">
+                    {t.articles.published}{' '}
+                    <time dateTime={isoDate(v.date)}>
+                      {formatDate(v.date, lang)}
+                      {/\d{2}:\d{2}/.test(v.date) ? ` ${/(\d{2}:\d{2})/.exec(v.date)![1]}` : ''}
+                    </time>
+                    {v.updated && (
+                      <>
+                        {' · '}
+                        {t.articles.updated} <time dateTime={isoDate(v.updated)}>{formatDate(v.updated, lang)}</time>
+                      </>
+                    )}
+                  </div>
+                </div>
+              </div>
+              <ShareButtons url={`${site.url}${lp(`/articles/${article.slug}/`)}`} className="shrink-0" />
+            </div>
+          </header>
+
+          {image && !news && (
+            <figure className="mt-8 aspect-[1200/630] overflow-hidden bg-surface2">
+              <img src={image} alt={v.title} width={1200} height={630} decoding="async" className="vt-media h-full w-full object-cover" />
+            </figure>
           )}
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-2xs uppercase tracking-tech text-dim">
-            <span>
-              {t.articles.published}{' '}
-              <time dateTime={isoDate(v.date)} className="text-text">
-                {formatDate(v.date, lang)}
-              </time>
-            </span>
-            {v.updated && (
-              <span>
-                {t.articles.updated}{' '}
-                <time dateTime={isoDate(v.updated)} className="text-text">
-                  {formatDate(v.updated, lang)}
-                </time>
-              </span>
-            )}
-            <span className="text-accent">
-              {v.minutes} {t.articles.minutes}
-            </span>
-          </div>
-          <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
-            <h1 className="display min-w-0 text-[clamp(2.2rem,6vw,4rem)] leading-[0.95]">{v.title}</h1>
-            <ShareButtons url={`${site.url}${lp(`/articles/${article.slug}/`)}`} className="shrink-0 sm:flex-col sm:items-stretch sm:pt-2" />
-          </div>
-          {v.description && <p className="mt-5 text-base leading-relaxed text-muted sm:text-lg">{v.description}</p>}
+
+          <TableOfContents
+            root=".article-body"
+            title={t.ux.onThisPage}
+            deps={[html]}
+            className="mt-8 border border-line bg-surface p-5 xl:hidden"
+          />
+
+          {body === null ? (
+            <div className="mt-10 grid gap-3" aria-busy="true">
+              {[92, 100, 84, 96, 70].map((w, i) => (
+                <div key={i} className="h-4 animate-pulse bg-surface2" style={{ width: `${w}%` }} />
+              ))}
+            </div>
+          ) : (
+            <div
+              className="article-body prose-article mt-10"
+              // the related-reading link inside the text stays within the app
+              onClick={(e) => {
+                const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[data-internal]');
+                if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+                e.preventDefault();
+                navigate(a.getAttribute('href')!);
+              }}
+              dangerouslySetInnerHTML={{ __html: html }}
+            />
+          )}
+
           {v.tags.length > 0 && (
-            <div className="mt-5 flex flex-wrap gap-1.5">
+            <div className="mt-10 flex flex-wrap gap-1.5">
               {v.tags.map((tag) => (
-                <Link
-                  key={tag}
-                  to={`${lp('/articles/')}?tag=${encodeURIComponent(tag)}`}
-                  data-cursor="follow"
-                  className="border border-line px-2 py-0.5 font-mono text-2xs uppercase tracking-tech text-dim transition-colors hover:border-accent hover:text-accent"
-                >
-                  {tag}
+                <Link key={tag} to={`${lp('/articles/')}?tag=${encodeURIComponent(tag)}`} className="border border-line px-2.5 py-1 text-[13px] text-muted transition-colors hover:border-accent hover:text-accent">
+                  #{tag}
                 </Link>
               ))}
             </div>
           )}
-        </header>
 
-        <TableOfContents
-          root=".article-body"
-          title={t.ux.onThisPage}
-          deps={[html]}
-          className="mt-8 border border-line bg-surface p-5 xl:fixed xl:right-[max(1.5rem,calc((100vw-760px)/2-300px))] xl:top-36 xl:mt-0 xl:max-h-[70vh] xl:w-[250px] xl:overflow-y-auto xl:border-0 xl:bg-transparent xl:p-0"
-        />
+          {/* what the reader can do next: the matching service, a case study and a demo */}
+          {nextSteps.length > 0 && (
+            <section aria-labelledby="next-steps" className="mt-14 border-t-[3px] border-text pt-4">
+              <h2 id="next-steps" className="font-serif text-2xl font-bold">
+                {g.article.nextTitle}
+              </h2>
+              <p className="mt-1 text-[15px] text-muted">{g.article.nextIntro}</p>
+              <ul className="mt-5 grid gap-4 sm:grid-cols-3">
+                {nextSteps.map((s) => {
+                  const inner = (
+                    <>
+                      <span className="label-a">{s.label}</span>
+                      <span className="mt-1.5 block font-serif text-[1.1rem] font-semibold leading-snug text-text group-hover:text-accent">{s.title}</span>
+                      <span className="mt-1.5 block text-[14px] leading-snug text-muted">{s.text}</span>
+                    </>
+                  );
+                  return (
+                    <li key={s.key} className="flex">
+                      {s.to ? (
+                        <Link to={s.to} onClick={s.onClick} className="group block w-full border border-line bg-surface p-4 transition-colors hover:border-accent">
+                          {inner}
+                        </Link>
+                      ) : (
+                        <a href={s.href} onClick={s.onClick} className="group block w-full border border-line bg-surface p-4 transition-colors hover:border-accent">
+                          {inner}
+                        </a>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          )}
 
-        {body === null ? (
-          <div className="mt-10 grid gap-3" aria-busy="true">
-            {[92, 100, 84, 96, 70].map((w, i) => (
-              <div key={i} className="h-4 animate-pulse bg-surface2" style={{ width: `${w}%` }} />
-            ))}
-          </div>
-        ) : (
-          <div className="article-body prose-article mt-10" dangerouslySetInnerHTML={{ __html: html }} />
-        )}
+          {/* a topic-specific enquiry */}
+          {topic && (
+            <aside className="mt-8 bg-accent p-6 text-onaccent sm:p-8">
+              <h2 className="font-serif text-[1.6rem] font-bold leading-tight">{g.article.askTitle[topic]}</h2>
+              <p className="mt-2 max-w-[60ch] text-[15.5px] leading-relaxed opacity-90">{g.article.askText[topic]}</p>
+              <a
+                href={`${lp(PORTFOLIO)}#contact`}
+                onClick={askContact}
+                className="mt-5 inline-flex min-h-[44px] items-center gap-2 bg-onaccent px-5 py-2.5 text-[15px] font-semibold text-accent transition-opacity hover:opacity-90"
+              >
+                {g.article.askButton} →
+              </a>
+            </aside>
+          )}
 
-        {(newer || older) && (
-          <nav aria-label={`${t.ux.prev} / ${t.ux.next}`} className="mt-16 grid gap-3 sm:grid-cols-2">
-            {older ? (
-              <Link to={lp(`/articles/${older.slug}/`)} onClick={openArticle(older.slug)} data-cursor="follow" className="group border border-line p-5 transition-colors hover:border-accent">
-                <span className="label">← {t.ux.prev}</span>
-                <span className="mt-2 block font-display text-lg font-extrabold uppercase leading-tight tracking-tight transition-colors group-hover:text-accent">{inLang(older, lang).title}</span>
-              </Link>
-            ) : (
-              <span />
-            )}
-            {newer && (
-              <Link to={lp(`/articles/${newer.slug}/`)} onClick={openArticle(newer.slug)} data-cursor="follow" className="group border border-line p-5 text-right transition-colors hover:border-accent">
-                <span className="label">{t.ux.next} →</span>
-                <span className="mt-2 block font-display text-lg font-extrabold uppercase leading-tight tracking-tight transition-colors group-hover:text-accent">{inLang(newer, lang).title}</span>
-              </Link>
-            )}
-          </nav>
-        )}
+          {news && <AuthorBox place="news-article" className="mt-12" />}
 
-        {related.length > 0 && (
-          <section className="mt-14">
-            <h2 className="label-a mb-4">// {t.ux.related}</h2>
-            <ul className="grid gap-3 sm:grid-cols-3">
-              {related.map((a) => {
-                const r = inLang(a, lang);
-                return (
-                  <li key={a.slug} className="flex">
-                    <Link to={lp(`/articles/${a.slug}/`)} onClick={openArticle(a.slug)} data-cursor="follow" className="group flex w-full flex-col border border-line bg-surface p-4 transition-colors hover:border-accent">
-                      <span className="font-display text-base font-extrabold uppercase leading-tight tracking-tight transition-colors group-hover:text-accent">{r.title}</span>
-                      <span className="label mt-auto pt-3">
-                        {r.minutes} {t.articles.minutes}
-                      </span>
-                    </Link>
+          {related.length > 0 && (
+            <section aria-labelledby="related" className="mt-14">
+              <div className="nw-sec-head">
+                <h2 id="related" className="nw-sec-title">
+                  {t.ux.related}
+                </h2>
+                <Link to={rubricHref} className="nw-sec-more">
+                  →
+                </Link>
+              </div>
+              <ul className="grid gap-6 sm:grid-cols-3">
+                {related.map((a) => (
+                  <li key={a.slug}>
+                    <Teaser article={a} variant={news ? 'compact' : 'card'} showImage={!news} />
                   </li>
-                );
-              })}
-            </ul>
-          </section>
-        )}
+                ))}
+              </ul>
+            </section>
+          )}
+        </div>
 
-        <aside className="mt-16 border border-line bg-surface p-6 sm:p-8">
-          <div className="font-display text-2xl font-extrabold uppercase tracking-tight">{t.articles.ctaTitle}</div>
-          <p className="mt-2 text-sm leading-relaxed text-muted">{t.articles.ctaText}</p>
-          <a
-            href={`${lp('/')}#contact`}
-            onClick={goTo('contact')}
-            data-cursor="follow"
-            className="group mt-6 inline-flex items-center gap-3 bg-accent px-5 py-3 font-mono text-[12.5px] uppercase tracking-tech text-onaccent transition-colors hover:bg-text"
-          >
-            {t.articles.ctaButton}
-            <Arrow className="transition-transform duration-300 group-hover:translate-x-1" />
-          </a>
+        {/* right rail on wide screens: contents, then the author */}
+        <aside className="hidden xl:block">
+          <div className="sticky top-32 grid max-h-[calc(100vh-9rem)] gap-8 overflow-y-auto pb-4">
+            <TableOfContents root=".article-body" title={t.ux.onThisPage} deps={[html]} />
+            {!news && <AuthorBox place="article-rail" />}
+          </div>
         </aside>
       </div>
     </article>

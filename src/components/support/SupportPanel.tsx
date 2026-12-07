@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import LogoMark from '../news/LogoMark';
 import type { FormEvent, KeyboardEvent as ReactKeyboardEvent } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useI18n } from '../../i18n';
@@ -14,6 +15,7 @@ import { faqs, popular } from './faq';
 import type { Next } from './faq';
 import { byKind, faqItem, itemById, search, tokens } from './knowledge';
 import type { Item } from './knowledge';
+import { PORTFOLIO } from '../../lib/routes';
 
 /* ------------------------------------------------------------------ *
  * The site assistant: answers from the site's own content and a set   *
@@ -746,13 +748,9 @@ export default function SupportPanel({ open, onClose, request }: { open: boolean
       <span aria-hidden className="support-plus right-[-6px] top-[-6px] hidden sm:block" />
 
       <header className="flex items-center gap-3 border-b border-line px-4 py-3">
-        <span className="relative grid h-9 w-9 shrink-0 place-items-center border border-line-strong font-display text-[13px] font-extrabold text-text">
-          DM
-          <i className="absolute -bottom-px -right-px h-2 w-2 bg-accent" />
-        </span>
+        <LogoMark className="h-9 w-9" />
         <div className="min-w-0 flex-1">
-          <p className="font-mono text-[10px] uppercase tracking-tech text-accent">// support</p>
-          <p className="truncate font-display text-[15px] font-extrabold uppercase leading-tight text-text">{T.title}</p>
+          <p className="truncate font-serif text-[16px] font-semibold leading-tight text-text">{T.title}</p>
           <p className="flex items-center gap-1.5 font-mono text-[10.5px] text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-[#3ccf7a]" aria-hidden />
             {T.status}
@@ -913,7 +911,7 @@ function Message({
 }
 
 function CardView({ c, T, lp, onLike, onNavigate, single }: { c: Card; T: Text; lp: (p: string) => string; onLike: (t: string) => void; onNavigate: () => void; single: boolean }) {
-  const href = c.path ? (c.path.startsWith('/#') ? `${lp('/')}${c.path.slice(1)}` : lp(c.path)) : undefined;
+  const href = c.path ? (c.path.startsWith('/#') ? `${lp(PORTFOLIO)}${c.path.slice(1)}` : lp(c.path)) : undefined;
   return (
     <article className={cx('flex shrink-0 snap-start flex-col border border-line bg-surface', single ? 'w-[88%]' : 'w-[230px]')}>
       {c.image ? (

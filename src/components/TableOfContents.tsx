@@ -33,7 +33,7 @@ export default function TableOfContents({ root, title, deps = [], className }: {
       while (used.has(id)) id += '-2';
       used.add(id);
       h.id = id;
-      h.style.scrollMarginTop = '110px';
+      h.style.scrollMarginTop = '130px';
       return { id, text: h.textContent ?? '' };
     });
     setItems(list);
@@ -53,7 +53,7 @@ export default function TableOfContents({ root, title, deps = [], className }: {
   if (items.length < 3) return null;
   return (
     <nav aria-label={title} className={className}>
-      <div className="label-a mb-3">// {title}</div>
+      <div className="label-a mb-3">{title}</div>
       <ol className="grid gap-1 border-l border-line">
         {items.map((it) => (
           <li key={it.id}>

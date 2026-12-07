@@ -4,7 +4,13 @@ import { seoPages } from './scripts/seo.ts'
 import { articleMeta } from './scripts/articleMeta.ts'
 
 // https://vite.dev/config/
+// the moment of the build: the prerendered pages and the first client render list the
+// articles published by then, so hydration matches; the live clock takes over afterwards
+const BUILD_NOW = JSON.stringify(process.env.BUILD_NOW ?? new Date().toISOString())
+process.env.BUILD_NOW ??= JSON.parse(BUILD_NOW)
+
 export default defineConfig({
+  define: { __BUILD_NOW__: BUILD_NOW },
   plugins: [articleMeta(), react(), seoPages()],
   build: {
     // Vite's default CSS target lets the minifier rewrite (min-width: 640px) into

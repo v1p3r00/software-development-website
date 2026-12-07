@@ -1,4 +1,33 @@
-# Share pictures of the free tools
+# Share pictures
+
+## Newspaper look (current)
+
+`newspaper.mjs` renders, from HTML with Playwright and the site's own fonts (Fraunces, Inter):
+
+- every article's share picture: `public/articles/<slug>/share.jpg`, `share-hu.jpg`, `share-sk.jpg`
+  (title, rubric, byline, date), for articles whose frontmatter sets `image:`
+- `public/og.png` and `public/og/{front,portfolio,news}.{en,hu,sk}.png` (news briefs share with `news`)
+- the case studies, industry pages and website check: `public/og/project-*`, `industry-*`,
+  `industries`, `website-check`
+- `public/apple-touch-icon.png`, `public/icon-512.png`
+- with `--facebook <dir>`: the Facebook page's profile picture and cover photo
+
+```
+node --experimental-strip-types scripts/og-images/newspaper.mjs            # everything
+node scripts/og-images/newspaper.mjs articles                                # only the articles
+node scripts/og-images/newspaper.mjs pages icons --facebook ~/Desktop/fb
+```
+
+The logo mark (a serif "S." on the accent blue) is drawn in `src/components/news/LogoMark.tsx`
+and `public/favicon.svg`; the script reads it from there.
+
+The interactive projects and landing pages (`cv-maker`, `interview`, `course`, `landing-*`,
+`camera-study`, `garage-designer`, `shirt-designer`, `modernization`) keep their own dark pictures
+below, with the new mark pasted over the old monogram.
+
+Facebook caches previews: after a deploy, re-scrape a URL with https://developers.facebook.com/tools/debug/
+
+## Interactive projects (older, dark look)
 
 `public/og/{cv-maker,interview,course}.{en,hu}.png` (1200×630) are what Facebook and LinkedIn show when
 the CV maker, the interview simulator (and every track) or the course (and every lesson) is shared.

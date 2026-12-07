@@ -3,7 +3,7 @@ title: "Web, e-shop alebo webová aplikácia? Aký je rozdiel a čo potrebujete?
 description: "Web, e-shop alebo webová aplikácia? Spoznajte praktické rozdiely, náklady a zložitosť, aby ste pre svoju firmu vybrali správne riešenie."
 tags: [website, ecommerce, webapp, development, business]
 date: 2026-10-01 08:00
-image: /articles/website-webshop-or-web-application/share.jpg
+image: /articles/website-webshop-or-web-application/share-sk.jpg
 ---
 
 Keď sa malá firma rozhodne zlepšiť svoju online prezentáciu, jedna z prvých otázok býva prekvapivo ťažká:

@@ -155,7 +155,7 @@ export const hu: Dict = {
   },
 
   labs: {
-    index: '02',
+    index: '04',
     title: 'Projektek',
     subtitle: 'Interaktív',
     hint: 'Saját fejlesztés, itt az oldalon fut',
@@ -210,7 +210,7 @@ export const hu: Dict = {
   },
 
   stack: {
-    index: '05',
+    index: '06',
     title: 'Technológiák',
     subtitle: 'Rendszertérkép',
     hint: 'Húzd a forgatáshoz, és válassz egy elemet a részletekért',
@@ -326,6 +326,9 @@ export const hu: Dict = {
   },
 
   seo: {
+    frontTitle: 'Hírek és elemzések weboldalakról, egyedi szoftverekről és AI-ról | Mészáros Dávid',
+    frontDescription:
+      'Hírek és gyakorlati elemzések weboldalakról, egyedi szoftverfejlesztésről, rendszerintegrációról és mesterséges intelligenciáról. Írja Mészáros Dávid budapesti full-stack fejlesztő.',
     homeTitle: 'Weboldal-készítés és webalkalmazás-fejlesztés — Mészáros Dávid',
     homeDescription:
       'Weboldal-készítés és egyedi webalkalmazás-fejlesztés Budapesten: gyors, mobilbarát céges weboldalak, webshopok és webes rendszerek, tervezéstől az élesítésig.',

@@ -9,6 +9,7 @@
  *   updated: 2026-11-02        (optional)
  *   tags: [web apps, planning]  (optional)
  *   image: /articles/<slug>/share.jpg  (optional; 1200×630 link-preview picture in public/)
+ *   cover: /articles/<slug>/photo.jpg  (optional; a photo without text, shown on the site's listings and article page)
  *   draft: true                 (optional; drafts only show in `npm run dev`)
  *
  * A date in the future schedules the article: its page is live at its URL straight
@@ -24,6 +25,8 @@ export interface ArticleMeta {
   tags: string[];
   /** link-preview picture (1200×630), a path under public/ */
   image?: string;
+  /** photo for the site's own pages (listings, top of the article): a picture without text in it */
+  cover?: string;
   draft: boolean;
 }
 
@@ -64,6 +67,7 @@ export function parseArticle(raw: string): ParsedArticle {
       updated: fields.updated ? unquote(fields.updated) : undefined,
       tags,
       image: fields.image ? unquote(fields.image) : undefined,
+      cover: fields.cover ? unquote(fields.cover) : undefined,
       draft: unquote(fields.draft ?? '') === 'true',
     },
     body,

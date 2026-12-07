@@ -33,8 +33,8 @@ export default function ShareButtons({ url, className, size = 'sm' }: { url: str
     return () => window.clearTimeout(id);
   }, [copied]);
   const btn = cx(
-    'inline-flex items-center gap-2 border font-mono uppercase tracking-tech transition-colors',
-    size === 'md' ? 'px-4 py-3 text-[12.5px]' : 'px-3 py-2 text-2xs',
+    'inline-flex items-center gap-2 border font-semibold transition-colors',
+    size === 'md' ? 'min-h-[44px] px-4 py-2.5 text-[14px]' : 'min-h-[36px] px-3 py-1.5 text-[13px]',
   );
   return (
     <div role="group" aria-label={t.ux.shareLabel} className={cx('flex flex-wrap items-center gap-2', className)}>

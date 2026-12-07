@@ -3,7 +3,7 @@ title: "Generatívna AI: ako sa z jednoduchého promptu stane text, obrázok, zv
 description: "Ako sa z promptu stane text, obrázok, zvuk či kód? Zrozumiteľný sprievodca generatívnou AI, Transformermi, difúznymi modelmi a ich limitmi."
 tags: [ai, generative-ai, transformers, diffusion, automation]
 date: 2026-10-20 08:00
-image: /articles/generative-ai-explained/share.jpg
+image: /articles/generative-ai-explained/share-sk.jpg
 ---
 
 ## Čo znamená generatívna AI?

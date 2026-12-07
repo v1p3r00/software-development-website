@@ -34,22 +34,15 @@ export function SectionHeader({
     return (
       <div className="mb-5 flex flex-col gap-2 border-b border-line pb-3 sm:flex-row sm:items-center sm:justify-between">
         <h1 className="sr-only">{title}</h1>
-        {subtitle && <div className="label">// {subtitle}</div>}
+        {subtitle && <div className="nw-kicker !mb-0">{subtitle}</div>}
         {right && <div className="shrink-0">{right}</div>}
       </div>
     );
   return (
-    <div className="sec-head mb-10 flex flex-col gap-4 border-b border-line pb-4 sm:flex-row sm:items-end sm:justify-between">
-      <div className="flex min-w-0 items-end gap-4 sm:shrink-0">
-        <span className="font-mono text-2xs tracking-tech text-accent">[{index}]</span>
-        <div className="min-w-0">
-          {subtitle && (
-            <div className="label mb-1">
-              // {subtitle}
-            </div>
-          )}
-          <h2 className="display text-[clamp(1.75rem,9vw,2.4rem)] leading-[0.9] [overflow-wrap:anywhere] sm:text-[3.4rem]">{title}</h2>
-        </div>
+    <div className="sec-head mb-10 flex flex-col gap-4 border-t-2 border-text pt-4 sm:flex-row sm:items-end sm:justify-between" data-index={index}>
+      <div className="min-w-0 sm:shrink-0">
+        {subtitle && <div className="nw-kicker !mb-1 font-semibold !text-accent">{subtitle}</div>}
+        <h2 className="display text-[clamp(1.9rem,8vw,2.4rem)] leading-[1] [overflow-wrap:anywhere] sm:text-[3rem]">{title}</h2>
       </div>
       {right && <div className="min-w-0">{right}</div>}
     </div>

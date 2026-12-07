@@ -3,7 +3,7 @@ title: "Agentic AI: ako AI sama naplánuje a vykoná úlohu?"
 description: "Ako agentic AI plánuje úlohy, používa nástroje, pamätá si kontext, učí sa zo spätnej väzby a vie, kedy má zasiahnuť človek."
 tags: [agentic-ai, ai-agent, automation, ai, business]
 date: 2026-10-27 08:00
-image: /articles/agentic-ai/share.jpg
+image: /articles/agentic-ai/share-sk.jpg
 ---
 
 ## AI, ktorá robí viac než len odpovedá

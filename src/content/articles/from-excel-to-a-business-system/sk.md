@@ -3,7 +3,7 @@ title: "Z Excelu do podnikového systému: kedy firma prerástla svoje tabuľky?
 description: "Kedy sa Excel stáva obchodným rizikom? Varovné signály a cesta od tabuliek k SaaS, low-code riešeniu alebo softvéru na mieru."
 tags: [excel, digitalisation, automation, saas, business-system]
 date: 2026-10-12 08:00
-image: /articles/from-excel-to-a-business-system/share.jpg
+image: /articles/from-excel-to-a-business-system/share-sk.jpg
 ---
 
 Excel je fantastický nástroj.

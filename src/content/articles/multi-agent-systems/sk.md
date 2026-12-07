@@ -3,7 +3,7 @@ title: "Multiagentové systémy: prečo môže byť niekoľko AI agentov lepší
 description: "Jeden AI agent, alebo viacero? Zistite, ako fungujú špecializovaní agenti, orchestrácia a delegovanie, koľko stoja a kedy stačí jeden agent."
 tags: [multi-agent, ai-agent, orchestration, ai, mcp]
 date: 2026-10-31 08:00
-image: /articles/multi-agent-systems/share.jpg
+image: /articles/multi-agent-systems/share-sk.jpg
 ---
 
 ## Prečo by ste potrebovali viac než jedného AI agenta?
