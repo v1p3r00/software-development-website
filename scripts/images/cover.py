@@ -25,8 +25,20 @@ Credit lines (shown under the photo on the article page):
   generated  en "Illustration: AI-generated image"   hu "Illusztráció: AI-generált kép"   sk "Ilustrácia: obrázok vytvorený AI"
 Generated pictures are always labelled as such: they never stand in for a photo of a real event.
 
+Shared pictures (news briefs): a topic picture can be stored once in the picture library
+and used by many briefs, so the repository does not grow with every brief.
+
+  # store a picture in the library (same sources as above, with --library <id> instead of a slug)
+  python3 scripts/images/cover.py wikimedia --library gpu-board "File:…" --alt-en … --alt-hu … --alt-sk …
+  # point an article at it
+  python3 scripts/images/cover.py use <slug> gpu-board
+
+Library pictures live in public/images/library/<id>/ and are listed with their credit and
+alt texts in scripts/images/library.json.
+
 Wikimedia asks automated clients to identify themselves and to go slowly: requests carry
-the User-Agent below and wait a second between calls.
+the User-Agent below, wait a second between calls, and on a "too many requests" answer
+wait as long as Wikimedia asks (Retry-After) before trying again.
 """
 import argparse
 import base64
@@ -37,6 +49,7 @@ import re
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -45,6 +58,8 @@ import house_style
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 ARTICLES = os.path.join(ROOT, 'src', 'content', 'articles')
+LIBRARY_DIR = os.path.join(ROOT, 'public', 'images', 'library')
+LIBRARY_JSON = os.path.join(os.path.dirname(__file__), 'library.json')
 UA = 'softwaredevelopment.hu-cover-picker/1.0 (https://softwaredevelopment.hu)'
 COMMONS = 'https://commons.wikimedia.org/w/api.php'
 # licences that allow use on a commercial site with a credit line
@@ -63,10 +78,19 @@ HOUSE_PROMPT = (
 )
 
 
-def get(url, data=None, headers=None, timeout=60):
+def get(url, data=None, headers=None, timeout=60, tries=4):
     req = urllib.request.Request(url, data=data, headers={'User-Agent': UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or attempt == tries - 1:
+                raise
+            # wait as long as the server asks, at least 5 s, longer each time
+            wait = min(300, max(5, int(e.headers.get('Retry-After') or 0), 10 * 2 ** attempt))
+            print(f'  {e.code} from {urllib.parse.urlsplit(url).hostname}, waiting {wait} s', file=sys.stderr)
+            time.sleep(wait)
 
 
 def commons(params):
@@ -139,7 +163,27 @@ def is_news(slug):
     return bool(m) and any(t.strip().strip('"\'').lower() in NEWS_TAGS or t.strip().lower().endswith('-news') for t in m.group(1).split(','))
 
 
-def finish(slug, source_file, credits, source_url, alts, focus):
+def load_library():
+    return json.load(open(LIBRARY_JSON, encoding='utf8')) if os.path.exists(LIBRARY_JSON) else {}
+
+
+def save_library(lib):
+    with open(LIBRARY_JSON, 'w', encoding='utf8') as f:
+        json.dump(dict(sorted(lib.items())), f, ensure_ascii=False, indent=2)
+        f.write('\n')
+
+
+def finish(slug, source_file, credits, source_url, alts, focus, library=None):
+    if library:
+        # one shared picture: no per-article share picture, recorded in library.json
+        out = os.path.join(LIBRARY_DIR, library)
+        sys.argv = ['house_style', source_file, library, '--focus', focus, '--force', '--out', out]
+        house_style.main()
+        lib = load_library()
+        lib[library] = {'cover': f'/images/library/{library}/cover.webp', 'alt': alts, 'credit': credits, 'source': source_url}
+        save_library(lib)
+        print(f'ok library {library}: {credits["en"]}')
+        return
     sys.argv = ['house_style', source_file, slug, '--focus', focus, '--force'] + ([] if is_news(slug) else ['--share'])
     house_style.main()
     set_frontmatter(slug, {
@@ -147,6 +191,18 @@ def finish(slug, source_file, credits, source_url, alts, focus):
         for lang in ('en', 'hu', 'sk')
     })
     print(f'ok {slug}: {credits["en"]}')
+
+
+def cmd_use(a):
+    item = load_library().get(a.id)
+    if not item:
+        sys.exit(f'no picture "{a.id}" in {LIBRARY_JSON}')
+    for slug in a.slugs:
+        set_frontmatter(slug, {
+            lang: {'cover': item['cover'], 'coverAlt': item['alt'].get(lang), 'coverCredit': item['credit'][lang], 'coverSource': item.get('source')}
+            for lang in ('en', 'hu', 'sk')
+        })
+        print(f'ok {slug} -> {a.id}')
 
 
 def alts_of(a):
@@ -161,7 +217,7 @@ def cmd_wikimedia(a):
     tmp.write(get(r['url'], timeout=120))
     tmp.close()
     credits = {lang: f'{LABEL["photo"][lang]}: {r["author"]} / Wikimedia Commons, {r["licence"]}' for lang in ('en', 'hu', 'sk')}
-    finish(a.slug, tmp.name, credits, r['page'], alts_of(a), a.focus)
+    finish(a.slug, tmp.name, credits, r['page'], alts_of(a), a.focus, a.library)
 
 
 def cmd_generate(a):
@@ -175,12 +231,12 @@ def cmd_generate(a):
     tmp = tempfile.NamedTemporaryFile(suffix='.png', delete=False)
     tmp.write(raw)
     tmp.close()
-    finish(a.slug, tmp.name, LABEL['ai'], None, alts_of(a), a.focus)
+    finish(a.slug, tmp.name, LABEL['ai'], None, alts_of(a), a.focus, a.library)
 
 
 def cmd_local(a):
     credits = {lang: a.credit.replace('Photo', LABEL['photo'][lang], 1) for lang in ('en', 'hu', 'sk')}
-    finish(a.slug, a.file, credits, a.source, alts_of(a), a.focus)
+    finish(a.slug, a.file, credits, a.source, alts_of(a), a.focus, a.library)
 
 
 def main():
@@ -193,7 +249,9 @@ def main():
     s.set_defaults(fn=cmd_search)
     for name, fn in (('wikimedia', cmd_wikimedia), ('generate', cmd_generate), ('local', cmd_local)):
         p = sub.add_parser(name)
-        p.add_argument('slug')
+        where = p.add_mutually_exclusive_group(required=True)
+        where.add_argument('slug', nargs='?')
+        where.add_argument('--library', metavar='ID', help='store as a shared library picture instead of one article\'s')
         if name == 'wikimedia':
             p.add_argument('title', help='File:… on Wikimedia Commons')
             p.add_argument('--allow-licence', action='store_true')
@@ -210,7 +268,13 @@ def main():
         p.add_argument('--alt-sk', required=True)
         p.add_argument('--focus', default='0.5,0.45')
         p.set_defaults(fn=fn)
+    u = sub.add_parser('use', help='point articles at a library picture')
+    u.add_argument('id')
+    u.add_argument('slugs', nargs='+')
+    u.set_defaults(fn=cmd_use)
     a = ap.parse_args()
+    if a.cmd != 'use' and getattr(a, 'library', None) and not re.fullmatch(r'[a-z0-9][a-z0-9-]*', a.library):
+        sys.exit('library id: lowercase letters, digits and dashes')
     a.fn(a)
 
 
