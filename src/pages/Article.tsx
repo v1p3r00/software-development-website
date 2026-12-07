@@ -8,7 +8,7 @@ import { site } from '../data/site';
 import { LANGS, projects } from '../data/projects';
 import { labs } from '../data/labs';
 import { serviceById, topicLab, topicProject, topicService } from '../data/growth';
-import { imageOf, isNews, rubricOf } from '../data/news';
+import { imageOf, isNews, isTopic, rubricOf } from '../data/news';
 import { useI18n } from '../i18n';
 import { useGrowth } from '../i18n/growth';
 import { useSeo } from '../hooks/useSeo';
@@ -39,7 +39,7 @@ export default function Article() {
   const image = article ? imageOf(article, lang) : undefined;
   const news = article ? isNews(article) : false;
   const rubric = article ? rubricOf(article) : 'news';
-  const topic = rubric === 'news' ? null : rubric;
+  const topic = isTopic(rubric) ? rubric : null;
 
   // up to three articles from the same rubric that share the most tags, newest first among equals
   const related = useMemo(() => {
@@ -171,7 +171,7 @@ export default function Article() {
   };
 
   return (
-    <article className="news-page relative mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36">
+    <article className="news-page relative mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36 xl:pt-44">
       <div className="grid grid-cols-1 gap-x-12 xl:grid-cols-[minmax(0,1fr)_260px]">
         <div className="mx-auto w-full max-w-[740px] xl:mx-0 xl:ml-auto">
           <Breadcrumbs

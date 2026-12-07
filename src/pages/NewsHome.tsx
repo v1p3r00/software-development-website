@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { articles as allArticles, useListedArticles } from '../data/articles';
 import type { Article } from '../data/articles';
 import { featuredArticleSlugs, serviceGroups } from '../data/growth';
-import { RUBRICS, imageOf, isNews, rubricOf } from '../data/news';
+import { DESKS, TOPICS_ON_FRONT, imageOf, isNews, rubricOf } from '../data/news';
 import type { Rubric } from '../data/news';
 import { site } from '../data/site';
 import { useI18n } from '../i18n';
@@ -45,7 +45,7 @@ export default function NewsHome() {
     if (PORTFOLIO_SECTIONS.has(id)) navigate(`${lp(PORTFOLIO)}#${id}`, { replace: true });
   }, [navigate, lp]);
 
-  const { lead, seconds, more, news, latest, byRubric, picks } = useMemo(() => {
+  const { lead, seconds, more, news, desks, latest, byRubric, picks } = useMemo(() => {
     const features = listed.filter((a) => !isNews(a));
     const withImage = features.filter((a) => imageOf(a, lang));
     const lead = withImage[0] ?? features[0];
@@ -56,18 +56,23 @@ export default function NewsHome() {
     const used = new Set<Article>([lead, ...seconds, ...more].filter(Boolean));
     const news = listed.filter(isNews).slice(0, 8);
     const latest = listed.slice(0, 10);
-    const byRubric = RUBRICS.filter((r) => r !== 'news').map((r) => ({
+    // the news desks: the latest briefs of each, the ones in the News strip left out
+    const desks = DESKS.map((d) => ({
+      rubric: d,
+      items: listed.filter((a) => isNews(a) && rubricOf(a) === d && !news.includes(a)).slice(0, 4),
+    }));
+    const byRubric = TOPICS_ON_FRONT.map((r) => ({
       rubric: r,
       items: features.filter((a) => rubricOf(a) === r && !used.has(a)).slice(0, 4),
     }));
     const picks = featuredArticleSlugs
       .map((s) => allArticles.find((a) => a.slug === s))
       .filter((a): a is Article => !!a && listed.includes(a));
-    return { lead, seconds, more, news, latest, byRubric, picks };
+    return { lead, seconds, more, news, desks, latest, byRubric, picks };
   }, [listed, lang]);
 
   return (
-    <div className="news-page mx-auto w-full max-w-[1320px] px-4 pb-20 pt-32 sm:px-6 lg:px-8 lg:pt-36">
+    <div className="news-page mx-auto w-full max-w-[1320px] px-4 pb-20 pt-32 sm:px-6 lg:px-8 lg:pt-36 xl:pt-44">
       <h1 className="sr-only">
         {site.domain}: {g.front.tagline}
       </h1>
@@ -113,6 +118,26 @@ export default function NewsHome() {
               <p className="text-[15px] text-muted">{g.front.noNews}</p>
             )}
           </section>
+
+          {/* news desks: gaming, hardware, 3D printing, security, Linux, creative tools */}
+          {desks.some((d) => d.items.length) && (
+            <div className="grid grid-cols-1 gap-x-8 border-b border-line md:grid-cols-2 xl:grid-cols-3">
+              {desks
+                .filter((d) => d.items.length)
+                .map(({ rubric, items }) => (
+                  <section key={rubric} aria-labelledby={`rubric-${rubric}`} className="min-w-0 py-8">
+                    <RubricHead rubric={rubric} id={`rubric-${rubric}`} />
+                    <ul>
+                      {items.map((a) => (
+                        <li key={a.slug} className="border-t border-line py-3 first:border-t-0 first:pt-0">
+                          <Teaser article={a} variant="line" />
+                        </li>
+                      ))}
+                    </ul>
+                  </section>
+                ))}
+            </div>
+          )}
 
           {/* the author box sits high on phones, in the sidebar on wide screens */}
           <AuthorBox place="front-mobile" className="my-8 lg:hidden" />

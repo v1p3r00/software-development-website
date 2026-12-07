@@ -3,7 +3,7 @@ import type { Article } from '../../data/articles';
 import { BUILD_NOW, formatDate, inLang, loadBody } from '../../data/articles';
 import { useHydrated } from '../../hooks/useHydrated';
 import { isoDate, nowIso } from '../../content/frontmatter';
-import { imageOf, rubricOf, timeOf } from '../../data/news';
+import { imageOf, isDesk, isNews, rubricOf, timeOf } from '../../data/news';
 import type { Rubric } from '../../data/news';
 import { useI18n } from '../../i18n';
 import { useGrowth } from '../../i18n/growth';
@@ -13,7 +13,11 @@ import { cx } from '../ui';
 
 export function useRubricName() {
   const g = useGrowth();
-  return (r: Rubric, short = false) => (r === 'news' ? g.front.news : short ? g.topics[r].short : g.topics[r].name);
+  return (r: Rubric, short = false) => {
+    if (r === 'news') return g.front.news;
+    const n = isDesk(r) ? g.desks[r] : g.topics[r];
+    return short ? n.short : n.name;
+  };
 }
 
 /** "today 08:00", "yesterday 14:00" or the date */
@@ -59,7 +63,7 @@ export default function Teaser({ article, variant = 'card', showImage = true, cl
       <span className="nw-rubric">{rubricName(rubric)}</span>
       <span aria-hidden>·</span>
       <time dateTime={isoDate(article.date)}>{when(article.date)}</time>
-      {rubric !== 'news' && variant !== 'line' && (
+      {!isNews(article) && variant !== 'line' && (
         <>
           <span aria-hidden>·</span>
           <span>
