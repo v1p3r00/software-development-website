@@ -39,7 +39,7 @@ Lehet, hogy azt akarja tudni:
 
 És ha erre választ kapott, akár **következő lépésként műveletet is szeretne végrehajtani**.
 
-Ez vezet az úgynevezett AI-native weboldal gondolatához.
+Az AI-native weboldal ilyen látogatóval is számol.
 
 Nem arról van szó, hogy a weboldalt többé nem embereknek tervezzük.
 
@@ -86,8 +86,6 @@ Az AI-native weboldal **nem azt jelenti, hogy minden oldalra külön AI-szövege
 A Google jelenlegi dokumentációja szerint az AI-alapú keresési funkciókhoz továbbra is a klasszikus SEO-alapok számítanak: legyen az oldal feltérképezhető, a fontos tartalom legyen szöveges formában elérhető, a tartalom legyen hasznos és megbízható, a strukturált adatok pedig egyezzenek a látható tartalommal. [Google Search Central – AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
 
 A Google külön azt is leírja, hogy nincs szükség speciális „AI markupra” vagy külön AI-fájlokra ahhoz, hogy egy oldal megjelenhessen az AI Overviews vagy AI Mode eredményeiben. [Google Search Central – Optimizing your website for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
-
-Ez fontos különbség.
 
 **A jó AI-kompatibilis weboldal alapja továbbra is a jó weboldal.**
 
@@ -199,8 +197,6 @@ Ezért egy AI-native rendszerben érdemes feltenni a kérdést:
 
 ## 5. A weboldalból eszköz is lehet
 
-Itt kezd igazán érdekessé válni a történet.
-
 Egy agent nemcsak információt akarhat olvasni.
 
 Lehet, hogy:
@@ -230,7 +226,7 @@ Ez már sokkal közelebb áll egy agent által használható rendszerhez, mint e
 
 ---
 
-## 6. És itt jön képbe az MCP
+## 6. Az MCP szerepe
 
 A Model Context Protocol, vagyis MCP, egy nyílt protokoll, amely szabványos módot ad arra, hogy AI-alkalmazások eszközökhöz, adatokhoz és más kontextusforrásokhoz kapcsolódjanak.
 
@@ -540,7 +536,7 @@ A web következő nagy változása talán nem az lesz, hogy a weboldalak eltűnn
 
 **Hanem az, hogy a weboldalak mellett egyre több gép is elkezd aktívan dolgozni a weben.**
 
-**softwaredevelopment.hu — AI-native weboldalak, API-k, integrációk és agent-ready üzleti rendszerek fejlesztése.**
+**softwaredevelopment.hu: AI-native weboldalak, API-k, integrációk és agent-ready üzleti rendszerek fejlesztése.**
 
 ---
 

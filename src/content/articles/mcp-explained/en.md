@@ -34,8 +34,6 @@ AI application
 
 ## MCP is not an AI model
 
-This distinction matters.
-
 **MCP is not a model, chatbot or agent.**
 
 It is a communication protocol.
@@ -521,7 +519,7 @@ But the protocol does not remove the need for good architecture.
 
 **You still need to decide which data the AI can access, which actions it can perform, which permissions it receives and when a human must approve an operation.**
 
-**softwaredevelopment.hu — AI, automation and custom software solutions for businesses.**
+**softwaredevelopment.hu: AI, automation and custom software solutions for businesses.**
 
 ---
 

@@ -119,7 +119,7 @@ On mobile, however, the visitor might see nothing but a huge image and a headlin
 
 Ask yourself:
 
-> What does a visitor actually see during the first few seconds on a phone?
+> What does a visitor see during the first few seconds on a phone?
 
 ---
 
@@ -152,8 +152,6 @@ It is worth looking at:
 Quite a lot.
 
 Google uses mobile-first indexing: it uses the mobile version of a site's content for indexing and ranking. [Google Search Central – Mobile site and mobile-first indexing best practices](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing)
-
-That distinction matters.
 
 It does not mean that your desktop website disappears from Google.
 
@@ -193,7 +191,7 @@ Try the complete journey:
 - add something to the basket,
 - complete checkout.
 
-**A website is mobile-friendly when visitors can actually complete the task they came to do.**
+**A website is mobile-friendly when visitors can complete the task they came to do.**
 
 ### 2. Try using it with one hand
 
@@ -278,13 +276,13 @@ If someone reaches your business from a phone, they should still be able to unde
 
 They simply should not have to use a website designed for a 27-inch monitor on a screen that fits into the palm of their hand.
 
-## Is your website actually mobile-friendly?
+## Is your website mobile-friendly?
 
 Open it on your phone and try to use it like a first-time visitor. Don't ask only whether it “looks good”. Ask whether **you can quickly and easily do what you came to do.**
 
 If information is difficult to find, the page is slow, the contact form is awkward or getting in touch takes too many steps, that is no longer just a design issue. It is worth finding out where the website is losing visitors.
 
-**softwaredevelopment.hu — Modern, responsive websites designed and developed around real business goals.**
+**softwaredevelopment.hu: Modern, responsive websites designed and developed around real business goals.**
 
 ---
 

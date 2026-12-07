@@ -10,7 +10,7 @@ Egy weboldal elkészítése önmagában még nem jelenti azt, hogy ügyfeleket i
 
 Lehet modern a dizájn, lehetnek rajta szép animációk, és akár sok pénzt is költhettél a fejlesztésére. Ha azonban a megfelelő emberek nem találják meg, nem értik néhány másodperc alatt, mivel foglalkozol, nem bíznak benned, vagy egyszerűen nem tudják, mi legyen a következő lépés, akkor a weboldal üzleti szempontból nem végzi el a feladatát.
 
-**A jó weboldal nem attól jó, hogy látványos, hanem attól, hogy segíti a látogatót eljutni a következő lépésig.**
+**A jó weboldal segíti a látogatót eljutni a következő lépésig.**
 
 A Google saját dokumentációja is hangsúlyozza, hogy a keresőoptimalizálás célja nem pusztán a keresőmotorok kiszolgálása, hanem az is, hogy a megfelelő emberek megtalálják a hasznos tartalmat. ([Google Search Central – SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide))
 
@@ -33,7 +33,7 @@ Nem feltétlenül arról van szó, hogy „nincs SEO-zva” az oldal. Ennél kon
 - a Google nem tudja megfelelően feltérképezni vagy indexelni az oldalakat,
 - nincs megfelelő belső linkelés.
 
-A Google szerint érdemes olyan szavakat használni az oldalon, amelyeket az emberek ténylegesen használnak a kereséseik során, különösen a címekben, főcímekben és linkekben. ([Google Search Essentials](https://developers.google.com/search/docs/essentials))
+A Google szerint érdemes olyan szavakat használni az oldalon, amelyeket az emberek használnak a kereséseik során, különösen a címekben, főcímekben és linkekben. ([Google Search Essentials](https://developers.google.com/search/docs/essentials))
 
 ### Mit csinálj?
 
@@ -47,7 +47,7 @@ Ezután ellenőrizd, hogy a weboldal megfelelő oldalain természetesen megjelen
 
 A Google Search Console segítségével azt is megnézheted, hogy milyen keresésekből érkeznek látogatók az oldaladra. ([Google Search Central – Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start))
 
-**A SEO nem egy egyszeri beállítás, hanem annak biztosítása, hogy a megfelelő tartalom a megfelelő keresésekhez kapcsolódjon.**
+**A SEO arról szól, hogy a megfelelő tartalom a megfelelő keresésekhez kapcsolódjon.**
 
 ---
 
@@ -388,7 +388,7 @@ Nem kell minden héten új dizájnt készíteni.
 - mely oldalak teljesítenek jól,
 - hol veszíted el az érdeklődőket.
 
-**A weboldal nem egyszeri projekt, hanem egy üzleti eszköz, amit időnként érdemes finomhangolni.**
+**A weboldal üzleti eszköz, amit időnként érdemes finomhangolni.**
 
 ---
 
@@ -434,7 +434,7 @@ Lehet, hogy a weboldal:
 - nem mobilbarát,
 - vagy egyszerűen nem vezeti tovább a látogatót.
 
-**Érdemes ezért nem azt kérdezni, hogy „Hogyan szerezzek több látogatót?”, hanem azt is, hogy „Mi történik azokkal, akik már megérkeztek?”**
+**Érdemes azt is megkérdezni: „Mi történik azokkal, akik már megérkeztek?”**
 
 ---
 
@@ -444,7 +444,7 @@ Ha kevés megkeresést kapsz, érdemes először megérteni, hol akad el a folya
 
 Nézd meg a weboldaladat most úgy, mintha egy potenciális ügyfél lennél. **Mit értesz meg belőle az első fél percben, és tudod-e, mi legyen a következő lépésed?**
 
-**softwaredevelopment.hu — Weboldalak, webalkalmazások és digitális megoldások magyar vállalkozások számára.**
+**softwaredevelopment.hu: Weboldalak, webalkalmazások és digitális megoldások magyar vállalkozások számára.**
 
 ---
 

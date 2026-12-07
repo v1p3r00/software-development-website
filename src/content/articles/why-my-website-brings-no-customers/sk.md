@@ -33,7 +33,7 @@ Nemusí to znamenať, že váš web „nemá žiadne SEO“. Problém môže by�
 - Google nedokáže niektoré časti webu správne prechádzať alebo indexovať,
 - interné prelinkovanie je slabé.
 
-Google odporúča používať slová, ktoré ľudia skutočne vyhľadávajú, na výrazných a popisných miestach stránky, pričom obsah má zostať prirodzený a užitočný. ([Google Search Essentials](https://developers.google.com/search/docs/essentials))
+Google odporúča používať slová, ktoré ľudia vyhľadávajú, na výrazných a popisných miestach stránky, pričom obsah má zostať prirodzený a užitočný. ([Google Search Essentials](https://developers.google.com/search/docs/essentials))
 
 ### Čo s tým?
 
@@ -47,7 +47,7 @@ Potom skontrolujte, či vaše príslušné stránky jasne odpovedajú na tento z
 
 Google Search Console vám môže pomôcť pochopiť, ktoré vyhľadávania už ľudí na váš web privádzajú. ([Google Search Central – Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start))
 
-**SEO nie je o tom, dať na stránku viac kľúčových slov. Je o tom, aby sa správny obsah dal nájsť pri správnych vyhľadávaniach.**
+**SEO je o tom, aby sa správny obsah dal nájsť pri správnych vyhľadávaniach.**
 
 ---
 
@@ -63,7 +63,7 @@ Znie to uhladene.
 
 Potenciálny zákazník však stále nevie:
 
-- čo vlastne robíte,
+- čo robíte,
 - pre koho to je,
 - aký problém riešite,
 - ani prečo by mal čítať ďalej.
@@ -395,7 +395,7 @@ Mali by ste však pravidelne kontrolovať:
 - ktoré stránky fungujú dobre,
 - kde návštevníci odchádzajú.
 
-**Web nie je jednorazový projekt. Je to firemný nástroj, ktorý si zaslúži z času na čas prehodnotiť a vylepšiť.**
+**Web je firemný nástroj, ktorý si zaslúži z času na čas prehodnotiť a vylepšiť.**
 
 ---
 
@@ -405,7 +405,7 @@ Ak váš web neprináša dostatok dopytov, nemusíte nevyhnutne potrebovať komp
 
 Začnite týmto kontrolným zoznamom:
 
-- [ ] Nájdu vás zákazníci pri vyhľadávaniach, ktoré skutočne zadávajú?
+- [ ] Nájdu vás zákazníci pri vyhľadávaniach, ktoré zadávajú?
 - [ ] Je počas prvých pár sekúnd zrejmé, čo ponúkate?
 - [ ] Načíta sa web na mobile rýchlo?
 - [ ] Má každá dôležitá stránka jasný ďalší krok?
@@ -453,7 +453,7 @@ Ak váš web prináša menej dopytov, než ste očakávali, prvým krokom je poc
 
 Pozrite sa dnes na svoj web tak, akoby ste ho ako potenciálny zákazník videli prvýkrát. **Čo pochopíte počas prvých 30 sekúnd a viete presne, čo urobiť ďalej?**
 
-**softwaredevelopment.hu — Weby, webové aplikácie a digitálne riešenia pre firmy v Budapešti aj mimo nej.**
+**softwaredevelopment.hu: Weby, webové aplikácie a digitálne riešenia pre firmy v Budapešti aj mimo nej.**
 
 ---
 

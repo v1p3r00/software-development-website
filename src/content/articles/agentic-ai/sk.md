@@ -129,7 +129,7 @@ Môžu to byť napríklad:
 - GitHub,
 - interné firemné aplikácie.
 
-Google Cloud uvádza nástroje ako jeden zo základných stavebných prvkov agentov, pretože určujú, čo agent dokáže reálne urobiť nad rámec generovania textu. ([Google Cloud](https://cloud.google.com/resources/core-concepts-ai-agents))
+Google Cloud uvádza nástroje ako jeden zo základných stavebných prvkov agentov, pretože určujú, čo agent dokáže urobiť nad rámec generovania textu. ([Google Cloud](https://cloud.google.com/resources/core-concepts-ai-agents))
 
 Schopnosti agenta teda neurčuje len model, ktorý za ním stojí.
 
@@ -274,7 +274,7 @@ Vrátenie peňazí
 → potrebné schválenie
 ```
 
-**Užitočný agent nie je ten, ktorý dokáže všetko. Je to ten, ktorý vie, kam až smie zájsť.**
+**Užitočný agent vie, kam až smie zájsť.**
 
 ---
 
@@ -437,7 +437,7 @@ Príde úloha
 
 potom môže mať agentický prístup zmysel.
 
-**Agenti nenahrádzajú workflowy. Sú užitoční tam, kde sa časť procesu nedá vopred úplne špecifikovať.**
+**Agenti sú užitoční tam, kde sa časť procesu nedá vopred úplne špecifikovať.**
 
 ---
 
@@ -469,7 +469,7 @@ Usmernenie spoločnosti Anthropic z roku 2026 o hodnotení agentov vysvetľuje, 
 
 ---
 
-## Kam teda agentic AI skutočne patrí?
+## Kam teda agentic AI patrí?
 
 Agentic AI je užitočná najmä vtedy, keď je úloha príliš zložitá pre jednoduchý chatbot, no stále dostatočne štruktúrovaná na to, aby mohla bezpečne fungovať s jasnými oprávneniami, pravidlami a ľudským dohľadom.
 
@@ -477,7 +477,7 @@ Dôležitou otázkou pre firmu preto nie je len to, či by mala „používať a
 
 Ide o to, **ktoré úlohy má riešiť AI, ktoré majú zostať deterministické a kde má ľudský úsudok zostať súčasťou procesu.**
 
-**softwaredevelopment.hu — AI, automatizácia a softvér na mieru pre firmy.**
+**softwaredevelopment.hu: AI, automatizácia a softvér na mieru pre firmy.**
 
 ---
 

@@ -192,7 +192,7 @@ Takto to nefunguje.
 
 Dokumentácia Sentence Transformers napríklad ukazuje, že významovo príbuzné vety môžu dostať oveľa vyššie skóre kosínusovej podobnosti než nesúvisiace vety. Skóre však nie je univerzálne percento významovej zhody. ([sbert.net](https://sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html))
 
-Pri produkčnom systéme sa preto oplatí vyhodnotiť vlastné dáta a určiť, aké prahy podobnosti vo vašom prípade naozaj fungujú.
+Pri produkčnom systéme sa preto oplatí vyhodnotiť vlastné dáta a určiť, aké prahy podobnosti vo vašom prípade fungujú.
 
 ---
 
@@ -273,7 +273,7 @@ Tento signál potom môžete skombinovať s ďalšími informáciami:
 - hodnotenia,
 - preferencie zákazníka.
 
-**Embedding teda nie je celý odporúčací systém. Je to jeden užitočný signál v ňom.**
+**Embedding je teda jeden užitočný signál v odporúčacom systéme.**
 
 ---
 
@@ -480,7 +480,7 @@ Namiesto toho sa môže naučiť matematickú reprezentáciu, v ktorej sa význa
 
 **Z tejto pomerne jednoduchej myšlienky môžeme postaviť sémantické vyhľadávanie, odporúčacie systémy, RAG pipeline aj asistentov s AI, ktorí pracujú s veľkým množstvom informácií.**
 
-**softwaredevelopment.hu — riešenia s AI, inteligentné vyhľadávanie a vývoj softvéru na mieru pre firmy.**
+**softwaredevelopment.hu: riešenia s AI, inteligentné vyhľadávanie a vývoj softvéru na mieru pre firmy.**
 
 ---
 

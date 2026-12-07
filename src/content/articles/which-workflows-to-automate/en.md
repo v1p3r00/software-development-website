@@ -44,7 +44,7 @@ One of the most common mistakes is immediately looking for a tool.
 
 The better first question is:
 
-> What actually happens today?
+> What happens today?
 
 Take a quote request:
 
@@ -132,7 +132,7 @@ Give each workflow a score from 1 to 5:
 
 Then look at the total.
 
-**This is not a mathematical law. It is simply a prioritisation tool.**
+**Treat it as a prioritisation tool rather than a mathematical law.**
 
 Microsoft's automation guidance similarly recommends evaluating factors such as frequency, complexity, accuracy, effort and expected return when deciding which workflows to automate.
 
@@ -304,7 +304,7 @@ These tools typically start with a trigger and then perform a predefined series 
 
 ## How much is automation worth?
 
-This is where ROI comes in.
+ROI answers that question.
 
 You do not need a complicated financial model.
 
@@ -327,7 +327,7 @@ If automation costs €1,125 to implement and genuinely replaces €225 worth of
 
 **€1,125 / €225 = 5 months**
 
-Real-world calculations are more complicated. You also need to consider maintenance, error handling, subscription costs and whether the freed-up time is actually used for higher-value work.
+Real-world calculations are more complicated. You also need to consider maintenance, error handling, subscription costs and whether the freed-up time is used for higher-value work.
 
 **The goal is not that every automation must pay back within five months. The goal is to establish a sensible relationship between the investment and the business value it could create.**
 
@@ -366,8 +366,6 @@ Microsoft similarly recommends identifying redundant or unnecessary steps and bo
 ---
 
 ## Not every automation needs AI
-
-This distinction matters.
 
 If the task is:
 
@@ -458,7 +456,7 @@ Do not begin by choosing an AI tool or automation platform. First look at which 
 
 The best automation can be very simple. If it frees up several hours every week, reduces mistakes and leaves important human decisions with people, it can create significant business value.
 
-**softwaredevelopment.hu — Designing and developing automated business workflows around real operational problems.**
+**softwaredevelopment.hu: Designing and developing automated business workflows around real operational problems.**
 
 ---
 

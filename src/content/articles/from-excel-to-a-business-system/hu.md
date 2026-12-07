@@ -36,8 +36,6 @@ Egy ponton már nem az Excel segíti a vállalkozást.
 
 ## Az Excel önmagában nem probléma
 
-Fontos különbséget tenni.
-
 Nem attól „rossz” egy Excel-folyamat, hogy Excelben működik.
 
 Ha egy munkatárs havonta egyszer készít egy egyszerű kimutatást, nincs feltétlenül szükség külön vállalati rendszerre.
@@ -143,8 +141,6 @@ A rendszeres eseménynaplózás és az auditálható események meghatározása 
 ---
 
 ## 4. Ugyanazt az adatot több helyre be kell írni
-
-Ez talán még fontosabb jel.
 
 Például egy új ügyfél érkezik:
 
@@ -424,8 +420,6 @@ A 25 különböző automatikus értesítés ráér.
 
 ## 4. lépés: tisztítsd meg az adatokat
 
-Ez az átállás egyik legfontosabb része.
-
 Az Excelben lehetnek:
 
 - duplikált ügyfelek,
@@ -527,8 +521,6 @@ A folyamat köré épített munka viszont egyáltalán nem az.
 
 ## Nem kell abbahagyni az Excel használatát
 
-Ez is fontos.
-
 Egy vállalkozás akkor is használhat Excelt, amikor már van saját CRM-je, ERP-je vagy belső rendszere.
 
 Például:
@@ -547,7 +539,7 @@ Az Excel ilyenkor elemzőeszköz.
 
 Nem pedig az egész vállalkozás adatbázisa.
 
-**Az Excel helye nem feltétlenül eltűnik. A szerepe változik meg.**
+**Az Excel megmaradhat, csak a szerepe változik meg.**
 
 ---
 
@@ -586,7 +578,7 @@ Hanem egy olyan üzleti folyamatról, amelynek a működése egy ember fejében 
 
 Ilyenkor nem feltétlenül kell azonnal többmilliós vállalati rendszert építeni. Először érdemes feltérképezni a folyamatot, az adatokat és a valódi problémákat, majd kiválasztani, hogy kész SaaS, low-code vagy egyedi fejlesztés illik hozzá.
 
-**softwaredevelopment.hu — Az Excel nem ellenség. Akkor válik problémává, amikor már egy teljes üzleti folyamatot próbálsz egy táblázattal működtetni.**
+**softwaredevelopment.hu: Az Excel jól működik, amíg nem egy teljes üzleti folyamatot próbálsz egy táblázattal működtetni.**
 
 ---
 

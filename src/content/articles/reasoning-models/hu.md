@@ -285,8 +285,6 @@ Van egy fontos félreértés, amit érdemes elkerülni.
 
 A reasoning javíthatja a problémamegoldást, de a modell továbbra is hibázhat.
 
-Ez különösen fontos üzleti alkalmazásoknál.
-
 Ha például egy AI:
 
 - pénzügyi döntést támogat,
@@ -361,7 +359,7 @@ Ha a vállalkozásod AI-jának feladata egyszerű szöveggenerálás vagy inform
 
 Ha viszont a rendszernek összetett döntési logikát kell kezelnie, több dokumentumot kell összevetnie, kódot kell elemeznie, eszközöket kell használnia vagy több lépésben kell megoldania egy problémát, már érdemes reasoning modelleket is tesztelni.
 
-**A jó AI-rendszer nem attól jó, hogy mindig „a legjobban gondolkodó” modellt használja, hanem attól, hogy a megfelelő feladathoz a megfelelő mennyiségű számítást rendeli.**
+**A jó AI-rendszer minden feladathoz a megfelelő mennyiségű számítást rendeli.**
 
 ---
 
@@ -371,7 +369,7 @@ A következő AI-projektednél érdemes végigmenni a konkrét feladatokon, és 
 
 Ez gyakran olcsóbb, gyorsabb és megbízhatóbb architektúrát eredményez, mint minden feladatra ugyanazt a modellt használni.
 
-**softwaredevelopment.hu — AI-megoldások, automatizálás és egyedi szoftverek vállalkozások számára.**
+**softwaredevelopment.hu: AI-megoldások, automatizálás és egyedi szoftverek vállalkozások számára.**
 
 ---
 

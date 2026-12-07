@@ -19,7 +19,7 @@ Automaticky nepozná:
 - vaše cenové pravidlá,
 - ani to, čo je napísané v internej firemnej príručke.
 
-Práve tu prichádza na rad **RAG, teda Retrieval-Augmented Generation**.
+Tento problém rieši **RAG, teda Retrieval-Augmented Generation**.
 
 Základná myšlienka je jednoduchá: namiesto toho, aby sa systém spoliehal len na to, čo sa model naučil počas tréningu, vyhľadá relevantné informácie v externom zdroji znalostí a odovzdá ich LLM ešte predtým, než vygeneruje odpoveď. ([arxiv.org](https://arxiv.org/abs/2005.11401))
 
@@ -585,7 +585,7 @@ Dobré riešenie však nezačína výberom vektorovej databázy.
 
 **Začína pochopením toho, aké znalosti AI potrebuje, na aké otázky má odpovedať a ktorí používatelia majú mať prístup ku ktorým informáciám.**
 
-**softwaredevelopment.hu — AI riešenia, automatizácia a vývoj softvéru na mieru pre firmy.**
+**softwaredevelopment.hu: AI riešenia, automatizácia a vývoj softvéru na mieru pre firmy.**
 
 ---
 

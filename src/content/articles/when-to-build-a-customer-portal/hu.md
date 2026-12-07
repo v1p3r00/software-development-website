@@ -127,7 +127,7 @@ Dokumentumok
 └── Egyéb
 ```
 
-**A cél nem pusztán az, hogy a fájlok online legyenek, hanem hogy a megfelelő ügyfél a megfelelő fájlokat lássa.**
+**A cél az, hogy a megfelelő ügyfél a megfelelő fájlokat lássa.**
 
 Ez már hozzáférés-kezelési kérdés is.
 
@@ -215,8 +215,6 @@ Portál frissül
 
 Ilyenkor a portál nem maga kezeli feltétlenül a bankkártyaadatokat. A fizetést egy erre kialakított fizetési szolgáltató kezelheti.
 
-Ez biztonsági és fejlesztési szempontból is fontos különbség.
-
 ---
 
 ## Kommunikáció e-mail helyett
@@ -268,11 +266,11 @@ Ugyanez igaz lehet:
 
 A Salesforce például a customer portal egyik céljaként az önkiszolgálást és a támogatási megkeresések csökkentését emeli ki.
 
-**A jó ügyfélportál nem több munkát ad az ügyfélszolgálatnak. A gyakran ismétlődő kérdéseket próbálja kivonni a folyamatból.**
+**A jó ügyfélportál kivonja a folyamatból a gyakran ismétlődő kérdéseket.**
 
 ---
 
-## Mikor van tényleg szükség rá?
+## Mikor van szükség rá?
 
 Nem minden vállalkozásnak kell ügyfélportál.
 
@@ -298,8 +296,6 @@ Egy jó teszt:
 ---
 
 ## Saját portál vagy kész megoldás?
-
-Ez az egyik legfontosabb döntés.
 
 Nem biztos, hogy saját fejlesztésre van szükség.
 
@@ -355,7 +351,7 @@ De ha a vállalkozásnak saját, speciális folyamatai vannak, egy egyedi portá
 
 A portál önmagában nem túl érdekes.
 
-Az válik igazán hasznossá, amikor össze van kötve a háttérrendszerekkel.
+Akkor hasznos, amikor össze van kötve a háttérrendszerekkel.
 
 Például:
 
@@ -472,7 +468,7 @@ https://pelda.hu/uploads/szerzodes-123.pdf
 
 és azt feltételezni, hogy csak az fér hozzá, aki ismeri a linket.
 
-A rendszernek ellenőriznie kell, hogy az adott felhasználónak valóban joga van-e hozzáférni a dokumentumhoz.
+A rendszernek ellenőriznie kell, hogy az adott felhasználónak joga van-e hozzáférni a dokumentumhoz.
 
 A hozzáférési szabályokat a backendnek is ellenőriznie kell, nem csak a frontendnek. Az OWASP hozzáférés-kezelési ajánlásai is a jogosultságok következetes szerveroldali érvényesítését és a legkisebb szükséges jogosultság elvét hangsúlyozzák.
 
@@ -583,7 +579,7 @@ Nem feltétlenül kell sajátot fejleszteni. Ha egy kész CRM vagy ügyfélszolg
 
 Ha viszont a vállalkozásodnak saját folyamatai, több háttérrendszere és speciális ügyfélélménye van, akkor egy egyedi portál már sokkal több lehet egyszerű dokumentumtárnál: **a vállalkozás digitális ügyfélkapcsolati felületévé válhat.**
 
-**softwaredevelopment.hu — Egy jó ügyfélportál nem egy újabb felület. Hanem egy hely, ahol az ügyfél végre megtalálja azt, amiért egyébként e-mailt írna.**
+**softwaredevelopment.hu: Egy jó ügyfélportál az a hely, ahol az ügyfél megtalálja azt, amiért egyébként e-mailt írna.**
 
 ---
 

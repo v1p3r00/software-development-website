@@ -467,7 +467,7 @@ But if a website can regularly win new customers, support sales, save time or au
 
 I can help you assess your business needs, define the features you need and choose the right solution – whether that is a simple introductory site, an online shop, a custom web application or a complex digital system.
 
-**softwaredevelopment.hu — Don't look for the most expensive solution. Look for the one that creates the most value for your business.**
+**softwaredevelopment.hu: Look for the solution that creates the most value for your business.**
 
 ---
 

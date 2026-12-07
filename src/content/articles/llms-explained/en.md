@@ -6,7 +6,7 @@ date: 2026-10-18 08:00
 image: /articles/llms-explained/share.jpg
 ---
 
-## What actually happens when you ask an AI a question?
+## What happens when you ask an AI a question?
 
 You type something like “Write a short introduction for my company” into an AI chatbot, and within seconds you get a polished answer.
 
@@ -24,7 +24,7 @@ That sounds complicated, but there is a useful everyday analogy.
 
 ---
 
-## 1. An LLM does not actually see words
+## 1. An LLM does not see words
 
 One of the first things worth understanding is that an LLM does not necessarily process complete words.
 
@@ -65,7 +65,7 @@ numbers
 LLM
 ```
 
-**The model is therefore not directly reading your sentence in the way a human does. It is processing a numerical representation of it.**
+**The model therefore processes a numerical representation of your sentence instead of reading it the way a human does.**
 
 This matters in practice because different models can use different tokenisation schemes. The same piece of text can therefore consume different numbers of tokens depending on the model.
 
@@ -237,7 +237,7 @@ But there is an important distinction:
 
 ---
 
-## 6. What does temperature actually do?
+## 6. What does temperature do?
 
 Temperature is another term that is often misunderstood.
 
@@ -292,8 +292,6 @@ The model can therefore generate a fluent answer even when the underlying fact i
 This leads to one of the most important rules for using AI:
 
 **A confident answer is not necessarily a verified answer.**
-
-This distinction matters enormously in business.
 
 An incorrect product specification might be inconvenient.
 
@@ -393,7 +391,7 @@ Embeddings, RAG, AI agents, function calling and tool use are not isolated piece
 
 ---
 
-## What could an LLM actually do for your business?
+## What could an LLM do for your business?
 
 Not every business problem needs an AI model.
 
@@ -405,7 +403,7 @@ It is:
 
 > **“Which business problem would become genuinely easier, faster or more reliable with an AI system?”**
 
-**softwaredevelopment.hu — If you want to explore where AI could realistically fit into your business, start with the problem rather than the technology.**
+**softwaredevelopment.hu: If you want to explore where AI could realistically fit into your business, start with the problem rather than the technology.**
 
 ---
 

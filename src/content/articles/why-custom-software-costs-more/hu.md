@@ -151,7 +151,7 @@ Ez lehet például:
 
 Minél jobban eltér a vállalkozásod működése a kész alkalmazás által feltételezett folyamattól, annál több egyedi fejlesztésre lehet szükség.
 
-> **A kérdés nem az, hogy „kell-e nekünk egy CRM?”, hanem az, hogy a vállalkozásunknak szüksége van-e olyan CRM-re, amelyet a meglévő termékek nem tudnak megfelelően kezelni.**
+> **A kérdés az, hogy a vállalkozásodnak olyan CRM kell-e, amit a meglévő termékek nem tudnak megfelelően kezelni.**
 
 ---
 
@@ -483,7 +483,7 @@ A kész alkalmazás sokszor a racionális választás.
 
 Az egyedi szoftver pedig akkor lehet indokolt, amikor a rugalmasság, az automatizálás, a kontroll vagy az egyedi üzleti logika hosszú távon többet ér, mint az alacsonyabb induló költség.
 
-**softwaredevelopment.hu — Egyedi webalkalmazások, üzleti rendszerek és integrációk fejlesztése vállalkozásoknak.**
+**softwaredevelopment.hu: Egyedi webalkalmazások, üzleti rendszerek és integrációk fejlesztése vállalkozásoknak.**
 
 ---
 

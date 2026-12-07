@@ -329,7 +329,7 @@ Napríklad:
 
 To vám povie oveľa viac než samotná suma vynaložená na reklamu.
 
-Ak chcete ekonomiku správne vyhodnotiť, musíte poznať náklady na získanie zákazníka, hodnotu tohto zákazníka a to, koľko potenciálnych zákazníkov sa skutočne stane platiacimi.
+Ak chcete ekonomiku správne vyhodnotiť, musíte poznať náklady na získanie zákazníka, hodnotu tohto zákazníka a to, koľko potenciálnych zákazníkov sa stane platiacimi.
 
 ---
 
@@ -408,11 +408,11 @@ Začnite otázkou:
 
 ## SEO alebo Google Ads – ktorý problém riešiť ako prvý?
 
-Ak vám Google momentálne neprináša dosť dopytov, nekupujte automaticky SEO balík ani nespúšťajte kampaň Ads. Najprv sa pozrite, na ktorých vyhľadávaniach vašej firme naozaj záleží, či váš web dokáže premeniť návštevníkov na dopyty a či dokážete merať cestu od kliknutia k zákazníkovi.
+Ak vám Google momentálne neprináša dosť dopytov, nekupujte automaticky SEO balík ani nespúšťajte kampaň Ads. Najprv sa pozrite, na ktorých vyhľadávaniach vašej firme záleží, či váš web dokáže premeniť návštevníkov na dopyty a či dokážete merať cestu od kliknutia k zákazníkovi.
 
 Dobrá stratégia nie je tá, ktorá minie najviac peňazí na jeden kanál. **Je to tá, ktorá zodpovedá obchodnému cieľu a dáva vám merateľné informácie o tom, čo sa deje ďalej.**
 
-**softwaredevelopment.hu — Weby, SEO a merateľné digitálne riešenia pre firmy v Budapešti aj mimo nej.**
+**softwaredevelopment.hu: Weby, SEO a merateľné digitálne riešenia pre firmy v Budapešti aj mimo nej.**
 
 ---
 

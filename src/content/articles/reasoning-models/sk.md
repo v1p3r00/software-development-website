@@ -325,7 +325,7 @@ Pripravte si jednoduché hodnotenie:
 | Zložité programovanie | vysoká | stredná | vysoká | vysoký |
 | Strategická analýza | vysoká | nízka | vysoká | vysoký |
 
-Potom otestujte skutočné workflow, na ktorých vašej firme naozaj záleží.
+Potom otestujte skutočné workflow, na ktorých vašej firme záleží.
 
 Nepýtajte sa:
 
@@ -369,13 +369,13 @@ Ale aj:
 
 ---
 
-## Potrebuje vaša firma naozaj reasoning AI?
+## Potrebuje vaša firma reasoning AI?
 
 Ak AI vo vašej firme generuje hlavne text alebo vyhľadáva jednoduché informácie, vysoké úsilie na uvažovanie nemusí byť potrebné pri každej požiadavke.
 
 Ak má systém analyzovať zložité dokumenty, uvažovať naprieč viacerými zdrojmi, kontrolovať kód, používať nástroje alebo dokončovať viacstupňové workflow, reasoning modely sú oveľa relevantnejšie.
 
-**Dobre navrhnutý AI systém nie je ten, ktorý vždy používa model s najväčším uvažovaním. Je to ten, ktorý vyčlení správne množstvo výpočtov na správnu úlohu.**
+**Dobre navrhnutý AI systém vyčlení každej úlohe správne množstvo výpočtov.**
 
 ---
 
@@ -385,7 +385,7 @@ Pri ďalšom AI projekte oddeľte jednoduché operácie od úloh, ktoré skutoč
 
 To môže viesť k architektúre, ktorá je rýchlejšia, lacnejšia a ľahšie prevádzkovateľná, než keby ste každú požiadavku posielali tomu istému modelu s vysokým reasoningom.
 
-**softwaredevelopment.hu — AI riešenia, automatizácia a vývoj softvéru na mieru pre firmy.**
+**softwaredevelopment.hu: AI riešenia, automatizácia a vývoj softvéru na mieru pre firmy.**
 
 ---
 

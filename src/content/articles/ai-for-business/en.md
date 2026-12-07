@@ -194,7 +194,7 @@ These can include, for example, certain:
 
 These prohibitions have applied since 2 February 2025, and the European Commission has also [published guidelines](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act) on how to interpret them.
 
-The legal assessment always depends on how the system actually works and how it is used.
+The legal assessment always depends on how the system works and how it is used.
 
 So a business should not rely simply on the fact that an AI tool is "available".
 
@@ -334,7 +334,7 @@ But the business does less manual work, responds faster and can process more inf
 
 ---
 
-## In summary
+## What AI can do for a business
 
 Artificial intelligence can be used for customer service, sales, document processing, preparing quotes, reporting, internal knowledge bases, marketing, data processing and automating business processes.
 
@@ -358,7 +358,7 @@ It is worth mapping your processes first, and only then choosing the technology.
 
 We help you decide whether a given problem is best solved by AI, conventional automation, system integration or custom software.
 
-**softwaredevelopment.hu — AI, automation and custom digital solutions for businesses.**
+**softwaredevelopment.hu: AI, automation and custom digital solutions for businesses.**
 
 ---
 

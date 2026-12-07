@@ -229,7 +229,7 @@ REST API
 Database
 ```
 
-Ez fontos felismerés:
+Ebből látszik:
 
 **A function calling és az API nem feltétlenül versenytársak. A function calling mögött ugyanúgy lehet API.**
 
@@ -593,7 +593,7 @@ A három technológia nem feltétlenül egymás konkurense.
 
 Ha ezt a három réteget külön kezeled, sokkal könnyebb lesz megtervezni egy AI-agent vagy vállalati AI-rendszer architektúráját.
 
-**softwaredevelopment.hu — AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
+**softwaredevelopment.hu: AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
 
 ---
 

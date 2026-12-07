@@ -39,7 +39,7 @@ It might simply need to know:
 
 And after finding the answer, it may want to **take the next action as well**.
 
-That is where the idea of an AI-native website comes in.
+An AI-native website is built with that kind of visitor in mind.
 
 It does not mean that websites will stop being designed for people.
 
@@ -47,7 +47,7 @@ It means that **software agents are becoming another potential type of user for 
 
 ---
 
-## What does AI-native actually mean?
+## What does AI-native mean?
 
 AI-native website is not an official web standard.
 
@@ -86,8 +86,6 @@ An AI-native website **does not mean writing special AI content for every page.*
 Google's current documentation says that the fundamentals of SEO remain relevant to AI-powered Search features: pages should be crawlable, important content should be available in textual form, content should be useful and reliable, and structured data should match the visible content. [Google Search Central – AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
 
 Google also explicitly says that there is no need for special “AI markup” or dedicated AI files to be eligible for AI Overviews or AI Mode. [Google Search Central – Optimizing your website for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
-
-That distinction matters.
 
 **The foundation of an AI-compatible website is still a good website.**
 
@@ -232,7 +230,7 @@ That is much closer to an agent-ready system than a conventional website.
 
 ---
 
-## 6. This is where MCP enters the picture
+## 6. Where MCP fits in
 
 The Model Context Protocol, or MCP, is an open protocol for standardising how AI applications connect to tools, data and other sources of context.
 
@@ -542,7 +540,7 @@ The next major change to the web may not be that websites disappear.
 
 **It may be that, alongside human visitors, an increasing number of software agents start actively working on the web.**
 
-**softwaredevelopment.hu — AI-native websites, APIs, integrations and agent-ready business systems.**
+**softwaredevelopment.hu: AI-native websites, APIs, integrations and agent-ready business systems.**
 
 ---
 

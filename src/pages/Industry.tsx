@@ -14,7 +14,7 @@ import NotFound from './NotFound';
 const T = {
   en: {
     start: 'Start a project',
-    check: 'Check my current site — free',
+    check: 'Check my current site for free',
     demo: 'Open the demo',
     like: 'I want a site like this',
     problemsLabel: 'Why customers slip away',
@@ -30,7 +30,7 @@ const T = {
     processLabel: 'How it works',
     process: [
       ['Free consultation', 'A short call about your business, goals and what you have today.'],
-      ['Written proposal', 'Scope, price and schedule in writing — no surprises later.'],
+      ['Written proposal', 'Scope, price and schedule agreed in writing before work starts.'],
       ['Design and build', 'Step by step, with previews you can click through on your phone.'],
       ['Launch and care', 'Go live, a short handover, then support as you need it.'],
     ],
@@ -48,7 +48,7 @@ const T = {
   },
   hu: {
     start: 'Projektet indítok',
-    check: 'Ellenőrzöm a mostani oldalam — ingyen',
+    check: 'Ingyen ellenőrzöm a mostani oldalam',
     demo: 'Demó megnyitása',
     like: 'Ilyen oldalt szeretnék',
     problemsLabel: 'Miért mennek el az ügyfelek',
@@ -64,7 +64,7 @@ const T = {
     processLabel: 'Hogyan zajlik',
     process: [
       ['Ingyenes konzultáció', 'Rövid beszélgetés a vállalkozásodról, a céljaidról és arról, mi van most.'],
-      ['Írásos ajánlat', 'Tartalom, ár és ütemezés írásban — később nincs meglepetés.'],
+      ['Írásos ajánlat', 'Tartalom, ár és ütemezés írásban rögzítve, még a munka kezdete előtt.'],
       ['Tervezés és fejlesztés', 'Lépésenként, telefonon is kipróbálható előnézetekkel.'],
       ['Élesítés és gondozás', 'Indulás, rövid átadás, utána pedig támogatás, amikor kell.'],
     ],
@@ -82,7 +82,7 @@ const T = {
   },
   sk: {
     start: 'Začať projekt',
-    check: 'Skontrolovať môj súčasný web — zadarmo',
+    check: 'Skontrolovať môj súčasný web zadarmo',
     demo: 'Otvoriť demo',
     like: 'Chcem takýto web',
     problemsLabel: 'Prečo zákazníci odchádzajú',
@@ -98,7 +98,7 @@ const T = {
     processLabel: 'Ako to prebieha',
     process: [
       ['Bezplatná konzultácia', 'Krátky rozhovor o vašom podnikaní, cieľoch a o tom, čo máte dnes.'],
-      ['Písomná ponuka', 'Rozsah, cena a harmonogram písomne — žiadne neskoršie prekvapenia.'],
+      ['Písomná ponuka', 'Rozsah, cena a harmonogram dohodnuté písomne ešte pred začiatkom práce.'],
       ['Návrh a vývoj', 'Krok za krokom, s náhľadmi, ktoré si preklikáte aj v telefóne.'],
       ['Spustenie a starostlivosť', 'Spustenie, krátke odovzdanie a potom podpora podľa potreby.'],
     ],

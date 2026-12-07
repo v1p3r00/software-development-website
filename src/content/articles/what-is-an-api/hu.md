@@ -20,7 +20,7 @@ Az API, vagyis Application Programming Interface, egy olyan szabályrendszer és
 
 **Magyarul: az API segítségével a programok adatot kérhetnek egymástól, illetve bizonyos műveleteket indíthatnak el.**
 
-És ettől lesz igazán érdekes egy vállalkozás számára.
+Egy vállalkozásnak ez a hasznos része.
 
 ---
 
@@ -101,8 +101,6 @@ A háttérben viszont több rendszer kommunikál egymással.
 ## API nélkül is működhet egy rendszer?
 
 Igen.
-
-Ez fontos.
 
 Az API nem az egyetlen módja annak, hogy két rendszer kapcsolatba kerüljön.
 
@@ -199,7 +197,7 @@ A NAV jelenlegi tájékoztatója szerint az Online Számla rendszerben meghatár
 
 Egy webshopnál a következő kérdés gyorsan felmerül:
 
-> Hogyan jut el a rendelésből ténylegesen csomag?
+> Hogyan lesz a rendelésből csomag?
 
 A szállító API-ja lehetővé teheti, hogy a webshop vagy a háttérrendszer közvetlenül kommunikáljon a szállító rendszerével.
 
@@ -393,7 +391,7 @@ Ha a rendszereid megfelelő API-kat biztosítanak, ezek közül sokkal több int
 
 Ha viszont minden adat kizárólag egy zárt adminfelületen érhető el, sokkal nehezebb lehet továbblépni.
 
-**Ezért az API nem csak a mai integrációról szól. A jövőbeli mozgástér egy részét is meghatározhatja.**
+**Ezért az API a jövőbeli mozgástér egy részét is meghatározhatja.**
 
 ---
 
@@ -507,7 +505,7 @@ Azt is kérdezd meg, **hogyan tud majd együttműködni a többi rendszereddel**
 
 Ezek nem fejlesztői részletkérdések. Egy jól integrálható rendszer hosszabb távon könnyebbé teheti az automatizálást, a növekedést és az új digitális szolgáltatások bevezetését.
 
-**softwaredevelopment.hu — Weboldalak, webshopok és üzleti rendszerek integrációja API-kon keresztül.**
+**softwaredevelopment.hu: Weboldalak, webshopok és üzleti rendszerek integrációja API-kon keresztül.**
 
 ---
 

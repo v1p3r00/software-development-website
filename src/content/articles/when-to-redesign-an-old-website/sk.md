@@ -22,7 +22,7 @@ Je tu aj dôležitý rozdiel medzi redizajnom a úplne novou realizáciou.
 
 ---
 
-## Čo vlastne znamená „redizajn webu“?
+## Čo znamená „redizajn webu“?
 
 Slovom „redizajn“ ľudia často označujú niekoľko veľmi odlišných projektov.
 
@@ -245,7 +245,7 @@ Skôr než ich vymažete, pozrite sa:
 - ktoré stránky majú organickú návštevnosť,
 - na ktoré stránky vedú externé odkazy,
 - ktoré stránky prinášajú dopyty,
-- ktoré stránky zákazníci skutočne používajú.
+- ktoré stránky zákazníci používajú.
 
 Redizajn je príležitosťou dobrý obsah vylepšiť, nie ho automaticky nahradiť.
 
@@ -452,13 +452,13 @@ Inokedy opakované záplatovanie starej platformy z dlhodobého hľadiska stojí
 
 Ak váš web pôsobí staro, nezačínajte objednávkou nového vizuálu.
 
-Najprv zistite, **čo stále funguje a čo skutočne spôsobuje problémy.** Dobrý redizajn nemusí zahodiť všetko, čo už prinieslo hodnotu.
+Najprv zistite, **čo stále funguje a čo spôsobuje problémy.** Dobrý redizajn nemusí zahodiť všetko, čo už prinieslo hodnotu.
 
 Predovšetkým si pred trvalými zmenami zmapujte existujúci obsah, dôležité URL adresy a organickú návštevnosť z vyhľadávania.
 
 Táto príprava môže rozhodnúť o tom, či pôjde o kontrolovanú migráciu webu, alebo o zbytočné problémy so SEO a technikou.
 
-**softwaredevelopment.hu — Ak váš web už nestačí tempu vašej firmy, prvým krokom je zistiť, či potrebujete redizajn, alebo úplne nové riešenie.**
+**softwaredevelopment.hu: Ak váš web už nestačí tempu vašej firmy, prvým krokom je zistiť, či potrebujete redizajn, alebo úplne nové riešenie.**
 
 ---
 

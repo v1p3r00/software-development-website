@@ -16,11 +16,11 @@ But when you have dozens or hundreds of orders, another question becomes more im
 
 > **Why should people manually copy the same information between systems?**
 
-That is where integration comes in.
+Integration removes that copying.
 
 ---
 
-## What does it actually mean to connect two systems?
+## What does it mean to connect two systems?
 
 Integration simply means that two separate systems can exchange information.
 
@@ -461,7 +461,7 @@ Shop ──────── Invoicing
 
 The more connections you have, the more places there are to maintain, monitor and update.
 
-**The goal of integration is not to have more technology. It is to reduce manual work and prevent avoidable errors.**
+**The goal of integration is to reduce manual work and prevent avoidable errors.**
 
 If a connection does not solve a real business problem, you may not need it at all.
 
@@ -475,7 +475,7 @@ Start by checking whether there is an API, webhook or ready-made integration. Th
 
 If the integration is business-critical, however, simply making the data move is not enough. Error handling, retries, duplicate processing and monitoring all need to be considered.
 
-**softwaredevelopment.hu — A good integration is not simply one that connects two systems. It is one that keeps them connected reliably.**
+**softwaredevelopment.hu: A good integration keeps two systems reliably connected over time.**
 
 ---
 

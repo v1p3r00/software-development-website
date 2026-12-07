@@ -241,8 +241,6 @@ A fejlesztők kevesebb időt tölthetnek a legacy korlátainak kezelésével.
 
 ## Nem kell mindent egyszerre modernizálni
 
-Ez az egyik legfontosabb szempont.
-
 Egy nagy vállalati rendszer esetében lehet, hogy nincs szükség teljes újraírásra.
 
 Lehet, hogy elegendő először:
@@ -379,4 +377,4 @@ Nem minden rendszert kell microservice-ekre bontani.
 
 Segítünk feltérképezni a jelenlegi architektúrát, azonosítani a technikai problémákat, és meghatározni, hogy **refactoring, replatforming, rearchitecting vagy fokozatos kiváltás** lehet-e a megfelelő irány.
 
-**softwaredevelopment.hu — Legacy rendszerek modernizációja, lépésről lépésre.**
+**softwaredevelopment.hu: Legacy rendszerek modernizációja, lépésről lépésre.**

@@ -338,7 +338,7 @@ Ak potrebuje objednávky len čítať, nemal by môcť mazať faktúry.
 
 Ak dokáže pripravovať cenové ponuky, možno nepotrebuje možnosť realizovať platby.
 
-**Oprávnenia agenta by sa mali riadiť rovnakým princípom ako pri akomkoľvek inom softvérovom systéme: systém má dostať len taký prístup, aký skutočne potrebuje.**
+**Oprávnenia agenta by sa mali riadiť rovnakým princípom ako pri akomkoľvek inom softvérovom systéme: systém má dostať len taký prístup, aký potrebuje.**
 
 ### Chyby sa môžu reťaziť
 
@@ -404,17 +404,17 @@ Keď to funguje spoľahlivo, proces sa môže ďalej vyvíjať:
 6. Vysoké riziko → žiadosť o schválenie človekom
 ```
 
-**AI agent nie je len „múdrejší chatbot“. Je to softvérový pracovný postup poháňaný AI, ktorý dokáže zhromažďovať informácie, rozhodovať sa a vykonávať akcie na dosiahnutie cieľa.**
+**AI agent je softvérový pracovný postup poháňaný AI, ktorý dokáže zhromažďovať informácie, rozhodovať sa a vykonávať akcie na dosiahnutie cieľa.**
 
 Skutočná obchodná hodnota nevzniká tým, že niečo nazvete „agentom“. Vzniká tým, že technológiu využijete na dokončenie dobre definovaného procesu s menším množstvom ručnej práce a so zachovaním správnych kontrol.
 
-## Kde by AI agent mohol skutočne pomôcť vašej firme?
+## Kde by AI agent mohol pomôcť vašej firme?
 
 Ak má vaša firma proces, ktorý prechádza viacerými systémami, obsahuje opakované rozhodnutia a pravidelne zaberá ľudský čas, môže byť dobrým kandidátom na agenta.
 
-Užitočnejšia otázka neznie „Potrebujeme AI?“, ale **„Ktorú konkrétnu úlohu by za nás AI mohla skutočne dokončiť pri zachovaní primeranej miery ľudskej kontroly?“**
+Užitočnejšia otázka neznie „Potrebujeme AI?“, ale **„Ktorú konkrétnu úlohu by za nás AI mohla dokončiť pri zachovaní primeranej miery ľudskej kontroly?“**
 
-**softwaredevelopment.hu — AI, automatizácia a softvérové riešenia na mieru pre firmy.**
+**softwaredevelopment.hu: AI, automatizácia a softvérové riešenia na mieru pre firmy.**
 
 ---
 

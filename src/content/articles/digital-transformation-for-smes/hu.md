@@ -14,7 +14,7 @@ Mintha azt jelentené, hogy egyszerre kell új weboldal, CRM, ERP, mobilalkalmaz
 
 A legtöbb KKV-nál azonban nem ez a jó kiindulópont.
 
-**A digitalizáció általában nem egyetlen nagy beruházás, hanem egymásra épülő kisebb lépések sorozata.**
+**A digitalizáció általában egymásra épülő kisebb lépések sorozata.**
 
 Magyarországon erre különösen érdemes figyelni. Az Európai Bizottság 2026-os Digital Decade országjelentése szerint a magyar KKV-k digitális technológiaátvétele több területen továbbra is elmarad az uniós partnerektől. A jelentés kifejezetten a KKV-k alapvető digitalizációjának javítását emeli ki. [European Commission – Hungary 2026 Digital Decade Country Report](https://digital-strategy.ec.europa.eu/hu/factpages/hungarys-2026-digital-decade-country-report)
 
@@ -58,7 +58,7 @@ Lehet például:
 - kalkulátor,
 - konfigurátor.
 
-**A weboldal akkor válik igazán üzleti rendszerré, amikor nem csak információt közöl, hanem folyamatot is kezel.**
+**A weboldal akkor válik üzleti rendszerré, amikor folyamatot is kezel.**
 
 ---
 
@@ -172,7 +172,7 @@ Integrációs réteg
    └── E-mail rendszer
 ```
 
-**Az integráció célja nem az, hogy minél több rendszert kapcsoljunk össze, hanem hogy megszüntessük a felesleges kézi adatmozgatást.**
+**Az integráció célja, hogy megszüntessük a felesleges kézi adatmozgatást.**
 
 ---
 
@@ -357,7 +357,7 @@ Heti négy óra megtakarítás már éves szinten is jelentős mennyiségű munk
 
 ---
 
-## Mérd meg, hogy valóban működik-e
+## Mérd meg, hogy működik-e
 
 A digitalizációt nem attól lesz sikeres, hogy elkészült a rendszer.
 
@@ -405,7 +405,7 @@ Ez nem azt jelenti, hogy minden vállalkozásnak ugyanazt kell bevezetnie.
 
 Egy 5 fős szolgáltató cégnek teljesen más digitális stratégiára lehet szüksége, mint egy 80 fős gyártóvállalatnak.
 
-**A digitalizáció érettsége nem attól függ, hogy hány szoftvered van, hanem attól, hogy mennyire támogatják a technológiák a valódi üzleti folyamataidat.**
+**A digitalizáció érettségét az méri, mennyire támogatják a technológiák az üzleti folyamataidat.**
 
 ---
 
@@ -476,7 +476,7 @@ A cél nem az, hogy minél több technológiát használj.
 
 **A cél az, hogy a technológia kevesebb munkával, kevesebb hibával és jobb üzleti eredménnyel segítse a vállalkozásodat.**
 
-**softwaredevelopment.hu — Weboldalak, automatizációk, integrációk, AI-megoldások és egyedi üzleti szoftverek KKV-knak.**
+**softwaredevelopment.hu: Weboldalak, automatizációk, integrációk, AI-megoldások és egyedi üzleti szoftverek KKV-knak.**
 
 ---
 

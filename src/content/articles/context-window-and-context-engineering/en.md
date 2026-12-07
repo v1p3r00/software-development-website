@@ -6,7 +6,7 @@ date: 2026-10-25 08:00
 image: /articles/context-window-and-context-engineering/share.jpg
 ---
 
-## What can an AI actually “see”?
+## What can an AI “see”?
 
 When you talk to an AI assistant, it is easy to imagine that the model continuously sees everything you have ever told it.
 
@@ -150,7 +150,7 @@ In practice, another problem appears:
 
 **more information does not automatically mean a better answer.**
 
-The model still needs to identify which parts actually matter for the current question.
+The model still needs to identify which parts matter for the current question.
 
 ---
 
@@ -214,7 +214,7 @@ Anthropic's own context-engineering guidance notes that even very large context 
 
 ---
 
-## This is where context engineering comes in
+## Context engineering
 
 Prompt engineering traditionally focused on a question like:
 
@@ -281,7 +281,7 @@ Good context design starts not with:
 
 but with:
 
-> “What does the model actually need to accomplish?”
+> “What does the model need to accomplish?”
 
 For example:
 
@@ -654,7 +654,7 @@ summary / state
 Context 3
 ```
 
-**Long-term memory is therefore often not one enormous context window. It is state managed across multiple contexts.**
+**Long-term memory is therefore often state managed across multiple contexts rather than one enormous context window.**
 
 ---
 
@@ -684,11 +684,11 @@ State ───────┤
 Instructions ┘
 ```
 
-**A strong AI application is not simply built around a strong model. The model and the context assembled for it together determine what the application can actually accomplish.**
+**A strong AI application is not simply built around a strong model. The model and the context assembled for it together determine what the application can accomplish.**
 
 ---
 
-## So what can an AI actually “see”?
+## So what can an AI “see”?
 
 It does not automatically see your entire company database.
 
@@ -706,7 +706,7 @@ That is why an increasingly important question in AI development is no longer ju
 
 It is also:
 
-> “What context should we give it so that it actually has the information it needs?”
+> “What context should we give it so that it has the information it needs?”
 
 ---
 
@@ -716,9 +716,9 @@ When building an AI application, context-window size is an important technical p
 
 The real challenge is designing a system that can select, compress, structure and update the information the model needs.
 
-**Context engineering is not about giving an AI as much information as possible. It is about giving it the right information at the right moment.**
+**Context engineering means giving an AI the right information at the right moment.**
 
-**softwaredevelopment.hu — AI solutions, automation and intelligent applications for businesses.**
+**softwaredevelopment.hu: AI solutions, automation and intelligent applications for businesses.**
 
 ---
 

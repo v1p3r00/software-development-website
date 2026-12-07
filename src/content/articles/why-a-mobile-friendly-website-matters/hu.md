@@ -151,8 +151,6 @@ Elég sok.
 
 A Google mobil-first indexinget használ: a weboldal mobilos verziójának tartalmát használja az indexeléshez és a rangsoroláshoz. [Google Search Central – Mobile site and mobile-first indexing best practices](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing)
 
-Ez egy fontos különbség.
-
 Nem azt jelenti, hogy a desktop verziód eltűnik a Google-ből.
 
 Azt jelenti, hogy **nem érdemes úgy gondolkodni, mintha a mobilos verzió csak egy másodlagos változat lenne.**
@@ -248,8 +246,6 @@ Más esetben viszont a desktop-only kialakítás annyira mélyen be van építve
 
 ## A mobilbarát weboldal nem „mobilverzió”
 
-Ez talán a legfontosabb gondolat.
-
 A mai weboldalt nem érdemes úgy elképzelni, hogy van egy desktop verzió, és annak készítünk egy kisebb mobilváltozatot.
 
 **Egyetlen weboldalt érdemes tervezni, amely különböző környezetekben működik jól.**
@@ -270,13 +266,13 @@ Ha valaki mobilról érkezik a vállalkozásodhoz, ugyanúgy meg kell találnia:
 
 Csak közben nem szabad arra kényszeríteni, hogy egy 27 colos monitorra tervezett weboldalt próbáljon meg használni egy tenyérnyi kijelzőn.
 
-## Vajon a te weboldalad tényleg mobilbarát?
+## Mobilbarát a weboldalad?
 
 Nyisd meg most telefonon, és próbálj meg úgy viselkedni rajta, mint egy új látogató. Ne azt keresd, hogy „szép-e”, hanem azt, hogy **gyorsan és egyszerűen el tudod-e végezni rajta azt, amiért érkeztél.**
 
 Ha mobilon nehéz megtalálni az információt, lassan tölt be, rosszul működik az űrlap vagy körülményes a kapcsolatfelvétel, az már nem pusztán designkérdés. Érdemes megnézni, hol veszít látogatókat az oldal.
 
-**softwaredevelopment.hu — Modern, reszponzív weboldalak tervezése és fejlesztése üzleti célokra.**
+**softwaredevelopment.hu: Modern, reszponzív weboldalak tervezése és fejlesztése üzleti célokra.**
 
 ---
 

@@ -242,7 +242,7 @@ That responsibility transfer is one of the things you are paying for with the su
 
 With a custom application, one important question is:
 
-> “Who actually owns the software?”
+> “Who owns the software?”
 
 A development contract does not automatically answer every aspect of this.
 
@@ -492,7 +492,7 @@ An off-the-shelf application is often the sensible choice.
 
 Custom software becomes more compelling when flexibility, automation, control or unique business logic are worth more than the lower initial cost of a ready-made product.
 
-**softwaredevelopment.hu — Custom web applications, business systems and integrations for growing businesses.**
+**softwaredevelopment.hu: Custom web applications, business systems and integrations for growing businesses.**
 
 ---
 

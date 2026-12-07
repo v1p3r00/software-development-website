@@ -292,7 +292,7 @@ Funkčné nástroje OpenAI používajú názov, popis a definíciu parametrov v 
 
 Dokumentácia Google podobne zdôrazňuje dôležitosť názvu funkcie, jej účelu, parametrov a ich popisov. [Google – Function calling](https://ai.google.dev/gemini-api/docs/generate-content/function-calling)
 
-**Popis nástroja nie je len dokumentácia. Je súčasťou informácií, podľa ktorých model rozhoduje, či a ako nástroj použije.**
+**Podľa popisu nástroja model rozhoduje, či a ako nástroj použije.**
 
 ---
 
@@ -498,7 +498,7 @@ Mal by overiť:
 
 - či objednávka existuje,
 - či je používateľ oprávnený,
-- či je táto suma naozaj vratná,
+- či je táto suma vratná,
 - či objednávka spĺňa podmienky,
 - či už vrátenie peňazí neprebehlo.
 
@@ -808,11 +808,11 @@ S viacerými dostupnými nástrojmi dokáže AI systém koordinovať čoraz zlo�
 
 Jedno pravidlo však zostáva zásadné:
 
-> **AI môže rozhodnúť, čo chce skúsiť. Či to naozaj smie urobiť, musí rozhodnúť váš systém.**
+> **AI môže rozhodnúť, čo chce skúsiť. Či to smie urobiť, musí rozhodnúť váš systém.**
 
 To je rozdiel medzi zaujímavým demom a firemným AI systémom, ktorý sa dá bezpečne používať.
 
-**softwaredevelopment.hu — AI agenti, API integrácie, MCP a automatizácia na mieru pre firmy.**
+**softwaredevelopment.hu: AI agenti, API integrácie, MCP a automatizácia na mieru pre firmy.**
 
 ---
 

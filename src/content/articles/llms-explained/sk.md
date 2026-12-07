@@ -6,7 +6,7 @@ date: 2026-10-18 08:00
 image: /articles/llms-explained/share.jpg
 ---
 
-## Čo sa vlastne deje, keď sa AI na niečo opýtate?
+## Čo sa deje, keď sa AI na niečo opýtate?
 
 Do AI chatbota napíšete napríklad „Napíš krátke predstavenie mojej firmy“ a o pár sekúnd dostanete vyšperkovanú odpoveď.
 
@@ -24,7 +24,7 @@ Znie to zložito, no existuje užitočné prirovnanie z každodenného života.
 
 ---
 
-## 1. LLM v skutočnosti nevidí slová
+## 1. LLM nevidí slová
 
 Jedna z prvých vecí, ktoré sa oplatí pochopiť: LLM nemusí nevyhnutne spracúvať celé slová.
 
@@ -65,7 +65,7 @@ tokenizácia
 LLM
 ```
 
-**Model teda vašu vetu nečíta priamo tak ako človek. Spracúva jej číselnú reprezentáciu.**
+**Model teda spracúva číselnú reprezentáciu vašej vety namiesto toho, aby ju čítal tak ako človek.**
 
 V praxi je to dôležité, pretože rôzne modely môžu používať rôzne spôsoby tokenizácie. Ten istý text preto môže v závislosti od modelu spotrebovať rôzny počet tokenov.
 
@@ -237,7 +237,7 @@ Je tu však dôležitý rozdiel:
 
 ---
 
-## 6. Čo vlastne robí teplota?
+## 6. Čo robí teplota?
 
 Teplota (temperature) je ďalší pojem, ktorý sa často chápe nesprávne.
 
@@ -292,8 +292,6 @@ Model preto môže vygenerovať plynulú odpoveď, aj keď skutočný fakt nemá
 Z toho vyplýva jedno z najdôležitejších pravidiel pri používaní AI:
 
 **Sebavedomá odpoveď nie je nevyhnutne overená odpoveď.**
-
-Vo firemnom prostredí je tento rozdiel nesmierne dôležitý.
 
 Nesprávna špecifikácia produktu môže byť nepríjemná.
 
@@ -393,7 +391,7 @@ Embeddingy, RAG, AI agenti, function calling či používanie nástrojov nie sú
 
 ---
 
-## Čo by mohlo LLM reálne urobiť pre vašu firmu?
+## Čo by mohlo LLM urobiť pre vašu firmu?
 
 Nie každý firemný problém potrebuje AI model.
 
@@ -405,7 +403,7 @@ Ale:
 
 > **„Ktorý firemný problém by sa s AI systémom stal naozaj jednoduchším, rýchlejším alebo spoľahlivejším?“**
 
-**softwaredevelopment.hu — Ak chcete zistiť, kde môže mať AI vo vašej firme reálne miesto, začnite problémom, nie technológiou.**
+**softwaredevelopment.hu: Ak chcete zistiť, kde môže mať AI vo vašej firme reálne miesto, začnite problémom, nie technológiou.**
 
 ---
 

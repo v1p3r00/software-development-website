@@ -36,8 +36,6 @@ A kifejezés olyan fejlesztési módszerre utal, amelyben a felhasználó termé
 
 Egy 2025-ös empirikus kutatás szerint a vibe coding során a fejlesztők ismétlődő ciklusokban dolgoznak: promptot adnak, megvizsgálják az eredményt, futtatják az alkalmazást, majd javításokat kérnek vagy módosítanak. A kutatás egyik fontos következtetése, hogy a programozási tudás nem tűnik el, hanem részben áthelyeződik a kód értékelésére, hibakeresésre és döntéshozatalra. [arXiv – Vibe coding: programming through conversation with artificial intelligence](https://arxiv.org/abs/2506.23253)
 
-Ez a különbség nagyon fontos.
-
 **Az AI képes lehet helyetted kódot írni. Ettől még nem biztos, hogy képes helyetted eldönteni, milyen szoftvert kell építeni.**
 
 ---
@@ -110,7 +108,7 @@ A fontos változás tehát nem az, hogy egy chatbot tud-e JavaScriptet generáln
 
 ---
 
-## Mire jó igazán a vibe coding?
+## Mire jó a vibe coding?
 
 Elsősorban olyan projektekhez, ahol gyorsan szeretnél eljutni egy működő prototípusig.
 
@@ -277,8 +275,6 @@ Hanem hogy feltárja az összes releváns üzleti szabályt.
 
 ## A prompt nem specifikáció
 
-Ez egy fontos különbség.
-
 Egy prompt lehet:
 
 > „Csinálj egy modern CRM-et.”
@@ -383,7 +379,7 @@ Különösen érzékeny:
 
 Egy jó alapelv:
 
-> **Az AI csak annyi hozzáférést kapjon, amennyi az adott feladathoz ténylegesen szükséges.**
+> **Az AI csak annyi hozzáférést kapjon, amennyi az adott feladathoz szükséges.**
 
 Ha prototípust készítesz, dolgozz fejlesztői vagy tesztkörnyezetben.
 
@@ -476,8 +472,6 @@ De nem feltétlenül ő hozza meg az összes döntést.
 
 ## A fejlesztő szerepe megváltozik
 
-Ez talán a vibe coding legfontosabb következménye.
-
 A fejlesztő szerepe nem feltétlenül:
 
 > „Én gépelem be az összes kódot.”
@@ -557,7 +551,7 @@ Szakmai fejlesztés
 Éles rendszer
 ```
 
-**Az AI egyik legnagyobb értéke nem feltétlenül az, hogy kiváltja a fejlesztőt. Hanem az, hogy olcsóbban és gyorsabban lehet eljutni az első működő verzióig.**
+**Az AI egyik legnagyobb értéke, hogy olcsóbban és gyorsabban lehet eljutni az első működő verzióig.**
 
 ---
 
@@ -627,7 +621,7 @@ A kérdés ezért egyre kevésbé az lesz:
 
 Ez a különbség választja el a gyors prototípust a megbízható szoftvertől.
 
-**softwaredevelopment.hu — AI-assisted fejlesztés, prototípusok, MVP-k és professzionális egyedi szoftverek vállalkozásoknak.**
+**softwaredevelopment.hu: AI-assisted fejlesztés, prototípusok, MVP-k és professzionális egyedi szoftverek vállalkozásoknak.**
 
 ---
 

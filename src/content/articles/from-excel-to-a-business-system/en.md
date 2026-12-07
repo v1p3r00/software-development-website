@@ -36,8 +36,6 @@ At some point, Excel is no longer helping the business.
 
 ## Excel itself is not the problem
 
-This distinction matters.
-
 A process is not automatically bad just because it uses Excel.
 
 If one employee creates a simple report once a month, there may be no reason to replace it with a dedicated business system.
@@ -255,7 +253,7 @@ If the answers are becoming increasingly uncomfortable, it may be time for the n
 
 When a business outgrows Excel, many people immediately think about building their own application.
 
-There are actually at least three common paths.
+There are at least three common paths.
 
 ### 1. Off-the-shelf SaaS
 
@@ -579,7 +577,7 @@ You have a business process whose operation is hidden inside one person's knowle
 
 That does not mean you immediately need a multi-million-forint enterprise system. Start by mapping the process, understanding the data and identifying the actual problems. Then decide whether an off-the-shelf SaaS product, low-code solution or custom software is appropriate.
 
-**softwaredevelopment.hu — Excel is not the enemy. It becomes a problem when you are trying to run an entire business process from a spreadsheet.**
+**softwaredevelopment.hu: Excel works well until you try to run an entire business process from a spreadsheet.**
 
 ---
 

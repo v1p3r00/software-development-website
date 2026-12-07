@@ -72,7 +72,7 @@ Ajánlat elküldése
 
 Nem feltétlenül egy előre megírt, merev workflow minden egyes lépése határozza meg ezt. Az agent képes lehet a rendelkezésére álló információ és eszközök alapján kiválasztani a következő műveletet.
 
-Ez az egyik legfontosabb különbség egy klasszikus automatizációhoz képest.
+Ebben különbözik egy klasszikus automatizációtól.
 
 ---
 
@@ -96,7 +96,7 @@ Egy agent tooljai lehetnek például:
 
 Az OpenAI agent útmutatója a toolokat többek között adatlekérdezésre, külső rendszerek módosítására és más agentek bevonására használható képességekként írja le. ([OpenAI](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/))
 
-**Ez választja el igazán a „beszélgető AI-t” a cselekvő AI-tól.**
+**Ez választja el a „beszélgető AI-t” a cselekvő AI-tól.**
 
 ---
 
@@ -282,7 +282,7 @@ E-mail küldés
 CRM frissítés
 ```
 
-Ez már valódi üzleti folyamat automatizálása.
+Ez már üzleti folyamat automatizálása.
 
 ---
 
@@ -393,7 +393,7 @@ Ha ez stabilan működik, lehet továbblépni:
 6. Magas kockázat → emberi jóváhagyás
 ```
 
-**Az agent nem egyszerűen egy „okosabb chatbot”. Inkább egy AI-val vezérelt szoftveres munkafolyamat, amely képes információt gyűjteni, döntéseket hozni és műveleteket végrehajtani.**
+**Az agent egy AI-val vezérelt szoftveres munkafolyamat, amely képes információt gyűjteni, döntéseket hozni és műveleteket végrehajtani.**
 
 A valódi üzleti érték pedig nem abból származik, hogy egy rendszer agentnek nevezi magát, hanem abból, hogy egy jól kiválasztott folyamatot kevesebb manuális munkával, megfelelő kontroll mellett képes végigvinni.
 
@@ -403,7 +403,7 @@ Ha van a cégedben olyan folyamat, amely több rendszer között mozog, sok ism�
 
 A következő kérdés már nem az, hogy „kell-e AI”, hanem az, hogy **melyik konkrét feladatnál tud valódi munkát elvégezni úgy, hogy közben a kontroll is megmaradjon.**
 
-**softwaredevelopment.hu — AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
+**softwaredevelopment.hu: AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
 
 ---
 

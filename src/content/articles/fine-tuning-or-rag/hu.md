@@ -53,7 +53,7 @@ Például egy ügyfélszolgálati AI használhat:
 - RAG-ot a legfrissebb termékdokumentációhoz,
 - fine-tuningot a vállalat saját válaszstílusához.
 
-**A kérdés nem az, hogy „RAG vagy fine-tuning?”, hanem az, hogy pontosan mit szeretnél megváltoztatni.**
+**A valódi kérdés az, hogy pontosan mit szeretnél megváltoztatni.**
 
 ---
 
@@ -186,8 +186,6 @@ Itt már lehet értelme a fine-tuningnak.
 
 ## Fine-tuning nem egyenlő azzal, hogy feltöltöd a tudásbázist
 
-Ez az egyik legfontosabb félreértés.
-
 Tegyük fel, hogy van:
 
 **10 000 terméked.**
@@ -225,8 +223,6 @@ akkor a fine-tuning már érdekesebb lehet.
 ## Mennyi adat kell?
 
 Nincs egyetlen univerzális szám.
-
-Ez nagyon fontos.
 
 Nem igaz, hogy „fine-tuninghoz pontosan 1000 példa kell”.
 
@@ -455,7 +451,7 @@ Lehet, hogy fine-tuning.
 
 És lehet, hogy egy kombinációjuk.
 
-**softwaredevelopment.hu — AI-megoldások tervezése vállalkozásoknak: RAG, LLM-integráció, automatizálás és egyedi AI-rendszerek.**
+**softwaredevelopment.hu: AI-megoldások tervezése vállalkozásoknak: RAG, LLM-integráció, automatizálás és egyedi AI-rendszerek.**
 
 ---
 

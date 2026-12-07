@@ -158,7 +158,7 @@ Microsoft's documentation similarly describes RAG as a way to work with new or c
 
 ---
 
-## So what is fine-tuning actually for?
+## So what is fine-tuning for?
 
 Fine-tuning means taking an already pretrained model and training it further on targeted examples.
 
@@ -395,7 +395,7 @@ I would start with:
 2. a suitable model,
 3. RAG,
 4. evaluation,
-5. fine-tuning only if the results show that it is actually necessary.
+5. fine-tuning only if the results show that it is necessary.
 
 The reason is simple.
 
@@ -453,7 +453,7 @@ Sometimes fine-tuning.
 
 Sometimes a combination.
 
-**softwaredevelopment.hu — AI solutions for businesses: RAG, LLM integration, automation and custom AI systems.**
+**softwaredevelopment.hu: AI solutions for businesses: RAG, LLM integration, automation and custom AI systems.**
 
 ---
 

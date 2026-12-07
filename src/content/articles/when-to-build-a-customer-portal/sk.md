@@ -57,7 +57,7 @@ B2B firma poskytujúca služby môže chcieť spojiť celý vzťah so zákazník
 
 ---
 
-## Čo vlastne zákazník vidí?
+## Čo zákazník vidí?
 
 Najväčšou výhodou je, že zákazníci vám nemusia písať e-mail zakaždým, keď potrebujú nejakú informáciu.
 
@@ -127,7 +127,7 @@ Dokumenty
 └── Ostatné
 ```
 
-**Cieľom nie je len dať súbory online. Ide o to, aby mal správny zákazník prístup k správnym súborom.**
+**Cieľom je, aby mal správny zákazník prístup k správnym súborom.**
 
 Je to teda aj otázka riadenia prístupu.
 
@@ -270,7 +270,7 @@ Salesforce uvádza samoobsluhu a zníženie počtu požiadaviek na podporu ako k
 
 ---
 
-## Kedy ho naozaj potrebujete?
+## Kedy ho potrebujete?
 
 Nie každá firma potrebuje zákaznícky portál.
 
@@ -432,7 +432,7 @@ Administrátor
 
 Nestačí skryť tlačidlo v rozhraní.
 
-Aj backend musí overiť, či je používateľ naozaj oprávnený pristupovať k požadovaným dátam.
+Aj backend musí overiť, či je používateľ oprávnený pristupovať k požadovaným dátam.
 
 ---
 
@@ -470,7 +470,7 @@ https://example.com/uploads/contract-123.pdf
 
 a potom jednoducho predpokladať, že k súboru sa dostane len ten, kto pozná URL.
 
-Aplikácia musí overiť, či je aktuálny používateľ skutočne oprávnený k dokumentu pristupovať.
+Aplikácia musí overiť, či je aktuálny používateľ oprávnený k dokumentu pristupovať.
 
 Pravidlá prístupu musí vynucovať aj backend, nielen frontend. Príručka OWASP o riadení prístupu odporúča dôsledne vynucovať autorizáciu a uplatňovať princíp najnižších oprávnení.
 
@@ -581,7 +581,7 @@ Nemusíte ju nevyhnutne budovať sami. Ak vaše potreby pokryje existujúce CRM 
 
 Ak však má vaša firma špecifické procesy, viacero systémov v pozadí a konkrétnu zákaznícku skúsenosť, ktorú chce ponúknuť, portál na mieru môže byť oveľa viac než úložisko dokumentov: **môže sa stať digitálnymi vstupnými dverami do vášho vzťahu so zákazníkom.**
 
-**softwaredevelopment.hu — Dobrý zákaznícky portál nie je ďalšie rozhranie. Je to miesto, kde zákazníci konečne nájdu informácie, kvôli ktorým by vám inak písali e-maily.**
+**softwaredevelopment.hu: Dobrý zákaznícky portál je miesto, kde zákazníci nájdu informácie, kvôli ktorým by vám inak písali e-maily.**
 
 ---
 

@@ -8,7 +8,7 @@ image: /articles/digital-transformation-for-smes/share.jpg
 
 ## Digitálna transformácia nie je jeden obrovský projekt
 
-„Digitálna transformácia“ môže znieť ako oveľa väčšie predsavzatie, než v skutočnosti musí byť.
+„Digitálna transformácia“ môže znieť ako oveľa väčšie predsavzatie, než musí byť.
 
 Môže sa zdať, že firma potrebuje naraz nový web, CRM, ERP, mobilnú aplikáciu, AI riešenie aj cloudovú infraštruktúru.
 
@@ -172,7 +172,7 @@ Integračná vrstva
    └── E-mailová platforma
 ```
 
-**Cieľom integrácie nie je prepojiť čo najviac systémov. Je ním odstrániť zbytočné ručné presúvanie dát.**
+**Cieľom integrácie je odstrániť zbytočné ručné presúvanie dát.**
 
 ---
 
@@ -203,7 +203,7 @@ Maďarsko historicky zaostáva za priemerom EÚ vo využívaní AI vo firmách. 
 
 Podstatné nie je, že každá firma potrebuje AI okamžite.
 
-**Podstatné je, aby firmy hľadali také využitia AI, pri ktorých sa dá výsledok skutočne zmerať.**
+**Podstatné je, aby firmy hľadali také využitia AI, pri ktorých sa dá výsledok zmerať.**
 
 ---
 
@@ -357,7 +357,7 @@ A to je len jeden proces.
 
 ---
 
-## Zmerajte, či zmena naozaj zafungovala
+## Zmerajte, či zmena zafungovala
 
 Digitálna transformácia nie je úspešná len preto, že sa spustil nový systém.
 
@@ -409,7 +409,7 @@ To neznamená, že každá firma potrebuje rovnakú stratégiu.
 
 Päťčlenná firma poskytujúca odborné služby má úplne iné potreby než výrobca s 80 zamestnancami.
 
-**Digitálna vyspelosť nie je o tom, koľko aplikácií máte. Je o tom, ako efektívne technológia podporuje spôsob, akým vaša firma skutočne funguje.**
+**Digitálnu vyspelosť meria to, ako dobre technológia podporuje spôsob, akým vaša firma funguje.**
 
 ---
 
@@ -480,7 +480,7 @@ Cieľom nie je používať čo najviac technológií.
 
 **Cieľom je pomocou technológií dosahovať lepšie obchodné výsledky s menším množstvom ručnej práce a menej chybami.**
 
-**softwaredevelopment.hu — Weby, automatizácia, integrácie, AI riešenia a firemný softvér na mieru pre MSP.**
+**softwaredevelopment.hu: Weby, automatizácia, integrácie, AI riešenia a firemný softvér na mieru pre MSP.**
 
 ---
 

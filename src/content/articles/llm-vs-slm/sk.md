@@ -164,7 +164,7 @@ To sa hodí pre aplikácie, ktoré potrebujú rýchlu interakciu alebo musia fun
 
 Pre európske firmy je to často jedno z najdôležitejších hľadísk.
 
-Ak posielate firemné alebo osobné údaje cloudovej AI službe, musíte rozumieť tomu, ako sa tieto údaje spracúvajú, aké zmluvné a ochranné podmienky platia a či neposielate viac informácií, než je naozaj potrebné.
+Ak posielate firemné alebo osobné údaje cloudovej AI službe, musíte rozumieť tomu, ako sa tieto údaje spracúvajú, aké zmluvné a ochranné podmienky platia a či neposielate viac informácií, než je potrebné.
 
 Usmernenia Európskej komisie ku GDPR zahŕňajú zásadu minimalizácie údajov: organizácie by mali spracúvať osobné údaje, ktoré sú primerané, relevantné a obmedzené na rozsah nevyhnutný na daný účel. ([European Commission](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en))
 
@@ -413,7 +413,7 @@ Niekedy sa to označuje ako model routing: aplikácia rozhoduje, ktorý model m�
 
 Vďaka tomu nemusíte každú jednoduchú úlohu posielať drahému modelu náročnému na zdroje.
 
-Väčší model si môžete nechať na prípady, v ktorých sú jeho dodatočné schopnosti naozaj užitočné.
+Väčší model si môžete nechať na prípady, v ktorých sú jeho dodatočné schopnosti užitočné.
 
 ---
 
@@ -473,7 +473,7 @@ Ak uvažujete o AI pre svoju firmu, je lákavé začať najväčším alebo najz
 
 Lepší prístup je najprv definovať skutočnú úlohu: o aké dáta ide, aký presný musí systém byť, ako rýchlo musí reagovať, aké požiadavky na ochranu údajov platia a aké prevádzkové náklady dávajú zmysel. Keď sú tieto otázky jasné, výber medzi LLM, SLM, lokálnym modelom alebo ich kombináciou je oveľa jednoduchší.
 
-**softwaredevelopment.hu — Najlepšie AI riešenie nemusí byť to, ktoré používa najväčší model. Je to to, ktoré správnou technológiou rieši správny problém.**
+**softwaredevelopment.hu: Najlepšie AI riešenie používa technológiu, ktorá sa hodí na daný problém, bez ohľadu na veľkosť modelu.**
 
 ---
 

@@ -20,7 +20,7 @@ The customer-service agent can handle the conversation, but perhaps it does not 
 
 Instead of connecting every system directly to the same agent, it could ask another specialised agent for help.
 
-**That is where the Agent2Agent Protocol, or A2A, comes in.**
+**The Agent2Agent Protocol, or A2A, is built for this.**
 
 A2A is an open standard designed to let independent AI agents communicate and collaborate, even when they were built using different frameworks, programming languages or vendors. It was originally developed by Google and is now hosted within the Linux Foundation ecosystem. The current official specification is version 1.0.0. ([A2A Protocol](https://a2a-protocol.org/v1.0.0/), [Google Developers Blog](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/))
 
@@ -117,9 +117,9 @@ Billing Database
 
 Before two agents can collaborate, one needs to know that the other exists.
 
-It also needs to know what the other agent can actually do.
+It also needs to know what the other agent can do.
 
-This is where the **Agent Card** comes in.
+The **Agent Card** provides that.
 
 An Agent Card is a structured JSON document that acts as an agent's digital business card.
 
@@ -608,7 +608,7 @@ Agent A
 
 That distinction is likely to become increasingly important as AI systems move from individual assistants towards specialised, interconnected agentic systems.
 
-**softwaredevelopment.hu — AI, automation and custom software solutions for businesses.**
+**softwaredevelopment.hu: AI, automation and custom software solutions for businesses.**
 
 ---
 

@@ -16,13 +16,13 @@ A válasz viszont nem az, hogy „egy webalkalmazás ennyibe kerül”. Két lá
 
 Egy egyszerű belső nyilvántartás és egy olyan rendszer, amely ügyfeleket kezel, számláz, külső rendszerekhez kapcsolódik, jogosultságokat kezel és automatikusan riportokat készít, technikailag teljesen más nagyságrend.
 
-**A szoftver ára elsősorban nem a képernyők számától, hanem a mögöttük lévő üzleti logikától, integrációktól, biztonsági követelményektől és üzemeltetéstől függ.**
+**A szoftver ára elsősorban a képernyők mögötti üzleti logikától, integrációktól, biztonsági követelményektől és üzemeltetéstől függ.**
 
 A 2026-os magyar piacon egy kisebb, jól körülhatárolt egyedi üzleti alkalmazás néhány millió forintos projekt lehet, míg egy összetettebb CRM, vállalatirányítási rendszer vagy ügyfélplatform könnyen elérheti a több tízmillió forintos nagyságrendet. Magyar fejlesztői piaci becslések alapján a projektek körülbelül 1,5–50+ millió Ft között is mozoghatnak, a rendszertől és a hatókörtől függően. Ez piaci irányszám, nem hivatalos tarifa. [AppForge – Custom Software Development Costs in 2026](https://appforge.hu/en/blog/custom-software-development-cost-2026/)
 
 ---
 
-## Mi kerül valójában pénzbe?
+## Miért fizetsz?
 
 Egy saját szoftvernél nem csak a programozásért fizetsz.
 
@@ -54,8 +54,6 @@ Ha a 10 oldal mögött összetett jogosultságok, automatizmusok, számlázás, 
 ---
 
 ## 1. A funkciók mennyisége és összetettsége
-
-Ez az egyik legfontosabb költségtényező.
 
 Egy egyszerű ügyféllista például lehet:
 
@@ -387,7 +385,7 @@ Egy saját rendszer lehet néhány millió forintos fejlesztés is, ha jól kör
 
 A nagyobb költség általában akkor jelenik meg, amikor sok felhasználói szerepkör, összetett üzleti logika, több külső rendszer, egyedi frontend, komoly adatkezelés és magasabb rendelkezésre állási igény kerül a projektbe.
 
-**A legjobb költségcsökkentés sokszor nem az olcsóbb fejlesztő keresése, hanem a megfelelő első verzió meghatározása.**
+**A legjobb költségcsökkentés sokszor a megfelelő első verzió meghatározása.**
 
 ### Mennyit érdemes első körben fejlesztened?
 
@@ -401,7 +399,7 @@ Ha ez megvan, az MVP és a későbbi fejlesztési fázisok már sokkal könnyebb
 
 A cél nem az, hogy minél több szoftvert építsünk. **Hanem hogy annyit építsünk, amennyi valódi üzleti értéket ad.**
 
-**softwaredevelopment.hu — Egyedi webalkalmazások, üzleti rendszerek és integrációk fejlesztése vállalkozásoknak.**
+**softwaredevelopment.hu: Egyedi webalkalmazások, üzleti rendszerek és integrációk fejlesztése vállalkozásoknak.**
 
 ---
 

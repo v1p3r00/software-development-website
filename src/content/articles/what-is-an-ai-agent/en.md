@@ -100,7 +100,7 @@ An agent's tools might include:
 
 OpenAI's agent guidance describes tools for retrieving information, taking actions in external systems and even delegating work to other agents. ([OpenAI](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/))
 
-**This is what turns an AI system from something that can talk about work into something that can actually perform work.**
+**This is what turns an AI system from something that can talk about work into something that can perform work.**
 
 ---
 
@@ -338,7 +338,7 @@ If it only needs to read orders, it should not be able to delete invoices.
 
 If it can prepare quotations, it may not need the ability to make payments.
 
-**Agent permissions should follow the same principle as any other software system: give the system only the access it actually needs.**
+**Agent permissions should follow the same principle as any other software system: give the system only the access it needs.**
 
 ### Errors can compound
 
@@ -404,17 +404,17 @@ Once that works reliably, the process can evolve:
 6. High risk → request human approval
 ```
 
-**An AI agent is not simply a “smarter chatbot”. It is an AI-powered software workflow that can gather information, make decisions and perform actions to achieve a goal.**
+**An AI agent is an AI-powered software workflow that can gather information, make decisions and perform actions to achieve a goal.**
 
 The real business value does not come from calling something an “agent”. It comes from using the technology to complete a well-defined process with less manual work while keeping the right controls in place.
 
-## Where could an AI agent actually help your business?
+## Where could an AI agent help your business?
 
 If your company has a process that moves between several systems, contains repeated decisions and regularly consumes human time, it may be a good candidate for an agent.
 
-The more useful question is not “Do we need AI?” but **“Which specific task could AI actually complete for us while keeping the right level of human control?”**
+The more useful question is not “Do we need AI?” but **“Which specific task could AI complete for us while keeping the right level of human control?”**
 
-**softwaredevelopment.hu — AI, automation and custom software solutions for businesses.**
+**softwaredevelopment.hu: AI, automation and custom software solutions for businesses.**
 
 ---
 

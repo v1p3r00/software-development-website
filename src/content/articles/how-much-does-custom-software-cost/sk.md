@@ -22,7 +22,7 @@ V Maďarsku môže byť v roku 2026 malá, jasne ohraničená obchodná aplikác
 
 ---
 
-## Za čo vlastne platíte?
+## Za čo platíte?
 
 Vývoj softvéru na mieru neznamená len zaplatiť niekomu za písanie kódu.
 
@@ -460,7 +460,7 @@ Aplikácia na mieru môže byť pomerne malý projekt, ak rieši jeden jasne def
 
 Náklady rastú, keď pridáte zložité obchodné pravidlá, viacero rolí používateľov, externé integrácie, UX na mieru, náročné požiadavky na dáta, vysokú dostupnosť a prísnejšie bezpečnostné požiadavky.
 
-**Najúčinnejším spôsobom, ako znížiť náklady, často nie je nájsť lacnejšieho vývojára. Je to rozhodnúť, čo prvá verzia naozaj potrebuje robiť.**
+**Najúčinnejším spôsobom, ako znížiť náklady, je často rozhodnúť, čo prvá verzia potrebuje robiť.**
 
 ### Koľko teda postaviť na začiatok?
 
@@ -476,7 +476,7 @@ Cieľom nie je postaviť čo najviac softvéru.
 
 **Cieľom je postaviť toľko softvéru, koľko prinesie merateľnú obchodnú hodnotu.**
 
-**softwaredevelopment.hu — webové aplikácie na mieru, firemné systémy a integrácie pre rastúce firmy.**
+**softwaredevelopment.hu: webové aplikácie na mieru, firemné systémy a integrácie pre rastúce firmy.**
 
 ---
 

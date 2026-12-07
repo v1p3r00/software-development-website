@@ -18,7 +18,7 @@ Ha például csak azt szeretnéd, hogy egy rendszer felismerje, hogy egy beérke
 
 Itt jön képbe az SLM, vagyis **Small Language Model**.
 
-> **A kérdés nem az, hogy melyik modell a legerősebb, hanem az, hogy melyik modell elég jó az adott feladatra.**
+> **A kérdés az, hogy melyik modell elég jó az adott feladatra.**
 
 ---
 
@@ -100,7 +100,7 @@ Egy nagyobb modell általában több számítási erőforrást igényel. Ha felh
 
 Az AWS szerint az SLM-ek kisebb erőforrásigényük miatt különösen érdekesek lehetnek olyan alkalmazásoknál, ahol a költséghatékonyság és a korlátozott számítási kapacitás fontos szempont. ([AWS](https://aws.amazon.com/blogs/compute/running-and-optimizing-small-language-models-on-premises-and-at-the-edge/))
 
-Az igazán fontos kérdés ezért nem az, hogy:
+Ezért a kérdés nem az, hogy:
 
 > „Mennyibe kerül egy AI-modell?”
 
@@ -351,7 +351,7 @@ Itt egy nagyobb LLM lehet indokoltabb.
 
 ## 8. Az SLM-nek is vannak korlátai
 
-Az SLM nem varázslatos megoldás.
+Az SLM-nek is vannak korlátai.
 
 A kisebb modell általában korlátozottabb kapacitással rendelkezik, és bizonyos összetett vagy általános feladatoknál gyengébb lehet egy nagyobb modellnél.
 
@@ -453,13 +453,13 @@ A legjobb megoldás pedig akár a kettő kombinációja is lehet.
 
 ---
 
-## A vállalkozásodnak tényleg nagy modellre van szüksége?
+## A vállalkozásodnak nagy modellre van szüksége?
 
 Ha AI-rendszert szeretnél bevezetni, nem érdemes automatikusan a legnagyobb vagy legismertebb modellel kezdeni.
 
 Először érdemes meghatározni a konkrét feladatot, az adatokat, a kívánt sebességet, a biztonsági követelményeket és az elfogadható költséget. Ezután már sokkal könnyebb eldönteni, hogy LLM, SLM, helyi modell vagy ezek kombinációja illik a rendszerhez.
 
-**softwaredevelopment.hu — A jó AI-megoldás nem attól jó, hogy a legnagyobb modellt használja, hanem attól, hogy a megfelelő problémát a megfelelő technológiával oldja meg.**
+**softwaredevelopment.hu: A jó AI-megoldás a problémához illő technológiát használja, a modell méretétől függetlenül.**
 
 ---
 

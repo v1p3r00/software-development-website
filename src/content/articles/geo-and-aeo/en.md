@@ -82,15 +82,13 @@ Google's guidance for generative AI features continues to emphasise familiar fun
 
 [Google Search Central – Optimizing your website for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 
-That distinction matters.
-
 **You do not need to throw away your SEO strategy because AI Search exists.**
 
 You need to extend it by asking whether your content is also easy for AI systems to understand and use.
 
 ---
 
-## So what actually helps?
+## So what helps?
 
 Mostly the same things that make a website useful to people.
 
@@ -436,7 +434,7 @@ That is why **you should not infer your chances of appearing in AI answers from 
 
 ---
 
-## So what should you actually do?
+## So what should you do?
 
 Here is a practical GEO/AEO checklist.
 
@@ -568,9 +566,9 @@ A much better starting point is therefore surprisingly simple:
 
 That is less exciting than a “secret GEO hack”.
 
-But it is much closer to what current official documentation and research actually support.
+But it is much closer to what current official documentation and research support.
 
-**softwaredevelopment.hu — AI Search-ready websites, professional content strategy and modern SEO solutions for businesses.**
+**softwaredevelopment.hu: AI Search-ready websites, professional content strategy and modern SEO solutions for businesses.**
 
 ---
 

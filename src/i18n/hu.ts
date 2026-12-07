@@ -64,14 +64,14 @@ export const hu: Dict = {
     l2: 'Oldd meg.',
     l3: 'Fejleszd.',
     intro:
-      'Gyors weboldalakat és egyedi webalkalmazásokat tervezek és fejlesztek — egy cég első bemutatkozó oldalától azokig a rendszerekig, amelyekben a csapat nap mint nap dolgozik. Full-stack fejlesztő és webdizájner.',
+      'Gyors weboldalakat és egyedi webalkalmazásokat tervezek és fejlesztek, egy cég első bemutatkozó oldalától azokig a rendszerekig, amelyekben a csapat nap mint nap dolgozik. Full-stack fejlesztő és webdizájner.',
     cta: 'Interaktív projektek',
-    ctaSub: 'élő demó — próbáld ki a böngészőben',
+    ctaSub: 'élő demó, amit a böngészőben is kipróbálhatsz',
     scroll: 'Görgess',
     roles: ['Weboldal-fejlesztő', 'Webalkalmazás-fejlesztő', 'Full-stack fejlesztő', 'Webdizájner'],
     note: 'Ugyanaz a kíváncsiság,\nmás-más probléma.',
     inspectModel: '3D modell megtekintése',
-    inspectHint: 'Húzd a forgatáshoz · görgess a nagyításhoz · Esc a bezáráshoz',
+    inspectHint: 'Húzd a forgatáshoz, görgess a nagyításhoz, Esc a bezáráshoz',
     portraitTag: 'Alany / M.D.',
   },
 
@@ -80,9 +80,9 @@ export const hu: Dict = {
     title: 'Rólam',
     subtitle: 'Rendszerprofil',
     p1:
-      'Az elmúlt nyolc évben olyan szoftvereket építettem, amelyekre emberek és szervezetek nap mint nap támaszkodnak: vállalati platformokat, banki integrációkat, államigazgatási rendszereket és az ezekre épülő felületeket.',
+      'Az elmúlt nyolc évben olyan szoftvereket építettem, amelyekre emberek és szervezetek nap mint nap támaszkodnak: vállalati platformokat, banki integrációkat, államigazgatási rendszereket és a felületeket, amelyeken a felhasználóik dolgoznak.',
     p2:
-      'A teljes stackben otthonosan mozgok: backend és architektúra Java, illetve Spring Boot alapon, frontend Angularban és Reactben, valamint a tervezési munkában is, amely meghatározza, milyen érzés használni egy elkészült rendszert. Szeretek az üzleti igények és a technikai megvalósítás határán dolgozni — sokszor éppen ott dől el, hogy egy projekt valóban működni fog-e.',
+      'A teljes stackben otthonosan mozgok: backend és architektúra Java, illetve Spring Boot alapon, frontend Angularban és Reactben, valamint a tervezési munkában is, amely meghatározza, milyen érzés használni egy elkészült rendszert. Szeretek az üzleti igények és a technikai megvalósítás határán dolgozni, mert sokszor éppen ott dől el, hogy egy projekt működni fog-e.',
     p3:
       'Az érthető és jól karbantartható rendszereket többre tartom a trükkös megoldásoknál. Inkább felteszek egy kényelmetlen kérdést a projekt elején, mint hogy később egy rossz döntés következményeit kelljen újra kódolni.',
     stats: [
@@ -172,7 +172,7 @@ export const hu: Dict = {
     subtitle: 'Prémium egyoldalas weboldalak',
     live: 'Élő',
     intro:
-      'A látogatók néhány másodperc alatt eldöntik, hogy egy vállalkozás felkelti-e az érdeklődésüket. Ez a tíz landing oldal azt mutatja meg, hogyan gondolkodom a modern webdesignról: karakteres vizuális világ, letisztult animációk és olyan interaktív funkciók, amelyek nemcsak látványosak, hanem valódi üzleti célokat is szolgálnak — legyen szó foglalásról, árkalkulátorról vagy konfigurátorról.\n\nMindegyik oldal teljes képernyős, önálló weboldalként nyílik meg. Nézd meg azt, amelyik a legközelebb áll a vállalkozásodhoz, és képzeld el, hogyan működhetne ugyanez a saját márkáddal.',
+      'A látogatók néhány másodperc alatt eldöntik, hogy egy vállalkozás megéri-e az idejüket. Ez a tíz landing oldal azt mutatja meg, hogyan dolgozom webdesignnal: mindegyiknek saját vizuális világa és mozgása van, az interaktív részek pedig üzleti feladatot látnak el, például foglalást vesznek fel, árat számolnak vagy terméket konfigurálnak.\n\nMindegyik oldal teljes képernyős, önálló weboldalként nyílik meg. Nyisd meg azt, amelyik a legközelebb áll a vállalkozásodhoz, és képzeld el ugyanezt a saját márkáddal.',
     open: 'Megnyitás teljes képernyőn',
     upcoming: 'Készülőben',
     loading: 'Az oldal betöltése',
@@ -181,20 +181,20 @@ export const hu: Dict = {
     next: 'Következő',
     all: 'Összes landing oldal',
     ctaTitle: 'Hasonló weboldalt szeretnél a vállalkozásodnak?',
-    ctaText: 'Olyan bemutató oldalakat tervezek és fejlesztek, amelyek erős első benyomást keltenek, bizalmat építenek, és segítenek a látogatókat érdeklődővé alakítani — legyen szó egy új termék bevezetéséről, kampányról vagy egy vállalkozás online megjelenésének megújításáról. Az első konzultáció ingyenes.',
+    ctaText: 'Landing oldalakat tervezek és fejlesztek termékbevezetésekhez, kampányokhoz és új weboldalt tervező vállalkozásoknak, egyetlen céllal: hogy a látogatókból érdeklődők legyenek. Az első konzultáció ingyenes.',
     ctaAsk: 'Tetszik, amit látsz?',
     ctaBtn: 'Beszéljünk',
     ctaShort: 'Beszéljünk',
     ctaHide: 'Elrejtés',
     seoTitle: 'landing oldal koncepció — Mészáros Dávid',
-    seoDescription: 'Prémium landing oldal koncepció, tervezte és fejlesztette Mészáros Dávid.',
+    seoDescription: 'Landing oldal koncepció, tervezte és fejlesztette Mészáros Dávid.',
   },
 
   modern: {
     title: 'Weboldal-modernizálás',
     subtitle: 'Előtte / utána',
     concept: 'Élő újratervezési demók',
-    intro: 'Három tipikus kisvállalkozói weboldal úgy, ahogy sokszor ma is kinéz — és újratervezve. Az új változatok működő mockupok: nyisd le a menüket, töltsd ki az űrlapokat, használd a kosarat.',
+    intro: 'Három tipikus kisvállalkozói weboldal úgy, ahogy sokszor ma is kinéz, az újratervezett változatuk mellett. Az új változatok működő mockupok: nyisd le a menüket, töltsd ki az űrlapokat, használd a kosarat.',
     examples: 'Példák',
     before: 'Előtte',
     after: 'Utána',
@@ -213,7 +213,7 @@ export const hu: Dict = {
     index: '05',
     title: 'Technológiák',
     subtitle: 'Rendszertérkép',
-    hint: 'Húzd a forgatáshoz — válassz egy elemet a részletekért',
+    hint: 'Húzd a forgatáshoz, és válassz egy elemet a részletekért',
     connections: 'Kapcsolatok',
     prev: 'Előző',
     next: 'Következő',
@@ -232,7 +232,7 @@ export const hu: Dict = {
   contact: {
     survey: {
       steps: ['Mit tervezel?', 'Mekkora keretben gondolkodsz?', 'Mikor kezdenéd?', 'Mesélj a projektről', 'Hogyan érjelek el?', 'Az adataid', 'Mindjárt kész'],
-      hints: ['Válaszd a legközelebbit — mindjárt elmondhatod a részleteket.', 'Elég egy hozzávetőleges sáv. Ki is hagyhatod.', 'Ezt is kihagyhatod.', 'Pár mondat bőven elég: mit csináljon és kinek.', '', 'Hogy tudjam, kinek válaszoljak.', 'Nézd át a válaszaidat, aztán küldd el.'],
+      hints: ['Válaszd a legközelebbit. A részleteket mindjárt elmondhatod.', 'Elég egy hozzávetőleges sáv. Ki is hagyhatod.', 'Ezt is kihagyhatod.', 'Pár mondat bőven elég: mit csináljon és kinek.', '', 'Hogy tudjam, kinek válaszoljak.', 'Nézd át a válaszaidat, aztán küldd el.'],
       next: 'Tovább',
       back: 'Vissza',
       skip: 'Kihagyom',
@@ -246,7 +246,7 @@ export const hu: Dict = {
     title: 'Kapcsolat',
     subtitle: 'Kapcsolatfelvétel',
     boot: 'kapcsolat inicializálása',
-    ready: 'a csatorna kész — írd le a projektet',
+    ready: 'a csatorna kész: írd le a projektet',
     name: 'Név',
     email: 'E-mail',
     project: 'Projekt',
@@ -288,7 +288,7 @@ export const hu: Dict = {
   },
 
   footer: {
-    tagline: 'Rendszereket tervezek. Termékeket építek. Problémákat oldok meg.',
+    tagline: 'Weboldalak és webalkalmazások, Budapesten tervezve és fejlesztve.',
     rights: 'Minden jog fenntartva.',
     colophon: 'React és TypeScript alapon és most kezdjük elölről - rm -rf.',
     version: 'v2.6',
@@ -343,13 +343,13 @@ export const hu: Dict = {
       'Tanuld meg a full-stack webfejlesztést lépésről lépésre: HTML, CSS, JavaScript, React, Spring Boot, SQL, biztonság, tesztelés és élesítés. Ingyenes leckék kvízekkel és böngészőben futó gyakorlatokkal.',
     cvTitle: 'Ingyenes önéletrajz-készítő sablonokkal és PDF exporttal — Mészáros Dávid',
     cvDescription:
-      'Készíts profi önéletrajzot lépésről lépésre élő előnézettel, 24 elrendezéssel és PDF exporttal — gyakorlati útmutatóval ahhoz, hogy el is olvassák. Ingyenes, regisztráció nélkül.',
+      'Készíts profi önéletrajzot lépésről lépésre élő előnézettel, 24 elrendezéssel és PDF exporttal, valamint gyakorlati útmutatóval ahhoz, hogy el is olvassák. Ingyenes, regisztráció nélkül.',
     landingTitle: 'Landing oldal bemutató: 10 prémium egyoldalas weboldal — Mészáros Dávid',
     landingDescription:
-      'Prémium oldalak márkáknak — fintech, vendéglátás, klinika, ingatlan és még több. Tervezte és fejlesztette Mészáros Dávid, teljes képernyőn, interaktívan.',
+      'Landing oldalak kitalált fintech-, vendéglátó-, klinikai, ingatlanos és más márkáknak, tervezte és fejlesztette Mészáros Dávid. Mindegyik teljes képernyőn nyílik, és interaktív.',
     modernTitle: 'Weboldal-modernizálás: előtte–utána újratervezések — Mészáros Dávid',
     modernDescription:
-      'Húzd az elválasztót, és hasonlítsd össze az elavult kisvállalkozói weboldalakat — cukrászda, ügyvédi iroda, webshop — a működő, mobilra tervezett új változataikkal.',
+      'Húzd az elválasztót, és hasonlítsd össze az elavult kisvállalkozói weboldalakat (cukrászda, ügyvédi iroda, webshop) a működő, mobilra tervezett új változataikkal.',
     garageTitle: '3D garázstervező élő árbecsléssel — Mészáros Dávid',
     garageDescription:
       'Interaktív 3D konfigurátor: garázs mérete, tető, kapu, burkolat, színek és extrák, élő árbecsléssel. Egyedi konfigurátort is készítek a saját termékeidre.',
@@ -386,7 +386,7 @@ export const hu: Dict = {
     updated: 'Frissítve',
     back: 'Összes cikk',
     emptyTitle: 'Még nincs bejegyzés',
-    emptyText: 'Az első cikkek hamarosan érkeznek — gyakorlati jegyzetek webes szoftverek tervezéséről, építéséről és üzemeltetéséről.',
+    emptyText: 'Az első cikkek hamarosan érkeznek: gyakorlati jegyzetek webes szoftverek tervezéséről, építéséről és üzemeltetéséről.',
     emptyCta: 'Addig is mesélj a projektedről',
     ctaTitle: 'Valami hasonlón dolgozol?',
     ctaText: 'Írd meg, mit szeretnél megépíteni, és egy napon belül jelentkezem.',
@@ -453,7 +453,7 @@ export const hu: Dict = {
     ctaTitle: 'JavaScript fejlesztőt keresel, vagy felvennél egyet?',
     ctaText: 'Webalkalmazásokat fejlesztek, és csapatoknak segítek a technikai interjúkban és a kódminőségben.',
     ctaButton: 'Írj nekem',
-    note: 'A kérdések gyakorlásra valók; a válaszaid csak ebben a böngészőben maradnak.',
+    note: 'A kérdések gyakorlásra valók. A válaszaid csak ebben a böngészőben maradnak.',
   },
 
   cursor: {

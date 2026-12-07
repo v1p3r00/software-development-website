@@ -227,7 +227,7 @@ Potom sa dá vybrať správna technológia.
 
 ---
 
-## Zhrnutie
+## Hotová platforma, alebo riešenie na mieru
 
 **Hotová platforma:** rýchlejší a zvyčajne lacnejší štart.
 

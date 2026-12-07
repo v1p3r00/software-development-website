@@ -42,7 +42,7 @@ A **multi-agent rendszer** más megközelítést használ: több, szűkebb felad
 
 Az OpenAI jelenlegi dokumentációja is két alapvető mintát különböztet meg: egy manager agent specialistákat hívhat toolként, vagy az egyik agent átadhatja a feladatot egy másik specialistának. [OpenAI – Orchestration and handoffs](https://developers.openai.com/api/docs/guides/agents/orchestration)
 
-**A cél nem az, hogy minél több agentünk legyen. A cél az, hogy minden feladatot a megfelelő komponens végezzen.**
+**A cél az, hogy minden feladatot a megfelelő komponens végezzen.**
 
 ---
 
@@ -857,7 +857,7 @@ Csak senki nem tudja pontosan, miért.
 
 Az OpenAI dokumentációja kifejezetten azt ajánlja, hogy specialistákat csak akkor adj hozzá, ha azok valóban javítják a capability isolationt, a policy isolationt, a prompt tisztaságát vagy a workflow átláthatóságát. [OpenAI – Orchestration and handoffs](https://developers.openai.com/api/docs/guides/agents/orchestration)
 
-**A multi-agent nem cél. Architektúra-eszköz.**
+**A multi-agent felépítés architektúra-eszköz, amit ott érdemes használni, ahol segít.**
 
 ---
 
@@ -942,9 +942,9 @@ Ha különálló agentrendszereket kapcsolsz össze, vizsgáld meg az A2A-t.
 - hibaarány,
 - emberi beavatkozás szükségessége.
 
-**A jó multi-agent rendszer nem attól jó, hogy sok agentből áll, hanem attól, hogy a komplexitást ott osztja szét, ahol annak valódi előnye van.**
+**A jó multi-agent rendszer csak ott osztja szét a munkát az agentek között, ahol annak valódi előnye van.**
 
-**softwaredevelopment.hu — AI-agentek, automatizálás, multi-agent rendszerek és egyedi AI-architektúrák vállalkozásoknak.**
+**softwaredevelopment.hu: AI-agentek, automatizálás, multi-agent rendszerek és egyedi AI-architektúrák vállalkozásoknak.**
 
 ---
 

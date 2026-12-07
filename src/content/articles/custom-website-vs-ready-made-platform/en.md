@@ -227,7 +227,7 @@ Then the right technology can be chosen.
 
 ---
 
-## In summary
+## Ready-made or custom: which fits
 
 **Ready-made platform:** a faster and usually cheaper start.
 

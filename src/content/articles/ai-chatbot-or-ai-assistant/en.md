@@ -10,7 +10,7 @@ image: /articles/ai-chatbot-or-ai-assistant/share.jpg
 
 You can put a chatbot on almost any website today.
 
-The more important question is what it can actually do.
+The more important question is what it can do.
 
 A simple chatbot might answer:
 
@@ -23,7 +23,7 @@ That can already be useful.
 
 A real AI assistant can go further.
 
-It might check available appointments, create a booking, look up an order, retrieve information from a CRM or trigger an internal process — **provided that the necessary integrations and permissions exist behind it**.
+It might check available appointments, create a booking, look up an order, retrieve information from a CRM or trigger an internal process, **provided that the necessary integrations and permissions exist behind it**.
 
 The difference is therefore not simply that one is “AI” and the other is not.
 
@@ -265,7 +265,7 @@ An AI might say:
 
 > “Based on the information available, it appears that there is an appointment available.”
 
-But if it actually needs to create a booking, the system should query the real booking system and work from the current data.
+But if it needs to create a booking, the system should query the real booking system and work from the current data.
 
 ---
 
@@ -467,9 +467,9 @@ The question is not:
 
 The better question is:
 
-> “What should my website actually do for me?”
+> “What should my website do for me?”
 
-If you simply need to provide information, a basic chatbot — or even a well-structured FAQ page — may be enough.
+If you simply need to provide information, a basic chatbot, or even a well-structured FAQ page, may be enough.
 
 If customers need to query information, book appointments, track orders or start business processes, an AI assistant connected to your systems may make more sense.
 
@@ -481,7 +481,7 @@ Don't start with the AI technology. Start by looking at the questions you receiv
 
 A simple chatbot may be exactly what you need. In other cases, an AI assistant connected to your CRM, booking system or online shop can provide much more value. **The right solution is not the one with the most AI. It is the one that uses AI in the right place.**
 
-**softwaredevelopment.hu — AI chatbots and AI assistants integrated with real business systems.**
+**softwaredevelopment.hu: AI chatbots and AI assistants integrated with real business systems.**
 
 ---
 

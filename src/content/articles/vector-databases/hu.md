@@ -140,8 +140,6 @@ Ez a RAG egyik alapvető építőeleme.
 
 Valójában **bizonyos esetekben megtehetjük**.
 
-Ez nagyon fontos.
-
 A kérdés nem az, hogy:
 
 > „SQL vagy vector database?”
@@ -243,7 +241,7 @@ Egy dedikált vector database általában eleve olyan problémákra van optimali
 
 A Qdrant például kifejezetten vektoros keresőmotor, és a dokumentációja szerint dense és sparse vektorokat, filteringet és többféle keresési stratégiát is támogat. ([qdrant.tech](https://qdrant.tech/documentation/search/search/)) ([qdrant.tech](https://qdrant.tech/documentation/search/filtering/))
 
-**A dedikált vector database nem azért létezik, mert a PostgreSQL „rossz”, hanem mert bizonyos keresési problémákra más infrastruktúra lehet célszerűbb.**
+**A dedikált vector database bizonyos keresési problémákra célszerűbb infrastruktúra lehet, mint a PostgreSQL.**
 
 ---
 
@@ -286,7 +284,7 @@ A pgvector ugyanezt SQL `WHERE` feltételekkel is lehetővé teszi. ([github.com
 
 ## Ez az egyik legerősebb kombináció
 
-Az igazán hasznos AI-kereső gyakran nem csak azt kérdezi:
+Egy hasznos AI-kereső gyakran nem csak azt kérdezi:
 
 > „Mi hasonlít ehhez?”
 
@@ -340,7 +338,7 @@ Egy másik eset:
 
 Itt inkább a jelentés számít.
 
-Ezért használható **hybrid search**, amely kombinálhatja a szemantikus és a klasszikus lexikális keresést.
+Erre való a **hybrid search**, amely kombinálhatja a szemantikus és a klasszikus lexikális keresést.
 
 ```text
                     Keresés
@@ -561,11 +559,11 @@ Nem csak a szerver ára számít, hanem:
 * hibakeresés,
 * fejlesztői idő.
 
-Ezért érdemes a legegyszerűbb olyan architektúrából indulni, amely ténylegesen megoldja a problémát.
+Ezért érdemes a legegyszerűbb olyan architektúrából indulni, amely megoldja a problémát.
 
 ---
 
-## A vector database nem varázslatos AI-adatbázis
+## Mit nem tud a vector database
 
 Fontos egy másik félreértést is eloszlatni.
 
@@ -639,7 +637,7 @@ A jó architektúra nem attól lesz modern, hogy minél több AI-komponenst tart
 
 **Attól lesz jó, hogy a keresési problémához a lehető legegyszerűbb, mégis megfelelő technológiát választod.**
 
-**softwaredevelopment.hu — AI-megoldások, intelligens keresők és egyedi szoftverek vállalkozások számára.**
+**softwaredevelopment.hu: AI-megoldások, intelligens keresők és egyedi szoftverek vállalkozások számára.**
 
 ---
 

@@ -6,7 +6,7 @@ date: 2026-10-18 08:00
 image: /articles/llms-explained/share-hu.jpg
 ---
 
-## Mi történik valójában, amikor beírsz egy kérdést egy AI-nak?
+## Mi történik, amikor beírsz egy kérdést egy AI-nak?
 
 Amikor beírod egy chatbotba, hogy „Írj egy rövid bemutatkozó szöveget a vállalkozásomnak”, kívülről úgy tűnik, mintha egy nagyon gyorsan gondolkodó ember válaszolna.
 
@@ -56,7 +56,7 @@ számokká alakítás
 LLM
 ```
 
-**A modell tehát nem közvetlenül a mondatokat „olvassa”, hanem azok numerikus reprezentációjával dolgozik.**
+**A modell tehát a mondatok numerikus reprezentációjával dolgozik ahelyett, hogy emberként olvasná őket.**
 
 A tokenizálásnak üzleti szempontból is van jelentősége. A különböző modellek különböző tokenizerrel működhetnek, ezért ugyanaz a szöveg nem feltétlenül ugyanannyi tokenből áll minden modell esetében.
 
@@ -92,7 +92,7 @@ Inkább úgy képzeld el, mint egy hatalmas matematikai hálózatot, amely megta
 
 ---
 
-## 3. A Transformer tette igazán használhatóvá a modern LLM-eket
+## 3. A Transformer tette használhatóvá a modern LLM-eket
 
 A mai nagy nyelvi modellek mögött jellemzően Transformer-alapú architektúrák állnak.
 
@@ -189,8 +189,6 @@ A nagyobb context window tehát nem egyszerűen azt jelenti, hogy „okosabb” 
 Azt jelenti, hogy több információt lehet egyetlen feldolgozás során elé tenni.
 
 A Google dokumentációja például külön kezeli a kontextus szerepét a nyelvi modellek működésében, és a modern rendszerek egyre nagyobb kontextusablakokat támogatnak. ([Google for Developers](https://developers.google.com/machine-learning/crash-course/llm))
-
-Ez üzleti alkalmazásoknál különösen fontos lehet.
 
 Egy belső vállalati asszisztens például dolgozhat:
 
@@ -292,7 +290,7 @@ Minél jobb és relevánsabb információt kap a modell, annál jobb eséllyel t
 
 ### 3. Az AI nem tud automatikusan mindent a cégedről
 
-Ha egy modellnek nincs hozzáférése a belső dokumentumaidhoz, CRM-edhez vagy adatbázisodhoz, nem fogja ezeket varázsütésre ismerni.
+Ha egy modellnek nincs hozzáférése a belső dokumentumaidhoz, CRM-edhez vagy adatbázisodhoz, nem fogja ezeket ismerni.
 
 ### 4. A modell és az alkalmazás nem ugyanaz
 
@@ -314,7 +312,7 @@ LLM
 válasz vagy művelet
 ```
 
-**A valódi üzleti érték sokszor nem magában az LLM-ben, hanem az LLM és a vállalati rendszerek összekapcsolásában van.**
+**Az üzleti érték sokszor az LLM és a vállalati rendszerek összekapcsolásában van.**
 
 ---
 
@@ -332,13 +330,13 @@ Ha ezt megérted, már sokkal könnyebb eligazodni az olyan kifejezések közöt
 
 ---
 
-## Milyen AI-megoldásra van valóban szüksége a vállalkozásodnak?
+## Milyen AI-megoldásra van szüksége a vállalkozásodnak?
 
 Nem minden problémához kell saját AI-modell, és nem minden chatbotból lesz hasznos üzleti rendszer.
 
 Lehet, hogy egy egyszerű automatizáció elég. Lehet, hogy egy meglévő LLM API-val érdemes dolgozni. Más esetben a vállalati adatokhoz kapcsolt AI-asszisztens lehet a megfelelő irány.
 
-**softwaredevelopment.hu — Ha szeretnéd átgondolni, hogyan lehet az AI-t valódi üzleti folyamatba illeszteni, nézzük meg együtt a problémát, és ne a technológiából induljunk ki.**
+**softwaredevelopment.hu: Ha szeretnéd átgondolni, hogyan lehet az AI-t valódi üzleti folyamatba illeszteni, nézzük meg együtt a problémát, és ne a technológiából induljunk ki.**
 
 ---
 

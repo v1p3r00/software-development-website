@@ -8,7 +8,7 @@ image: /articles/digital-transformation-for-smes/share.jpg
 
 ## Digital transformation is not one giant project
 
-“Digital transformation” can sound like a much bigger undertaking than it actually needs to be.
+“Digital transformation” can sound like a much bigger undertaking than it needs to be.
 
 It can seem as if a business needs a new website, CRM, ERP, mobile app, AI solution and cloud infrastructure all at once.
 
@@ -172,7 +172,7 @@ Integration layer
    └── Email platform
 ```
 
-**The goal of integration is not to connect as many systems as possible. It is to remove unnecessary manual data movement.**
+**The goal of integration is to remove unnecessary manual data movement.**
 
 ---
 
@@ -203,7 +203,7 @@ Hungary has historically lagged the EU average in business AI adoption. For exam
 
 The important point is not that every company needs AI immediately.
 
-**It is that businesses should identify AI use cases where the outcome can actually be measured.**
+**It is that businesses should identify AI use cases where the outcome can be measured.**
 
 ---
 
@@ -357,7 +357,7 @@ And that is just one process.
 
 ---
 
-## Measure whether the change actually worked
+## Measure whether the change worked
 
 Digital transformation is not successful simply because a system has been launched.
 
@@ -409,7 +409,7 @@ That does not mean every business needs the same strategy.
 
 A five-person professional services company has very different needs from an 80-person manufacturer.
 
-**Digital maturity is not about how many applications you have. It is about how effectively technology supports the way your business actually works.**
+**Digital maturity is measured by how well technology supports the way your business works.**
 
 ---
 
@@ -480,7 +480,7 @@ The goal is not to use as much technology as possible.
 
 **The goal is to use technology to achieve better business results with less manual work and fewer errors.**
 
-**softwaredevelopment.hu — Websites, automation, integrations, AI solutions and custom business software for SMEs.**
+**softwaredevelopment.hu: Websites, automation, integrations, AI solutions and custom business software for SMEs.**
 
 ---
 

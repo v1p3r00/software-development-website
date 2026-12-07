@@ -101,8 +101,6 @@ A valós rendszerben ezt nem tudjuk egyszerűen lerajzolni, mert az embeddingnek
 
 ## Nem a szavakat, hanem a jelentést hasonlítjuk
 
-Ez a szemantikus keresés egyik legfontosabb különbsége a hagyományos kereséshez képest.
-
 Tegyük fel, hogy van egy webáruházad.
 
 A felhasználó ezt írja:
@@ -273,7 +271,7 @@ Ezután kombinálhatod más adatokkal:
 - értékelések,
 - felhasználói preferenciák.
 
-**Az embedding tehát nem maga a teljes ajánlórendszer, hanem egy fontos információ lehet benne.**
+**Az embedding tehát egy hasznos jel lehet az ajánlórendszeren belül.**
 
 ---
 
@@ -362,8 +360,6 @@ A Sentence Transformers például külön `encode_query` és `encode_document` h
 ---
 
 ## Az embedding nem ugyanaz, mint az LLM
-
-Fontos különválasztani a fogalmakat.
 
 Egy LLM elsősorban szöveg generálására használható.
 
@@ -480,7 +476,7 @@ Elég, hogy megtanul egy olyan matematikai reprezentációt létrehozni, amelybe
 
 **A végén pedig ebből az egyszerű ötletből lesz szemantikus kereső, ajánlórendszer, RAG vagy akár egy vállalati AI-asszisztens.**
 
-**softwaredevelopment.hu — AI-megoldások, intelligens keresők és egyedi szoftverek vállalkozások számára.**
+**softwaredevelopment.hu: AI-megoldások, intelligens keresők és egyedi szoftverek vállalkozások számára.**
 
 ---
 

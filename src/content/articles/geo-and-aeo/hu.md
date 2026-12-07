@@ -85,8 +85,6 @@ A Google azt is írja, hogy az AI-alapú keresési funkciókhoz a klasszikus ala
 
 [Google Search Central – Optimizing your website for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 
-Ez fontos.
-
 **Nem kell kidobni a SEO-stratégiádat azért, mert megjelent az AI Search.**
 
 Inkább ki kell egészíteni azzal a kérdéssel, hogy a tartalmad mennyire könnyen értelmezhető és felhasználható egy AI-rendszer számára.
@@ -216,7 +214,7 @@ Hanem:
 
 Természetesen csak akkor írj számot, ha van hozzá megbízható forrásod.
 
-**A GEO nem azt jelenti, hogy minél több számot kell beleírni a cikkbe. Hanem azt, hogy amit állítasz, legyen konkrét és ellenőrizhető.**
+**A GEO azt jelenti, hogy amit állítasz, legyen konkrét és ellenőrizhető.**
 
 ---
 
@@ -270,7 +268,7 @@ A jó oldalélmény szintén számít: a Google többek között a Core Web Vita
 
 ---
 
-## 6. Strukturált adatok: hasznosak, de nem varázsgombok
+## 6. Strukturált adatok: hasznosak, de nem garantálnak megjelenést
 
 A strukturált adatok segítenek a keresőknek megérteni az oldal tartalmát.
 
@@ -360,7 +358,7 @@ Ha egy webhely tiltja az OAI-SearchBot hozzáférését, az oldal nem jelenik me
 
 Az OpenAI külön kezeli az OAI-SearchBot és a GPTBot szerepét.
 
-Ez azért fontos, mert:
+Ennek következménye:
 
 **a ChatGPT Searchben való megjelenéshez nem ugyanazt a robotot kell kezelned, mint a modelltréninggel kapcsolatos beállításokhoz.**
 
@@ -437,7 +435,7 @@ Ezért **nem érdemes egyetlen SEO-metrikából következtetni arra, hogy beker�
 
 ---
 
-## Mit érdemes tehát ténylegesen csinálni?
+## Mit érdemes tehát csinálni?
 
 Egy praktikus GEO/AEO ellenőrzőlista:
 
@@ -503,8 +501,6 @@ A jelenlegi kutatási irodalom alapján a mérés több különböző szintet é
 
 ## A cél nem az, hogy „becsapd” az AI-t
 
-Ez talán a legfontosabb gondolat.
-
 A GEO nem akkor működik jól, ha megtalálsz egy trükköt, amellyel ráveszed a rendszert, hogy téged idézzen.
 
 Sokkal inkább akkor van értelme, ha a weboldalad:
@@ -568,9 +564,9 @@ A legjobb kiindulópont ezért meglepően egyszerű:
 
 Ez nem olyan látványos, mint egy „titkos GEO hack”.
 
-Viszont sokkal inkább összhangban van azzal, amit a jelenlegi hivatalos dokumentáció és kutatás ténylegesen alátámaszt.
+Viszont sokkal inkább összhangban van azzal, amit a jelenlegi hivatalos dokumentáció és kutatás alátámaszt.
 
-**softwaredevelopment.hu — AI Search-re felkészített weboldalak, szakmai tartalomstratégia és modern SEO-megoldások vállalkozásoknak.**
+**softwaredevelopment.hu: AI Search-re felkészített weboldalak, szakmai tartalomstratégia és modern SEO-megoldások vállalkozásoknak.**
 
 ---
 

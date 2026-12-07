@@ -57,7 +57,7 @@ A B2B service company may want to bring the entire customer relationship togethe
 
 ---
 
-## What does the customer actually see?
+## What does the customer see?
 
 The biggest advantage is that customers do not have to email you every time they need information.
 
@@ -127,7 +127,7 @@ Documents
 └── Other
 ```
 
-**The goal is not simply to put files online. It is to make sure the right customer can access the right files.**
+**The goal is to make sure the right customer can access the right files.**
 
 That is also an access-control problem.
 
@@ -270,7 +270,7 @@ Salesforce describes self-service and reducing support requests as key purposes 
 
 ---
 
-## When do you actually need one?
+## When do you need one?
 
 Not every business needs a customer portal.
 
@@ -432,7 +432,7 @@ Administrator
 
 It is not enough to hide a button in the interface.
 
-The backend must also verify that the user is actually authorised to access the requested data.
+The backend must also verify that the user is authorised to access the requested data.
 
 ---
 
@@ -470,7 +470,7 @@ https://example.com/uploads/contract-123.pdf
 
 and then simply assuming that only someone who knows the URL can access it.
 
-The application needs to verify that the current user is actually authorised to access the document.
+The application needs to verify that the current user is authorised to access the document.
 
 Access rules must also be enforced by the backend, not only by the frontend. OWASP's access-control guidance recommends consistently enforcing authorisation and applying least privilege.
 
@@ -581,7 +581,7 @@ You do not necessarily need to build it yourself. If an existing CRM or customer
 
 But if your business has specialised processes, several back-office systems and a specific customer experience to deliver, a custom portal can become much more than a document repository: **it can become the digital front door to your customer relationship.**
 
-**softwaredevelopment.hu — A good customer portal is not another interface. It is the place where customers finally find the information they would otherwise email you for.**
+**softwaredevelopment.hu: A good customer portal is where customers find the information they would otherwise email you for.**
 
 ---
 

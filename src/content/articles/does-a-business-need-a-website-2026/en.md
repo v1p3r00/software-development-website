@@ -284,8 +284,6 @@ The existing one may just need optimising.
 
 ## You can build a business without a website
 
-This matters.
-
 A website is not a mandatory accessory.
 
 A business can run on:
@@ -358,4 +356,4 @@ Or you have a website, but it does not deliver what you hoped?
 
 I can help you work out whether you need a simple website, custom development, an online shop or a more complex digital system.
 
-**softwaredevelopment.hu — Websites and digital solutions for real business goals.**
+**softwaredevelopment.hu: Websites and digital solutions for real business goals.**

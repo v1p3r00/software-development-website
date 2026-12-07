@@ -851,7 +851,7 @@ But nobody quite knows why.
 
 OpenAI's documentation explicitly recommends adding specialists only when they materially improve capability isolation, policy isolation, prompt clarity or workflow legibility. [OpenAI – Orchestration and handoffs](https://developers.openai.com/api/docs/guides/agents/orchestration)
 
-**Multi-agent is not the goal. It is an architectural tool.**
+**A multi-agent design is an architectural tool, used where it helps.**
 
 ---
 
@@ -936,9 +936,9 @@ And in every case, measure:
 * failure rate,
 * need for human intervention.
 
-**A good multi-agent system is not good because it has many agents. It is good because it distributes complexity where doing so creates a real benefit.**
+**A good multi-agent system splits work between agents only where doing so creates a real benefit.**
 
-**softwaredevelopment.hu — AI agents, automation, multi-agent systems and custom AI architecture for businesses.**
+**softwaredevelopment.hu: AI agents, automation, multi-agent systems and custom AI architecture for businesses.**
 
 ---
 

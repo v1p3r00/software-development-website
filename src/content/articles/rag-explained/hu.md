@@ -18,7 +18,7 @@ Nem tudja magától, hogy:
 - mi van a legutóbbi ügyfélszolgálati dokumentációban,
 - vagy pontosan mit tartalmaz a saját terméketek kézikönyve.
 
-Itt jön képbe a **RAG, vagyis Retrieval-Augmented Generation**.
+Ezt a problémát oldja meg a **RAG, vagyis Retrieval-Augmented Generation**.
 
 A RAG lényege egyszerű: az AI nem csak a korábban megtanult tudására támaszkodik, hanem egy külső tudásbázisból először megkeresi a releváns információt, majd ezt adja át az LLM-nek a válasz elkészítéséhez. ([arxiv.org](https://arxiv.org/abs/2005.11401))
 
@@ -28,13 +28,11 @@ A Google Cloud és az AWS is ezt az architektúrát írja le tipikus módszerké
 
 ## A RAG nem újratanítja az AI-t
 
-Ez az egyik legfontosabb különbség.
-
 Sokan úgy képzelik el, hogy ha feltöltünk 500 PDF-et egy AI-rendszerbe, akkor az AI „megtanulja” ezeket.
 
 A RAG esetében általában nem ez történik.
 
-**A modell súlyait nem kell minden alkalommal módosítani. A dokumentumokat egy külön kereshető tudásbázisban tároljuk, és kérdésenként megkeressük a releváns részeket.**
+**A dokumentumokat egy külön kereshető tudásbázisban tároljuk, és kérdésenként megkeressük a releváns részeket. A modell súlyai közben nem változnak.**
 
 A folyamat leegyszerűsítve:
 
@@ -158,8 +156,6 @@ Ezért a production RAG-rendszerekben a chunking stratégia önálló tervezési
 ---
 
 ## 3. lépés: mi az az embedding?
-
-Itt válik igazán érdekessé a rendszer.
 
 A számítógépnek nem elég azt tudnia, hogy egy chunk milyen szavakat tartalmaz. Azt is szeretnénk, hogy a jelentés alapján tudjon hasonlóságot keresni.
 
@@ -408,7 +404,7 @@ A Google Cloud is kiemeli, hogy a RAG csökkentheti a modellnek átadott tokenme
 
 ## A RAG legnagyobb problémája: mi van, ha rosszat keres?
 
-A RAG nem varázslat.
+A RAG is hibázhat.
 
 A modell csak abból tud jól dolgozni, amit megkap.
 
@@ -428,7 +424,7 @@ rossz vagy irreleváns válasz
 
 Ezért **egy RAG-rendszer minőségét nem csak az LLM határozza meg.**
 
-Nagyon fontos:
+Ugyanígy számít:
 
 * a dokumentumok minősége,
 * a parsing,
@@ -552,13 +548,11 @@ Válasz
 
 Ezért egy jó RAG-rendszer felépítése nem egyszerűen annyi, hogy „tegyünk egy PDF-et a ChatGPT mellé”.
 
-**A nehéz rész gyakran nem maga az LLM, hanem annak biztosítása, hogy a megfelelő kérdéshez a megfelelő információ kerüljön a modell elé.**
+**A nehéz rész gyakran annak biztosítása, hogy a megfelelő kérdéshez a megfelelő információ kerüljön a modell elé.**
 
 ---
 
 ## Saját tudást adni az AI-nak nem feltétlenül jelent új AI-t
-
-Ez talán a RAG legfontosabb üzleti üzenete.
 
 Nem feltétlenül kell saját modellt tanítani.
 
@@ -590,7 +584,7 @@ A jó megoldás azonban nem ott kezdődik, hogy kiválasztunk egy vector databas
 
 **Először azt kell megérteni, milyen tudásból, milyen kérdésekre és milyen jogosultságok mellett kell az AI-nak válaszolnia.**
 
-**softwaredevelopment.hu — AI-megoldások, automatizálás és egyedi szoftverek vállalkozások számára.**
+**softwaredevelopment.hu: AI-megoldások, automatizálás és egyedi szoftverek vállalkozások számára.**
 
 ---
 

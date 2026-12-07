@@ -14,7 +14,7 @@ Zvonku môžu vyzerať dosť podobne. Všetky tri môžu bežať v prehliadači,
 
 Z obchodného hľadiska však riešia rozdielne problémy.
 
-**Správna voľba nie je tá s najväčším počtom funkcií. Je to tá, ktorá rieši skutočný problém vašej firmy.**
+**Správna voľba je tá, ktorá rieši problém vašej firmy.**
 
 > Potrebujete predstaviť informácie, predávať produkty, alebo umožniť ľuďom vybaviť niečo online?
 
@@ -95,7 +95,7 @@ Výskum Baymard zároveň označuje zložitosť pokladne a problémy s použite�
 
 [Baymard Institute – Cart & Checkout Usability Research](https://baymard.com/research/checkout-usability)
 
-**E-shop teda nie je len katalóg produktov. Je to online predajný proces.**
+**E-shop je teda online predajný proces.**
 
 ---
 
@@ -153,7 +153,7 @@ Hranice nie sú absolútne.
 
 Web môže obsahovať rezervačný systém. Obchod môže mať zákaznícky portál. Webová aplikácia môže mať verejný marketingový web.
 
-**Nie sú to tri úplne oddelené technológie. Sú to tri užitočné spôsoby, ako opísať hlavný obchodný účel webového projektu.**
+**Tieto tri pojmy opisujú hlavný obchodný účel webového projektu, nie tri oddelené technológie.**
 
 ---
 
@@ -271,7 +271,7 @@ Desať jednoduchých stránok sa môže postaviť ľahšie než jeden komplikova
 
 ---
 
-## Potrebujete naozaj vývoj na mieru?
+## Potrebujete vývoj na mieru?
 
 Nie nevyhnutne.
 
@@ -294,7 +294,7 @@ Vývoj na mieru začína byť zaujímavejší, keď sa váš obchodný proces do
 
 Môžete mať napríklad nezvyčajné cenové pravidlá, zložité schvaľovacie procesy, niekoľko typov používateľov, špecifické integrácie alebo pracovný postup, ktorý je pre vašu firmu jedinečný.
 
-**Softvér na mieru nie je automaticky lepší. Je užitočný vtedy, keď štandardné možnosti firme prestanú vyhovovať.**
+**Softvér na mieru sa oplatí vtedy, keď štandardné možnosti firme prestanú vyhovovať.**
 
 ---
 
@@ -332,7 +332,7 @@ Malá firma automaticky nepotrebuje webovú aplikáciu na mieru len preto, že t
 
 Rovnako by firma predávajúca fyzické produkty nemala predpokladať, že jej stačí jednoduchý web.
 
-Správna odpoveď závisí od toho, čo má online systém naozaj dosiahnuť.
+Správna odpoveď závisí od toho, čo má online systém dosiahnuť.
 
 Miestnej odbornej službe môže stačiť výborný web a jednoduchý proces zasielania dopytov.
 
@@ -344,13 +344,13 @@ Firme so zložitými internými procesmi môže pomôcť webová aplikácia, kto
 
 ---
 
-## Ktorú časť svojej firmy by ste naozaj chceli zlepšiť?
+## Ktorú časť svojej firmy by ste chceli zlepšiť?
 
 Ak si nie ste istí, či má byť váš ďalší projekt web, e-shop alebo webová aplikácia na mieru, začnite opisom obchodného procesu, nie technológie, ktorú si myslíte, že potrebujete.
 
 Zapíšte si, čo dnes robia vaši zákazníci, čo robia vaši zamestnanci a kde sa informácie prepisujú alebo spracúvajú ručne. To zvyčajne prezradí oveľa viac než zoznam želaných funkcií.
 
-**softwaredevelopment.hu — weby, e-shopy a webové aplikácie na mieru pre firmy v Budapešti aj mimo nej.**
+**softwaredevelopment.hu: weby, e-shopy a webové aplikácie na mieru pre firmy v Budapešti aj mimo nej.**
 
 ---
 

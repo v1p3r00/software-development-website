@@ -286,13 +286,11 @@ Az OpenAI API például a function tool definíciójában nevet, leírást és J
 
 A Google dokumentációja szintén kiemeli a függvény nevének, céljának, paramétereinek és azok leírásának jelentőségét. [Google – Function calling](https://ai.google.dev/gemini-api/docs/generate-content/function-calling)
 
-**A tool leírása nem puszta dokumentáció: a modell ebből próbálja megérteni, mire való az eszköz.**
+**A modell a tool leírásából próbálja megérteni, mire való az eszköz.**
 
 ---
 
 ## A modell nem végrehajtó rendszer
-
-Ez egy fontos különbség.
 
 A modell mondhatja:
 
@@ -401,7 +399,7 @@ akkor megjelenik egy **műveletet végrehajtó tool**:
 create_return_request(order_id=8421)
 ```
 
-És itt válik igazán fontossá a biztonság.
+Ezen a ponton a biztonság kerül előtérbe.
 
 ---
 
@@ -436,8 +434,6 @@ Az MCP specifikációjában a tools olyan végrehajtható funkciók, amelyekkel 
 ---
 
 ## Least privilege: csak azt engedd, amire szüksége van
-
-Ez az egyik legfontosabb biztonsági elv.
 
 Ha az AI-nak csak rendelési státuszra van szüksége, ne adj neki teljes adatbázis-hozzáférést.
 
@@ -691,9 +687,7 @@ Ez az egyik oka annak, hogy az MCP fontos része lett az agentikus rendszerekrő
 
 ---
 
-## A tool use nem varázslat
-
-Fontos eloszlatni egy félreértést.
+## Mit csinál és mit nem a tool use
 
 Az AI nem „belép” a vállalati rendszeredbe, és nem kezdi el önállóan böngészni az adatbázist.
 
@@ -802,7 +796,7 @@ De a legfontosabb szabály nem változik:
 
 Ez választja el az érdekes demót egy biztonságosan használható üzleti AI-rendszertől.
 
-**softwaredevelopment.hu — AI-agentek, API-integrációk, MCP és egyedi üzleti automatizálás vállalkozásoknak.**
+**softwaredevelopment.hu: AI-agentek, API-integrációk, MCP és egyedi üzleti automatizálás vállalkozásoknak.**
 
 ---
 

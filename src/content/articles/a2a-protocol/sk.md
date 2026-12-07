@@ -20,7 +20,7 @@ Agent zákazníckej podpory zvládne samotnú konverzáciu, no faktúry ani refu
 
 Namiesto toho, aby sa každý systém pripájal priamo k tomu istému agentovi, môže požiadať o pomoc iného, špecializovaného agenta.
 
-**Práve tu prichádza na rad protokol Agent2Agent, skrátene A2A.**
+**Na to slúži protokol Agent2Agent, skrátene A2A.**
 
 A2A je otvorený štandard, ktorý umožňuje nezávislým AI agentom komunikovať a spolupracovať, aj keď vznikli v rôznych frameworkoch, programovacích jazykoch či u rôznych dodávateľov. Pôvodne ho vyvinul Google, dnes ho zastrešuje ekosystém Linux Foundation. Aktuálna oficiálna špecifikácia má verziu 1.0.0. ([A2A Protocol](https://a2a-protocol.org/v1.0.0/), [Google Developers Blog](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/))
 
@@ -117,9 +117,9 @@ Billing Database
 
 Skôr než dvaja agenti začnú spolupracovať, jeden z nich musí vedieť, že ten druhý existuje.
 
-A musí tiež vedieť, čo ten druhý agent v skutočnosti dokáže.
+A musí tiež vedieť, čo ten druhý agent dokáže.
 
-Tu prichádza na rad **Agent Card**.
+To zabezpečuje **Agent Card**.
 
 Agent Card je štruktúrovaný JSON dokument, ktorý slúži ako digitálna vizitka agenta.
 
@@ -608,7 +608,7 @@ Agent A
 
 Toto rozlíšenie bude pravdepodobne čoraz dôležitejšie, keďže sa AI systémy posúvajú od samostatných asistentov k špecializovaným, prepojeným agentovým systémom.
 
-**softwaredevelopment.hu — AI, automatizácia a softvér na mieru pre firmy.**
+**softwaredevelopment.hu: AI, automatizácia a softvér na mieru pre firmy.**
 
 ---
 

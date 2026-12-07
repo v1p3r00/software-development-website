@@ -28,7 +28,7 @@ El kell készíteni egy riportot.
 
 Ki kell állítani egy számlát.
 
-**Az automatizálás elsősorban ezeknél a kiszámítható, ismétlődő folyamatoknál tud igazán értéket teremteni.** A Microsoft és az IBM útmutatói is a gyakori, ismétlődő, időigényes és hibára hajlamos folyamatokat emelik ki jó automatizálási jelöltként.
+**Az automatizálás elsősorban ezeknél a kiszámítható, ismétlődő folyamatoknál térül meg a leginkább.** A Microsoft és az IBM útmutatói is a gyakori, ismétlődő, időigényes és hibára hajlamos folyamatokat emelik ki jó automatizálási jelöltként.
 
 ---
 
@@ -132,7 +132,7 @@ Adj minden folyamatnak 1–5 pontot:
 
 Ezután nézd meg az eredményt.
 
-**Nem matematikai törvény, csak egy egyszerű priorizálási eszköz.**
+**Kezeld priorizálási eszközként, ne matematikai törvényként.**
 
 A Microsoft automatizálási útmutatói hasonló logika mentén javasolják a folyamatok értékelését: többek között a gyakoriságot, komplexitást, pontosságot, időigényt és várható megtérülést érdemes figyelembe venni.
 
@@ -229,7 +229,7 @@ A Microsoft dokumentációja szerint az automatizált számlázásnál a folyama
 
 Magyarországon ráadásul a számlázási folyamatokhoz kapcsolódik a NAV Online Számla rendszere is, ezért a technikai automatizálás mellett a jogszabályi és adózási megfelelésre is figyelni kell.
 
-**A számlázást nem érdemes pusztán azért automatizálni, hogy „ne kelljen vele foglalkozni”. A folyamatnak ellenőrizhetőnek és megfelelően kontrollálhatónak is kell lennie.**
+**Az automatizált számlázásnak is ellenőrizhetőnek és kontrollálhatónak kell maradnia.**
 
 ---
 
@@ -304,7 +304,7 @@ Az ilyen eszközök tipikusan egy eseményből indulnak, majd előre meghatároz
 
 ## Mennyi pénzt ér az automatizálás?
 
-Itt jön a ROI.
+Erre a kérdésre a ROI ad választ.
 
 Nem kell bonyolult pénzügyi modell.
 
@@ -333,15 +333,13 @@ a megtérülési idő.
 
 A valóság ennél összetettebb lehet, mert számolni kell a fenntartással, hibakezeléssel, licencdíjakkal és azzal is, hogy a felszabaduló időt valóban értékesebb munkára használják-e.
 
-**A cél nem az, hogy minden automatizálásnak öt hónap alatt meg kell térülnie. A cél az, hogy legyen egy ésszerű kapcsolat a beruházás és az elérhető üzleti érték között.**
+**A cél az, hogy legyen egy ésszerű kapcsolat a beruházás és az elérhető üzleti érték között.**
 
 A Microsoft is a megtakarított idő, hibaarány, tranzakciós költség és ciklusidő mérését javasolja az automatizálás eredményének értékelésére.
 
 ---
 
 ## Mikor nem érdemes automatizálni?
-
-Ez legalább olyan fontos, mint az, hogy mit automatizálj.
 
 ### Ritkán végzett feladat
 
@@ -357,8 +355,6 @@ Ha a feladat tapasztalatot, tárgyalást, empátiát vagy komoly mérlegelést i
 
 ### Rosszul működő folyamat
 
-Ez különösen fontos.
-
 > **Ne automatizálj egy rossz folyamatot csak azért, mert automatizálható.**
 
 Ha egy folyamatban három fölösleges lépés van, előbb érdemes ezeket megszüntetni.
@@ -370,8 +366,6 @@ A Microsoft is azt javasolja, hogy az automatizálás előtt azonosítsuk a redu
 ---
 
 ## Nem minden automatizálásnak kell AI
-
-Ez egy fontos különbség.
 
 Ha a feladat:
 
@@ -421,7 +415,7 @@ Ezek nem feltétlenül látványosak.
 
 Viszont ha minden nap vagy minden héten lefutnak, folyamatosan értéket teremthetnek.
 
-**Az automatizálás sikere nem attól függ, mennyire látványos a technológia. Hanem attól, hogy mennyi felesleges munkát vesz ki a folyamatból.**
+**Az automatizálás sikerét az méri, mennyi felesleges munkát vesz ki a folyamatból.**
 
 ---
 
@@ -462,7 +456,7 @@ Nem azzal érdemes kezdeni, hogy milyen AI-eszközt vagy automatizációs platfo
 
 Egy jól megválasztott automatizálás lehet nagyon egyszerű is. Ha hetente több órát szabadít fel, csökkenti a hibákat és közben nem vesz el fontos emberi döntéseket, már komoly üzleti értéket teremthet.
 
-**softwaredevelopment.hu — Automatizált üzleti folyamatok tervezése és fejlesztése, a valódi problémákból kiindulva.**
+**softwaredevelopment.hu: Automatizált üzleti folyamatok tervezése és fejlesztése, a valódi problémákból kiindulva.**
 
 ---
 

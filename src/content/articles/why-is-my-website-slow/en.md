@@ -20,7 +20,7 @@ Google's PageSpeed Insights combines lab analysis with real-user data where avai
 
 ---
 
-## First: what does "slow" actually mean?
+## First: what does "slow" mean?
 
 A slow website can have several different problems.
 
@@ -48,7 +48,7 @@ Server → HTML + JS + CSS → browser → processing → usable page
 
 The HTML arrives quickly, but a large image, stylesheet or third-party script takes a long time to download.
 
-The first step is therefore to find **where the waiting actually happens**.
+The first step is therefore to find **where the waiting happens**.
 
 ---
 
@@ -76,7 +76,7 @@ web.dev's performance guidance treats server response time and browser-side proc
 
 Do not switch hosting immediately.
 
-First establish whether the server is actually the bottleneck.
+First establish whether the server is the bottleneck.
 
 If a simple static page responds quickly but a database-driven page is slow, the application or database may be the real problem.
 
@@ -129,7 +129,7 @@ It also has to parse it, compile it and execute it.
 Check:
 
 - which JavaScript files are loaded,
-- which ones are actually needed,
+- which ones are needed,
 - which ones are loaded on every page,
 - whether libraries are duplicated,
 - whether some scripts can be delayed,
@@ -163,7 +163,7 @@ Review your plugins periodically.
 
 Ask:
 
-> Do we still actually use this?
+> Do we still use this?
 
 If the answer is no, remove it.
 
@@ -268,7 +268,7 @@ So instead of saying:
 
 First ask:
 
-**Where is the system actually spending its time?**
+**Where is the system spending its time?**
 
 ---
 
@@ -321,7 +321,7 @@ A CDN can be particularly useful for:
 
 But a small Budapest business with a relatively modest audience may not need this to be the first optimisation.
 
-**A CDN is not a magic performance switch. It is useful when it addresses an actual delivery problem.**
+**A CDN helps when it addresses an actual delivery problem.**
 
 ---
 
@@ -377,8 +377,6 @@ Enter your website URL and check both mobile and desktop results.
 
 PageSpeed Insights provides lab data and, where available, real-user data. Its real-user data comes from the Chrome User Experience Report, or CrUX. ([Google for Developers – About PageSpeed Insights](https://developers.google.com/speed/docs/insights/v5/about))
 
-This distinction matters.
-
 ### Lab data
 
 The test runs in a controlled environment.
@@ -393,7 +391,7 @@ It can therefore reveal bottlenecks that a single controlled test does not.
 
 **Do not focus only on the 0–100 score.**
 
-Look at the diagnostics and recommendations because they help explain what is actually causing the problem.
+Look at the diagnostics and recommendations because they help explain what is causing the problem.
 
 ---
 
@@ -456,7 +454,7 @@ The real objective is for the website to:
 
 Google's PageSpeed Insights documentation also notes that optimisation recommendations should be considered in the context of their implementation cost and potential benefit for a particular website. ([Google – PageSpeed Insights FAQ](https://developers.google.com/speed/docs/insights/faq))
 
-**A fast website is not a test result. It is a better user experience.**
+**The test score is a measurement. The goal is a faster experience for the people using the site.**
 
 ---
 
@@ -500,9 +498,9 @@ Or it might simply be a lack of appropriate caching.
 
 The most useful first step is usually measurement followed by a short technical audit.
 
-Run the site through PageSpeed Insights, identify the biggest bottleneck and **fix the problem that is actually affecting the user's experience first.**
+Run the site through PageSpeed Insights, identify the biggest bottleneck and **fix the problem that is affecting the user's experience first.**
 
-**softwaredevelopment.hu — Performance optimisation, web development and technical solutions for Hungarian businesses.**
+**softwaredevelopment.hu: Performance optimisation, web development and technical solutions for Hungarian businesses.**
 
 ---
 

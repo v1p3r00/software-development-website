@@ -421,11 +421,11 @@ Máskor viszont jobb döntés egyszer rendesen újraépíteni az egészet, mint 
 
 Ha a weboldalad régi, ne azzal kezdd, hogy új dizájnt rendelsz.
 
-Először nézd meg, **mi az, ami még működik benne, és mi az, ami ténylegesen problémát okoz.** A jó újratervezés nem feltétlenül dobja ki az összes régi értéket.
+Először nézd meg, **mi az, ami még működik benne, és mi az, ami problémát okoz.** A jó újratervezés nem feltétlenül dobja ki az összes régi értéket.
 
 Különösen fontos a meglévő tartalom, URL-ek és keresőforgalom feltérképezése, mielőtt bármi véglegesen megváltozik.
 
-**softwaredevelopment.hu — Ha a weboldalad már nem követi a vállalkozásod fejlődését, érdemes először feltérképezni, hogy redesignra vagy teljes újraépítésre van-e szükség.**
+**softwaredevelopment.hu: Ha a weboldalad már nem követi a vállalkozásod fejlődését, érdemes először feltérképezni, hogy redesignra vagy teljes újraépítésre van-e szükség.**
 
 ---
 

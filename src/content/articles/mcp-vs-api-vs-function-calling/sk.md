@@ -599,7 +599,7 @@ Tieto tri technológie nemusia byť konkurentmi.
 
 Keď porozumiete týmto trom vrstvám, navrhovanie AI agenta alebo podnikovej AI architektúry je oveľa jednoduchšie.
 
-**softwaredevelopment.hu — AI, automatizácia a softvérové riešenia na mieru pre firmy.**
+**softwaredevelopment.hu: AI, automatizácia a softvérové riešenia na mieru pre firmy.**
 
 ---
 

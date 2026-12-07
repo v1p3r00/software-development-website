@@ -227,7 +227,7 @@ Ez kevésbé elegáns, mint egy valós idejű API-integráció, de ettől még l
 
 Ha például egy rendszerben naponta egyszer kell átadni a könyvelési adatokat, nincs feltétlenül szükség másodpercenkénti szinkronizációra.
 
-**Az integrációt nem attól kell jónak tekinteni, hogy technikailag modern, hanem attól, hogy megfelel az üzleti folyamatnak.**
+**Az az integráció jó, amelyik megfelel az üzleti folyamatnak.**
 
 ---
 
@@ -372,7 +372,7 @@ Ha valami véglegesen hibázik, szükség lehet külön hibasorra vagy dead-lett
 
 ## Ne csak működjön – legyen megfigyelhető
 
-Egy integráció akkor igazán használható, ha tudod, mi történik vele.
+Egy integráció akkor használható, ha tudod, mi történik vele.
 
 Legalább ezeket érdemes látni:
 
@@ -461,7 +461,7 @@ Webshop ───── Számlázó
 
 Minél több kapcsolat van, annál több helyen kell figyelni változásokra, hibákra és jogosultságokra.
 
-**Az integráció célja nem az, hogy több technológiád legyen, hanem hogy kevesebb manuális munkád és kevesebb hibád legyen.**
+**Az integráció célja, hogy kevesebb manuális munkád és kevesebb hibád legyen.**
 
 Ha egy kapcsolat nem old meg valódi üzleti problémát, lehet, hogy nincs is szükség rá.
 
@@ -475,7 +475,7 @@ Akkor érdemes először feltérképezni, hogy van-e API, webhook vagy kész int
 
 Ha viszont az integráció üzletileg kritikus, nem elég azt megoldani, hogy „az adat átmenjen”. A hibakezelést, az újrapróbálkozást, a duplikációkat és a monitorozást is meg kell tervezni.
 
-**softwaredevelopment.hu — A jó integráció nem attól jó, hogy összeköt két rendszert, hanem attól, hogy megbízhatóan összeköti őket.**
+**softwaredevelopment.hu: A jó integráció két rendszert hosszú távon is megbízhatóan összeköt.**
 
 ---
 

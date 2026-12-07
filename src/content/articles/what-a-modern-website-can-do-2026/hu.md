@@ -52,7 +52,7 @@ A weboldal ebben az esetben nem a folyamat vége.
 
 ---
 
-## AI és chatbot: tényleg szükséged van rá?
+## AI és chatbot: szükséged van rá?
 
 2026-ban az AI már nem csak egy marketinges buzzword.
 
@@ -189,7 +189,7 @@ Nem minden vállalkozásnak kell saját foglalórendszert fejlesztenie.
 
 Ha egy kész rendszer tökéletesen megoldja a problémát, azt érdemes használni.
 
-**A cél nem a saját technológia birtoklása. A cél az, hogy az ügyfél könnyebben tudjon időpontot foglalni.**
+**A cél az, hogy az ügyfél könnyebben tudjon időpontot foglalni.**
 
 ---
 
@@ -418,7 +418,7 @@ Egy lassú, nehezen használható weboldalra ráépített AI chatbot nem oldja m
 
 Egy rosszul működő webshopba épített 3D termékmegjelenítő sem.
 
-A technikai funkciók akkor kezdenek igazán értéket teremteni, amikor egy már működő üzleti folyamatot tesznek gyorsabbá, egyszerűbbé vagy mérhetőbbé.
+A technikai funkciók akkor teremtenek értéket, amikor egy már működő üzleti folyamatot tesznek gyorsabbá, egyszerűbbé vagy mérhetőbbé.
 
 ---
 
@@ -442,11 +442,9 @@ Weboldal
 
 Közben a Google Search is egyre többféleképpen jeleníti meg és használja a webes tartalmakat, beleértve az AI-alapú keresési funkciókat is. Google szerint ezekhez nincs külön „AI SEO” követelmény: továbbra is a technikailag elérhető, hasznos, megbízható tartalom és az alapvető SEO-szempontok számítanak. [Google Search Central – AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
 
-Ez fontos üzenet.
-
 **Nem kell minden új technológiát beépíteni ahhoz, hogy modern legyen a weboldalad.**
 
-A modernség inkább azt jelenti, hogy a technológia valóban támogatja az üzleti folyamatot.
+A modernség inkább azt jelenti, hogy a technológia támogatja az üzleti folyamatot.
 
 ## Melyik funkció oldana meg valódi problémát a vállalkozásodban?
 
@@ -456,7 +454,7 @@ Kezdd azzal, hogy megnézed, **hol veszít időt, pénzt vagy érdeklődőt a v�
 
 Egy modern weboldal nem attól modern, hogy tele van funkciókkal. Attól modern, hogy a megfelelő technológiát a megfelelő helyen használja.
 
-**softwaredevelopment.hu — Weboldalak és digitális rendszerek, ahol a technológia nem cél, hanem üzleti eszköz.**
+**softwaredevelopment.hu: Üzleti eszközként épített weboldalak és digitális rendszerek.**
 
 ---
 

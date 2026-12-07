@@ -6,7 +6,7 @@ date: 2026-10-20 08:00
 image: /articles/generative-ai-explained/share-hu.jpg
 ---
 
-## Mit jelent valójában az, hogy generatív AI?
+## Mit jelent az, hogy generatív AI?
 
 Amikor beírod egy AI-eszközbe, hogy:
 
@@ -14,13 +14,13 @@ Amikor beírod egy AI-eszközbe, hogy:
 
 néhány másodperccel később már ott lehet előtted a szöveg, a kép és akár a működő kód.
 
-Kívülről ez szinte varázslatnak tűnik.
+Kívülről ez könnyen tűnhet gondolkodásnak.
 
 Valójában több különböző technológia dolgozhat a háttérben.
 
 A generatív AI olyan mesterségesintelligencia-rendszerek összefoglaló neve, amelyek új tartalmat képesek létrehozni: például szöveget, képet, hangot, videót vagy programkódot.
 
-**A legfontosabb gondolat: nem egyetlen „AI-gép” létezik, amely mindent ugyanúgy generál. A különböző tartalomtípusokhoz különböző modellek és módszerek használhatók.**
+**A különböző tartalomtípusokhoz különböző modellek és módszerek használhatók.**
 
 A szöveg és a kód generálásánál például gyakoriak a Transformer-alapú modellek. A képgenerálásban pedig a diffusion, vagyis diffúziós modellek váltak meghatározóvá.
 
@@ -38,7 +38,7 @@ De lehet ennél sokkal összetettebb is:
 
 > „Írj egy 300 szavas bemutatkozó oldalt egy budapesti könyvelőirodának, tegező hangnemben, szakzsargon nélkül, három alcímmel.”
 
-A prompt azonban nem egy varázsige.
+A prompt azonban csak bemenet.
 
 **A modell nem a prompt „jelentését” olvassa úgy, mint egy ember. A bemenetet a modell által feldolgozható reprezentációvá alakítja, majd ennek alapján generál kimenetet.**
 
@@ -112,7 +112,7 @@ Minden lépésnél több lehetséges következő token közül kell választania
 
 A generálásnak több stratégiája is lehet, például determinisztikusabb vagy mintavételezésen alapuló megközelítés. A Hugging Face dokumentációja több ilyen szöveggenerálási stratégiát is bemutat. ([Hugging Face](https://huggingface.co/docs/transformers/main/en/generation_strategies))
 
-**A kész szöveg tehát nem egyetlen pillanatban „jelenik meg” a modellben. A rendszer fokozatosan építi fel.**
+**A rendszer a kész szöveget fokozatosan építi fel.**
 
 ---
 
@@ -213,7 +213,7 @@ Ezért lehet például:
 - egy meglévő képet más stílusban újragondolni,
 - egy kép bizonyos részét kicserélni.
 
-**A generatív AI tehát nem csak „készít”, hanem meglévő tartalmat is képes átalakítani.**
+**A generatív AI meglévő tartalmat is képes átalakítani.**
 
 ---
 
@@ -243,7 +243,7 @@ Az OpenAI API dokumentációja például külön speech endpointot biztosít, am
 
 A Hugging Face Diffusers projektje pedig már képgenerálás mellett audio- és videós munkafolyamatokat is támogat. ([Hugging Face](https://huggingface.co/docs/diffusers/main/index))
 
-**A fontos gondolat az, hogy a „generatív AI” nem egyetlen algoritmus neve. Inkább egy egész technológiai család.**
+**A „generatív AI” egy egész technológiai családot jelöl.**
 
 ---
 
@@ -272,7 +272,7 @@ Ezért működhet egy olyan kérés, mint:
 
 A modell felismeri a kérés nyelvi mintázatát, majd olyan kódrészletet generál, amely statisztikailag és szerkezetileg illeszkedik a feladathoz.
 
-Ez azonban fontos különbséghez vezet.
+Ebből viszont egy különbség következik:
 
 **A kód attól még nem lesz automatikusan helyes, hogy egy AI generálta.**
 
@@ -353,7 +353,7 @@ Segíthet például:
 - tesztek generálásában,
 - hibák elemzésében.
 
-**A legjobb üzleti felhasználás általában nem az, hogy „AI-val csináljunk valamit”, hanem hogy egy konkrét, ismétlődő vagy drága munkafolyamatból vegyünk ki felesleges manuális lépéseket.**
+**A legjobb üzleti felhasználás általában az, hogy egy konkrét, ismétlődő vagy drága munkafolyamatból felesleges manuális lépéseket veszünk ki.**
 
 ---
 
@@ -389,7 +389,7 @@ Ez különösen akkor fontos, ha a vállalkozásod AI-generált tartalmat tesz k
 
 ---
 
-## Nem a prompt a varázslat
+## A prompt csak az egyik tényező
 
 A generatív AI-ról sokszor úgy beszélünk, mintha a megfelelő prompt megtalálása lenne minden.
 
@@ -413,13 +413,13 @@ emberi döntés
 üzleti eredmény
 ```
 
-**A generatív AI akkor válik igazán hasznossá, amikor nem önálló „varázsdobozként”, hanem egy jól megtervezett folyamat részeként használod.**
+**A generatív AI egy jól megtervezett folyamat részeként a leghasznosabb.**
 
 ---
 
 ## A legegyszerűbb mentális modell
 
-Ha szeretnéd fejben rendbe tenni az egészet, gondolj így a generatív AI-ra:
+Röviden:
 
 **Szöveg és kód:** a modell tokenekből kiindulva fokozatosan generálja a következő tokeneket.
 
@@ -443,7 +443,7 @@ Lehet, hogy nálad az ügyfélszolgálati e-mailek első feldolgozása lenne a j
 
 Érdemes először a folyamatot megvizsgálni, és csak utána eldönteni, milyen AI-modellre van szükséged.
 
-**softwaredevelopment.hu — Ha szeretnéd megtalálni, hol lehet a generatív AI-nak valódi, mérhető szerepe a vállalkozásodban, érdemes a problémából kiindulni, nem a legújabb AI-eszközből.**
+**softwaredevelopment.hu: Ha szeretnéd megtalálni, hol lehet a generatív AI-nak valódi, mérhető szerepe a vállalkozásodban, érdemes a problémából kiindulni, nem a legújabb AI-eszközből.**
 
 ---
 

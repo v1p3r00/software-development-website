@@ -34,8 +34,6 @@ AI alkalmazás
 
 ## MCP nem egy AI-modell
 
-Fontos különbség:
-
 **Az MCP nem modell, nem chatbot és nem agent.**
 
 Egy kommunikációs szabvány.
@@ -320,8 +318,6 @@ De **maga a kapcsolat módja szabványosítható**, ezért nem kell minden klien
 
 ## Egy MCP server akár több AI-alkalmazással is használható
 
-Ez az MCP egyik legfontosabb gyakorlati előnye.
-
 Egy cég elkészíthet például egy belső `company-mcp-server` szolgáltatást:
 
 ```text
@@ -342,9 +338,7 @@ Az MCP hivatalos SDK-i több nyelven is elérhetők, és a TypeScript, Python, G
 
 ---
 
-## De az MCP nem biztonsági varázspálca
-
-Ez az egyik legfontosabb rész.
+## Az MCP önmagában nem old meg biztonsági kérdéseket
 
 Ha egy AI számára toolokat adsz, akkor **nem egyszerűen adatot adsz neki, hanem potenciálisan műveleti jogosultságot is.**
 
@@ -521,9 +515,9 @@ A jó megoldás azonban nem attól lesz jó, hogy MCP-t használ.
 
 Az MCP egyik legfontosabb változása, hogy az AI és a vállalati rendszerek közötti kapcsolatot nem minden alkalommal egyedi integrációként kell elképzelni.
 
-Egy jól megtervezett MCP server lehet egy szabványos réteg a CRM, ERP, adatbázisok és más belső rendszerek előtt — miközben a jogosultságokat, a felhasználói kontrollt és a biztonságot továbbra is neked kell megtervezned.
+Egy jól megtervezett MCP server lehet egy szabványos réteg a CRM, ERP, adatbázisok és más belső rendszerek előtt, miközben a jogosultságokat, a felhasználói kontrollt és a biztonságot továbbra is neked kell megtervezned.
 
-**softwaredevelopment.hu — AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
+**softwaredevelopment.hu: AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
 
 ---
 

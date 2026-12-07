@@ -119,7 +119,7 @@ Na mobile však návštevník môže vidieť len obrovský obrázok a nadpis, za
 
 Opýtajte sa sami seba:
 
-> Čo návštevník na telefóne v skutočnosti vidí počas prvých pár sekúnd?
+> Čo návštevník na telefóne vidí počas prvých pár sekúnd?
 
 ---
 
@@ -152,8 +152,6 @@ Oplatí sa pozrieť na:
 Dosť veľa.
 
 Google používa mobile-first indexovanie: na indexovanie a hodnotenie stránok používa mobilnú verziu obsahu webu. [Google Search Central – Mobile site and mobile-first indexing best practices](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing)
-
-Tento rozdiel je dôležitý.
 
 Neznamená to, že váš desktopový web z Google zmizne.
 
@@ -193,7 +191,7 @@ Vyskúšajte celú cestu:
 - pridajte niečo do košíka,
 - dokončite objednávku.
 
-**Web je prispôsobený mobilom vtedy, keď návštevníci dokážu naozaj dokončiť to, kvôli čomu prišli.**
+**Web je prispôsobený mobilom vtedy, keď návštevníci dokážu dokončiť to, kvôli čomu prišli.**
 
 ### 2. Skúste ho ovládať jednou rukou
 
@@ -278,13 +276,13 @@ Ak sa k vašej firme niekto dostane cez telefón, mal by aj tak pochopiť:
 
 Len by nemal byť nútený používať web navrhnutý pre 27-palcový monitor na obrazovke, ktorá sa zmestí do dlane.
 
-## Je váš web naozaj prispôsobený mobilom?
+## Je váš web prispôsobený mobilom?
 
 Otvorte ho na telefóne a skúste ho používať ako návštevník, ktorý ho vidí prvýkrát. Nepýtajte sa len, či „vyzerá dobre“. Pýtajte sa, či **dokážete rýchlo a ľahko urobiť to, kvôli čomu ste prišli.**
 
 Ak sa informácie hľadajú ťažko, stránka je pomalá, kontaktný formulár je nepohodlný alebo nadviazanie kontaktu trvá príliš veľa krokov, už to nie je len otázka dizajnu. Oplatí sa zistiť, kde web stráca návštevníkov.
 
-**softwaredevelopment.hu — moderné, responzívne weby navrhnuté a vyvinuté podľa skutočných obchodných cieľov.**
+**softwaredevelopment.hu: moderné, responzívne weby navrhnuté a vyvinuté podľa skutočných obchodných cieľov.**
 
 ---
 

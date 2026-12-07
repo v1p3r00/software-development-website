@@ -38,13 +38,11 @@ Pojem označuje prístup k vývoju, pri ktorom ľudia v prirodzenom jazyku opisu
 
 Empirická štúdia z roku 2025 zistila, že vibe coding prebieha v opakovaných cykloch: zadanie promptu, kontrola výsledku, spustenie aplikácie a následne požiadavka na úpravu od AI alebo ručné zmeny. Jedným z hlavných zistení bolo, že programátorská odbornosť nezaniká; jej časť sa presúva k hodnoteniu vygenerovaného kódu, ladeniu a rozhodovaniu o tom, kedy je potrebný zásah človeka. [arXiv – Vibe coding: programming through conversation with artificial intelligence](https://arxiv.org/abs/2506.23253)
 
-Toto rozlíšenie je dôležité.
-
 **AI za vás dokáže napísať veľa kódu. To však neznamená, že dokáže automaticky rozhodnúť, aký softvér by ste mali vytvoriť.**
 
 ---
 
-## Čo sa pri vibe codingu v skutočnosti deje?
+## Čo sa pri vibe codingu deje?
 
 Tradičný proces vývoja softvéru môže vyzerať takto:
 
@@ -162,7 +160,7 @@ Zmeny
 MVP
 ```
 
-To môže znížiť riziko veľkej investície do produktu, o ktorý v skutočnosti nikto nestojí.
+To môže znížiť riziko veľkej investície do produktu, o ktorý nikto nestojí.
 
 ---
 
@@ -387,7 +385,7 @@ Buďte obzvlášť opatrní pri:
 
 Dobré pravidlo znie:
 
-> **Dajte AI len taký prístup, aký na danú úlohu skutočne potrebuje.**
+> **Dajte AI len taký prístup, aký na danú úlohu potrebuje.**
 
 Ak vytvárate prototyp, použite vývojové alebo testovacie prostredie.
 
@@ -539,7 +537,7 @@ Ukážte ho potenciálnym používateľom.
 
 Otestujte ho.
 
-Zmerajte, či o neho ľudia naozaj stoja.
+Zmerajte, či o neho ľudia stoja.
 
 Potom sa rozhodnite, či si zaslúži vážnu investíciu.
 
@@ -629,7 +627,7 @@ A čoraz viac:
 
 To je rozdiel medzi rýchlym prototypom a spoľahlivým softvérom.
 
-**softwaredevelopment.hu — vývoj s pomocou AI, prototypy, MVP a profesionálny softvér na mieru pre firmy.**
+**softwaredevelopment.hu: vývoj s pomocou AI, prototypy, MVP a profesionálny softvér na mieru pre firmy.**
 
 ---
 

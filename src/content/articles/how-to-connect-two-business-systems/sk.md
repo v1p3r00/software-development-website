@@ -16,11 +16,11 @@ Keď však máte desiatky či stovky objednávok, do popredia sa dostáva iná o
 
 > **Prečo by mali ľudia ručne kopírovať tie isté informácie medzi systémami?**
 
-Práve tu prichádza na rad integrácia.
+Integrácia toto prepisovanie odstráni.
 
 ---
 
-## Čo vlastne znamená prepojiť dva systémy?
+## Čo znamená prepojiť dva systémy?
 
 Integrácia jednoducho znamená, že dva samostatné systémy si dokážu vymieňať informácie.
 
@@ -461,7 +461,7 @@ Obchod ────── Fakturácia
 
 Čím viac prepojení máte, tým viac miest treba udržiavať, monitorovať a aktualizovať.
 
-**Cieľom integrácie nie je mať viac technológií. Cieľom je znížiť manuálnu prácu a predchádzať zbytočným chybám.**
+**Cieľom integrácie je znížiť manuálnu prácu a predchádzať zbytočným chybám.**
 
 Ak prepojenie nerieši skutočný obchodný problém, možno ho vôbec nepotrebujete.
 
@@ -475,7 +475,7 @@ Začnite tým, že zistíte, či existuje API, webhook alebo hotová integrácia
 
 Ak je však integrácia pre firmu kritická, nestačí len zabezpečiť, aby sa dáta preniesli. Treba myslieť aj na spracovanie chýb, opakovanie, duplicitné spracovanie a monitoring.
 
-**softwaredevelopment.hu — Dobrá integrácia nie je len tá, ktorá prepojí dva systémy. Je to tá, ktorá ich udrží spoľahlivo prepojené.**
+**softwaredevelopment.hu: Dobrá integrácia udrží dva systémy spoľahlivo prepojené aj v čase.**
 
 ---
 
