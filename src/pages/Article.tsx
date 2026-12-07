@@ -36,14 +36,17 @@ export default function Article() {
   const navigate = useNavigate();
   const article = articles.find((a) => a.slug === slug);
   const v = article ? inLang(article, lang) : null;
-  // the share picture (title printed on it) for link previews, the photo for the page itself
   const cover = article ? coverOf(article, lang) : undefined;
-  const image = cover?.srcSet
-    ? cover.src.replace(/cover\.\w+$/, 'photo-share.jpg')
-    : article
-      ? (v?.image ?? article.versions.en?.image ?? article.versions.hu?.image ?? article.versions.sk?.image)
-      : undefined;
   const news = article ? isNews(article) : false;
+  // link previews: a long-form article with a photo shares it with the site's mark
+  // (photo-share.jpg), news briefs share the news card, the rest their title card
+  const image = !article
+    ? undefined
+    : news && !(v?.image ?? article.versions.en?.image)
+      ? `/og/news.${lang}.png`
+      : cover?.srcSet
+        ? cover.src.replace(/cover\.\w+$/, 'photo-share.jpg')
+        : (v?.image ?? article.versions.en?.image ?? article.versions.hu?.image ?? article.versions.sk?.image);
   const rubric = article ? rubricOf(article) : 'news';
   const topic = isTopic(rubric) ? rubric : null;
 
@@ -244,8 +247,8 @@ export default function Article() {
                   srcSet={cover.srcSet}
                   sizes={cover.srcSet ? '(min-width: 1024px) 760px, 100vw' : undefined}
                   alt={cover.alt}
-                  width={1600}
-                  height={900}
+                  width={1280}
+                  height={720}
                   decoding="async"
                   fetchPriority="high"
                   className="vt-media h-full w-full object-cover"

@@ -5,8 +5,12 @@ AI-generated pictures, anything else), so the site's pictures are recognisable a
 
   python3 scripts/images/house_style.py <source image> <slug> [--focus X,Y] [--force]
 
-writes public/articles/<slug>/cover.webp (1600x900), cover-800.webp (800x450)
-and photo-share.jpg (1200x630, the picture with the site's mark, for link previews).
+writes public/articles/<slug>/cover.webp (1280x720) and cover-640.webp (640x360), and with
+--share also photo-share.jpg (1200x630, the picture with the site's mark, for link previews).
+
+Size budget: the repository and GitHub Pages must stay well under 1 GB, so a news brief's
+pictures are about 50-100 KB together. Only long-form articles get the extra share picture
+(news briefs share with public/og/news.<lang>.png).
 
 The look:
   - 16:9 crop around a focus point (0..1, default the centre: --focus 0.5,0.4)
@@ -74,7 +78,7 @@ def grade(img: Image.Image, seed: int, sat: float = 0.58, cool: float = 0.38, wa
 
 def share_version(cover: Image.Image) -> Image.Image:
     """1200x630 for link previews: the photo, a blue bar at the bottom and the mark in the corner."""
-    img = crop_16_9(cover, 0.5, 0.5).resize((1200, 675), Image.LANCZOS).crop((0, 22, 1200, 652))
+    img = cover.resize((1200, 675), Image.LANCZOS).crop((0, 22, 1200, 652))
     d = ImageDraw.Draw(img)
     d.rectangle((0, 630 - 10, 1200, 630), fill=BLUE)
     tile = 76
@@ -100,6 +104,7 @@ def main():
     ap.add_argument('slug')
     ap.add_argument('--focus', default='0.5,0.45')
     ap.add_argument('--force', action='store_true')
+    ap.add_argument('--share', action='store_true', help='also write photo-share.jpg (long-form articles)')
     ap.add_argument('--out', default=None, help='folder to write to (default public/articles/<slug>)')
     a = ap.parse_args()
     fx, fy = (float(v) for v in a.focus.split(','))
@@ -112,10 +117,16 @@ def main():
     if src.width < 1200:
         print(f'warning: source is only {src.width}px wide', file=sys.stderr)
     seed = sum(map(ord, a.slug))
-    cover = grade(crop_16_9(src, fx, fy).resize((1600, 900), Image.LANCZOS), seed)
-    cover.save(os.path.join(out, 'cover.webp'), 'WEBP', quality=82, method=6)
-    cover.resize((800, 450), Image.LANCZOS).save(os.path.join(out, 'cover-800.webp'), 'WEBP', quality=80, method=6)
-    share_version(cover).save(os.path.join(out, 'photo-share.jpg'), 'JPEG', quality=86, optimize=True, progressive=True)
+    framed = crop_16_9(src, fx, fy)
+    # graded at each size, so the grain stays fine on both
+    cover = grade(framed.resize((1280, 720), Image.LANCZOS), seed)
+    cover.save(os.path.join(out, 'cover.webp'), 'WEBP', quality=72, method=6)
+    grade(framed.resize((640, 360), Image.LANCZOS), seed).save(os.path.join(out, 'cover-640.webp'), 'WEBP', quality=70, method=6)
+    share = os.path.join(out, 'photo-share.jpg')
+    if a.share:
+        share_version(grade(framed.resize((1280, 720), Image.LANCZOS), seed)).save(share, 'JPEG', quality=74, optimize=True, progressive=True)
+    elif os.path.exists(share):
+        os.remove(share)
     print(f'ok {os.path.relpath(out, ROOT)}/cover.webp')
 
 

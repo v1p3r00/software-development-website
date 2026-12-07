@@ -63,15 +63,15 @@ export const inRubric = (article: Article, r: Rubric): boolean => (r === 'news' 
 
 export interface Cover {
   src: string;
-  /** smaller sizes, when the photo was saved by scripts/images (cover.webp + cover-800.webp) */
+  /** smaller sizes, when the photo was saved by scripts/images (cover.webp 1280 px + cover-640.webp) */
   srcSet?: string;
   alt: string;
   credit?: string;
   source?: string;
 }
 
-/** `/articles/x/cover.webp` → "…/cover-800.webp 800w, …/cover.webp 1600w" */
-const srcSetOf = (src: string) => (/\/cover\.(webp|jpg)$/.test(src) ? `${src.replace(/cover\.(\w+)$/, 'cover-800.$1')} 800w, ${src} 1600w` : undefined);
+/** `/articles/x/cover.webp` → "…/cover-640.webp 640w, …/cover.webp 1280w" */
+const srcSetOf = (src: string) => (/\/cover\.(webp|jpg)$/.test(src) ? `${src.replace(/cover\.(\w+)$/, 'cover-640.$1')} 640w, ${src} 1280w` : undefined);
 
 /**
  * The photo of an article (`cover` in the frontmatter) in the language shown, else another

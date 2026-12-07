@@ -58,7 +58,7 @@ export default function Teaser({ article, variant = 'card', showImage = true, cl
   // how wide the picture is shown, so the browser picks the 800 px or the 1600 px file
   const sizes = { lead: '(min-width: 1024px) 680px, 100vw', feature: '(min-width: 768px) 360px, 100vw', card: '(min-width: 768px) 300px, 100vw', compact: '(min-width: 1280px) 220px, (min-width: 640px) 45vw, 100vw', row: '(min-width: 640px) 220px, 100vw', line: '1px' }[variant];
   const img = (eager = false) =>
-    cover && <img src={cover.src} srcSet={cover.srcSet} sizes={cover.srcSet ? sizes : undefined} alt="" width={1600} height={900} loading={eager ? 'eager' : 'lazy'} decoding="async" />;
+    cover && <img src={cover.src} srcSet={cover.srcSet} sizes={cover.srcSet ? sizes : undefined} alt="" width={1280} height={720} loading={eager ? 'eager' : 'lazy'} decoding="async" />;
   const rubric = rubricOf(article);
   const open = link(to, 'slide', { prepare: () => Promise.all([ArticlePage.preload(), loadBody(article.slug, lang)]) });
   const H = headingLevel === 2 ? 'h2' : 'h3';

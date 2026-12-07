@@ -15,7 +15,8 @@ Give an article its photo, in the house style, with the credit in all three lang
   # 2c. or any local file you have the rights to
   python3 scripts/images/cover.py local <slug> photo.jpg --credit "Photo: Name" --alt-en … --alt-hu … --alt-sk …
 
-Each writes public/articles/<slug>/cover.webp, cover-800.webp and photo-share.jpg
+Each writes public/articles/<slug>/cover.webp and cover-640.webp (and photo-share.jpg for
+long-form articles, not news briefs)
 (scripts/images/house_style.py) and sets cover, coverAlt, coverCredit and coverSource in
 src/content/articles/<slug>/{en,hu,sk}.md.
 
@@ -129,9 +130,17 @@ def set_frontmatter(slug, fields_by_lang):
         open(path, 'w', encoding='utf8').write('\n'.join(lines) + body)
 
 
+NEWS_TAGS = {'ai-news', 'it-news', 'news'}
+
+
+def is_news(slug):
+    path = os.path.join(ARTICLES, slug, 'en.md')
+    m = re.search(r'^tags:\s*\[(.*)\]', open(path, encoding='utf8').read(), re.M) if os.path.exists(path) else None
+    return bool(m) and any(t.strip().strip('"\'').lower() in NEWS_TAGS or t.strip().lower().endswith('-news') for t in m.group(1).split(','))
+
+
 def finish(slug, source_file, credits, source_url, alts, focus):
-    out = os.path.join(ROOT, 'public', 'articles', slug)
-    sys.argv = ['house_style', source_file, slug, '--focus', focus, '--force']
+    sys.argv = ['house_style', source_file, slug, '--focus', focus, '--force'] + ([] if is_news(slug) else ['--share'])
     house_style.main()
     set_frontmatter(slug, {
         lang: {'cover': f'/articles/{slug}/cover.webp', 'coverAlt': alts.get(lang), 'coverCredit': credits[lang], 'coverSource': source_url}
