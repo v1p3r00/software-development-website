@@ -20,7 +20,7 @@ Google PageSpeed Insights kombinuje laboratórnu analýzu s dátami od skutočn�
 
 ---
 
-## Najprv: čo vlastne znamená „pomalý“?
+## Najprv: čo znamená „pomalý“?
 
 Pomalý web môže mať niekoľko rôznych problémov.
 
@@ -48,7 +48,7 @@ Server → HTML + JS + CSS → prehliadač → spracovanie → použiteľná str
 
 HTML dorazí rýchlo, no veľký obrázok, štýly alebo skript tretej strany sa sťahujú dlho.
 
-Prvým krokom je preto zistiť, **kde sa v skutočnosti čaká**.
+Prvým krokom je preto zistiť, **kde sa čaká**.
 
 ---
 
@@ -76,7 +76,7 @@ Odporúčania web.dev k výkonu chápu čas odozvy servera a spracovanie v prehl
 
 Nemeňte hosting hneď.
 
-Najprv zistite, či je server naozaj úzkym hrdlom.
+Najprv zistite, či je server úzkym hrdlom.
 
 Ak jednoduchá statická stránka odpovedá rýchlo, no stránka napojená na databázu je pomalá, skutočný problém môže byť v aplikácii alebo v databáze.
 
@@ -129,7 +129,7 @@ Musí ho aj sparsovať, skompilovať a vykonať.
 Skontrolujte:
 
 - ktoré JavaScriptové súbory sa načítavajú,
-- ktoré sú naozaj potrebné,
+- ktoré sú potrebné,
 - ktoré sa načítavajú na každej stránke,
 - či sa niektoré knižnice neduplikujú,
 - či sa niektoré skripty dajú odložiť,
@@ -163,7 +163,7 @@ Pluginy pravidelne prehodnocujte.
 
 Pýtajte sa:
 
-> Naozaj to ešte používame?
+> Ešte to používame?
 
 Ak je odpoveď nie, odstráňte ho.
 
@@ -268,7 +268,7 @@ Namiesto vety:
 
 sa preto najprv opýtajte:
 
-**Kde systém v skutočnosti trávi čas?**
+**Kde systém trávi čas?**
 
 ---
 
@@ -321,7 +321,7 @@ CDN môže byť obzvlášť užitočná pre:
 
 Pre malú miestnu firmu s pomerne skromným publikom to však nemusí byť prvá optimalizácia.
 
-**CDN nie je čarovný vypínač výkonu. Je užitočná vtedy, keď rieši skutočný problém s doručovaním.**
+**CDN pomôže vtedy, keď rieši skutočný problém s doručovaním.**
 
 ---
 
@@ -377,8 +377,6 @@ Zadajte URL svojho webu a skontrolujte výsledky pre mobil aj desktop.
 
 PageSpeed Insights poskytuje laboratórne dáta a, ak sú k dispozícii, aj dáta od skutočných používateľov. Tie pochádzajú z Chrome User Experience Report (CrUX). ([Google for Developers – About PageSpeed Insights](https://developers.google.com/speed/docs/insights/v5/about))
 
-Tento rozdiel je dôležitý.
-
 ### Laboratórne dáta
 
 Test beží v kontrolovanom prostredí.
@@ -393,7 +391,7 @@ Môžu preto odhaliť úzke hrdlá, ktoré jeden kontrolovaný test neukáže.
 
 **Nesústreďte sa len na skóre 0 – 100.**
 
-Pozrite sa na diagnostiku a odporúčania, pretože pomáhajú vysvetliť, čo problém v skutočnosti spôsobuje.
+Pozrite sa na diagnostiku a odporúčania, pretože pomáhajú vysvetliť, čo problém spôsobuje.
 
 ---
 
@@ -456,7 +454,7 @@ Skutočným cieľom je, aby web:
 
 Dokumentácia Google PageSpeed Insights tiež uvádza, že odporúčania na optimalizáciu treba posudzovať v kontexte nákladov na ich zavedenie a potenciálneho prínosu pre konkrétny web. ([Google – PageSpeed Insights FAQ](https://developers.google.com/speed/docs/insights/faq))
 
-**Rýchly web nie je výsledok testu. Je to lepšia používateľská skúsenosť.**
+**Skóre v teste je meranie. Cieľom je rýchlejšia skúsenosť pre ľudí, ktorí web používajú.**
 
 ---
 
@@ -500,9 +498,9 @@ Alebo jednoducho chýba vhodné cachovanie.
 
 Najužitočnejším prvým krokom je zvyčajne meranie, po ktorom nasleduje krátky technický audit.
 
-Otestujte web v PageSpeed Insights, nájdite najväčšie úzke hrdlo a **najprv opravte problém, ktorý skutočne ovplyvňuje skúsenosť používateľa.**
+Otestujte web v PageSpeed Insights, nájdite najväčšie úzke hrdlo a **najprv opravte problém, ktorý ovplyvňuje skúsenosť používateľa.**
 
-**softwaredevelopment.hu — Optimalizácia výkonu, vývoj webov a technické riešenia pre firmy.**
+**softwaredevelopment.hu: Optimalizácia výkonu, vývoj webov a technické riešenia pre firmy.**
 
 ---
 

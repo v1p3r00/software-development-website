@@ -18,7 +18,7 @@ Nem tudja magától, hogy:
 - mi van a legutóbbi ügyfélszolgálati dokumentációban,
 - vagy pontosan mit tartalmaz a saját terméketek kézikönyve.
 
-Itt jön képbe a **RAG, vagyis Retrieval-Augmented Generation**.
+Ezt a problémát oldja meg a **RAG, vagyis Retrieval-Augmented Generation**.
 
 A RAG lényege egyszerű: az AI nem csak a korábban megtanult tudására támaszkodik, hanem egy külső tudásbázisból először megkeresi a releváns információt, majd ezt adja át az LLM-nek a válasz elkészítéséhez. ([arxiv.org](https://arxiv.org/abs/2005.11401))
 
@@ -590,7 +590,7 @@ A jó megoldás azonban nem ott kezdődik, hogy kiválasztunk egy vector databas
 
 **Először azt kell megérteni, milyen tudásból, milyen kérdésekre és milyen jogosultságok mellett kell az AI-nak válaszolnia.**
 
-**softwaredevelopment.hu — AI-megoldások, automatizálás és egyedi szoftverek vállalkozások számára.**
+**softwaredevelopment.hu: AI-megoldások, automatizálás és egyedi szoftverek vállalkozások számára.**
 
 ---
 

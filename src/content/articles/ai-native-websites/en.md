@@ -87,8 +87,6 @@ Google's current documentation says that the fundamentals of SEO remain relevant
 
 Google also explicitly says that there is no need for special “AI markup” or dedicated AI files to be eligible for AI Overviews or AI Mode. [Google Search Central – Optimizing your website for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 
-That distinction matters.
-
 **The foundation of an AI-compatible website is still a good website.**
 
 ---
@@ -232,7 +230,7 @@ That is much closer to an agent-ready system than a conventional website.
 
 ---
 
-## 6. This is where MCP enters the picture
+## 6. Where MCP fits in
 
 The Model Context Protocol, or MCP, is an open protocol for standardising how AI applications connect to tools, data and other sources of context.
 

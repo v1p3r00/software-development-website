@@ -153,8 +153,6 @@ Quite a lot.
 
 Google uses mobile-first indexing: it uses the mobile version of a site's content for indexing and ranking. [Google Search Central – Mobile site and mobile-first indexing best practices](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing)
 
-That distinction matters.
-
 It does not mean that your desktop website disappears from Google.
 
 It means that **you should no longer think of the mobile version as an optional secondary version of your website.**

@@ -10,7 +10,7 @@ image: /articles/ai-chatbot-or-ai-assistant/share.jpg
 
 Chatbota si dnes môžete pridať takmer na akýkoľvek web.
 
-Dôležitejšia otázka však znie, čo v skutočnosti dokáže.
+Dôležitejšia otázka však znie, čo dokáže.
 
 Jednoduchý chatbot vie odpovedať napríklad na otázky:
 
@@ -23,7 +23,7 @@ Aj to už môže byť užitočné.
 
 Skutočný AI asistent však dokáže ísť ďalej.
 
-Vie skontrolovať voľné termíny, vytvoriť rezerváciu, vyhľadať objednávku, získať informácie z CRM alebo spustiť interný proces — **za predpokladu, že sú za ním potrebné integrácie a oprávnenia**.
+Vie skontrolovať voľné termíny, vytvoriť rezerváciu, vyhľadať objednávku, získať informácie z CRM alebo spustiť interný proces, **za predpokladu, že sú za ním potrebné integrácie a oprávnenia**.
 
 Rozdiel teda nie je len v tom, že jedno je „AI“ a druhé nie.
 
@@ -179,7 +179,7 @@ V tomto modeli je AI v podstate rozhraním v prirodzenom jazyku k systémom, na 
 
 Namiesto prechádzania piatimi rôznymi obrazovkami sa zákazník môže jednoducho opýtať vlastnými slovami.
 
-Vývojárska dokumentácia OpenAI opisuje agentov, ktorí dokážu používať nástroje a vykonávať viackrokové úlohy — to je technický základ takéhoto pracovného postupu. [OpenAI – Agents](https://developers.openai.com/api/docs/guides/agents)
+Vývojárska dokumentácia OpenAI opisuje agentov, ktorí dokážu používať nástroje a vykonávať viackrokové úlohy, čo je technický základ takéhoto pracovného postupu. [OpenAI – Agents](https://developers.openai.com/api/docs/guides/agents)
 
 ---
 
@@ -265,7 +265,7 @@ AI môže povedať:
 
 > „Podľa dostupných informácií sa zdá, že je voľný termín.“
 
-Ak však má skutočne vytvoriť rezerváciu, systém by sa mal opýtať skutočného rezervačného systému a pracovať s aktuálnymi údajmi.
+Ak však má vytvoriť rezerváciu, systém by sa mal opýtať skutočného rezervačného systému a pracovať s aktuálnymi údajmi.
 
 ---
 
@@ -467,9 +467,9 @@ Otázka neznie:
 
 Lepšia otázka je:
 
-> „Čo by pre mňa mal môj web v skutočnosti robiť?“
+> „Čo by pre mňa mal môj web robiť?“
 
-Ak potrebujete len poskytovať informácie, môže stačiť základný chatbot — alebo dokonca dobre štruktúrovaná stránka s FAQ.
+Ak potrebujete len poskytovať informácie, môže stačiť základný chatbot, alebo dokonca dobre štruktúrovaná stránka s FAQ.
 
 Ak si zákazníci potrebujú vyhľadávať informácie, rezervovať termíny, sledovať objednávky alebo spúšťať firemné procesy, väčší zmysel môže mať AI asistent prepojený s vašimi systémami.
 
@@ -481,7 +481,7 @@ Nezačínajte technológiou AI. Začnite tým, aké otázky dostávate, aké úl
 
 Jednoduchý chatbot môže byť presne to, čo potrebujete. Inokedy môže AI asistent prepojený s vaším CRM, rezervačným systémom alebo e-shopom priniesť oveľa väčšiu hodnotu. **Správne riešenie nie je to, ktoré má najviac AI. Je to to, ktoré používa AI na správnom mieste.**
 
-**softwaredevelopment.hu — AI chatboty a AI asistenti integrovaní so skutočnými firemnými systémami.**
+**softwaredevelopment.hu: AI chatboty a AI asistenti integrovaní so skutočnými firemnými systémami.**
 
 ---
 

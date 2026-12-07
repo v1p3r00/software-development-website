@@ -6,7 +6,7 @@ date: 2026-10-25 08:00
 image: /articles/context-window-and-context-engineering/share.jpg
 ---
 
-## Čo AI v skutočnosti „vidí“?
+## Čo AI „vidí“?
 
 Keď sa rozprávate s AI asistentom, ľahko si predstavíte, že model neustále vidí všetko, čo ste mu kedy povedali.
 
@@ -150,7 +150,7 @@ V praxi sa však objaví iný problém:
 
 **viac informácií automaticky neznamená lepšiu odpoveď.**
 
-Model stále musí rozpoznať, ktoré časti sú pre aktuálnu otázku naozaj dôležité.
+Model stále musí rozpoznať, ktoré časti sú pre aktuálnu otázku dôležité.
 
 ---
 
@@ -214,7 +214,7 @@ Aj samotné odporúčania Anthropic ku context engineeringu uvádzajú, že aj v
 
 ---
 
-## Tu prichádza na rad context engineering
+## Context engineering
 
 Prompt engineering sa tradične sústreďoval na otázku:
 
@@ -281,7 +281,7 @@ Dobrý návrh kontextu nezačína otázkou:
 
 ale otázkou:
 
-> „Čo model naozaj potrebuje, aby úlohu splnil?“
+> „Čo model potrebuje, aby úlohu splnil?“
 
 Napríklad:
 
@@ -655,7 +655,7 @@ zhrnutie / stav
 Kontext 3
 ```
 
-**Dlhodobá pamäť teda často nie je jedno obrovské kontextové okno. Je to stav spravovaný naprieč viacerými kontextmi.**
+**Dlhodobá pamäť je teda často stav spravovaný naprieč viacerými kontextmi, a nie jedno obrovské kontextové okno.**
 
 ---
 
@@ -685,11 +685,11 @@ Stav ────────┤
 Inštrukcie ──┘
 ```
 
-**Silná AI aplikácia nestojí len na silnom modeli. Čo aplikácia v skutočnosti dokáže, určuje model spolu s kontextom, ktorý sa preň zostaví.**
+**Silná AI aplikácia nestojí len na silnom modeli. Čo aplikácia dokáže, určuje model spolu s kontextom, ktorý sa preň zostaví.**
 
 ---
 
-## Čo teda AI v skutočnosti „vidí“?
+## Čo teda AI „vidí“?
 
 Automaticky nevidí celú vašu firemnú databázu.
 
@@ -707,7 +707,7 @@ Preto dnes pri vývoji AI nie je čoraz dôležitejšou otázkou len:
 
 Ale aj:
 
-> „Aký kontext mu máme dať, aby mal naozaj k dispozícii informácie, ktoré potrebuje?“
+> „Aký kontext mu máme dať, aby mal k dispozícii informácie, ktoré potrebuje?“
 
 ---
 
@@ -717,9 +717,9 @@ Pri tvorbe AI aplikácie je veľkosť kontextového okna dôležitým technický
 
 Skutočnou výzvou je navrhnúť systém, ktorý dokáže vyberať, zhusťovať, štruktúrovať a aktualizovať informácie, ktoré model potrebuje.
 
-**Context engineering nie je o tom, dať AI čo najviac informácií. Je o tom, dať jej správne informácie v správnej chvíli.**
+**Context engineering znamená dať AI správne informácie v správnej chvíli.**
 
-**softwaredevelopment.hu — AI riešenia, automatizácia a inteligentné aplikácie pre firmy.**
+**softwaredevelopment.hu: AI riešenia, automatizácia a inteligentné aplikácie pre firmy.**
 
 ---
 

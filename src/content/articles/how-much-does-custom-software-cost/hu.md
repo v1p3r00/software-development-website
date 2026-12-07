@@ -22,7 +22,7 @@ A 2026-os magyar piacon egy kisebb, jól körülhatárolt egyedi üzleti alkalma
 
 ---
 
-## Mi kerül valójában pénzbe?
+## Miért fizetsz?
 
 Egy saját szoftvernél nem csak a programozásért fizetsz.
 
@@ -387,7 +387,7 @@ Egy saját rendszer lehet néhány millió forintos fejlesztés is, ha jól kör
 
 A nagyobb költség általában akkor jelenik meg, amikor sok felhasználói szerepkör, összetett üzleti logika, több külső rendszer, egyedi frontend, komoly adatkezelés és magasabb rendelkezésre állási igény kerül a projektbe.
 
-**A legjobb költségcsökkentés sokszor nem az olcsóbb fejlesztő keresése, hanem a megfelelő első verzió meghatározása.**
+**A legjobb költségcsökkentés sokszor a megfelelő első verzió meghatározása.**
 
 ### Mennyit érdemes első körben fejlesztened?
 
@@ -401,7 +401,7 @@ Ha ez megvan, az MVP és a későbbi fejlesztési fázisok már sokkal könnyebb
 
 A cél nem az, hogy minél több szoftvert építsünk. **Hanem hogy annyit építsünk, amennyi valódi üzleti értéket ad.**
 
-**softwaredevelopment.hu — Egyedi webalkalmazások, üzleti rendszerek és integrációk fejlesztése vállalkozásoknak.**
+**softwaredevelopment.hu: Egyedi webalkalmazások, üzleti rendszerek és integrációk fejlesztése vállalkozásoknak.**
 
 ---
 

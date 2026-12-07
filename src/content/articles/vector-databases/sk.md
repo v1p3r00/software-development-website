@@ -140,8 +140,6 @@ Je to jeden zo základných stavebných prvkov RAG.
 
 V skutočnosti **niekedy môžete**.
 
-Tento rozdiel je dôležitý.
-
 Otázka neznie:
 
 > „SQL, alebo vektorová databáza?“
@@ -340,7 +338,7 @@ A teraz:
 
 Tu je oveľa dôležitejší sémantický význam.
 
-Práve tu prichádza na rad **hybridné vyhľadávanie**.
+**Hybridné vyhľadávanie** pokryje oba prípady.
 
 Kombinuje sémantické a lexikálne vyhľadávanie.
 
@@ -629,7 +627,7 @@ To je oveľa bližšie k tomu, ako by mala byť navrhnutá seriózna AI aplikác
 
 ---
 
-## Potrebuje váš projekt naozaj vektorovú databázu?
+## Potrebuje váš projekt vektorovú databázu?
 
 Ak pracujete len so štruktúrovanými firemnými dátami, pravdepodobne nie.
 
@@ -639,9 +637,9 @@ Ak budujete vyhľadávanie v prirodzenom jazyku, RAG, podobnosť dokumentov, odp
 
 Dobrá architektúra sa nestáva modernou tým, že obsahuje čo najviac AI komponentov.
 
-**Dobrou sa stáva vtedy, keď si vyberie najjednoduchšiu technológiu, ktorá problém s vyhľadávaním skutočne rieši.**
+**Dobrou sa stáva vtedy, keď si vyberie najjednoduchšiu technológiu, ktorá problém s vyhľadávaním rieši.**
 
-**softwaredevelopment.hu — AI riešenia, inteligentné vyhľadávanie a vývoj softvéru na mieru pre firmy.**
+**softwaredevelopment.hu: AI riešenia, inteligentné vyhľadávanie a vývoj softvéru na mieru pre firmy.**
 
 ---
 

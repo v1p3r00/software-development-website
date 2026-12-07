@@ -34,8 +34,6 @@ AI aplikácia
 
 ## MCP nie je AI model
 
-Tento rozdiel je dôležitý.
-
 **MCP nie je model, chatbot ani agent.**
 
 Je to komunikačný protokol.
@@ -521,7 +519,7 @@ Protokol však neodstraňuje potrebu dobrej architektúry.
 
 **Stále musíte rozhodnúť, k akým dátam má AI prístup, aké akcie môže vykonávať, aké oprávnenia dostane a kedy musí operáciu schváliť človek.**
 
-**softwaredevelopment.hu — AI, automatizácia a softvér na mieru pre firmy.**
+**softwaredevelopment.hu: AI, automatizácia a softvér na mieru pre firmy.**
 
 ---
 

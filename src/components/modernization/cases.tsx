@@ -45,8 +45,8 @@ export const cases: ShowCase[] = [
         t: { en: 'Mobile first', hu: 'Mobil az első', sk: 'Najprv mobil' },
         d: {
           en: 'A fixed 830px column becomes a layout built for the phone. Compare the two in Mobile view.',
-          hu: 'A fix 830 pixeles hasábból telefonra tervezett elrendezés lesz — nézd meg Mobil nézetben.',
-          sk: 'Pevný stĺpec široký 830 px sa mení na rozloženie navrhnuté pre telefón — porovnajte oba v mobilnom zobrazení.',
+          hu: 'A fix 830 pixeles hasábból telefonra tervezett elrendezés lesz. Nézd meg Mobil nézetben.',
+          sk: 'Pevný stĺpec široký 830 px sa mení na rozloženie navrhnuté pre telefón. Porovnajte oba v mobilnom zobrazení.',
         },
       },
       {
@@ -101,8 +101,8 @@ export const cases: ShowCase[] = [
         t: { en: 'Book a consultation', hu: 'Konzultáció foglalása', sk: 'Rezervácia konzultácie' },
         d: {
           en: 'A three-step booking (topic, a free time slot and contact details) replaces “call us during office hours”.',
-          hu: 'Háromlépéses foglalás: téma, szabad időpont és elérhetőség — a „hívjon minket irodaidőben” helyett.',
-          sk: 'Rezervácia v troch krokoch: téma, voľný termín a kontaktné údaje — namiesto „volajte nám v úradných hodinách“.',
+          hu: 'Háromlépéses foglalás (téma, szabad időpont, elérhetőség) a „hívjon minket irodaidőben” helyett.',
+          sk: 'Rezervácia v troch krokoch (téma, voľný termín, kontaktné údaje) namiesto „volajte nám v úradných hodinách“.',
         },
       },
       {
@@ -157,8 +157,8 @@ export const cases: ShowCase[] = [
         t: { en: 'A cart that keeps you', hu: 'Kosár, ami megtart', sk: 'Košík, ktorý zákazníka udrží' },
         d: {
           en: 'A slide-in cart with quantities, a free-shipping progress bar and a coupon field, all without page reloads.',
-          hu: 'Becsúszó kosár mennyiségekkel, ingyenes szállítás sávval és kuponmezővel — oldalújratöltés nélkül.',
-          sk: 'Vysúvací košík s počtom kusov, ukazovateľom dopravy zdarma a poľom na zľavový kód — bez opätovného načítania stránky.',
+          hu: 'Becsúszó kosár mennyiségekkel, ingyenes szállítás sávval és kuponmezővel, oldalújratöltés nélkül.',
+          sk: 'Vysúvací košík s počtom kusov, ukazovateľom dopravy zdarma a poľom na zľavový kód, bez opätovného načítania stránky.',
         },
       },
       {

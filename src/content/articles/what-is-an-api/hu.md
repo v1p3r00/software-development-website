@@ -199,7 +199,7 @@ A NAV jelenlegi tájékoztatója szerint az Online Számla rendszerben meghatár
 
 Egy webshopnál a következő kérdés gyorsan felmerül:
 
-> Hogyan jut el a rendelésből ténylegesen csomag?
+> Hogyan lesz a rendelésből csomag?
 
 A szállító API-ja lehetővé teheti, hogy a webshop vagy a háttérrendszer közvetlenül kommunikáljon a szállító rendszerével.
 
@@ -507,7 +507,7 @@ Azt is kérdezd meg, **hogyan tud majd együttműködni a többi rendszereddel**
 
 Ezek nem fejlesztői részletkérdések. Egy jól integrálható rendszer hosszabb távon könnyebbé teheti az automatizálást, a növekedést és az új digitális szolgáltatások bevezetését.
 
-**softwaredevelopment.hu — Weboldalak, webshopok és üzleti rendszerek integrációja API-kon keresztül.**
+**softwaredevelopment.hu: Weboldalak, webshopok és üzleti rendszerek integrációja API-kon keresztül.**
 
 ---
 

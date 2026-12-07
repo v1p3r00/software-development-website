@@ -227,7 +227,7 @@ Ezután lehet kiválasztani a megfelelő technológiát.
 
 ---
 
-## Összefoglalva
+## Kész platform vagy egyedi fejlesztés
 
 **Kész platform:** gyorsabb és általában olcsóbb indulás.
 

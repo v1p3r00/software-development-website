@@ -286,7 +286,7 @@ Az OpenAI API például a function tool definíciójában nevet, leírást és J
 
 A Google dokumentációja szintén kiemeli a függvény nevének, céljának, paramétereinek és azok leírásának jelentőségét. [Google – Function calling](https://ai.google.dev/gemini-api/docs/generate-content/function-calling)
 
-**A tool leírása nem puszta dokumentáció: a modell ebből próbálja megérteni, mire való az eszköz.**
+**A modell a tool leírásából próbálja megérteni, mire való az eszköz.**
 
 ---
 
@@ -802,7 +802,7 @@ De a legfontosabb szabály nem változik:
 
 Ez választja el az érdekes demót egy biztonságosan használható üzleti AI-rendszertől.
 
-**softwaredevelopment.hu — AI-agentek, API-integrációk, MCP és egyedi üzleti automatizálás vállalkozásoknak.**
+**softwaredevelopment.hu: AI-agentek, API-integrációk, MCP és egyedi üzleti automatizálás vállalkozásoknak.**
 
 ---
 

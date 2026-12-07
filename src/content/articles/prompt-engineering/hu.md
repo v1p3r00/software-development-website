@@ -686,7 +686,7 @@ A prompt engineering ezért valójában nem „AI-trükközés”.
 
 És minél komolyabb feladatra használod az AI-t, annál inkább specifikációként kell gondolkodnod a promptokról.
 
-**softwaredevelopment.hu — AI-integráció, automatizálás és egyedi AI-megoldások vállalkozásoknak.**
+**softwaredevelopment.hu: AI-integráció, automatizálás és egyedi AI-megoldások vállalkozásoknak.**
 
 ---
 

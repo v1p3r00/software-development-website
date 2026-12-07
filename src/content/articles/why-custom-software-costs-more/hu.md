@@ -483,7 +483,7 @@ A kész alkalmazás sokszor a racionális választás.
 
 Az egyedi szoftver pedig akkor lehet indokolt, amikor a rugalmasság, az automatizálás, a kontroll vagy az egyedi üzleti logika hosszú távon többet ér, mint az alacsonyabb induló költség.
 
-**softwaredevelopment.hu — Egyedi webalkalmazások, üzleti rendszerek és integrációk fejlesztése vállalkozásoknak.**
+**softwaredevelopment.hu: Egyedi webalkalmazások, üzleti rendszerek és integrációk fejlesztése vállalkozásoknak.**
 
 ---
 

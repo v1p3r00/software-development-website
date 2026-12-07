@@ -140,8 +140,6 @@ This is one of the fundamental building blocks of RAG.
 
 In fact, **sometimes you can**.
 
-This distinction is important.
-
 The question is not:
 
 > “SQL or vector database?”

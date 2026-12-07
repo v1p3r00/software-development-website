@@ -6,7 +6,7 @@ date: 2026-10-25 08:00
 image: /articles/context-window-and-context-engineering/share-hu.jpg
 ---
 
-## Mit „lát” valójában egy AI?
+## Mit „lát” egy AI?
 
 Amikor egy AI-asszisztenssel beszélgetsz, könnyű úgy elképzelni, hogy a modell folyamatosan mindent lát, amit korábban mondtál neki.
 
@@ -213,7 +213,7 @@ Anthropic saját context engineering útmutatója is arra hívja fel a figyelmet
 
 ---
 
-## Innen jön a Context Engineering
+## Context engineering
 
 A prompt engineering fő kérdése sokáig ez volt:
 
@@ -655,7 +655,7 @@ folytatás
 Context 3
 ```
 
-**A hosszú távú memória tehát gyakran nem egyetlen hatalmas context window, hanem több context között kezelt állapot.**
+**A hosszú távú memória tehát gyakran több context között kezelt állapot.**
 
 ---
 
@@ -685,11 +685,11 @@ State ───────┤
 Instructions ┘
 ```
 
-**Egy jó AI-rendszer nem egyszerűen egy jó modellből áll. A modell és a számára összeállított context együtt határozza meg, hogy az alkalmazás mit tud ténylegesen megoldani.**
+**Egy jó AI-rendszer nem egyszerűen egy jó modellből áll. A modell és a számára összeállított context együtt határozza meg, hogy az alkalmazás mit tud megoldani.**
 
 ---
 
-## Mit „lát” tehát valójában az AI?
+## Mit „lát” tehát az AI?
 
 Nem a teljes vállalati adatbázisodat.
 
@@ -707,7 +707,7 @@ Ezért a modern AI-fejlesztés egyik fontos kérdése már nem pusztán az, hogy
 
 Hanem az is:
 
-> „Milyen contextet adjunk neki, hogy valóban azt az információt lássa, amire szüksége van?”
+> „Milyen contextet adjunk neki, hogy azt az információt lássa, amire szüksége van?”
 
 ---
 
@@ -717,9 +717,9 @@ Ha AI-alkalmazást építesz, a context window mérete fontos technikai paramét
 
 A valódi feladat az, hogy a rendszer képes legyen kiválasztani, tömöríteni, strukturálni és frissíteni a szükséges információt.
 
-**A context engineering lényege nem az, hogy minél több információt adjunk az AI-nak, hanem hogy a megfelelő pillanatban a megfelelő információt adjuk neki.**
+**A context engineering azt jelenti, hogy a megfelelő pillanatban a megfelelő információt adjuk az AI-nak.**
 
-**softwaredevelopment.hu — AI-megoldások, automatizálás és intelligens alkalmazások vállalkozások számára.**
+**softwaredevelopment.hu: AI-megoldások, automatizálás és intelligens alkalmazások vállalkozások számára.**
 
 ---
 

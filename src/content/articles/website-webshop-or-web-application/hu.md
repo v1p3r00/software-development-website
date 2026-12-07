@@ -10,9 +10,9 @@ Egy vállalkozás online jelenléte ma már sokkal többet jelenthet egy egyszer
 
 Ezek kívülről néha hasonlónak tűnnek, technikailag azonban egészen más kategóriák.
 
-**A legfontosabb kérdés nem az, hogy melyik technológia a modernebb, hanem az, hogy mit kell az online rendszerednek elvégeznie.**
+**A legfontosabb kérdés az, hogy mit kell az online rendszerednek elvégeznie.**
 
-> Neked valóban egy webalkalmazásra van szükséged, vagy egy jól elkészített weboldal is megoldaná a problémát?
+> Webalkalmazásra van szükséged, vagy egy jól elkészített weboldal is megoldaná a problémát?
 
 ---
 
@@ -82,7 +82,7 @@ A Baymard kutatása arra is rámutat, hogy a túl hosszú vagy bonyolult checkou
 
 [Baymard Institute – Checkout UX](https://baymard.com/research/checkout-usability)
 
-**Egy webshop tehát nem egyszerűen egy szép termékkatalógus. Egy értékesítési folyamat teljes online leképezése.**
+**Egy webshop tehát egy értékesítési folyamat teljes online leképezése.**
 
 ---
 
@@ -134,7 +134,7 @@ A három természetesen kombinálható.
 
 Egy webshop például tartalmazhat komoly webalkalmazás-jellegű funkciókat. Egy céges weboldal mögött is lehet adminisztrációs rendszer. Egy webalkalmazásnak pedig lehet nyilvános marketingoldala.
 
-**Nem három teljesen különálló dobozról van szó, hanem három különböző üzleti célt szolgáló megközelítésről.**
+**A három fogalom a webes projekt fő üzleti célját írja le, nem három különálló technológiát.**
 
 ---
 
@@ -299,7 +299,7 @@ Ha nem vagy biztos benne, hogy weboldalra, webshopra vagy egyedi webalkalmazásr
 
 Írd össze, mit szeretnél elérni, hogyan dolgoztok jelenleg, és melyik rész okozza a legtöbb manuális munkát. **Ebből általában sokkal könnyebben kiderül, milyen digitális megoldásra van valóban szükséged.**
 
-**softwaredevelopment.hu — Egyedi weboldalak, webshopok és webalkalmazások fejlesztése Budapesten és online.**
+**softwaredevelopment.hu: Egyedi weboldalak, webshopok és webalkalmazások fejlesztése Budapesten és online.**
 
 ---
 

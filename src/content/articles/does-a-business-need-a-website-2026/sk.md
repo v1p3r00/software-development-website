@@ -284,8 +284,6 @@ Existujúci možno stačí len optimalizovať.
 
 ## Firmu sa dá vybudovať aj bez webu
 
-Je to dôležité.
-
 Web nie je povinný doplnok.
 
 Firma môže fungovať na:
@@ -358,4 +356,4 @@ Alebo web máte, no neprináša to, čo ste od neho očakávali?
 
 Pomôžem vám zistiť, či potrebujete jednoduchý web, vývoj na mieru, e-shop alebo komplexnejší digitálny systém.
 
-**softwaredevelopment.hu — Weby a digitálne riešenia pre skutočné obchodné ciele.**
+**softwaredevelopment.hu: Weby a digitálne riešenia pre skutočné obchodné ciele.**

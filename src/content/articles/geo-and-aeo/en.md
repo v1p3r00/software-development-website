@@ -82,8 +82,6 @@ Google's guidance for generative AI features continues to emphasise familiar fun
 
 [Google Search Central – Optimizing your website for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 
-That distinction matters.
-
 **You do not need to throw away your SEO strategy because AI Search exists.**
 
 You need to extend it by asking whether your content is also easy for AI systems to understand and use.

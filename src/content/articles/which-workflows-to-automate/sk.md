@@ -44,7 +44,7 @@ Jednou z najčastejších chýb je okamžite hľadať nástroj.
 
 Lepšia prvá otázka znie:
 
-> Čo sa dnes v skutočnosti deje?
+> Čo sa dnes deje?
 
 Zoberme si žiadosť o cenovú ponuku:
 
@@ -132,7 +132,7 @@ Každému procesu dajte skóre od 1 do 5:
 
 Potom sa pozrite na súčet.
 
-**Nie je to matematický zákon. Je to jednoducho nástroj na stanovenie priorít.**
+**Berte to ako nástroj na stanovenie priorít, nie ako matematický zákon.**
 
 Odporúčania Microsoftu k automatizácii podobne radia pri výbere procesov na automatizáciu posudzovať faktory ako frekvencia, zložitosť, presnosť, náročnosť a očakávaná návratnosť.
 
@@ -304,7 +304,7 @@ Takéto nástroje zvyčajne začínajú spúšťačom (triggerom) a potom vykona
 
 ## Akú hodnotu má automatizácia?
 
-Tu prichádza na rad ROI.
+Na túto otázku odpovedá ROI.
 
 Nepotrebujete zložitý finančný model.
 
@@ -327,7 +327,7 @@ Ak zavedenie automatizácie stojí 1 125 € a skutočne nahradí prácu v hodno
 
 **1 125 € / 225 € = 5 mesiacov**
 
-Výpočty v praxi sú zložitejšie. Treba zohľadniť aj údržbu, spracovanie chýb, náklady na predplatné a to, či sa uvoľnený čas naozaj využije na prácu s vyššou hodnotou.
+Výpočty v praxi sú zložitejšie. Treba zohľadniť aj údržbu, spracovanie chýb, náklady na predplatné a to, či sa uvoľnený čas využije na prácu s vyššou hodnotou.
 
 **Cieľom nie je, aby sa každá automatizácia musela vrátiť do piatich mesiacov. Cieľom je nastaviť rozumný pomer medzi investíciou a obchodnou hodnotou, ktorú môže vytvoriť.**
 
@@ -366,8 +366,6 @@ Aj Microsoft odporúča pred automatizáciou procesu identifikovať nadbytočné
 ---
 
 ## Nie každá automatizácia potrebuje AI
-
-Toto rozlíšenie je dôležité.
 
 Ak je úlohou:
 
@@ -458,7 +456,7 @@ Nezačínajte výberom AI nástroja alebo platformy na automatizáciu. Najprv sa
 
 Najlepšia automatizácia môže byť veľmi jednoduchá. Ak každý týždeň uvoľní niekoľko hodín, zníži počet chýb a dôležité rozhodnutia ponechá ľuďom, môže priniesť významnú obchodnú hodnotu.
 
-**softwaredevelopment.hu — Návrh a vývoj automatizovaných firemných procesov podľa skutočných prevádzkových problémov.**
+**softwaredevelopment.hu: Návrh a vývoj automatizovaných firemných procesov podľa skutočných prevádzkových problémov.**
 
 ---
 

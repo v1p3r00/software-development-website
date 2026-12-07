@@ -10,7 +10,7 @@ image: /articles/ai-chatbot-or-ai-assistant/share-hu.jpg
 
 Ma már szinte minden weboldalra lehet chatbotot tenni.
 
-A kérdés inkább az, hogy **mit tud valójában csinálni**.
+A kérdés inkább az, hogy **mit tud csinálni**.
 
 Egy egyszerű chatbot például megválaszolja:
 
@@ -265,7 +265,7 @@ Egy AI mondhatja például:
 
 > „A rendelkezésre álló információk alapján úgy tűnik, hogy van szabad időpont.”
 
-De ha ténylegesen foglalást kell létrehozni, akkor a rendszernek a foglalási adatbázisból kell dolgoznia.
+De ha foglalást kell létrehozni, akkor a rendszernek a foglalási adatbázisból kell dolgoznia.
 
 ---
 
@@ -481,7 +481,7 @@ Ne az AI-technológiából indulj ki. Először nézd meg, milyen kérdéseket k
 
 Egy egyszerű chatbot lehet a megfelelő megoldás. Más esetben viszont egy CRM-hez, foglalási rendszerhez vagy webshophoz kapcsolódó AI-asszisztens adhat valódi értéket. **A jó megoldás nem a legtöbb AI-t használja, hanem a megfelelő helyen használja.**
 
-**softwaredevelopment.hu — AI chatbotok és üzleti rendszerekhez kapcsolódó AI-asszisztensek tervezése és fejlesztése.**
+**softwaredevelopment.hu: AI chatbotok és üzleti rendszerekhez kapcsolódó AI-asszisztensek tervezése és fejlesztése.**
 
 ---
 

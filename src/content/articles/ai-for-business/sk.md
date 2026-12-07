@@ -194,7 +194,7 @@ Môžu medzi ne patriť napríklad niektoré:
 
 Tieto zákazy platia od 2. februára 2025 a Európska komisia k ich výkladu [zverejnila aj usmernenia](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act).
 
-Právne posúdenie vždy závisí od toho, ako systém v skutočnosti funguje a ako sa používa.
+Právne posúdenie vždy závisí od toho, ako systém funguje a ako sa používa.
 
 Firma by sa preto nemala spoliehať len na to, že je nejaký nástroj AI „dostupný“.
 
@@ -334,7 +334,7 @@ Firma však robí menej ručnej práce, reaguje rýchlejšie a dokáže spracova
 
 ---
 
-## Zhrnutie
+## Čo môže AI urobiť pre firmu
 
 Umelú inteligenciu možno využiť v zákazníckom servise, obchode, pri spracovaní dokumentov, príprave cenových ponúk, reportingu, v interných znalostných bázach, marketingu, spracovaní dát aj pri automatizácii obchodných procesov.
 
@@ -358,7 +358,7 @@ Oplatí sa najprv zmapovať procesy a až potom vyberať technológiu.
 
 Pomôžeme vám rozhodnúť, či daný problém najlepšie vyrieši AI, klasická automatizácia, prepojenie systémov alebo softvér na mieru.
 
-**softwaredevelopment.hu — AI, automatizácia a digitálne riešenia na mieru pre firmy.**
+**softwaredevelopment.hu: AI, automatizácia a digitálne riešenia na mieru pre firmy.**
 
 ---
 

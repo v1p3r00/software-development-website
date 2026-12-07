@@ -461,7 +461,7 @@ Webshop ───── Számlázó
 
 Minél több kapcsolat van, annál több helyen kell figyelni változásokra, hibákra és jogosultságokra.
 
-**Az integráció célja nem az, hogy több technológiád legyen, hanem hogy kevesebb manuális munkád és kevesebb hibád legyen.**
+**Az integráció célja, hogy kevesebb manuális munkád és kevesebb hibád legyen.**
 
 Ha egy kapcsolat nem old meg valódi üzleti problémát, lehet, hogy nincs is szükség rá.
 
@@ -475,7 +475,7 @@ Akkor érdemes először feltérképezni, hogy van-e API, webhook vagy kész int
 
 Ha viszont az integráció üzletileg kritikus, nem elég azt megoldani, hogy „az adat átmenjen”. A hibakezelést, az újrapróbálkozást, a duplikációkat és a monitorozást is meg kell tervezni.
 
-**softwaredevelopment.hu — A jó integráció nem attól jó, hogy összeköt két rendszert, hanem attól, hogy megbízhatóan összeköti őket.**
+**softwaredevelopment.hu: A jó integráció két rendszert hosszú távon is megbízhatóan összeköt.**
 
 ---
 

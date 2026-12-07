@@ -273,7 +273,7 @@ Ezután kombinálhatod más adatokkal:
 - értékelések,
 - felhasználói preferenciák.
 
-**Az embedding tehát nem maga a teljes ajánlórendszer, hanem egy fontos információ lehet benne.**
+**Az embedding tehát egy hasznos jel lehet az ajánlórendszeren belül.**
 
 ---
 
@@ -480,7 +480,7 @@ Elég, hogy megtanul egy olyan matematikai reprezentációt létrehozni, amelybe
 
 **A végén pedig ebből az egyszerű ötletből lesz szemantikus kereső, ajánlórendszer, RAG vagy akár egy vállalati AI-asszisztens.**
 
-**softwaredevelopment.hu — AI-megoldások, intelligens keresők és egyedi szoftverek vállalkozások számára.**
+**softwaredevelopment.hu: AI-megoldások, intelligens keresők és egyedi szoftverek vállalkozások számára.**
 
 ---
 

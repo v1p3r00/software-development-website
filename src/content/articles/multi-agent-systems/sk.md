@@ -851,7 +851,7 @@ Nikto však celkom nevie prečo.
 
 Dokumentácia OpenAI výslovne odporúča pridávať špecialistov len vtedy, keď podstatne zlepšujú izoláciu schopností, izoláciu pravidiel, zrozumiteľnosť promptov alebo prehľadnosť pracovného postupu. [OpenAI – Orchestration and handoffs](https://developers.openai.com/api/docs/guides/agents/orchestration)
 
-**Multiagentový systém nie je cieľ. Je to architektonický nástroj.**
+**Multiagentový návrh je architektonický nástroj, ktorý sa použije tam, kde pomáha.**
 
 ---
 
@@ -936,9 +936,9 @@ A v každom prípade merajte:
 * mieru zlyhaní,
 * potrebu zásahu človeka.
 
-**Dobrý multiagentový systém nie je dobrý preto, že má veľa agentov. Je dobrý preto, že rozkladá zložitosť tam, kde to prináša skutočný úžitok.**
+**Dobrý multiagentový systém rozdeľuje prácu medzi agentov len tam, kde to prináša skutočný úžitok.**
 
-**softwaredevelopment.hu — AI agenti, automatizácia, multiagentové systémy a AI architektúra na mieru pre firmy.**
+**softwaredevelopment.hu: AI agenti, automatizácia, multiagentové systémy a AI architektúra na mieru pre firmy.**
 
 ---
 

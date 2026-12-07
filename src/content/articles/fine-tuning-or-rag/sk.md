@@ -158,7 +158,7 @@ Dokumentácia Microsoftu podobne opisuje RAG ako spôsob, ako pracovať s novým
 
 ---
 
-## Na čo je teda fine-tuning vlastne dobrý?
+## Na čo je teda fine-tuning dobrý?
 
 Fine-tuning znamená vziať už predtrénovaný model a ďalej ho trénovať na cielených príkladoch.
 
@@ -395,7 +395,7 @@ Začal by som:
 2. vhodným modelom,
 3. RAG,
 4. vyhodnotením,
-5. fine-tuningom, len ak výsledky ukážu, že je naozaj potrebný.
+5. fine-tuningom, len ak výsledky ukážu, že je potrebný.
 
 Dôvod je jednoduchý.
 
@@ -453,7 +453,7 @@ Niekedy fine-tuning.
 
 Niekedy kombinácia.
 
-**softwaredevelopment.hu — AI riešenia pre firmy: RAG, integrácia LLM, automatizácia a AI systémy na mieru.**
+**softwaredevelopment.hu: AI riešenia pre firmy: RAG, integrácia LLM, automatizácia a AI systémy na mieru.**
 
 ---
 

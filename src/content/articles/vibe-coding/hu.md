@@ -36,8 +36,6 @@ A kifejezés olyan fejlesztési módszerre utal, amelyben a felhasználó termé
 
 Egy 2025-ös empirikus kutatás szerint a vibe coding során a fejlesztők ismétlődő ciklusokban dolgoznak: promptot adnak, megvizsgálják az eredményt, futtatják az alkalmazást, majd javításokat kérnek vagy módosítanak. A kutatás egyik fontos következtetése, hogy a programozási tudás nem tűnik el, hanem részben áthelyeződik a kód értékelésére, hibakeresésre és döntéshozatalra. [arXiv – Vibe coding: programming through conversation with artificial intelligence](https://arxiv.org/abs/2506.23253)
 
-Ez a különbség nagyon fontos.
-
 **Az AI képes lehet helyetted kódot írni. Ettől még nem biztos, hogy képes helyetted eldönteni, milyen szoftvert kell építeni.**
 
 ---
@@ -383,7 +381,7 @@ Különösen érzékeny:
 
 Egy jó alapelv:
 
-> **Az AI csak annyi hozzáférést kapjon, amennyi az adott feladathoz ténylegesen szükséges.**
+> **Az AI csak annyi hozzáférést kapjon, amennyi az adott feladathoz szükséges.**
 
 Ha prototípust készítesz, dolgozz fejlesztői vagy tesztkörnyezetben.
 
@@ -627,7 +625,7 @@ A kérdés ezért egyre kevésbé az lesz:
 
 Ez a különbség választja el a gyors prototípust a megbízható szoftvertől.
 
-**softwaredevelopment.hu — AI-assisted fejlesztés, prototípusok, MVP-k és professzionális egyedi szoftverek vállalkozásoknak.**
+**softwaredevelopment.hu: AI-assisted fejlesztés, prototípusok, MVP-k és professzionális egyedi szoftverek vállalkozásoknak.**
 
 ---
 

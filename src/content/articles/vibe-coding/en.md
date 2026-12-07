@@ -38,8 +38,6 @@ The term describes a development approach in which people use natural language t
 
 A 2025 empirical study found that vibe coding involves iterative cycles of prompting, inspecting the result, running the application and then asking the AI to modify it or making manual changes. One of its key findings was that programming expertise does not disappear; some of it shifts towards evaluating generated code, debugging and deciding when human intervention is necessary. [arXiv – Vibe coding: programming through conversation with artificial intelligence](https://arxiv.org/abs/2506.23253)
 
-That distinction matters.
-
 **AI can write a lot of the code for you. That does not mean it can automatically decide what software you should build.**
 
 ---

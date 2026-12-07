@@ -199,7 +199,7 @@ Aktuálne usmernenie NAV uvádza, že systém Online Invoice slúži na povinné
 
 Pri e-shope rýchlo vyvstane ďalšia otázka:
 
-> Ako sa z objednávky v skutočnosti stane balík?
+> Ako sa z objednávky stane balík?
 
 API poskytovateľa doručovacích služieb môže e-shopu alebo back-office systému umožniť priamo komunikovať s prepravcom.
 
@@ -509,7 +509,7 @@ Pýtajte sa aj, **ako dokáže spolupracovať s ostatnými systémami, ktoré u�
 
 Nie sú to len otázky pre vývojárov. Systém, ktorý sa dá ľahko integrovať, môže výrazne uľahčiť budúcu automatizáciu, rast aj nové digitálne služby.
 
-**softwaredevelopment.hu — Prepájanie webov, e-shopov a firemných systémov cez API.**
+**softwaredevelopment.hu: Prepájanie webov, e-shopov a firemných systémov cez API.**
 
 ---
 

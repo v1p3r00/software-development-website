@@ -19,7 +19,7 @@ It does not automatically know:
 - your pricing rules,
 - or what is written in a private company handbook.
 
-This is where **RAG, or Retrieval-Augmented Generation**, comes in.
+**RAG, or Retrieval-Augmented Generation**, solves this problem.
 
 The basic idea is straightforward: instead of relying only on what the model learned during training, the system retrieves relevant information from an external knowledge source and gives that information to the LLM before it generates its answer. ([arxiv.org](https://arxiv.org/abs/2005.11401))
 

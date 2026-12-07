@@ -220,7 +220,7 @@ export const CHECKS: Record<CheckId, CheckText> = {
   reachable: {
     name: { en: 'Page loads', hu: 'Az oldal betölt', sk: 'Stránka sa načíta' },
     bad: { en: 'The address returned an error instead of the page.', hu: 'A cím az oldal helyett hibát adott vissza.', sk: 'Adresa namiesto stránky vrátila chybu.' },
-    fix: { en: 'Check the hosting and the address; visitors and Google see the same error.', hu: 'Érdemes megnézni a tárhelyet és a címet — a látogatók és a Google is ugyanezt a hibát látják.', sk: 'Skontrolujte hosting a adresu — návštevníci aj Google vidia rovnakú chybu.' },
+    fix: { en: 'Check the hosting and the address; visitors and Google see the same error.', hu: 'Érdemes megnézni a tárhelyet és a címet. A látogatók és a Google is ugyanezt a hibát látják.', sk: 'Skontrolujte hosting a adresu. Návštevníci aj Google vidia rovnakú chybu.' },
   },
   https: {
     name: { en: 'Secure connection (HTTPS)', hu: 'Biztonságos kapcsolat (HTTPS)', sk: 'Zabezpečené pripojenie (HTTPS)' },
@@ -244,7 +244,7 @@ export const CHECKS: Record<CheckId, CheckText> = {
   },
   nosniff: {
     name: { en: 'X-Content-Type-Options', hu: 'X-Content-Type-Options', sk: 'X-Content-Type-Options' },
-    bad: { en: 'Browsers may guess file types, a small but avoidable risk.', hu: 'A böngészők találgathatják a fájltípusokat — kicsi, de elkerülhető kockázat.', sk: 'Prehliadače môžu typy súborov hádať — malé, ale zbytočné riziko.' },
+    bad: { en: 'Browsers may guess file types, a small but avoidable risk.', hu: 'A böngészők találgathatják a fájltípusokat. Ez kicsi, de elkerülhető kockázat.', sk: 'Prehliadače môžu typy súborov hádať. Je to malé, ale zbytočné riziko.' },
     fix: { en: 'Send “X-Content-Type-Options: nosniff”.', hu: '„X-Content-Type-Options: nosniff” fejléc.', sk: 'Posielajte hlavičku „X-Content-Type-Options: nosniff“.' },
   },
   frame: {
@@ -264,8 +264,8 @@ export const CHECKS: Record<CheckId, CheckText> = {
   },
   title: {
     name: { en: 'Page title', hu: 'Oldalcím', sk: 'Titulok stránky' },
-    bad: { en: 'The title is missing or a poor length; it is the headline of your result on Google.', hu: 'A cím hiányzik vagy nem jó hosszúságú — ez a találat címe a Google-ben.', sk: 'Titulok chýba alebo nemá vhodnú dĺžku — práve on je nadpisom vášho výsledku v Googli.' },
-    fix: { en: 'Write a 30–60 character title with what you do and where, e.g. “Dental clinic in Szeged — Name”.', hu: '30–60 karakteres cím arról, mit és hol csinálsz, pl. „Fogászat Szegeden — Név”.', sk: 'Napíšte titulok s dĺžkou 30–60 znakov o tom, čo robíte a kde, napr. „Zubná ambulancia v Nitre — Názov“.' },
+    bad: { en: 'The title is missing or a poor length; it is the headline of your result on Google.', hu: 'A cím hiányzik vagy nem jó hosszúságú, pedig ez a találat címe a Google-ben.', sk: 'Titulok chýba alebo nemá vhodnú dĺžku, pritom práve on je nadpisom vášho výsledku v Googli.' },
+    fix: { en: 'Write a 30–60 character title with what you do and where, e.g. “Dental clinic in Szeged | Name”.', hu: '30–60 karakteres cím arról, mit és hol csinálsz, pl. „Fogászat Szegeden | Név”.', sk: 'Napíšte titulok s dĺžkou 30–60 znakov o tom, čo robíte a kde, napr. „Zubná ambulancia v Nitre | Názov“.' },
   },
   description: {
     name: { en: 'Meta description', hu: 'Meta leírás', sk: 'Meta popis' },
@@ -289,7 +289,7 @@ export const CHECKS: Record<CheckId, CheckText> = {
   },
   robots: {
     name: { en: 'robots.txt', hu: 'robots.txt', sk: 'robots.txt' },
-    bad: { en: 'The robots.txt file is missing, or it blocks search engines from the whole site.', hu: 'A robots.txt hiányzik — vagy az egész oldalt letiltja a keresők elől.', sk: 'Súbor robots.txt chýba — alebo vyhľadávačom blokuje celý web.' },
+    bad: { en: 'The robots.txt file is missing, or it blocks search engines from the whole site.', hu: 'A robots.txt hiányzik, vagy az egész oldalt letiltja a keresők elől.', sk: 'Súbor robots.txt chýba alebo vyhľadávačom blokuje celý web.' },
     fix: { en: 'Publish a robots.txt that allows crawling and lists the sitemap.', hu: 'Olyan robots.txt, ami engedi a feltérképezést és megadja az oldaltérképet.', sk: 'Zverejnite robots.txt, ktorý povoľuje prehľadávanie a uvádza mapu stránok.' },
   },
   sitemap: {
@@ -329,7 +329,7 @@ export const CHECKS: Record<CheckId, CheckText> = {
   },
   performance: {
     name: { en: 'Google PageSpeed (mobile)', hu: 'Google PageSpeed (mobil)', sk: 'Google PageSpeed (mobil)' },
-    bad: { en: 'Google rates the mobile experience as slow; slow pages lose visitors and rank lower.', hu: 'A Google lassúnak értékeli a mobilos élményt — a lassú oldal látogatókat veszít és hátrébb kerül.', sk: 'Google hodnotí mobilnú verziu ako pomalú — pomalé stránky strácajú návštevníkov a umiestňujú sa nižšie.' },
+    bad: { en: 'Google rates the mobile experience as slow; slow pages lose visitors and rank lower.', hu: 'A Google lassúnak értékeli a mobilos élményt, és a lassú oldal látogatókat veszít és hátrébb kerül.', sk: 'Google hodnotí mobilnú verziu ako pomalú a pomalé stránky strácajú návštevníkov a umiestňujú sa nižšie.' },
     fix: { en: 'Lighter images (WebP/AVIF), fewer scripts, caching and a modern build usually fix most of it.', hu: 'Könnyebb képek (WebP/AVIF), kevesebb szkript, gyorsítótár és modern felépítés többnyire megoldja.', sk: 'Ľahšie obrázky (WebP/AVIF), menej skriptov, cache a moderný build zvyčajne vyriešia väčšinu problémov.' },
   },
   lcp: {
@@ -344,7 +344,7 @@ export const CHECKS: Record<CheckId, CheckText> = {
   },
   size: {
     name: { en: 'Page size (HTML)', hu: 'Oldalméret (HTML)', sk: 'Veľkosť stránky (HTML)' },
-    bad: { en: 'The page’s HTML alone is heavy, often a sign of a bloated theme or page builder.', hu: 'Már maga a HTML is nehéz — gyakran túlzsúfolt sablon vagy oldalépítő jele.', sk: 'Už samotné HTML stránky je ťažké — často je to znak preplnenej šablóny alebo page buildera.' },
+    bad: { en: 'The page’s HTML alone is heavy, often a sign of a bloated theme or page builder.', hu: 'Már maga a HTML is nehéz, ami gyakran túlzsúfolt sablon vagy oldalépítő jele.', sk: 'Už samotné HTML stránky je ťažké, čo je často znak preplnenej šablóny alebo page buildera.' },
     fix: { en: 'Leaner templates and moving inline code into cached files.', hu: 'Karcsúbb sablon és a beágyazott kód gyorsítótárazható fájlokba szervezése.', sk: 'Štíhlejšie šablóny a presun vloženého kódu do súborov, ktoré sa dajú cachovať.' },
   },
   compression: {
@@ -403,24 +403,24 @@ export const CAT_NAMES: Record<Cat, L10n> = {
 };
 
 export const GRADE_TEXT: Record<Report['grade'], L10n> = {
-  A: { en: 'Excellent: only fine-tuning left.', hu: 'Kiváló — csak finomhangolás maradt.', sk: 'Výborné — zostáva už len doladenie.' },
+  A: { en: 'Excellent: only fine-tuning left.', hu: 'Kiváló: csak finomhangolás maradt.', sk: 'Výborné: zostáva už len doladenie.' },
   B: { en: 'Good, with a few things worth fixing.', hu: 'Jó, néhány javítanivalóval.', sk: 'Dobré, s niekoľkými vecami, ktoré sa oplatí opraviť.' },
-  C: { en: 'Average: visitors and Google notice the gaps.', hu: 'Átlagos — a látogatók és a Google is észreveszik a hiányosságokat.', sk: 'Priemerné — nedostatky si všímajú návštevníci aj Google.' },
-  D: { en: 'Weak: the site is likely costing you customers.', hu: 'Gyenge — az oldal valószínűleg ügyfeleket veszít.', sk: 'Slabé — web vás pravdepodobne pripravuje o zákazníkov.' },
-  F: { en: 'Poor: a rebuild would pay off quickly.', hu: 'Rossz — egy modern újraépítés gyorsan megtérülne.', sk: 'Zlé — moderná prestavba by sa rýchlo vrátila.' },
+  C: { en: 'Average: visitors and Google notice the gaps.', hu: 'Átlagos: a látogatók és a Google is észreveszik a hiányosságokat.', sk: 'Priemerné: nedostatky si všímajú návštevníci aj Google.' },
+  D: { en: 'Weak: the site is likely costing you customers.', hu: 'Gyenge: az oldal valószínűleg ügyfeleket veszít.', sk: 'Slabé: web vás pravdepodobne pripravuje o zákazníkov.' },
+  F: { en: 'Poor: a rebuild would pay off quickly.', hu: 'Rossz: egy újraépítés gyorsan megtérülne.', sk: 'Zlé: prestavba by sa rýchlo vrátila.' },
 };
 
 export const CHECK_SEO: Record<Lang, { title: string; description: string }> = {
   en: {
     title: 'Free website check: speed, SEO, mobile and security | softwaredevelopment.hu',
-    description: 'Type in your website address and get an instant report: Google PageSpeed, SEO basics, mobile readiness, HTTPS and security headers — with a plain-language fix for each issue.',
+    description: 'Type in your website address and get an instant report: Google PageSpeed, SEO basics, mobile readiness, HTTPS and security headers, with a plain-language fix for each issue.',
   },
   hu: {
     title: 'Ingyenes weboldal-ellenőrzés: sebesség, SEO, mobil és biztonság | softwaredevelopment.hu',
-    description: 'Írd be a weboldalad címét, és azonnal kapsz egy jelentést: Google PageSpeed, SEO-alapok, mobilbarátság, HTTPS és biztonsági fejlécek — minden hibához érthető javítási javaslattal.',
+    description: 'Írd be a weboldalad címét, és azonnal kapsz egy jelentést: Google PageSpeed, SEO-alapok, mobilbarátság, HTTPS és biztonsági fejlécek, minden hibához érthető javítási javaslattal.',
   },
   sk: {
     title: 'Bezplatná kontrola webu: rýchlosť, SEO, mobil a bezpečnosť | softwaredevelopment.hu',
-    description: 'Zadajte adresu svojho webu a okamžite dostanete správu: Google PageSpeed, základy SEO, prispôsobenie pre mobily, HTTPS a bezpečnostné hlavičky — ku každému problému zrozumiteľný návrh riešenia.',
+    description: 'Zadajte adresu svojho webu a okamžite dostanete správu: Google PageSpeed, základy SEO, prispôsobenie pre mobily, HTTPS a bezpečnostné hlavičky, ku každému problému so zrozumiteľným návrhom riešenia.',
   },
 };

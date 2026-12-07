@@ -78,7 +78,7 @@ Jeden z najčastejších slabých promptov znie:
 Napíš niečo o mojom webe.
 ```
 
-Čo o tom AI vlastne vie?
+Čo o tom AI vie?
 
 Veľa nie.
 
@@ -691,7 +691,7 @@ Prompt engineering teda v skutočnosti nie je o „oklamaní AI“.
 
 A čím dôležitejšia je úloha, tým viac by ste mali prompt vnímať ako špecifikáciu, nie ako ležérnu otázku.
 
-**softwaredevelopment.hu — AI integrácia, automatizácia a AI riešenia na mieru pre firmy.**
+**softwaredevelopment.hu: AI integrácia, automatizácia a AI riešenia na mieru pre firmy.**
 
 ---
 

@@ -216,7 +216,7 @@ A Google Cloud Well-Architected Framework például külön kezeli a megbízhat�
 
 A költség sok szolgáltatásnál a használattól függ. A Google Cloud például pay-as-you-go árazást alkalmaz, és a szolgáltatások árát külön kell figyelembe venni. [Google Cloud – Pricing](https://cloud.google.com/pricing)
 
-Egy rosszul megtervezett cloud környezetben könnyű olyan szolgáltatásokat használni, amelyekre valójában nincs szükséged.
+Egy rosszul megtervezett cloud környezetben könnyű olyan szolgáltatásokat használni, amelyekre nincs szükséged.
 
 ---
 
@@ -348,8 +348,6 @@ Egy saját szerver esetében pedig neked kell megszervezned az infrastruktúra �
 ---
 
 ## A backup nem ugyanaz, mint a szerver
-
-Ez kritikus különbség.
 
 Ha van egy szervered és azon van egy backup mappa, az még nem feltétlenül jelent megfelelő biztonsági mentést.
 
@@ -647,7 +645,7 @@ Ha viszont egy óra kiesés is komoly pénzügyi veszteséget jelent, akkor már
 
 A legtöbb kisvállalkozásnak nem saját szerverparkra van szüksége. Sok esetben egy jó shared hosting, VPS vagy menedzselt cloud szolgáltatás egyszerűbb és biztonságosabban üzemeltethető.
 
-**softwaredevelopment.hu — Nem az a kérdés, hogy cloud vagy saját szerver a „jobb”. Az a kérdés, hogy mennyi infrastruktúrára van valóban szükséged, és ki fogja működtetni.**
+**softwaredevelopment.hu: Mielőtt a cloud és a saját szerver között döntesz, döntsd el, mennyi infrastruktúrára van szükséged, és ki fogja működtetni.**
 
 ---
 

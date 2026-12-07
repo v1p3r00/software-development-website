@@ -17,4 +17,4 @@ Szövegtörzs. Rövid bekezdések, ahol segít, felsorolás:
 
 ## Még egy alcím
 
-Zárd azzal, mi legyen a következő lépés — például vedd fel velem a kapcsolatot.
+Zárd azzal, mi legyen a következő lépés, például hogyan vegye fel veled a kapcsolatot.

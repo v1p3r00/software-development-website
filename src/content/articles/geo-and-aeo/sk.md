@@ -82,15 +82,13 @@ Usmernenia Google pre funkcie generatívnej AI naďalej zdôrazňujú známe zá
 
 [Google Search Central – Optimizing your website for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 
-Tento rozdiel je dôležitý.
-
 **Kvôli existencii AI Search nemusíte zahodiť svoju SEO stratégiu.**
 
 Treba ju rozšíriť o otázku, či je váš obsah ľahko zrozumiteľný a použiteľný aj pre AI systémy.
 
 ---
 
-## Čo teda skutočne pomáha?
+## Čo teda pomáha?
 
 Väčšinou tie isté veci, vďaka ktorým je web užitočný pre ľudí.
 
@@ -568,9 +566,9 @@ Oveľa lepší východiskový bod je preto prekvapivo jednoduchý:
 
 Je to menej vzrušujúce než „tajný GEO trik“.
 
-Je to však oveľa bližšie k tomu, čo aktuálna oficiálna dokumentácia a výskum skutočne podporujú.
+Je to však oveľa bližšie k tomu, čo aktuálna oficiálna dokumentácia a výskum podporujú.
 
-**softwaredevelopment.hu — Weby pripravené na AI Search, odborná obsahová stratégia a moderné SEO riešenia pre firmy.**
+**softwaredevelopment.hu: Weby pripravené na AI Search, odborná obsahová stratégia a moderné SEO riešenia pre firmy.**
 
 ---
 

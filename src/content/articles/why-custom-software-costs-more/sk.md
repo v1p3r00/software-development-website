@@ -242,7 +242,7 @@ Tento presun zodpovednosti je jednou z vecí, za ktoré v predplatnom platíte.
 
 Pri aplikácii na mieru je dôležitá jedna otázka:
 
-> „Kto softvér vlastne vlastní?“
+> „Kto softvér vlastní?“
 
 Zmluva o vývoji automaticky nezodpovie všetky jej aspekty.
 
@@ -492,7 +492,7 @@ Hotová aplikácia je často rozumnou voľbou.
 
 Softvér na mieru je presvedčivejší, keď flexibilita, automatizácia, kontrola alebo jedinečná obchodná logika majú väčšiu hodnotu než nižšia počiatočná cena hotového produktu.
 
-**softwaredevelopment.hu — Webové aplikácie na mieru, firemné systémy a integrácie pre rastúce firmy.**
+**softwaredevelopment.hu: Webové aplikácie na mieru, firemné systémy a integrácie pre rastúce firmy.**
 
 ---
 

@@ -284,8 +284,6 @@ Lehet, hogy optimalizálni kell a meglévőt.
 
 ## Weboldal nélkül is lehet vállalkozást építeni
 
-Ez fontos.
-
 A weboldal nem kötelező kellék.
 
 Egy vállalkozás működhet:
@@ -358,4 +356,4 @@ Vagy van weboldalad, de nem hozza azt, amit szeretnél?
 
 Segítünk meghatározni, hogy egy egyszerű weboldalra, egyedi fejlesztésre, webshopra vagy komplex digitális rendszerre van-e szükséged.
 
-**softwaredevelopment.hu — Weboldalak és digitális megoldások valódi üzleti célokra.**
+**softwaredevelopment.hu: Weboldalak és digitális megoldások valódi üzleti célokra.**

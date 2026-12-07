@@ -317,7 +317,7 @@ De ha ugyanaz a kampány:
 
 akkor már teljesen más üzleti képet kapsz.
 
-A pontos értékeléshez ismerned kell az ügyfélszerzés költségét, az ügyfél értékét és azt, hogy a leadekből ténylegesen hány vásárló lesz.
+A pontos értékeléshez ismerned kell az ügyfélszerzés költségét, az ügyfél értékét és azt, hogy a leadekből hány vásárló lesz.
 
 ---
 
@@ -398,7 +398,7 @@ Ha kevés érdeklődőd van a Google-ből, ne feltétlenül azzal kezdd, hogy SE
 
 A jó stratégia nem attól jó, hogy valamelyik csatornára minél többet költesz. **Attól jó, hogy az adott csatorna illeszkedik a vállalkozásod céljához és mérhető üzleti eredményt tudsz kapcsolni hozzá.**
 
-**softwaredevelopment.hu — Weboldalak, SEO és mérhető digitális megoldások magyar vállalkozások számára.**
+**softwaredevelopment.hu: Weboldalak, SEO és mérhető digitális megoldások magyar vállalkozások számára.**
 
 ---
 

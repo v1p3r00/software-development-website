@@ -36,8 +36,6 @@ Egy ponton már nem az Excel segíti a vállalkozást.
 
 ## Az Excel önmagában nem probléma
 
-Fontos különbséget tenni.
-
 Nem attól „rossz” egy Excel-folyamat, hogy Excelben működik.
 
 Ha egy munkatárs havonta egyszer készít egy egyszerű kimutatást, nincs feltétlenül szükség külön vállalati rendszerre.
@@ -586,7 +584,7 @@ Hanem egy olyan üzleti folyamatról, amelynek a működése egy ember fejében 
 
 Ilyenkor nem feltétlenül kell azonnal többmilliós vállalati rendszert építeni. Először érdemes feltérképezni a folyamatot, az adatokat és a valódi problémákat, majd kiválasztani, hogy kész SaaS, low-code vagy egyedi fejlesztés illik hozzá.
 
-**softwaredevelopment.hu — Az Excel nem ellenség. Akkor válik problémává, amikor már egy teljes üzleti folyamatot próbálsz egy táblázattal működtetni.**
+**softwaredevelopment.hu: Az Excel jól működik, amíg nem egy teljes üzleti folyamatot próbálsz egy táblázattal működtetni.**
 
 ---
 

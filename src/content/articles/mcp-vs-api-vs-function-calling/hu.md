@@ -593,7 +593,7 @@ A három technológia nem feltétlenül egymás konkurense.
 
 Ha ezt a három réteget külön kezeled, sokkal könnyebb lesz megtervezni egy AI-agent vagy vállalati AI-rendszer architektúráját.
 
-**softwaredevelopment.hu — AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
+**softwaredevelopment.hu: AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
 
 ---
 

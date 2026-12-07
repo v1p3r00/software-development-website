@@ -379,4 +379,4 @@ Nem minden rendszert kell microservice-ekre bontani.
 
 Segítünk feltérképezni a jelenlegi architektúrát, azonosítani a technikai problémákat, és meghatározni, hogy **refactoring, replatforming, rearchitecting vagy fokozatos kiváltás** lehet-e a megfelelő irány.
 
-**softwaredevelopment.hu — Legacy rendszerek modernizációja, lépésről lépésre.**
+**softwaredevelopment.hu: Legacy rendszerek modernizációja, lépésről lépésre.**

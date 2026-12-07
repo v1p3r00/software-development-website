@@ -393,7 +393,7 @@ Ha ez stabilan működik, lehet továbblépni:
 6. Magas kockázat → emberi jóváhagyás
 ```
 
-**Az agent nem egyszerűen egy „okosabb chatbot”. Inkább egy AI-val vezérelt szoftveres munkafolyamat, amely képes információt gyűjteni, döntéseket hozni és műveleteket végrehajtani.**
+**Az agent egy AI-val vezérelt szoftveres munkafolyamat, amely képes információt gyűjteni, döntéseket hozni és műveleteket végrehajtani.**
 
 A valódi üzleti érték pedig nem abból származik, hogy egy rendszer agentnek nevezi magát, hanem abból, hogy egy jól kiválasztott folyamatot kevesebb manuális munkával, megfelelő kontroll mellett képes végigvinni.
 
@@ -403,7 +403,7 @@ Ha van a cégedben olyan folyamat, amely több rendszer között mozog, sok ism�
 
 A következő kérdés már nem az, hogy „kell-e AI”, hanem az, hogy **melyik konkrét feladatnál tud valódi munkát elvégezni úgy, hogy közben a kontroll is megmaradjon.**
 
-**softwaredevelopment.hu — AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
+**softwaredevelopment.hu: AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
 
 ---
 

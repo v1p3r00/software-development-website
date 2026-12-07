@@ -22,7 +22,7 @@ Ilyenkor nem feltétlenül egy újabb toolra van szüksége.
 
 **Lehet, hogy egy másik agenthez kell fordulnia.**
 
-Itt jön képbe az **Agent2Agent Protocol, röviden A2A**.
+Erre készült az **Agent2Agent Protocol, röviden A2A**.
 
 Az A2A egy nyílt szabvány, amelynek célja, hogy különböző AI agentek kommunikálhassanak és együttműködhessenek egymással, akár akkor is, ha más frameworkben, más programozási nyelven vagy más gyártó infrastruktúráján futnak. Az A2A-t eredetileg a Google fejlesztette, majd a Linux Foundation keretében folytatódik a projekt. A jelenlegi hivatalos specifikáció 1.0.0 verziójú. ([A2A Protocol](https://a2a-protocol.org/v1.0.0/), [Google Developers Blog](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/))
 
@@ -610,7 +610,7 @@ Agent A
 
 Ez lehet az egyik fontos építőköve annak a világnak, ahol nem egyetlen „mindent tudó” AI dolgozik, hanem több specializált agent működik együtt egy közös célon.
 
-**softwaredevelopment.hu — AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
+**softwaredevelopment.hu: AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
 
 ---
 

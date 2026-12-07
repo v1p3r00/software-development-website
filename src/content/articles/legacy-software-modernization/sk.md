@@ -379,4 +379,4 @@ A nie každý problém treba riešiť naraz.
 
 Pomôžem vám zmapovať súčasnú architektúru, identifikovať technické problémy a určiť, či je správnym smerom **refaktoring, replatforming, prepracovanie architektúry alebo postupná náhrada**.
 
-**softwaredevelopment.hu — Modernizácia legacy systémov krok za krokom.**
+**softwaredevelopment.hu: Modernizácia legacy systémov krok za krokom.**

@@ -127,7 +127,7 @@ Dokumentumok
 └── Egyéb
 ```
 
-**A cél nem pusztán az, hogy a fájlok online legyenek, hanem hogy a megfelelő ügyfél a megfelelő fájlokat lássa.**
+**A cél az, hogy a megfelelő ügyfél a megfelelő fájlokat lássa.**
 
 Ez már hozzáférés-kezelési kérdés is.
 
@@ -272,7 +272,7 @@ A Salesforce például a customer portal egyik céljaként az önkiszolgálást 
 
 ---
 
-## Mikor van tényleg szükség rá?
+## Mikor van szükség rá?
 
 Nem minden vállalkozásnak kell ügyfélportál.
 
@@ -472,7 +472,7 @@ https://pelda.hu/uploads/szerzodes-123.pdf
 
 és azt feltételezni, hogy csak az fér hozzá, aki ismeri a linket.
 
-A rendszernek ellenőriznie kell, hogy az adott felhasználónak valóban joga van-e hozzáférni a dokumentumhoz.
+A rendszernek ellenőriznie kell, hogy az adott felhasználónak joga van-e hozzáférni a dokumentumhoz.
 
 A hozzáférési szabályokat a backendnek is ellenőriznie kell, nem csak a frontendnek. Az OWASP hozzáférés-kezelési ajánlásai is a jogosultságok következetes szerveroldali érvényesítését és a legkisebb szükséges jogosultság elvét hangsúlyozzák.
 
@@ -583,7 +583,7 @@ Nem feltétlenül kell sajátot fejleszteni. Ha egy kész CRM vagy ügyfélszolg
 
 Ha viszont a vállalkozásodnak saját folyamatai, több háttérrendszere és speciális ügyfélélménye van, akkor egy egyedi portál már sokkal több lehet egyszerű dokumentumtárnál: **a vállalkozás digitális ügyfélkapcsolati felületévé válhat.**
 
-**softwaredevelopment.hu — Egy jó ügyfélportál nem egy újabb felület. Hanem egy hely, ahol az ügyfél végre megtalálja azt, amiért egyébként e-mailt írna.**
+**softwaredevelopment.hu: Egy jó ügyfélportál az a hely, ahol az ügyfél megtalálja azt, amiért egyébként e-mailt írna.**
 
 ---
 

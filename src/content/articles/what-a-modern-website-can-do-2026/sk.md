@@ -22,7 +22,7 @@ Pre malú firmu je užitočnejšia otázka:
 
 ---
 
-## Čo dnes vlastne znamená „moderný web“?
+## Čo dnes znamená „moderný web“?
 
 Moderný web nemusí byť ten vizuálne najpôsobivejší.
 
@@ -52,7 +52,7 @@ V tomto modeli web nie je koncom procesu.
 
 ---
 
-## AI a chatboty: naozaj ich potrebujete?
+## AI a chatboty: ich potrebujete?
 
 V roku 2026 už AI nie je len marketingový módny pojem.
 
@@ -84,7 +84,7 @@ Nie je užitočná len preto, že má v popise „AI“.
 
 ---
 
-## Kedy môže chatbot naozaj pomôcť?
+## Kedy môže chatbot pomôcť?
 
 Chatbot môže dobre fungovať, keď firma dostáva veľa opakujúcich sa otázok.
 
@@ -361,7 +361,7 @@ Možno potrebuje lepšie fotografie produktov.
 
 Možno nepotrebuje chatbot.
 
-Možno potrebuje dobre viditeľné telefónne číslo a kontaktný formulár, ktorý naozaj funguje.
+Možno potrebuje dobre viditeľné telefónne číslo a kontaktný formulár, ktorý funguje.
 
 **Hodnota technológie nezávisí od toho, aká je zložitá.**
 
@@ -460,7 +460,7 @@ Začnite otázkou, **kde vaša firma stráca čas, peniaze alebo potenciálnych 
 
 Moderný web nie je moderný preto, že má veľa funkcií. Je moderný preto, že technológia podporuje podnikanie, namiesto toho, aby sa sama stala podnikaním.
 
-**softwaredevelopment.hu — Weby a digitálne systémy, v ktorých je technológia obchodným nástrojom, nie cieľom.**
+**softwaredevelopment.hu: Weby a digitálne systémy postavené ako obchodné nástroje.**
 
 ---
 

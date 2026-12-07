@@ -347,8 +347,6 @@ With an on-premise server, even more of those responsibilities fall directly on 
 
 ## A backup is not the same thing as the server
 
-This distinction is critical.
-
 If you have a server with a backup folder on that same server, you do not necessarily have a resilient backup strategy.
 
 What happens if:

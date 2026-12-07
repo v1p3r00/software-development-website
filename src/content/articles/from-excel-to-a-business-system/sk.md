@@ -36,8 +36,6 @@ V istom momente už Excel firme nepomáha.
 
 ## Problémom nie je samotný Excel
 
-Tento rozdiel je dôležitý.
-
 Proces nie je automaticky zlý len preto, že využíva Excel.
 
 Ak jeden zamestnanec raz mesačne pripraví jednoduchý report, nemusí existovať dôvod nahrádzať ho samostatným podnikovým systémom.
@@ -255,7 +253,7 @@ Ak sú odpovede čoraz nepríjemnejšie, možno je čas na ďalší krok.
 
 Keď firma Excel prerastie, mnohí okamžite myslia na vývoj vlastnej aplikácie.
 
-V skutočnosti existujú najmenej tri bežné cesty.
+Existujú najmenej tri bežné cesty.
 
 ### 1. Hotové SaaS riešenie
 
@@ -579,7 +577,7 @@ Máte proces, ktorého fungovanie je ukryté v hlave jedného človeka a v jedne
 
 To neznamená, že okamžite potrebujete drahý rozsiahly podnikový systém. Začnite zmapovaním procesu, pochopením dát a pomenovaním skutočných problémov. Potom sa rozhodnite, či je vhodné hotové SaaS riešenie, low-code alebo softvér na mieru.
 
-**softwaredevelopment.hu — Excel nie je nepriateľ. Problémom sa stáva vtedy, keď sa z tabuľky snažíte riadiť celý firemný proces.**
+**softwaredevelopment.hu: Excel funguje dobre, kým sa z tabuľky nesnažíte riadiť celý firemný proces.**
 
 ---
 

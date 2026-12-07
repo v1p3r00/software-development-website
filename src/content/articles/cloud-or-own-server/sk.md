@@ -8,7 +8,7 @@ image: /articles/cloud-or-own-server/share.jpg
 
 Keď firma potrebuje web, e-shop alebo vlastný podnikový systém, skôr či neskôr príde na rad jedna otázka:
 
-> **Kde to vlastne bude bežať?**
+> **Kde to bude bežať?**
 
 Na lacnom zdieľanom hostingu?
 
@@ -24,11 +24,11 @@ Jediná správna odpoveď neexistuje.
 
 Infraštruktúru by ste si nemali vyberať podľa toho, ktorá možnosť znie modernejšie.
 
-**Mali by ste ju vyberať podľa toho, koľko kontroly, výkonu, flexibility a prevádzkovej zodpovednosti vaša firma skutočne potrebuje.**
+**Mali by ste ju vyberať podľa toho, koľko kontroly, výkonu, flexibility a prevádzkovej zodpovednosti vaša firma potrebuje.**
 
 ---
 
-## Najprv: čo vlastne znamená „cloud“?
+## Najprv: čo znamená „cloud“?
 
 Cloud neznamená, že niečo jednoducho existuje „niekde na internete“.
 
@@ -347,8 +347,6 @@ Pri on-premise serveri padá ešte viac tejto zodpovednosti priamo na samotnú o
 
 ## Záloha nie je to isté ako server
 
-Tento rozdiel je zásadný.
-
 Ak máte server a na tom istom serveri priečinok so zálohami, ešte to neznamená, že máte odolnú stratégiu zálohovania.
 
 Čo sa stane, ak:
@@ -643,7 +641,7 @@ Vyberáte dostupnosť, zálohy, monitoring a stratégiu obnovy.
 
 Väčšina malých firiem vlastnú serverovú infraštruktúru nepotrebuje. V mnohých prípadoch je dobrý zdieľaný hosting, VPS alebo spravovaná cloudová infraštruktúra jednoduchšia a ľahšie sa prevádzkuje.
 
-**softwaredevelopment.hu — Otázka neznie, či je „lepší“ cloud alebo vlastný server. Otázka znie, koľko infraštruktúry naozaj potrebujete a kto ju bude prevádzkovať.**
+**softwaredevelopment.hu: Skôr než si vyberiete medzi cloudom a vlastným serverom, rozhodnite, koľko infraštruktúry potrebujete a kto ju bude prevádzkovať.**
 
 ---
 

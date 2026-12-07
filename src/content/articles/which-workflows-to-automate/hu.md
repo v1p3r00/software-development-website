@@ -132,7 +132,7 @@ Adj minden folyamatnak 1–5 pontot:
 
 Ezután nézd meg az eredményt.
 
-**Nem matematikai törvény, csak egy egyszerű priorizálási eszköz.**
+**Kezeld priorizálási eszközként, ne matematikai törvényként.**
 
 A Microsoft automatizálási útmutatói hasonló logika mentén javasolják a folyamatok értékelését: többek között a gyakoriságot, komplexitást, pontosságot, időigényt és várható megtérülést érdemes figyelembe venni.
 
@@ -304,7 +304,7 @@ Az ilyen eszközök tipikusan egy eseményből indulnak, majd előre meghatároz
 
 ## Mennyi pénzt ér az automatizálás?
 
-Itt jön a ROI.
+Erre a kérdésre a ROI ad választ.
 
 Nem kell bonyolult pénzügyi modell.
 
@@ -371,8 +371,6 @@ A Microsoft is azt javasolja, hogy az automatizálás előtt azonosítsuk a redu
 
 ## Nem minden automatizálásnak kell AI
 
-Ez egy fontos különbség.
-
 Ha a feladat:
 
 > „Ha új rendelés érkezik, küldj visszaigazolást.”
@@ -421,7 +419,7 @@ Ezek nem feltétlenül látványosak.
 
 Viszont ha minden nap vagy minden héten lefutnak, folyamatosan értéket teremthetnek.
 
-**Az automatizálás sikere nem attól függ, mennyire látványos a technológia. Hanem attól, hogy mennyi felesleges munkát vesz ki a folyamatból.**
+**Az automatizálás sikerét az méri, mennyi felesleges munkát vesz ki a folyamatból.**
 
 ---
 
@@ -462,7 +460,7 @@ Nem azzal érdemes kezdeni, hogy milyen AI-eszközt vagy automatizációs platfo
 
 Egy jól megválasztott automatizálás lehet nagyon egyszerű is. Ha hetente több órát szabadít fel, csökkenti a hibákat és közben nem vesz el fontos emberi döntéseket, már komoly üzleti értéket teremthet.
 
-**softwaredevelopment.hu — Automatizált üzleti folyamatok tervezése és fejlesztése, a valódi problémákból kiindulva.**
+**softwaredevelopment.hu: Automatizált üzleti folyamatok tervezése és fejlesztése, a valódi problémákból kiindulva.**
 
 ---
 

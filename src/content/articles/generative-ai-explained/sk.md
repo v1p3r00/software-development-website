@@ -6,7 +6,7 @@ date: 2026-10-20 08:00
 image: /articles/generative-ai-explained/share.jpg
 ---
 
-## Čo vlastne znamená generatívna AI?
+## Čo znamená generatívna AI?
 
 Do AI nástroja napíšete napríklad:
 
@@ -314,7 +314,7 @@ Keď sa teda rozprávate s AI asistentom, medzi vaším mikrofónom a výslednou
 
 ---
 
-## Kde to môžu firmy reálne využiť?
+## Kde to môžu firmy využiť?
 
 Samotná technológia ešte nie je obchodnou hodnotou.
 
@@ -363,7 +363,7 @@ Môže pomôcť s:
 - ladením,
 - vysvetľovaním kódu.
 
-**Najsilnejšie firemné využitia zvyčajne nevychádzajú z hesla „poďme niečo urobiť s AI“. Ide o konkrétne procesy, v ktorých sa dá obmedziť zbytočná manuálna práca.**
+**Najsilnejšie firemné využitia sú zvyčajne konkrétne procesy, v ktorých sa dá obmedziť zbytočná manuálna práca.**
 
 ---
 
@@ -437,7 +437,7 @@ Model je len jednou zo súčastí.
 
 ## Jednoduchý mentálny model generatívnej AI
 
-Ak si chcete celú tému udržať v hlave prehľadne, predstavte si ju takto:
+Stručne:
 
 **Text a kód:** jazykový model spracúva tokeny a postupne predpovedá ďalšie tokeny.
 
@@ -463,9 +463,9 @@ Možno váš tím zákazníckej podpory trávi hodiny písaním prvých verzií 
 
 Najlepším východiskovým bodom je zvyčajne samotný proces.
 
-Najprv nájdite časť, ktorá sa opakuje, zaberá veľa času alebo je drahá. Potom zvážte, či je generatívna AI pre túto časť procesu naozaj vhodným nástrojom.
+Najprv nájdite časť, ktorá sa opakuje, zaberá veľa času alebo je drahá. Potom zvážte, či je generatívna AI pre túto časť procesu vhodným nástrojom.
 
-**softwaredevelopment.hu — Ak chcete zistiť, kde môže mať generatívna AI vo vašej firme skutočný, merateľný prínos, začnite problémom, nie najnovším AI nástrojom.**
+**softwaredevelopment.hu: Ak chcete zistiť, kde môže mať generatívna AI vo vašej firme skutočný, merateľný prínos, začnite problémom, nie najnovším AI nástrojom.**
 
 ---
 

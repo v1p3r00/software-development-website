@@ -39,7 +39,7 @@ Možno potrebuje len zistiť:
 
 A keď odpoveď nájde, môže chcieť **urobiť aj ďalší krok**.
 
-Práve tu prichádza na rad myšlienka AI-native webu.
+AI-native web počíta práve s takýmto návštevníkom.
 
 Neznamená to, že weby sa prestanú navrhovať pre ľudí.
 
@@ -47,7 +47,7 @@ Znamená to, že **softvéroví agenti sa stávajú ďalším potenciálnym typo
 
 ---
 
-## Čo vlastne znamená AI-native?
+## Čo znamená AI-native?
 
 AI-native web nie je oficiálny webový štandard.
 
@@ -86,8 +86,6 @@ AI-native web **neznamená písať pre každú stránku špeciálny obsah pre AI
 Aktuálna dokumentácia Google uvádza, že základy SEO platia aj pre vyhľadávacie funkcie poháňané AI: stránky by mali byť prehľadávateľné, dôležitý obsah by mal byť dostupný v textovej podobe, obsah by mal byť užitočný a spoľahlivý a štruktúrované dáta by mali zodpovedať viditeľnému obsahu. [Google Search Central – AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
 
 Google tiež výslovne uvádza, že na to, aby sa stránka mohla zobraziť v AI Overviews alebo AI Mode, nie je potrebné žiadne špeciálne „AI značkovanie“ ani samostatné AI súbory. [Google Search Central – Optimizing your website for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
-
-Tento rozdiel je podstatný.
 
 **Základom webu kompatibilného s AI je stále dobrý web.**
 
@@ -232,7 +230,7 @@ To má k systému pripravenému pre agentov oveľa bližšie než bežný web.
 
 ---
 
-## 6. Tu prichádza na scénu MCP
+## 6. Kam zapadá MCP
 
 Model Context Protocol (MCP) je otvorený protokol, ktorý štandardizuje spôsob, akým sa AI aplikácie pripájajú k nástrojom, dátam a ďalším zdrojom kontextu.
 
@@ -542,7 +540,7 @@ MCP, A2A, llms.txt a podobné iniciatívy potom môžete pridať tam, kde to dá
 
 **Možno to bude to, že popri ľudských návštevníkoch začne na webe aktívne pracovať čoraz viac softvérových agentov.**
 
-**softwaredevelopment.hu — AI-native weby, API, integrácie a firemné systémy pripravené pre agentov.**
+**softwaredevelopment.hu: AI-native weby, API, integrácie a firemné systémy pripravené pre agentov.**
 
 ---
 

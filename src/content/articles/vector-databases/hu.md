@@ -140,8 +140,6 @@ Ez a RAG egyik alapvető építőeleme.
 
 Valójában **bizonyos esetekben megtehetjük**.
 
-Ez nagyon fontos.
-
 A kérdés nem az, hogy:
 
 > „SQL vagy vector database?”
@@ -340,7 +338,7 @@ Egy másik eset:
 
 Itt inkább a jelentés számít.
 
-Ezért használható **hybrid search**, amely kombinálhatja a szemantikus és a klasszikus lexikális keresést.
+Erre való a **hybrid search**, amely kombinálhatja a szemantikus és a klasszikus lexikális keresést.
 
 ```text
                     Keresés
@@ -561,7 +559,7 @@ Nem csak a szerver ára számít, hanem:
 * hibakeresés,
 * fejlesztői idő.
 
-Ezért érdemes a legegyszerűbb olyan architektúrából indulni, amely ténylegesen megoldja a problémát.
+Ezért érdemes a legegyszerűbb olyan architektúrából indulni, amely megoldja a problémát.
 
 ---
 
@@ -639,7 +637,7 @@ A jó architektúra nem attól lesz modern, hogy minél több AI-komponenst tart
 
 **Attól lesz jó, hogy a keresési problémához a lehető legegyszerűbb, mégis megfelelő technológiát választod.**
 
-**softwaredevelopment.hu — AI-megoldások, intelligens keresők és egyedi szoftverek vállalkozások számára.**
+**softwaredevelopment.hu: AI-megoldások, intelligens keresők és egyedi szoftverek vállalkozások számára.**
 
 ---
 

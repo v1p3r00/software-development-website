@@ -76,7 +76,7 @@ A web.dev teljesítményre vonatkozó útmutatói is külön kezelik a szerver v
 
 Ne rögtön tárhelyet válts.
 
-Először mérd meg, hogy valóban a szerver válaszideje-e a probléma.
+Először mérd meg, hogy a szerver válaszideje-e a probléma.
 
 Ha egy egyszerű statikus oldal gyorsan válaszol, de egy adatbázisból épülő oldal lassú, könnyen lehet, hogy nem a hosting a fő gond.
 
@@ -161,7 +161,7 @@ A harmadik féltől származó JavaScript különösen nehéz lehet, mert nem te
 
 Évente legalább egyszer nézd át:
 
-> Ezt a plugint valóban használjuk még?
+> Ezt a plugint használjuk még?
 
 Ha a válasz nem, távolítsd el.
 
@@ -315,7 +315,7 @@ Ez különösen hasznos lehet:
 
 De egy budapesti kisvállalkozás néhány száz látogatójánál nem biztos, hogy ez az első optimalizálási feladat.
 
-**A CDN nem varázspálca. Akkor érdemes használni, ha a konkrét rendszerednél valóban javít a kiszolgáláson.**
+**A CDN akkor segít, ha a konkrét rendszerednél javít a kiszolgáláson.**
 
 ---
 
@@ -370,8 +370,6 @@ A legegyszerűbb kiindulópont a Google PageSpeed Insights.
 Írd be a weboldalad URL-jét, majd nézd meg külön a mobil és desktop eredményeket.
 
 A PageSpeed Insights laboradatokat és, ha rendelkezésre állnak, valós felhasználói adatokat is megjelenít. A valós adatok a Chrome User Experience Reportból, vagyis CrUX-ból származnak. ([Google for Developers – About PageSpeed Insights](https://developers.google.com/speed/docs/insights/v5/about))
-
-Ez fontos különbség.
 
 ### Laboradat
 
@@ -450,7 +448,7 @@ A valódi cél inkább az, hogy:
 
 A PageSpeed Insights maga is hangsúlyozza, hogy az optimalizálási javaslatokat az adott weboldal költségei és várható előnyei alapján érdemes mérlegelni. ([Google – PageSpeed Insights FAQ](https://developers.google.com/speed/docs/insights/faq))
 
-**A gyors weboldal nem egy teszteredmény. Hanem jobb felhasználói élmény.**
+**A teszteredmény csak mérés. A cél a gyorsabb élmény azoknak, akik az oldalt használják.**
 
 ---
 
@@ -494,9 +492,9 @@ Vagy éppen az, hogy semmi nincs megfelelően cache-elve.
 
 A legjobb első lépés általában egy mérés és egy rövid technikai audit.
 
-Nézd meg a PageSpeed Insights eredményét, azonosítsd a legnagyobb problémát, és **először azt javítsd, ami ténylegesen lassítja a felhasználói élményt.**
+Nézd meg a PageSpeed Insights eredményét, azonosítsd a legnagyobb problémát, és **először azt javítsd, ami lassítja a felhasználói élményt.**
 
-**softwaredevelopment.hu — Teljesítményoptimalizálás, webfejlesztés és technikai megoldások magyar vállalkozások számára.**
+**softwaredevelopment.hu: Teljesítményoptimalizálás, webfejlesztés és technikai megoldások magyar vállalkozások számára.**
 
 ---
 

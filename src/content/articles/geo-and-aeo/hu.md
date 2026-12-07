@@ -85,8 +85,6 @@ A Google azt is írja, hogy az AI-alapú keresési funkciókhoz a klasszikus ala
 
 [Google Search Central – Optimizing your website for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 
-Ez fontos.
-
 **Nem kell kidobni a SEO-stratégiádat azért, mert megjelent az AI Search.**
 
 Inkább ki kell egészíteni azzal a kérdéssel, hogy a tartalmad mennyire könnyen értelmezhető és felhasználható egy AI-rendszer számára.
@@ -437,7 +435,7 @@ Ezért **nem érdemes egyetlen SEO-metrikából következtetni arra, hogy beker�
 
 ---
 
-## Mit érdemes tehát ténylegesen csinálni?
+## Mit érdemes tehát csinálni?
 
 Egy praktikus GEO/AEO ellenőrzőlista:
 
@@ -568,9 +566,9 @@ A legjobb kiindulópont ezért meglepően egyszerű:
 
 Ez nem olyan látványos, mint egy „titkos GEO hack”.
 
-Viszont sokkal inkább összhangban van azzal, amit a jelenlegi hivatalos dokumentáció és kutatás ténylegesen alátámaszt.
+Viszont sokkal inkább összhangban van azzal, amit a jelenlegi hivatalos dokumentáció és kutatás alátámaszt.
 
-**softwaredevelopment.hu — AI Search-re felkészített weboldalak, szakmai tartalomstratégia és modern SEO-megoldások vállalkozásoknak.**
+**softwaredevelopment.hu: AI Search-re felkészített weboldalak, szakmai tartalomstratégia és modern SEO-megoldások vállalkozásoknak.**
 
 ---
 

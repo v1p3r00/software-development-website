@@ -276,7 +276,7 @@ Pénzvisszatérítés
 → jóváhagyás szükséges
 ```
 
-**Az agent nem attól lesz jó, hogy mindent megcsinálhat. Attól lesz használható, hogy tudja, melyik esetben meddig mehet el.**
+**A használható agent tudja, melyik esetben meddig mehet el.**
 
 ---
 
@@ -418,7 +418,7 @@ Bejön a feladat
 
 akkor már lehet értelme agentic megközelítésben gondolkodni.
 
-**Az agent nem a workflow-k helyettesítője. Olyan feladatoknál érdekes, ahol a workflow egy része nem előre meghatározott.**
+**Az agent olyan feladatoknál hasznos, ahol a workflow egy része nem határozható meg előre.**
 
 ---
 
@@ -456,7 +456,7 @@ Az agentic AI akkor válik igazán érdekessé, amikor egy üzleti feladat már 
 
 A következő években valószínűleg nem az lesz a legfontosabb kérdés, hogy „van-e AI a rendszerben”, hanem az, hogy **melyik feladatot érdemes AI-ra bízni, melyiket kell továbbra is determinisztikusan kezelni, és hol kell az embernek döntő szerepet megtartania.**
 
-**softwaredevelopment.hu — AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
+**softwaredevelopment.hu: AI, automatizáció és egyedi szoftvermegoldások vállalkozásoknak.**
 
 ---
 

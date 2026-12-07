@@ -281,7 +281,7 @@ Dá sa to však ľahko namodelovať. Napríklad:
 = 10 000 € tržieb mesačne
 ```
 
-Ide len o **ilustračný model**, nie o všeobecný benchmark. Pre orientáciu: [analýza Unbounce z roku 2024](https://marketingprofs.com/charts/2024/52374/landing-page-conversion-benchmarks), ktorá skúmala viac než 57 miliónov konverzií na viac než 41 000 landing pages, zistila mediánový konverzný pomer 6,6 %, s veľkými rozdielmi medzi odvetviami — a čísla kampaňovej stránky sa nedajú preniesť na návštevnosť celého webu.
+Ide len o **ilustračný model**, nie o všeobecný benchmark. Pre orientáciu: [analýza Unbounce z roku 2024](https://marketingprofs.com/charts/2024/52374/landing-page-conversion-benchmarks), ktorá skúmala viac než 57 miliónov konverzií na viac než 41 000 landing pages, zistila mediánový konverzný pomer 6,6 %, s veľkými rozdielmi medzi odvetviami, a čísla kampaňovej stránky sa nedajú preniesť na návštevnosť celého webu.
 
 Skutočné čísla si musí každá firma vypočítať zo svojich vlastných údajov.
 
@@ -467,7 +467,7 @@ Ak však web dokáže pravidelne získavať nových zákazníkov, podporovať pr
 
 Pomôžem vám posúdiť potreby vašej firmy, definovať potrebné funkcie a vybrať správne riešenie – či už ide o jednoduchý prezentačný web, e-shop, webovú aplikáciu na mieru alebo komplexný digitálny systém.
 
-**softwaredevelopment.hu — Nehľadajte najdrahšie riešenie. Hľadajte to, ktoré vašej firme prinesie najväčšiu hodnotu.**
+**softwaredevelopment.hu: Hľadajte riešenie, ktoré vašej firme prinesie najväčšiu hodnotu.**
 
 ---
 

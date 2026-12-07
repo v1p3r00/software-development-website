@@ -465,7 +465,7 @@ De ha egy weboldal képes rendszeresen új ügyfeleket szerezni, értékesítés
 
 Segítünk felmérni az üzleti igényeket, meghatározni a szükséges funkciókat, és kiválasztani a megfelelő megoldást – legyen az egy egyszerű bemutatkozó oldal, webshop, egyedi webalkalmazás vagy komplex digitális rendszer.
 
-**softwaredevelopment.hu — Ne a legdrágább megoldást keresd. Azt keresd, amelyik a legtöbb értéket teremti a vállalkozásod számára.**
+**softwaredevelopment.hu: Azt a megoldást keresd, amelyik a legtöbb értéket teremti a vállalkozásod számára.**
 
 ---
 

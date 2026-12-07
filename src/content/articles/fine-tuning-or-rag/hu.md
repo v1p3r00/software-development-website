@@ -455,7 +455,7 @@ Lehet, hogy fine-tuning.
 
 És lehet, hogy egy kombinációjuk.
 
-**softwaredevelopment.hu — AI-megoldások tervezése vállalkozásoknak: RAG, LLM-integráció, automatizálás és egyedi AI-rendszerek.**
+**softwaredevelopment.hu: AI-megoldások tervezése vállalkozásoknak: RAG, LLM-integráció, automatizálás és egyedi AI-rendszerek.**
 
 ---
 

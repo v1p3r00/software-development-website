@@ -284,8 +284,6 @@ The existing one may just need optimising.
 
 ## You can build a business without a website
 
-This matters.
-
 A website is not a mandatory accessory.
 
 A business can run on:

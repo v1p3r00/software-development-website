@@ -15,8 +15,8 @@ export const services: Service[] = [
     title: { en: 'Website development', hu: 'Weboldal-készítés', sk: 'Tvorba webových stránok' },
     desc: {
       en: 'Business websites, landing pages and webshops, designed and built from scratch: fast, mobile-first and built to be found through technical SEO and structured content that AI search engines can cite (GEO / AEO).',
-      hu: 'Céges weboldalak, landing oldalak és webshopok egyedi tervezéssel és fejlesztéssel: gyorsak, mobilra optimalizáltak, és meg is találják őket — technikai SEO és olyan strukturált tartalom, amelyet az AI-alapú keresők is idézni tudnak (GEO / AEO).',
-      sk: 'Firemné weby, landing pages a e-shopy navrhnuté a postavené na mieru: rýchle, najprv pre mobil a ľahko nájditeľné — technické SEO a štruktúrovaný obsah, ktorý dokážu citovať aj AI vyhľadávače (GEO / AEO).',
+      hu: 'Céges weboldalak, landing oldalak és webshopok egyedi tervezéssel és fejlesztéssel: gyorsak, mobilra optimalizáltak, és technikai SEO-val, valamint az AI-alapú keresők által is idézhető strukturált tartalommal könnyen megtalálhatók (GEO / AEO).',
+      sk: 'Firemné weby, landing pages a e-shopy navrhnuté a postavené na mieru: rýchle, najprv pre mobil a ľahko nájditeľné vďaka technickému SEO a štruktúrovanému obsahu, ktorý dokážu citovať aj AI vyhľadávače (GEO / AEO).',
     },
     flow: {
       input: { en: 'A site that brings no leads', hu: 'Ügyfelet nem hozó weboldal', sk: 'Web, ktorý neprináša dopyty' },
@@ -32,7 +32,7 @@ export const services: Service[] = [
     desc: {
       en: 'Custom web apps for people who use them all day: customer portals, booking and admin systems, dashboards and internal tools, with forms, tables and workflows that respect the user’s time.',
       hu: 'Egyedi webalkalmazások olyan felhasználóknak, akik nap mint nap dolgoznak velük: ügyfélportálok, foglalási és adminrendszerek, dashboardok és belső eszközök. Űrlapok, táblázatok és munkafolyamatok, amelyek a felhasználó idejét és figyelmét is szem előtt tartják.',
-      sk: 'Webové aplikácie na mieru pre ľudí, ktorí s nimi pracujú celý deň — zákaznícke portály, rezervačné a administračné systémy, dashboardy a interné nástroje s formulármi, tabuľkami a postupmi, ktoré šetria čas používateľa.',
+      sk: 'Webové aplikácie na mieru pre ľudí, ktorí s nimi pracujú celý deň: zákaznícke portály, rezervačné a administračné systémy, dashboardy a interné nástroje s formulármi, tabuľkami a postupmi, ktoré šetria čas používateľa.',
     },
     flow: {
       input: { en: 'User workflow', hu: 'Felhasználói munkafolyamat', sk: 'Pracovný postup používateľa' },
@@ -63,8 +63,8 @@ export const services: Service[] = [
     title: { en: 'Full-stack development', hu: 'Full-stack fejlesztés', sk: 'Full-stack vývoj' },
     desc: {
       en: 'One person builds the data model, services, API and interface, so nothing gets lost between layers.',
-      hu: 'A termék teljes technológiai rétegén dolgozom az adatmodelltől és a backend szolgáltatásoktól az API-kon át a felhasználói felületig. Így a rétegek nem elszigetelten fejlődnek, hanem egy összefüggő rendszerként.',
-      sk: 'Jeden človek naprieč celou hĺbkou produktu — dátový model, služby, API aj rozhranie —, takže sa medzi vrstvami nič nestratí.',
+      hu: 'Egy ember készíti az adatmodellt, a szolgáltatásokat, az API-t és a felületet, így a rétegek között semmi nem vész el.',
+      sk: 'Dátový model, služby, API aj rozhranie stavia jeden človek, takže sa medzi vrstvami nič nestratí.',
     },
     flow: {
       input: { en: 'Business requirement', hu: 'Üzleti igény', sk: 'Biznisová požiadavka' },
@@ -95,8 +95,8 @@ export const services: Service[] = [
     title: { en: 'System integration & APIs', hu: 'Rendszerintegráció és API-k', sk: 'Systémová integrácia a API' },
     desc: {
       en: 'Making the systems you already pay for (ERP, CRM, webshop, billing) talk to each other, so data is entered once and stays consistent everywhere.',
-      hu: 'A már meglévő rendszereid összekötése — ERP, CRM, webshop, számlázás —, hogy az adatot egyszer kelljen rögzíteni, és mindenhol ugyanaz legyen.',
-      sk: 'Prepojenie systémov, za ktoré už platíte — ERP, CRM, e-shop, fakturácia —, aby sa dáta zadávali raz a všade zostali konzistentné.',
+      hu: 'A már meglévő rendszereid (ERP, CRM, webshop, számlázás) összekötése, hogy az adatot egyszer kelljen rögzíteni, és mindenhol ugyanaz legyen.',
+      sk: 'Prepojenie systémov, za ktoré už platíte (ERP, CRM, e-shop, fakturácia), aby sa dáta zadávali raz a všade zostali konzistentné.',
     },
     flow: {
       input: { en: 'Disconnected systems', hu: 'Egymástól elszigetelt rendszerek', sk: 'Neprepojené systémy' },
@@ -111,8 +111,8 @@ export const services: Service[] = [
     title: { en: 'Legacy modernisation', hu: 'Régi rendszerek modernizálása', sk: 'Modernizácia legacy systémov' },
     desc: {
       en: 'Moving old software and spreadsheet-run processes onto a maintainable stack step by step, while daily work goes on.',
-      hu: 'Elavult szoftverek és Excelből vitt folyamatok fokozatos átvitele egy karbantartható technológiára — kockázatos „mindent egyszerre” újraírás és a napi munka leállítása nélkül.',
-      sk: 'Postupný presun starého softvéru a procesov vedených v tabuľkách na udržiavateľný stack — bez riskantného prepísania všetkého naraz a bez zastavenia každodennej práce.',
+      hu: 'Elavult szoftverek és Excelből vitt folyamatok lépésről lépésre történő átvitele egy karbantartható technológiára, miközben a napi munka folytatódik.',
+      sk: 'Postupný presun starého softvéru a procesov vedených v tabuľkách na udržiavateľný stack, zatiaľ čo každodenná práca pokračuje.',
     },
     flow: {
       input: { en: 'Ageing system or spreadsheets', hu: 'Elöregedett rendszer vagy táblázatok', sk: 'Zastaraný systém alebo tabuľky' },
@@ -128,7 +128,7 @@ export const services: Service[] = [
     desc: {
       en: 'Language models put to work on your own data and tools: assistants, document search (RAG), agents and MCP connections, with clear limits on what they may do.',
       hu: 'Nyelvi modellek a saját adataidon és eszközeiden: asszisztensek, dokumentumkeresés (RAG), ágensek és MCP-kapcsolatok, világos keretekkel arra, mit tehetnek meg és mit nem.',
-      sk: 'Jazykové modely zapojené do práce s vašimi vlastnými dátami a nástrojmi — asistenti, vyhľadávanie v dokumentoch (RAG), agenti a MCP prepojenia, s jasnými hranicami toho, čo smú robiť.',
+      sk: 'Jazykové modely zapojené do práce s vašimi vlastnými dátami a nástrojmi: asistenti, vyhľadávanie v dokumentoch (RAG), agenti a MCP prepojenia, s jasnými hranicami toho, čo smú robiť.',
     },
     flow: {
       input: { en: 'Repetitive, text-heavy work', hu: 'Ismétlődő, szövegigényes munka', sk: 'Opakujúca sa práca s množstvom textu' },
@@ -159,8 +159,8 @@ export const services: Service[] = [
     title: { en: 'Enterprise systems', hu: 'Vállalati rendszerek', sk: 'Podnikové systémy' },
     desc: {
       en: 'Long-lived platforms in banking, government and industry, where audits and legacy code come with the job and stability matters more than new features.',
-      hu: 'Hosszú életciklusú rendszerek valódi felhasználókkal, szigorú auditkövetelményekkel és meglévő technológiai örökséggel. Banki, államigazgatási és ipari környezetben, ahol a stabilitás és a megbízhatóság nem extra, hanem alapkövetelmény.',
-      sk: 'Platformy s dlhým životným cyklom, skutočnými používateľmi, skutočnými auditmi a skutočným legacy — bankové, verejné a priemyselné prostredie, kde je stabilita tou hlavnou funkciou.',
+      hu: 'Hosszú életciklusú platformok banki, államigazgatási és ipari környezetben, ahol az auditok és a régi kód a munka része, és a stabilitás fontosabb az új funkcióknál.',
+      sk: 'Platformy s dlhým životným cyklom v bankovníctve, verejnej správe a priemysle, kde audity a legacy kód patria k práci a stabilita je dôležitejšia než nové funkcie.',
     },
     flow: {
       input: { en: 'Existing landscape', hu: 'Meglévő rendszerkörnyezet', sk: 'Existujúce systémové prostredie' },
