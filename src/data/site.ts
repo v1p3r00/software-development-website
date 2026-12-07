@@ -1,5 +1,7 @@
 export const site = {
   name: 'David Mészáros',
+  /** the publication: the news pages' titles, og:site_name and the publisher in structured data */
+  brand: 'SoftwareDevelopment.hu',
   monogram: 'DM',
   url: 'https://softwaredevelopment.hu',
   domain: 'softwaredevelopment.hu',

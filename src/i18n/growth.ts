@@ -1,5 +1,5 @@
 import { useI18n } from '.';
-import type { Lang } from '../data/projects';
+import type { Lang } from '../data/lang';
 import type { TopicId, WorkStatus } from '../data/growth';
 import type { Desk } from '../data/news';
 
@@ -111,6 +111,12 @@ export interface GrowthCopy {
     min: string;
     today: string;
     yesterday: string;
+    /** the newest news at the top of the front page */
+    topStories: string;
+    /** the long-form articles block */
+    analysis: string;
+    analysisText: string;
+    moreLatest: string;
   };
   audience: { business: string; tech: string };
   footer: {
@@ -127,10 +133,29 @@ export interface GrowthCopy {
     latest: string;
     allTopics: string;
     topicsLabel: string;
+    /** list pages: "Page 2 of 14" */
+    pageOf: string;
+    pages: string;
+    newer: string;
+    older: string;
+    total: string;
+    /** the search page */
+    searchTitle: string;
+    /** placeholder of the narrow search field in a side column */
+    searchShort: string;
+    searchIntro: string;
+    searchCount: string;
+    searchMore: string;
+    searchLoading: string;
+    searchEmpty: string;
+    tag: string;
   };
   article: {
     by: string;
     role: string;
+    /** side column and endings of an article page */
+    moreIn: string;
+    latestNews: string;
     authorBio: string;
     authorLink: string;
     answers: string;
@@ -286,6 +311,10 @@ const hu: GrowthCopy = {
     min: 'perc',
     today: 'ma',
     yesterday: 'tegnap',
+    topStories: 'Vezető hírek',
+    analysis: 'Elemzések és útmutatók',
+    analysisText: 'Hosszabb írások weboldalakról, egyedi szoftverről, integrációról és AI-ról.',
+    moreLatest: 'További hírek',
   },
   audience: { business: 'Cégvezetőknek', tech: 'Technikai olvasóknak' },
   footer: {
@@ -303,10 +332,25 @@ const hu: GrowthCopy = {
     latest: 'Friss cikkek',
     allTopics: 'Minden téma',
     topicsLabel: 'Témák',
+    pageOf: '{page}. oldal / {pages}',
+    pages: 'Oldalak',
+    newer: 'Újabbak',
+    older: 'Régebbiek',
+    total: '{n} cikk',
+    searchTitle: 'Keresés',
+    searchShort: 'Keresés a hírek között',
+    searchIntro: 'Keresés az összes cikk és hír címében, bevezetőjében és címkéiben.',
+    searchCount: '{n} találat',
+    searchMore: 'Továbbiak',
+    searchLoading: 'A keresőindex betöltése…',
+    searchEmpty: 'Írj be egy szót, például GPU, Linux vagy zsarolóvírus.',
+    tag: 'Címke',
   },
   article: {
     by: 'Írta',
     role: 'Full-stack fejlesztő, Budapest',
+    moreIn: 'Még a rovatból: {rubric}',
+    latestNews: 'Legfrissebb hírek',
     authorBio:
       'Nyolc éve fejlesztek weboldalakat, üzleti alkalmazásokat és integrációkat cégeknek, bankoknak és közigazgatási szervezeteknek.',
     authorLink: 'Bemutatkozás',
@@ -478,6 +522,10 @@ const en: GrowthCopy = {
     min: 'min',
     today: 'today',
     yesterday: 'yesterday',
+    topStories: 'Top stories',
+    analysis: 'Analysis and guides',
+    analysisText: 'Longer articles on websites, custom software, integration and AI.',
+    moreLatest: 'More news',
   },
   audience: { business: 'For business owners', tech: 'For technical readers' },
   footer: {
@@ -495,10 +543,25 @@ const en: GrowthCopy = {
     latest: 'Latest articles',
     allTopics: 'All topics',
     topicsLabel: 'Topics',
+    pageOf: 'Page {page} of {pages}',
+    pages: 'Pages',
+    newer: 'Newer',
+    older: 'Older',
+    total: '{n} articles',
+    searchTitle: 'Search',
+    searchShort: 'Search the news',
+    searchIntro: 'Search every article and news brief by title, standfirst and tag.',
+    searchCount: '{n} results',
+    searchMore: 'Show more',
+    searchLoading: 'Loading the search index…',
+    searchEmpty: 'Type a word to search, for example GPU, Linux or ransomware.',
+    tag: 'Tag',
   },
   article: {
     by: 'Written by',
     role: 'Full-stack developer, Budapest',
+    moreIn: 'More in {rubric}',
+    latestNews: 'Latest news',
     authorBio:
       'For eight years I have built websites, business applications and integrations for companies, banks and public-sector organisations.',
     authorLink: 'About me',
@@ -670,6 +733,10 @@ const sk: GrowthCopy = {
     min: 'min',
     today: 'dnes',
     yesterday: 'včera',
+    topStories: 'Hlavné správy',
+    analysis: 'Analýzy a návody',
+    analysisText: 'Dlhšie články o weboch, softvéri na mieru, integrácii a AI.',
+    moreLatest: 'Ďalšie správy',
   },
   audience: { business: 'Pre majiteľov firiem', tech: 'Pre technických čitateľov' },
   footer: {
@@ -687,10 +754,25 @@ const sk: GrowthCopy = {
     latest: 'Najnovšie články',
     allTopics: 'Všetky témy',
     topicsLabel: 'Témy',
+    pageOf: 'Strana {page} z {pages}',
+    pages: 'Strany',
+    newer: 'Novšie',
+    older: 'Staršie',
+    total: '{n} článkov',
+    searchTitle: 'Hľadať',
+    searchShort: 'Hľadať v správach',
+    searchIntro: 'Hľadanie vo všetkých článkoch a správach podľa nadpisu, úvodu a štítkov.',
+    searchCount: '{n} výsledkov',
+    searchMore: 'Zobraziť ďalšie',
+    searchLoading: 'Načítavam vyhľadávací index…',
+    searchEmpty: 'Napíšte slovo, napríklad GPU, Linux alebo ransomvér.',
+    tag: 'Štítok',
   },
   article: {
     by: 'Autor',
     role: 'Full-stack vývojár, Budapešť',
+    moreIn: 'Ďalšie z rubriky {rubric}',
+    latestNews: 'Najnovšie správy',
     authorBio:
       'Osem rokov vyvíjam weby, biznis aplikácie a integrácie pre firmy, banky a organizácie verejnej správy.',
     authorLink: 'O mne',

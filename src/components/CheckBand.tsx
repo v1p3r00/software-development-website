@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useI18n } from '../i18n';
-import { featuredIndustries } from '../data/industries';
+import { featuredIndustries } from '../data/featuredIndustries';
 import { CornerMarks } from './ui';
 
 const T = {

@@ -8,6 +8,7 @@ import { useActiveSection, useScrollFrame } from '../hooks/useMisc';
 import { useTheme } from '../hooks/useTheme';
 import LanguageSwitcher from './LanguageSwitcher';
 import { usePageTransition } from '../lib/pageTransition';
+import { prefetchPage } from '../data/pageData';
 import { ArticlesPage, labPreload } from '../pages/lazy';
 import { labFor, labs } from '../data/labs';
 import { isLandingStage, readyLandings } from '../data/landings';
@@ -361,7 +362,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
           <ProjectsMenu active={onInterview || active === 'interactive'} onAll={goTo('interactive')} />
           <Link
             to={toArticles}
-            onClick={link(toArticles, 'slide', { prepare: ArticlesPage.preload })}
+            onClick={link(toArticles, 'slide', { prepare: () => Promise.all([ArticlesPage.preload(), prefetchPage(toArticles)]) })}
             aria-current={onArticles ? 'page' : undefined}
             data-cursor="follow"
             className="group nv-link"
@@ -624,7 +625,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
             to={toArticles}
             onClick={(e) => {
               setOpen(false);
-              link(toArticles, 'slide', { prepare: ArticlesPage.preload })(e);
+              link(toArticles, 'slide', { prepare: () => Promise.all([ArticlesPage.preload(), prefetchPage(toArticles)]) })(e);
             }}
             aria-current={onArticles ? 'page' : undefined}
             className="flex items-baseline justify-between border-b border-line py-4 font-display text-2xl font-extrabold uppercase tracking-tight"

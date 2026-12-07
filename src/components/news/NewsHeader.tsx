@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, useLocation, useSearchParams } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { useI18n } from '../../i18n';
 import { useGrowth } from '../../i18n/growth';
 import { stripLang } from '../../i18n/paths';
@@ -10,7 +10,8 @@ import { RUBRICS } from '../../data/news';
 import { LOCALE } from '../../data/articles';
 import { site } from '../../data/site';
 import { labs } from '../../data/labs';
-import { PORTFOLIO } from '../../lib/routes';
+import { PORTFOLIO, SEARCH, parseListPath, sectionPath } from '../../lib/routes';
+import { SearchPage } from '../../pages/lazy';
 import { JOBS_SEO } from '../../data/jobsSeo';
 import { track } from '../../lib/track';
 import LanguageSwitcher from '../LanguageSwitcher';
@@ -57,13 +58,12 @@ const ThemeIcon = ({ dark }: { dark: boolean }) => (
  * and the rubric bar (front page, the news and topic rubrics, the portfolio and the
  * contact button). Interactive projects and landing pages keep their own header.
  */
-export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => void }) {
+export default function NewsHeader() {
   const { t, lp, lang } = useI18n();
   const g = useGrowth();
   const rubricName = useRubricName();
   const { theme, toggle } = useTheme();
   const { pathname } = useLocation();
-  const [params] = useSearchParams();
   const path = stripLang(pathname);
   const goTo = useGoToSection();
   const [compact, setCompact] = useState(false);
@@ -85,13 +85,14 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
     return () => document.removeEventListener('keydown', onKey);
   }, [open]);
 
-  const topic = path.startsWith('/articles') ? params.get('topic') : null;
+  // the rubric of the list being read
+  const topic = parseListPath(path)?.rubric ?? null;
   const onFront = path === '/';
   const onPortfolio = path.startsWith('/portfolio') || path.startsWith('/project');
 
   const rubricLinks = [
     { key: 'front', label: g.front.frontPage, to: lp('/'), on: onFront },
-    ...RUBRICS.map((r) => ({ key: r, label: rubricName(r, true), to: `${lp('/articles/')}?topic=${r}`, on: topic === r })),
+    ...RUBRICS.map((r) => ({ key: r, label: rubricName(r, true), to: lp(sectionPath(r)), on: topic === r })),
     { key: 'jobs', label: JOBS_SEO[lang].label, to: lp('/jobs/'), on: path.startsWith('/jobs') },
   ];
 
@@ -123,14 +124,14 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
       <div className={cx('mx-auto flex max-w-[1320px] items-center gap-2 px-4 transition-[padding] duration-300 sm:gap-4 sm:px-6 lg:px-8', compact ? 'py-1.5' : 'py-2 sm:py-3')}>
         <Wordmark compact={compact} />
 
-
         <div className="ml-auto flex shrink-0 items-center gap-1.5">
-          <button type="button" onClick={onOpenPalette} aria-label={t.ux.searchHint} title={t.ux.searchHint} className="nh-icon">
+          {/* the search page; ⌘K / Ctrl+K still opens the quick palette */}
+          <Link to={lp(SEARCH)} onMouseEnter={() => void SearchPage.preload()} onFocus={() => void SearchPage.preload()} aria-label={g.hub.searchTitle} title={`${g.hub.searchTitle} (${t.ux.searchHint})`} className="nh-icon">
             <svg viewBox="0 0 20 20" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
               <circle cx="8.5" cy="8.5" r="5.5" />
               <path d="m13 13 4.5 4.5" strokeLinecap="round" />
             </svg>
-          </button>
+          </Link>
           <button type="button" onClick={toggle} aria-label={t.palette.theme} title={t.palette.theme} className="nh-icon max-md:hidden">
             <ThemeIcon dark={theme === 'dark'} />
           </button>
@@ -142,7 +143,7 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
             type="button"
             onClick={() => setOpen((o) => !o)}
             aria-expanded={open}
-            aria-controls="news-menu"
+            aria-controls={open ? 'news-menu' : undefined}
             aria-label={open ? t.nav.close : t.nav.menu}
             className="nh-icon xl:hidden"
           >
@@ -167,79 +168,81 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
         </div>
       </nav>
 
-      {/* menu panel (below xl) */}
-      <div id="news-menu" hidden={!open} className="max-h-[calc(100svh-6rem)] overflow-y-auto overscroll-contain border-t border-line bg-bg xl:hidden">
-        <div className="mx-auto grid max-w-[1320px] gap-8 px-5 py-6 sm:grid-cols-2 sm:px-8">
-          <div>
-            <p className="nw-box-title">{g.front.frontPage}</p>
-            <ul className="mt-2">
-              {rubricLinks.map((l) => (
-                <li key={l.key}>
-                  <Link to={l.to} onClick={() => setOpen(false)} className="block border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent">
-                    {l.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <p className="nw-box-title">{g.nav.portfolio}</p>
-            <ul className="mt-2">
-              {[
-                ['projects', g.nav.work],
-                ['services', g.nav.services],
-                ['interactive', g.demos.pageTitle],
-                ['about', g.nav.about],
-              ].map(([id, label]) => (
-                <li key={id}>
-                  <a
-                    href={`${lp(PORTFOLIO)}#${id}`}
-                    onClick={(e) => {
-                      setOpen(false);
-                      goTo(id)(e);
-                    }}
-                    className="block border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent"
-                  >
-                    {label}
-                  </a>
-                </li>
-              ))}
-              <li>
-                <Link to={lp('/website-check/')} onClick={() => setOpen(false)} className="flex items-baseline justify-between border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent">
-                  {g.nav.websiteCheck}
-                  <span className="text-[12px] font-semibold uppercase tracking-wider text-accent">{g.nav.free}</span>
-                </Link>
-              </li>
-            </ul>
-            <p className="nw-box-title mt-8">{g.nav.demosDev}</p>
-            <ul className="mt-2 grid gap-1">
-              {labs
-                .filter((l) => ['course', 'interview', 'cv'].includes(l.id))
-                .map((l) => (
-                  <li key={l.id}>
-                    <Link to={lp(l.path)} onClick={() => setOpen(false)} className="block py-1.5 text-[15px] text-muted hover:text-accent">
-                      {l.title[lang]}
+      {/* menu panel (below xl), rendered only when open: closed it would add 14 KB to every prerendered page */}
+      {open && (
+        <div id="news-menu" className="max-h-[calc(100svh-6rem)] overflow-y-auto overscroll-contain border-t border-line bg-bg xl:hidden">
+          <div className="mx-auto grid max-w-[1320px] gap-8 px-5 py-6 sm:grid-cols-2 sm:px-8">
+            <div>
+              <p className="nw-box-title">{g.front.frontPage}</p>
+              <ul className="mt-2">
+                {rubricLinks.map((l) => (
+                  <li key={l.key}>
+                    <Link to={l.to} onClick={() => setOpen(false)} className="block border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent">
+                      {l.label}
                     </Link>
                   </li>
                 ))}
-            </ul>
-            <a href={`${lp(PORTFOLIO)}#contact`} onClick={contact('menu')} className="nw-btn mt-8 w-full">
-              {g.nav.cta}
-            </a>
-            <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-              <a href={`mailto:${site.email}`} className="break-all text-[13.5px] text-muted hover:text-accent">
-                {site.email}
+              </ul>
+            </div>
+            <div>
+              <p className="nw-box-title">{g.nav.portfolio}</p>
+              <ul className="mt-2">
+                {[
+                  ['projects', g.nav.work],
+                  ['services', g.nav.services],
+                  ['interactive', g.demos.pageTitle],
+                  ['about', g.nav.about],
+                ].map(([id, label]) => (
+                  <li key={id}>
+                    <a
+                      href={`${lp(PORTFOLIO)}#${id}`}
+                      onClick={(e) => {
+                        setOpen(false);
+                        goTo(id)(e);
+                      }}
+                      className="block border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent"
+                    >
+                      {label}
+                    </a>
+                  </li>
+                ))}
+                <li>
+                  <Link to={lp('/website-check/')} onClick={() => setOpen(false)} className="flex items-baseline justify-between border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent">
+                    {g.nav.websiteCheck}
+                    <span className="text-[12px] font-semibold uppercase tracking-wider text-accent">{g.nav.free}</span>
+                  </Link>
+                </li>
+              </ul>
+              <p className="nw-box-title mt-8">{g.nav.demosDev}</p>
+              <ul className="mt-2 grid gap-1">
+                {labs
+                  .filter((l) => ['course', 'interview', 'cv'].includes(l.id))
+                  .map((l) => (
+                    <li key={l.id}>
+                      <Link to={lp(l.path)} onClick={() => setOpen(false)} className="block py-1.5 text-[15px] text-muted hover:text-accent">
+                        {l.title[lang]}
+                      </Link>
+                    </li>
+                  ))}
+              </ul>
+              <a href={`${lp(PORTFOLIO)}#contact`} onClick={contact('menu')} className="nw-btn mt-8 w-full">
+                {g.nav.cta}
               </a>
-              <div className="flex items-center gap-2">
-                <button type="button" onClick={toggle} aria-label={t.palette.theme} className="nh-icon border-line">
-                  <ThemeIcon dark={theme === 'dark'} />
-                </button>
-                <LanguageSwitcher />
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+                <a href={`mailto:${site.email}`} className="break-all text-[13.5px] text-muted hover:text-accent">
+                  {site.email}
+                </a>
+                <div className="flex items-center gap-2">
+                  <button type="button" onClick={toggle} aria-label={t.palette.theme} className="nh-icon border-line">
+                    <ThemeIcon dark={theme === 'dark'} />
+                  </button>
+                  <LanguageSwitcher />
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
+      )}
     </header>
   );
 }

@@ -2,8 +2,8 @@ import { useEffect } from 'react';
 import { site } from '../data/site';
 import { useI18n } from '../i18n';
 import { localePath } from '../i18n/paths';
-import { LANGS } from '../data/projects';
-import type { Lang } from '../data/projects';
+import { LANGS } from '../data/lang';
+import type { Lang } from '../data/lang';
 export { clip } from '../lib/seo-shared';
 
 export interface Seo {

@@ -18,8 +18,15 @@ import { en } from '../src/i18n/en.ts';
 import { hu } from '../src/i18n/hu.ts';
 import { sk } from '../src/i18n/sk.ts';
 import { localePath } from '../src/i18n/paths.ts';
-import { articlePath, isoDate, isPublished, parseArticle } from '../src/content/frontmatter.ts';
-import { clip, siteGraph } from '../src/lib/seo-shared.ts';
+import { isoWithZone, isPublished, nowIso } from '../src/content/frontmatter.ts';
+import { articleLd, clip, newsGraph, siteGraph } from '../src/lib/seo-shared.ts';
+import { loadCatalog, listPages, searchIndexFiles, shareImageOf } from '../src/data/catalog.server.ts';
+import type { Catalog, CatalogArticle } from '../src/data/catalog.server.ts';
+import { inLang } from '../src/data/articles.ts';
+import { RUBRICS, coverOf, inRubric, isDesk } from '../src/data/news.ts';
+import type { Rubric } from '../src/data/news.ts';
+import { GROWTH } from '../src/i18n/growth.ts';
+import { SEARCH, articleHref, sectionPath } from '../src/lib/routes.ts';
 import { tracks } from '../src/data/interview/tracks.ts';
 import { modules as courseModules } from '../src/data/courseSyllabus.ts';
 import { readyLandings } from '../src/data/landings.ts';
@@ -34,10 +41,22 @@ const LANGS = ['en', 'hu', 'sk'] as const;
 const DICTS = { en, hu, sk };
 const OG_LOCALE: Record<Lang, string> = { en: 'en_GB', hu: 'hu_HU', sk: 'sk_SK' };
 const FEED_LANG: Record<Lang, string> = { en: 'en-GB', hu: 'hu-HU', sk: 'sk-SK' };
-/** tags of the daily news briefs (src/data/news.ts) */
-const NEWS_TAGS = new Set(['ai-news', 'it-news', 'ai-hírek', 'it-hírek', 'ai-správy', 'it-správy', 'news', 'hírek', 'správy']);
-const ARTICLES_WORD: Record<Lang, string> = { en: 'Articles', hu: 'Cikkek', sk: 'Články' };
-const feedPath = (lang: Lang) => (lang === 'en' ? '/feed.xml' : `/${lang}/feed.xml`);
+const NEWS_WORD: Record<Lang, string> = { en: 'News', hu: 'Hírek', sk: 'Správy' };
+/** the site's feed, or a rubric's (/section/gaming/feed.xml), in a language */
+const feedPath = (lang: Lang, rubric: Rubric | null = null) => localePath(rubric ? `${sectionPath(rubric)}feed.xml` : '/feed.xml', lang);
+
+/** a rubric's name in a language, as the pages show it */
+const rubricName = (r: Rubric, lang: Lang) => {
+  const g = GROWTH[lang];
+  return r === 'news' ? g.front.news : isDesk(r) ? g.desks[r].name : g.topics[r].name;
+};
+const rubricIntro = (r: Rubric | null, lang: Lang) => {
+  const g = GROWTH[lang];
+  return !r ? DICTS[lang].seo.articlesDescription : r === 'news' ? g.front.tagline : isDesk(r) ? g.desks[r].desc : g.topics[r].desc;
+};
+
+/** the build's clock (Budapest), the same one the prerendered pages use */
+const buildNow = () => nowIso(new Date(process.env.BUILD_NOW ?? Date.now()));
 
 /** a share picture in the page's language, else the English one (public/og/…) */
 const ogFor = (root: string, base: string, lang: Lang) =>
@@ -58,6 +77,12 @@ interface Page {
   noindex?: boolean;
   jsonLd?: object;
   lastmod?: string;
+  /** a news page: the publication's graph instead of the portfolio's (person, services) */
+  newsPage?: boolean;
+  /** og article:* tags */
+  article?: { published: string; modified: string; section: string; tags: string[] };
+  /** the rubric's own feed, linked next to the site's */
+  rubricFeed?: Rubric;
 }
 
 const esc = (s: string) =>
@@ -80,31 +105,43 @@ function hreflang(page: Page) {
 
 function headTags(page: Page) {
   const url = site.url + page.path;
-  const image = site.url + (page.image ?? site.ogImage);
+  const image = page.image?.startsWith('http') ? page.image : site.url + (page.image ?? site.ogImage);
   const tags = [
     `<title>${esc(page.title)}</title>`,
     `<meta name="description" content="${esc(page.description)}" />`,
-    `<meta name="robots" content="${page.noindex ? 'noindex, follow' : 'index, follow'}" />`,
+    // large previews in search and Discover (a news site's pictures are its own or licensed)
+    `<meta name="robots" content="${page.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}" />`,
     `<link rel="canonical" href="${url}" />`,
     ...hreflang(page),
     `<meta property="og:type" content="${page.type ?? 'website'}" />`,
-    `<meta property="og:site_name" content="${esc(site.name)}" />`,
+    `<meta property="og:site_name" content="${esc(site.brand)}" />`,
     ...(site.fbAppId ? [`<meta property="fb:app_id" content="${esc(site.fbAppId)}" />`] : []),
     `<meta property="og:locale" content="${OG_LOCALE[page.lang]}" />`,
-    ...LANGS.filter((l) => l !== page.lang).map((l) => `<meta property="og:locale:alternate" content="${OG_LOCALE[l]}" />`),
+    ...LANGS.filter((l) => l !== page.lang && (!page.alternates || page.alternates[l])).map((l) => `<meta property="og:locale:alternate" content="${OG_LOCALE[l]}" />`),
     `<meta property="og:title" content="${esc(page.title)}" />`,
     `<meta property="og:description" content="${esc(page.description)}" />`,
     `<meta property="og:url" content="${url}" />`,
     `<meta property="og:image" content="${image}" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,
-    `<meta property="og:image:alt" content="${esc(page.imageAlt ?? `${site.name} — ${site.domain}`)}" />`,
+    `<meta property="og:image:alt" content="${esc(page.imageAlt ?? `${site.brand}: ${page.title}`)}" />`,
+    ...(page.article
+      ? [
+          `<meta property="article:published_time" content="${page.article.published}" />`,
+          `<meta property="article:modified_time" content="${page.article.modified}" />`,
+          `<meta property="article:section" content="${esc(page.article.section)}" />`,
+          ...page.article.tags.map((t) => `<meta property="article:tag" content="${esc(t)}" />`),
+        ]
+      : []),
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(page.title)}" />`,
     `<meta name="twitter:description" content="${esc(page.description)}" />`,
     `<meta name="twitter:image" content="${image}" />`,
-    `<script type="application/ld+json" id="site-jsonld">${ld(siteGraph())}</script>`,
-    `<link rel="alternate" type="application/rss+xml" title="${esc(site.name)} — ${ARTICLES_WORD[page.lang]}" href="${site.url}${feedPath(page.lang)}" />`,
+    `<script type="application/ld+json" id="site-jsonld">${ld(page.newsPage ? newsGraph() : siteGraph())}</script>`,
+    `<link rel="alternate" type="application/rss+xml" title="${esc(site.brand)}: ${NEWS_WORD[page.lang]}" href="${site.url}${feedPath(page.lang)}" />`,
+    ...(page.rubricFeed
+      ? [`<link rel="alternate" type="application/rss+xml" title="${esc(site.brand)}: ${esc(rubricName(page.rubricFeed, page.lang))}" href="${site.url}${feedPath(page.lang, page.rubricFeed)}" />`]
+      : []),
   ];
   if (page.jsonLd) {
     tags.push(`<script type="application/ld+json" id="page-jsonld">${ld(page.jsonLd)}</script>`);
@@ -120,39 +157,11 @@ const both = (bare: string) => ({ en: bare, hu: localePath(bare, 'hu'), sk: loca
 const whereExists = (bare: string, exists: (l: Lang) => boolean) =>
   Object.fromEntries(LANGS.filter(exists).map((l) => [l, localePath(bare, l)])) as Partial<Record<Lang, string>>;
 
-const home: Page = { path: '/', lang: 'en', alternates: both('/'), title: en.seo.frontTitle, description: en.seo.frontDescription };
+const home: Page = { path: '/', lang: 'en', alternates: both('/'), title: en.seo.frontTitle, description: en.seo.frontDescription, newsPage: true };
 
-function readArticles(root: string) {
-  const dir = path.join(root, 'src/content/articles');
-  if (!fs.existsSync(dir)) return [];
-  const bySlug = new Map<string, { slug: string; versions: Record<string, ReturnType<typeof parseArticle>> }>();
-  for (const slug of fs.readdirSync(dir)) {
-    for (const lang of LANGS) {
-      const file = path.join(dir, slug, `${lang}.md`);
-      const where = articlePath(`articles/${slug}/${lang}.md`);
-      if (!where || !fs.existsSync(file)) continue;
-      const parsed = parseArticle(fs.readFileSync(file, 'utf8'));
-      if (parsed.meta.draft) continue;
-      const entry = bySlug.get(slug) ?? { slug, versions: {} };
-      entry.versions[lang] = parsed;
-      bySlug.set(slug, entry);
-    }
-  }
-  return [...bySlug.values()];
-}
-
-type SourceArticle = ReturnType<typeof readArticles>[number];
-
-/** an article's publication time: the later of its language versions' dates */
-const articleDate = (a: SourceArticle) =>
-  Object.values(a.versions)
-    .map((v) => isoDate(v.meta.date))
-    .sort()
-    .pop() ?? '';
-
-function pages(root: string): Page[] {
+function pages(root: string, c: Catalog, now: string): Page[] {
   const list: Page[] = [];
-  const articles = readArticles(root);
+  const lists = listPages(c, now);
 
   for (const lang of LANGS) {
     const t = DICTS[lang];
@@ -160,7 +169,7 @@ function pages(root: string): Page[] {
     const at = (bare: string) => localePath(bare, lang);
 
     // the news front page, and the portfolio (work, services, contact) on its own page
-    list.push({ path: at('/'), lang, alternates: both('/'), title: t.seo.frontTitle, description: t.seo.frontDescription, image: og('front') });
+    list.push({ path: at('/'), lang, alternates: both('/'), title: t.seo.frontTitle, description: t.seo.frontDescription, image: og('front'), newsPage: true });
     list.push({ path: at('/portfolio/'), lang, alternates: both('/portfolio/'), title: t.seo.homeTitle, description: t.seo.homeDescription, image: og('portfolio') });
 
     for (const p of projects) {
@@ -177,14 +186,26 @@ function pages(root: string): Page[] {
       });
     }
 
-    list.push({
-      path: at('/articles/'),
-      lang,
-      alternates: both('/articles/'),
-      title: t.seo.articlesTitle,
-      description: t.seo.articlesDescription,
-      noindex: !articles.some((a) => isPublished(articleDate(a))),
-    });
+    // the archive and each rubric, with their numbered pages (each its own canonical address)
+    for (const { rubric, pages: count, total } of lists) {
+      for (let n = 1; n <= count; n++) {
+        const bare = sectionPath(rubric, n);
+        const name = rubric ? rubricName(rubric, lang) : t.articles.title;
+        const pageNote = count > 1 ? GROWTH[lang].hub.pageOf.replace('{page}', String(n)).replace('{pages}', String(count)) : '';
+        list.push({
+          path: at(bare),
+          lang,
+          alternates: both(bare),
+          title: !rubric && n === 1 ? t.seo.articlesTitle : `${name}${n > 1 ? `, ${pageNote}` : ''} | ${site.brand}`,
+          description: clip(`${rubricIntro(rubric, lang)}${n > 1 ? ` ${pageNote}.` : ''}`),
+          image: og(rubric && (isDesk(rubric) || rubric === 'news') ? 'news' : 'front'),
+          noindex: total === 0,
+          newsPage: true,
+          rubricFeed: rubric ?? undefined,
+        });
+      }
+    }
+    list.push({ path: at(SEARCH), lang, alternates: both(SEARCH), title: `${GROWTH[lang].hub.searchTitle} | ${site.brand}`, description: GROWTH[lang].hub.searchIntro, noindex: true, newsPage: true });
 
     // the free tools share with their own pictures (public/og/<tool>.<lang>.png)
     const ogTool = (tool: string) => ({ image: og(tool), imageAlt: tool === 'course' ? t.seo.courseTitle : tool === 'interview' ? t.seo.interviewTitle : tool === 'modernization' ? t.seo.modernTitle : tool === 'garage-designer' ? t.seo.garageTitle : tool === 'shirt-designer' ? t.seo.shirtTitle : tool === 'camera-study' ? t.seo.cameraTitle : t.seo.cvTitle });
@@ -258,54 +279,177 @@ function pages(root: string): Page[] {
       });
     }
 
-    for (const a of articles) {
+    for (const a of c.all) {
       // a page per language the article is written in
       const version = a.versions[lang];
       if (!version) continue;
-      const { meta } = version;
-      const bare = `/articles/${a.slug}/`;
+      const bare = articleHref(a.slug);
       const url = site.url + at(bare);
-      // each language can have its own picture; otherwise use the other one's
-      const own = meta.image ?? a.versions.en?.meta.image ?? a.versions.hu?.meta.image ?? a.versions.sk?.meta.image;
-      // news briefs have no picture of their own: they share with the news rubric's card
-      const brief = !own && meta.tags.some((tag) => NEWS_TAGS.has(tag.trim().toLowerCase()));
-      const image = own ?? (brief ? og('news') : undefined);
+      const share = shareImageOf(c, a, lang);
+      const cover = coverOf(a, lang);
+      const section = rubricName(a.rubric, lang);
       list.push({
         path: at(bare),
         lang,
         alternates: whereExists(bare, (l) => !!a.versions[l]),
-        title: `${meta.title} — ${site.name}`,
-        description: clip(meta.description),
+        title: `${version.title} | ${site.brand}`,
+        description: clip(version.description),
         type: 'article',
         // scheduled articles get a live page now (so posts can link to it) but stay out of
         // search and the sitemap until the daily rebuild after their date
-        noindex: !isPublished(articleDate(a)),
-        image,
-        imageAlt: own ? meta.title : undefined,
-        lastmod: isoDate(meta.updated ?? meta.date).slice(0, 10),
-        jsonLd: {
-          '@context': 'https://schema.org',
-          '@type': 'BlogPosting',
-          headline: meta.title,
-          description: meta.description,
-          datePublished: isoDate(meta.date),
-          dateModified: isoDate(meta.updated ?? meta.date),
-          inLanguage: lang,
-          keywords: meta.tags.join(', '),
+        noindex: !isPublished(a.date, now),
+        image: share.src,
+        imageAlt: share.alt,
+        lastmod: isoWithZone(version.updated ?? version.date),
+        newsPage: true,
+        article: { published: isoWithZone(version.date), modified: isoWithZone(version.updated ?? version.date), section, tags: version.tags },
+        rubricFeed: a.rubric,
+        jsonLd: articleLd({
           url,
-          mainEntityOfPage: url,
-          image: site.url + (image ?? site.ogImage),
-          author: { '@id': `${site.url}/#person` },
-          publisher: { '@id': `${site.url}/#person` },
-        },
+          title: version.title,
+          description: version.description,
+          date: version.date,
+          updated: version.updated,
+          lang,
+          tags: version.tags,
+          images: [cover?.src, share.src].filter((x): x is string => !!x),
+          news: a.news,
+          section,
+          crumbs: [
+            { name: GROWTH[lang].front.frontPage, url: `${site.url}${at('/')}` },
+            { name: section, url: `${site.url}${at(sectionPath(a.rubric))}` },
+          ],
+        }),
       });
     }
   }
   return list;
 }
 
-/** Budapest local time → RFC 822 (CET is close enough for a feed's ordering) */
-const rssDate = (iso: string) => new Date(iso.length === 10 ? `${iso}T12:00:00+01:00` : `${iso}+01:00`).toUTCString();
+/** Budapest local time → RFC 822 */
+const rssDate = (date: string) => new Date(isoWithZone(date)).toUTCString();
+
+const xmlUrl = (loc: string, lastmod?: string) =>
+  lastmod ? `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n  </url>` : `  <url>\n    <loc>${loc}</loc>\n  </url>`;
+const urlset = (urls: string[]) =>
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
+
+/**
+ * sitemap.xml is an index: one file for the site's pages and lists, and one per month of
+ * articles (sitemap-articles-2026-12.xml …), so no file nears the 50,000 address limit and
+ * a month that no longer changes keeps its date. news-sitemap.xml lists the last two days'
+ * articles for Google News.
+ */
+function writeSitemaps(outDir: string, all: Page[], c: Catalog, now: string) {
+  const indexable = all.filter((p) => !p.noindex);
+  const byMonth = new Map<string, Page[]>();
+  const other: Page[] = [];
+  for (const p of indexable) {
+    if (p.type === 'article' && p.lastmod) {
+      const m = (p.article?.published ?? p.lastmod).slice(0, 7);
+      (byMonth.get(m) ?? byMonth.set(m, []).get(m)!).push(p);
+    } else other.push(p);
+  }
+  const files: { name: string; lastmod?: string }[] = [];
+  fs.writeFileSync(path.join(outDir, 'sitemap-pages.xml'), urlset(other.map((p) => xmlUrl(site.url + p.path))));
+  files.push({ name: 'sitemap-pages.xml' });
+  for (const [m, list] of [...byMonth.entries()].sort((a, b) => b[0].localeCompare(a[0]))) {
+    const name = `sitemap-articles-${m}.xml`;
+    fs.writeFileSync(path.join(outDir, name), urlset(list.map((p) => xmlUrl(site.url + p.path, p.lastmod))));
+    files.push({ name, lastmod: list.map((p) => p.lastmod!).sort().pop() });
+  }
+  fs.writeFileSync(
+    path.join(outDir, 'sitemap.xml'),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${files
+      .map((f) => `  <sitemap>\n    <loc>${site.url}/${f.name}</loc>${f.lastmod ? `\n    <lastmod>${f.lastmod}</lastmod>` : ''}\n  </sitemap>`)
+      .join('\n')}\n</sitemapindex>\n`,
+  );
+
+  // Google News: published in the last 48 hours, at most 1000
+  const since = new Date(Date.parse(`${now}Z`) - 48 * 3600e3).toISOString().slice(0, 19);
+  const recent = c.all.filter((a) => isPublished(a.date, now) && a.iso >= since).slice(0, 1000);
+  const news = recent.flatMap((a) =>
+    LANGS.filter((l) => a.versions[l]).map((l) => {
+      const v = a.versions[l]!;
+      return [
+        '  <url>',
+        `    <loc>${site.url}${localePath(articleHref(a.slug), l)}</loc>`,
+        '    <news:news>',
+        `      <news:publication><news:name>${esc(site.brand)}</news:name><news:language>${l}</news:language></news:publication>`,
+        `      <news:publication_date>${isoWithZone(v.date)}</news:publication_date>`,
+        `      <news:title>${esc(v.title)}</news:title>`,
+        '    </news:news>',
+        '  </url>',
+      ].join('\n');
+    }),
+  );
+  fs.writeFileSync(
+    path.join(outDir, 'news-sitemap.xml'),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${news.slice(0, 1000).join('\n')}\n</urlset>\n`,
+  );
+}
+
+const FEED_ITEMS = 50;
+
+/** an RSS 2.0 item, with the photo as media:content when there is one */
+function feedItem(a: CatalogArticle, lang: Lang) {
+  const v = inLang(a, lang);
+  const link = `${site.url}${localePath(articleHref(a.slug), lang)}`;
+  const cover = coverOf(a, lang);
+  return [
+    '    <item>',
+    `      <title>${esc(v.title)}</title>`,
+    `      <link>${link}</link>`,
+    `      <guid isPermaLink="true">${link}</guid>`,
+    `      <pubDate>${rssDate(v.date)}</pubDate>`,
+    `      <description>${esc(v.description)}</description>`,
+    `      <category>${esc(rubricName(a.rubric, lang))}</category>`,
+    ...v.tags.map((tag) => `      <category>${esc(tag)}</category>`),
+    ...(cover ? [`      <media:content url="${site.url}${cover.src}" medium="image" type="image/${cover.src.endsWith('.webp') ? 'webp' : 'jpeg'}" width="1280" height="720" />`] : []),
+    '    </item>',
+  ].join('\n');
+}
+
+/** the site's feed and one per rubric, in each language: the newest 50 published */
+function writeFeeds(outDir: string, c: Catalog, now: string) {
+  const published = c.all.filter((a) => isPublished(a.date, now));
+  for (const lang of LANGS) {
+    for (const rubric of [null, ...RUBRICS] as (Rubric | null)[]) {
+      const items = (rubric ? published.filter((a) => inRubric(a, rubric)) : published).slice(0, FEED_ITEMS);
+      if (rubric && !items.length) continue;
+      const self = `${site.url}${feedPath(lang, rubric)}`;
+      const title = rubric ? `${site.brand}: ${rubricName(rubric, lang)}` : site.brand;
+      const xml = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">',
+        '  <channel>',
+        `    <title>${esc(title)}</title>`,
+        `    <link>${site.url}${localePath(rubric ? sectionPath(rubric) : '/', lang)}</link>`,
+        `    <atom:link href="${self}" rel="self" type="application/rss+xml" />`,
+        `    <description>${esc(rubric ? rubricIntro(rubric, lang) : DICTS[lang].seo.frontDescription)}</description>`,
+        `    <language>${FEED_LANG[lang]}</language>`,
+        ...(items[0] ? [`    <lastBuildDate>${rssDate(items[0].date)}</lastBuildDate>`] : []),
+        `    <image><url>${site.url}/icon-512.png</url><title>${esc(title)}</title><link>${site.url}${localePath('/', lang)}</link></image>`,
+        ...items.map((a) => feedItem(a, lang)),
+        '  </channel>',
+        '</rss>',
+        '',
+      ].join('\n');
+      const file = path.join(outDir, feedPath(lang, rubric));
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, xml);
+    }
+  }
+}
+
+/** the search index files, /search/<lang>/index.json and one per month (see catalog.server.ts) */
+function writeSearchIndex(outDir: string, c: Catalog, now: string) {
+  for (const lang of LANGS) {
+    const dir = path.join(outDir, 'search', lang);
+    fs.mkdirSync(dir, { recursive: true });
+    for (const [name, json] of Object.entries(searchIndexFiles(lang, c, now))) fs.writeFileSync(path.join(dir, `${name}.json`), json);
+  }
+}
 
 export function seoPages(): Plugin {
   let root = process.cwd();
@@ -324,7 +468,9 @@ export function seoPages(): Plugin {
       const indexFile = path.join(outDir, 'index.html');
       if (!fs.existsSync(indexFile)) return;
       const template = fs.readFileSync(indexFile, 'utf8');
-      const all = pages(root);
+      const now = buildNow();
+      const c = loadCatalog(root);
+      const all = pages(root, c, now);
 
       for (const page of all) {
         const file = path.join(outDir, page.path, 'index.html');
@@ -339,50 +485,13 @@ export function seoPages(): Plugin {
         render(template, { path: '/', lang: 'en', title: en.seo.notFoundTitle, description: en.seo.homeDescription, noindex: true }),
       );
 
-      const urls = all
-        .filter((p) => !p.noindex)
-        // only articles carry a real modification date; a build date on every page would be noise
-        .map((p) =>
-          p.lastmod
-            ? `  <url>\n    <loc>${site.url}${p.path}</loc>\n    <lastmod>${p.lastmod}</lastmod>\n  </url>`
-            : `  <url>\n    <loc>${site.url}${p.path}</loc>\n  </url>`,
-        );
-      fs.writeFileSync(
-        path.join(outDir, 'sitemap.xml'),
-        `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`,
-      );
-      // RSS feeds of the published articles, one per language
-      const published = readArticles(root)
-        .filter((a) => isPublished(articleDate(a)))
-        .sort((a, b) => articleDate(b).localeCompare(articleDate(a)))
-        .slice(0, 40);
-      for (const lang of LANGS) {
-        const items = published
-          .map((a) => {
-            const v = a.versions[lang] ?? a.versions.en ?? a.versions.hu ?? a.versions.sk;
-            const link = `${site.url}${localePath(`/articles/${a.slug}/`, lang)}`;
-            return [
-              '    <item>',
-              `      <title>${esc(v.meta.title)}</title>`,
-              `      <link>${link}</link>`,
-              `      <guid isPermaLink="true">${link}</guid>`,
-              `      <pubDate>${rssDate(isoDate(v.meta.date))}</pubDate>`,
-              `      <description>${esc(v.meta.description)}</description>`,
-              ...v.meta.tags.map((tag) => `      <category>${esc(tag)}</category>`),
-              '    </item>',
-            ].join('\n');
-          })
-          .join('\n');
-        const self = `${site.url}${feedPath(lang)}`;
-        const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n  <channel>\n    <title>${esc(site.name)} — ${ARTICLES_WORD[lang]}</title>\n    <link>${site.url}${localePath('/articles/', lang)}</link>\n    <atom:link href="${self}" rel="self" type="application/rss+xml" />\n    <description>${esc(DICTS[lang].seo.articlesDescription)}</description>\n    <language>${FEED_LANG[lang]}</language>\n${items}\n  </channel>\n</rss>\n`;
-        const file = path.join(outDir, lang === 'en' ? '' : lang, 'feed.xml');
-        fs.mkdirSync(path.dirname(file), { recursive: true });
-        fs.writeFileSync(file, xml);
-      }
+      writeSitemaps(outDir, all, c, now);
+      writeFeeds(outDir, c, now);
+      writeSearchIndex(outDir, c, now);
 
       fs.writeFileSync(
         path.join(outDir, 'robots.txt'),
-        `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`,
+        `User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /hu/search/\nDisallow: /sk/search/\n\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/news-sitemap.xml\n`,
       );
     },
   };

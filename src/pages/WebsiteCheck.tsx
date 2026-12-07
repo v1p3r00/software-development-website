@@ -7,7 +7,7 @@ import { site } from '../data/site';
 import { CATS, CAT_NAMES, CHECKS, CHECK_SEO, GRADE_TEXT, evaluate } from '../data/siteCheck';
 import type { Facts, Report, Result, Speed, Status } from '../data/siteCheck';
 import type { Lang } from '../data/projects';
-import { featuredIndustries } from '../data/industries';
+import { featuredIndustryData } from '../data/industries';
 import { CornerMarks, Section, cx } from '../components/ui';
 
 const T = {
@@ -376,7 +376,7 @@ export default function WebsiteCheck() {
         <div>
           <h2 className="display text-[clamp(1.6rem,6vw,2.4rem)] leading-[0.95]">{t.forTitle}</h2>
           <ul className="mt-6 grid gap-2">
-            {featuredIndustries.map((ind) => (
+            {featuredIndustryData.map((ind) => (
               <li key={ind.slug}>
                 <Link to={lp(`/industries/${ind.slug}/`)} data-cursor="follow" className="group flex items-center justify-between border border-line bg-surface px-4 py-3 transition-colors hover:border-accent">
                   <span>

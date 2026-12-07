@@ -16,12 +16,15 @@ const slugify = (s: string) =>
     .replace(/^-|-$/g, '') || 'section';
 
 /**
- * "On this page": reads the h2 headings inside `root` once the content has rendered,
- * gives them ids (so sections can be linked) and highlights the one being read.
+ * "On this page": lists the h2 headings inside `root` and highlights the one being read.
+ * With `items` (worked out when the page was built, ids already in the text) the list is
+ * there from the first paint; without, it reads the headings once the content has
+ * rendered and gives them ids.
  */
-export default function TableOfContents({ root, title, deps = [], className }: { root: string; title: string; deps?: unknown[]; className?: string }) {
-  const [items, setItems] = useState<Item[]>([]);
+export default function TableOfContents({ root, title, deps = [], className, items: given }: { root: string; title: string; deps?: unknown[]; className?: string; items?: Item[] }) {
+  const [found, setFound] = useState<Item[]>([]);
   const [active, setActive] = useState('');
+  const items = given ?? found;
 
   useEffect(() => {
     const container = document.querySelector(root);
@@ -36,7 +39,7 @@ export default function TableOfContents({ root, title, deps = [], className }: {
       h.style.scrollMarginTop = '130px';
       return { id, text: h.textContent ?? '' };
     });
-    setItems(list);
+    if (!given) setFound(list);
     if (!hs.length) return;
     const io = new IntersectionObserver(
       (entries) => {

@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { serviceGroups } from '../data/growth';
 import { projects } from '../data/projects';
 import { labs } from '../data/labs';
-import { articles, inLang } from '../data/articles';
+import { usePageData } from '../data/pageData';
 import { useI18n } from '../i18n';
 import { useGrowth } from '../i18n/growth';
 import { useGoToSection } from '../hooks/useGoToSection';
@@ -20,6 +20,9 @@ export default function Services() {
   const { lang, pick, lp } = useI18n();
   const g = useGrowth();
   const goTo = useGoToSection();
+  // the titles of the articles the services point to, given with the portfolio page
+  const data = usePageData();
+  const refs = data.kind === 'refs' ? data.refs : {};
 
   return (
     <Section id="services">
@@ -29,11 +32,11 @@ export default function Services() {
         {serviceGroups.map((s) => {
           const project = projects.find((p) => p.id === s.projectId);
           const lab = s.labId ? labs.find((l) => l.id === s.labId) : undefined;
-          const article = articles.find((a) => a.slug === s.articleSlug);
+          const article = refs[s.articleSlug];
           const proof: [string, string, string][] = [
             ...(project ? [[g.services.proofWork, project.kind ? pick(project.kind) : project.title, lp(`/project/${project.id}/`)] as [string, string, string]] : []),
             ...(lab ? [[g.services.proofDemo, lab.title[lang], lp(lab.path)] as [string, string, string]] : []),
-            ...(article ? [[g.services.proofArticle, inLang(article, lang).title, lp(`/articles/${article.slug}/`)] as [string, string, string]] : []),
+            ...(article ? [[g.services.proofArticle, article, lp(`/articles/${s.articleSlug}/`)] as [string, string, string]] : []),
           ];
           return (
             <li key={s.id} id={`service-${s.id}`} className="flex flex-col border border-line bg-surface p-6 sm:p-7">

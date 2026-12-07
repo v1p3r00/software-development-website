@@ -4,9 +4,9 @@ import { useGrowth } from '../i18n/growth';
 import { useGoToSection } from '../hooks/useGoToSection';
 import { site } from '../data/site';
 import { RUBRICS } from '../data/news';
-import { featuredIndustries } from '../data/industries';
+import { featuredIndustries } from '../data/featuredIndustries';
 import { useCursorPref } from '../hooks/useCursorPref';
-import { PORTFOLIO } from '../lib/routes';
+import { PORTFOLIO, sectionPath } from '../lib/routes';
 import { JOBS_SEO } from '../data/jobsSeo';
 import { useRubricName } from './news/Teaser';
 import LogoMark from './news/LogoMark';
@@ -65,7 +65,7 @@ export default function Footer() {
           <Column title={g.footer.rubrics}>
             {RUBRICS.map((r) => (
               <li key={r}>
-                <Link to={`${lp('/articles/')}?topic=${r}`} className={linkCls}>
+                <Link to={lp(sectionPath(r))} className={linkCls}>
                   {rubricName(r)}
                 </Link>
               </li>

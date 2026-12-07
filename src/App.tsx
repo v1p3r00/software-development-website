@@ -10,9 +10,7 @@ import BackToTop from './components/BackToTop';
 import MobileTalk from './components/MobileTalk';
 import SupportBot from './components/support/SupportBot';
 import NotFound from './pages/NotFound';
-import Home from './pages/Home';
-import NewsHome from './pages/NewsHome';
-import { ProjectDetailPage, ArticlePage, ArticlesPage, JobsPage, CourseLessonPage, CoursePage, CvMakerPage, GarageDesignerPage, InterviewPage, InterviewTrackPage, LandingPagesPage, LandingStagePage, ModernizationPage, ShirtDesignerPage, CameraStudyPage, WebsiteCheckPage, IndustryPage, EffectsPage } from './pages/lazy';
+import { NewsHomePage, HomePage, SearchPage, ProjectDetailPage, ArticlePage, ArticlesPage, JobsPage, CourseLessonPage, CoursePage, CvMakerPage, GarageDesignerPage, InterviewPage, InterviewTrackPage, LandingPagesPage, LandingStagePage, ModernizationPage, ShirtDesignerPage, CameraStudyPage, WebsiteCheckPage, IndustryPage, EffectsPage } from './pages/lazy';
 import { stripLang } from './i18n/paths';
 import { labFor } from './data/labs';
 import { isLandingStage } from './data/landings';
@@ -84,7 +82,7 @@ export default function App() {
       </a>
 
       {!showcase && <ScrollProgress />}
-      {showcase || stage ? <Navigation onOpenPalette={() => setPaletteOpen(true)} /> : <NewsHeader onOpenPalette={() => setPaletteOpen(true)} />}
+      {showcase || stage ? <Navigation onOpenPalette={() => setPaletteOpen(true)} /> : <NewsHeader />}
 
       {/* from xl the news header also shows the rubric strip under the masthead (41 px):
           the same extra room here keeps every page's own top spacing */}
@@ -93,10 +91,14 @@ export default function App() {
           <Routes>
             {/* every route also exists under /hu and /sk for the Hungarian and Slovak versions */}
             {LANG_PREFIXES.flatMap((pre) => [
-              <Route key={pre || '/'} path={pre || '/'} element={<NewsHome />} />,
-              <Route key={`${pre}/portfolio`} path={`${pre}/portfolio`} element={<Home />} />,
+              <Route key={pre || '/'} path={pre || '/'} element={<NewsHomePage />} />,
+              <Route key={`${pre}/portfolio`} path={`${pre}/portfolio`} element={<HomePage />} />,
               <Route key={`${pre}/project/:id`} path={`${pre}/project/:id`} element={<ProjectDetailPage />} />,
               <Route key={`${pre}/articles`} path={`${pre}/articles`} element={<ArticlesPage />} />,
+              <Route key={`${pre}/articles/page/:page`} path={`${pre}/articles/page/:page`} element={<ArticlesPage />} />,
+              <Route key={`${pre}/section/:rubric`} path={`${pre}/section/:rubric`} element={<ArticlesPage />} />,
+              <Route key={`${pre}/section/:rubric/page/:page`} path={`${pre}/section/:rubric/page/:page`} element={<ArticlesPage />} />,
+              <Route key={`${pre}/search`} path={`${pre}/search`} element={<SearchPage />} />,
               <Route key={`${pre}/articles/:slug`} path={`${pre}/articles/:slug`} element={<ArticlePage />} />,
               <Route key={`${pre}/jobs`} path={`${pre}/jobs`} element={<JobsPage />} />,
               <Route key={`${pre}/interview`} path={`${pre}/interview`} element={<InterviewPage />} />,

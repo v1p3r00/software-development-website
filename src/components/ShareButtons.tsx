@@ -58,9 +58,10 @@ export default function ShareButtons({ url, className, size = 'sm' }: { url: str
         target="_blank"
         rel="noopener noreferrer"
         data-cursor="follow"
-        className={cx(btn, 'border-[#1877f2]/60 text-[#1877f2] hover:bg-[#1877f2] hover:text-white')}
+        className={cx(btn, 'group border-line-strong text-text hover:border-[#1259c3] hover:bg-[#1259c3] hover:text-white')}
       >
-        <svg viewBox="0 0 16 16" className="h-3.5 w-3.5" fill="currentColor" aria-hidden>
+        {/* the brand blue is on the icon only: as text colour it is too light to read at this size */}
+        <svg viewBox="0 0 16 16" className="h-3.5 w-3.5 text-[#1877f2] group-hover:text-white" fill="currentColor" aria-hidden>
           <path d="M9.2 16V8.7h2.4l.4-2.8H9.2V4.1c0-.8.2-1.4 1.4-1.4H12V.1A19 19 0 0 0 9.9 0C7.8 0 6.4 1.3 6.4 3.6v2.3H4v2.8h2.4V16z" />
         </svg>
         {t.ux.shareFacebook}

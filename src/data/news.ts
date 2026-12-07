@@ -61,11 +61,38 @@ export const rubricOf = (article: Article): Rubric => (isNews(article) ? (deskOf
 /** whether an article belongs on a rubric's page: News holds every brief, desks included */
 export const inRubric = (article: Article, r: Rubric): boolean => (r === 'news' ? isNews(article) : rubricOf(article) === r);
 
-/** the photo (`cover`) of the language shown, else another language's: never the share picture, which has the title printed on it */
-export function imageOf(article: Article, lang: Lang): string | undefined {
-  const v = inLang(article, lang);
-  return v.cover ?? article.versions.en?.cover ?? article.versions.hu?.cover ?? article.versions.sk?.cover;
+export interface Cover {
+  src: string;
+  /** smaller sizes, when the photo was saved by scripts/images (cover.webp 1280 px + cover-640.webp) */
+  srcSet?: string;
+  alt: string;
+  credit?: string;
+  source?: string;
 }
+
+/** `/articles/x/cover.webp` → "…/cover-640.webp 640w, …/cover.webp 1280w" */
+export const srcSetOf = (src: string) => (/\/cover\.(webp|jpg)$/.test(src) ? `${src.replace(/cover\.(\w+)$/, 'cover-640.$1')} 640w, ${src} 1280w` : undefined);
+
+/**
+ * The photo of an article (`cover` in the frontmatter) in the language shown, else another
+ * language's. Never the share picture, which has the title printed on it.
+ */
+export function coverOf(article: Article, lang: Lang): Cover | undefined {
+  const v = inLang(article, lang);
+  const other = [article.versions.en, article.versions.hu, article.versions.sk].find((x) => x?.cover);
+  const src = v.cover ?? other?.cover;
+  if (!src) return undefined;
+  return {
+    src,
+    srcSet: srcSetOf(src),
+    // alt text in the language shown, else the title (another language's alt would be read out wrongly)
+    alt: v.coverAlt ?? v.title,
+    credit: v.coverCredit ?? other?.coverCredit,
+    source: v.coverSource ?? other?.coverSource,
+  };
+}
+
+export const imageOf = (article: Article, lang: Lang): string | undefined => coverOf(article, lang)?.src;
 
 /** "08:00" when the article was published today (Budapest time), else null */
 export function timeOf(date: string): string | null {

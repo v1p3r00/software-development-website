@@ -8,7 +8,9 @@ import { site } from '../data/site';
 import { cx } from './ui';
 import { usePageTransition } from '../lib/pageTransition';
 import { ArticlePage, ArticlesPage, CourseLessonPage, CoursePage, CvMakerPage, InterviewPage, LandingPagesPage, ModernizationPage } from '../pages/lazy';
-import { inLang, listedArticles } from '../data/articles';
+import { loadSearchIndex } from '../data/searchIndex';
+import { prefetchPage } from '../data/pageData';
+import type { Entry } from '../data/searchIndex';
 import { allLessons, isReady } from '../data/course';
 import { useCursorPref } from '../hooks/useCursorPref';
 
@@ -36,6 +38,19 @@ export default function CommandPalette({ open, setOpen }: { open: boolean; setOp
   const [copied, setCopied] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLUListElement>(null);
+  // the articles come from the search index, fetched the first time the palette opens
+  const [entries, setEntries] = useState<Entry[]>([]);
+  useEffect(() => {
+    if (!open) return;
+    let live = true;
+    loadSearchIndex(lang).then(
+      (e) => live && setEntries(e),
+      () => undefined,
+    );
+    return () => {
+      live = false;
+    };
+  }, [open, lang]);
 
   const goTo = (hash: string) => () => {
     setOpen(false);
@@ -59,7 +74,7 @@ export default function CommandPalette({ open, setOpen }: { open: boolean; setOp
         hint: '08',
         run: () => {
           setOpen(false);
-          void go(lp('/articles/'), 'slide', { prepare: ArticlesPage.preload });
+          void go(lp('/articles/'), 'slide', { prepare: () => Promise.all([ArticlesPage.preload(), prefetchPage(lp('/articles/'))]) });
         },
       },
       {
@@ -173,18 +188,17 @@ export default function CommandPalette({ open, setOpen }: { open: boolean; setOp
         run: () => setLang('sk'),
       },
     ];
-    const articleCmds: Command[] = listedArticles().map((a) => {
-      const v = inLang(a, lang);
-      const to = lp(`/articles/${a.slug}/`);
+    const articleCmds: Command[] = entries.map(({ card, tags }) => {
+      const to = lp(`/articles/${card.slug}/`);
       return {
-        id: `article-${a.slug}`,
+        id: `article-${card.slug}`,
         group: t.ux.paletteArticles,
-        label: v.title,
-        hint: v.tags.slice(0, 2).join(' · '),
+        label: card.title,
+        hint: tags.slice(0, 2).join(' · '),
         searchOnly: true,
         run: () => {
           setOpen(false);
-          void go(to, 'slide', { prepare: ArticlePage.preload });
+          void go(to, 'slide', { prepare: () => Promise.all([ArticlePage.preload(), prefetchPage(to)]) });
         },
       };
     });
@@ -206,7 +220,7 @@ export default function CommandPalette({ open, setOpen }: { open: boolean; setOp
       });
     return [...nav, ...cases, ...actions, ...langs, ...articleCmds, ...lessonCmds];
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [t, theme, lang, copied, go, cursorFx]);
+  }, [t, theme, lang, copied, go, cursorFx, entries]);
 
   const filtered = useMemo(() => {
     const words = norm(query.trim()).split(/\s+/).filter(Boolean);

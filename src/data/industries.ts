@@ -7,6 +7,7 @@
  */
 
 import { moreIndustries } from './industries-more.ts';
+import { featuredIndustries } from './featuredIndustries.ts';
 
 type L10n = { en: string; hu: string; sk: string };
 interface Item {
@@ -257,8 +258,6 @@ const baseIndustries: Industry[] = [
 export const industries: Industry[] = [...baseIndustries, ...moreIndustries];
 
 /** the short list for the footer, the home page and the website check */
-const FEATURED = ['dentists', 'restaurants', 'hotels', 'webshops', 'law-firms', 'ai-startups'];
-export const featuredIndustries = FEATURED.map((slug) => industries.find((i) => i.slug === slug)).filter((i): i is Industry => !!i);
 
 export const industryBySlug = (slug: string | undefined) => industries.find((i) => i.slug === slug);
 
@@ -271,3 +270,6 @@ export const INDUSTRIES_SEO: { title: L10n; description: L10n } = {
     sk: 'Ponuky webov podľa toho, ako jednotlivé typy podnikov získavajú zákazníkov: online objednávanie pre ambulancie, priame rezervácie pre hotely, rezervácie stolov pre reštaurácie, e-shopy pre vinárstva a remeselníkov, dôvera pre advokátske kancelárie, prezentačné stránky pre produkty a AI startupy.',
   },
 };
+
+/** the featured industries (see featuredIndustries.ts) with their full data */
+export const featuredIndustryData = featuredIndustries.map((f) => industries.find((i) => i.slug === f.slug)).filter((i): i is Industry => !!i);

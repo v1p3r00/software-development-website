@@ -1,138 +1,115 @@
 import { useEffect, useMemo } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
-import { marked } from 'marked';
-import { articles, formatDate, inLang, useArticleBody, useListedArticles } from '../data/articles';
-import type { Article as ArticleT } from '../data/articles';
+import { Link, useNavigate } from 'react-router-dom';
+import { formatDate } from '../data/articles';
 import { isoDate, isPublished } from '../content/frontmatter';
 import { site } from '../data/site';
-import { LANGS, projects } from '../data/projects';
+import { projects } from '../data/projects';
 import { labs } from '../data/labs';
 import { serviceById, topicLab, topicProject, topicService } from '../data/growth';
-import { imageOf, isNews, isTopic, rubricOf } from '../data/news';
+import { isTopic } from '../data/news';
+import { prefetchPage, usePageData } from '../data/pageData';
+import type { ArticleData } from '../data/pageData';
 import { useI18n } from '../i18n';
 import { useGrowth } from '../i18n/growth';
 import { useSeo } from '../hooks/useSeo';
 import { useGoToSection } from '../hooks/useGoToSection';
 import { usePageTransition } from '../lib/pageTransition';
-import { PORTFOLIO } from '../lib/routes';
+import { PORTFOLIO, SEARCH, articleHref, sectionPath } from '../lib/routes';
+import { articleLd } from '../lib/seo-shared';
 import { setContactOrigin, track } from '../lib/track';
 import { ArticlesPage } from './lazy';
 import Breadcrumbs from '../components/Breadcrumbs';
 import TableOfContents from '../components/TableOfContents';
 import ShareButtons from '../components/ShareButtons';
-import Teaser, { useRubricName } from '../components/news/Teaser';
+import Teaser, { useNow, useRubricName } from '../components/news/Teaser';
 import AuthorBox, { Avatar } from '../components/news/AuthorBox';
-
-const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+import { HeadlineList } from '../components/news/Blocks';
 
 export default function Article() {
-  const { slug } = useParams();
+  const data = usePageData();
+  return data.kind === 'article' ? <ArticleView data={data} /> : <ArticleNotFound />;
+}
+
+function ArticleNotFound() {
+  const { t, lp } = useI18n();
+  const g = useGrowth();
+  useSeo({ title: t.seo.notFoundTitle, description: t.articles.notFound, path: '/articles/', noindex: true });
+  return (
+    <div className="grid min-h-[80vh] place-items-center px-6 text-center">
+      <div>
+        <div className="font-serif text-5xl font-bold">404</div>
+        <p className="mt-4 text-[15px] text-muted">{t.articles.notFound}</p>
+        <div className="mt-6 flex flex-wrap justify-center gap-4">
+          <Link to={lp('/')} className="font-medium text-accent hover:underline">
+            ← {g.front.frontPage}
+          </Link>
+          <Link to={lp(SEARCH)} className="font-medium text-accent hover:underline">
+            {g.hub.searchTitle} →
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function ArticleView({ data }: { data: ArticleData }) {
   const { t, lang, lp } = useI18n();
   const g = useGrowth();
   const rubricName = useRubricName();
   const goTo = useGoToSection();
   const { link } = usePageTransition();
-  const listed = useListedArticles();
   const navigate = useNavigate();
-  const article = articles.find((a) => a.slug === slug);
-  const v = article ? inLang(article, lang) : null;
-  const image = article ? imageOf(article, lang) : undefined;
-  const news = article ? isNews(article) : false;
-  const rubric = article ? rubricOf(article) : 'news';
+  const now = useNow();
+  const { card, cover, html } = data;
+  const news = card.news;
+  const rubric = card.rubric;
   const topic = isTopic(rubric) ? rubric : null;
+  const url = `${site.url}${lp(articleHref(card.slug))}`;
+  const rubricHref = lp(sectionPath(rubric));
+  const latest = useMemo(() => data.latest.filter((c) => isPublished(c.date, now)).slice(0, 8), [data.latest, now]);
 
-  // up to three articles from the same rubric that share the most tags, newest first among equals
-  const related = useMemo(() => {
-    if (!article || !v) return [] as ArticleT[];
-    const mine = new Set(v.tags.map((x) => x.toLowerCase()));
-    return listed
-      .filter((a) => a.slug !== article.slug && rubricOf(a) === rubric)
-      .map((a) => ({ a, score: inLang(a, lang).tags.filter((x) => mine.has(x.toLowerCase())).length }))
-      .sort((x, y) => y.score - x.score)
-      .slice(0, 3)
-      .map((x) => x.a);
-  }, [article, v, listed, rubric, lang]);
-
-  // links to other sites open in a new tab; one quiet "related reading" note goes in before the
-  // second subheading of a long article, so the text itself points somewhere useful on this site
-  const body = useArticleBody(article?.slug, lang);
-  const html = useMemo(() => {
-    if (body === null) return '';
-    let out = (marked.parse(body, { async: false }) as string).replace(
-      /<a href="(https?:\/\/(?!softwaredevelopment\.hu)[^"]+)"/g,
-      '<a href="$1" target="_blank" rel="noopener noreferrer"',
-    );
-    const inline = related[0];
-    if (!news && inline) {
-      const at = out.indexOf('<h2', out.indexOf('<h2') + 1);
-      if (at > 0) {
-        const r = inLang(inline, lang);
-        const note = `<aside class="prose-related"><span>${escapeHtml(g.article.alsoRead)}</span><a href="${lp(`/articles/${inline.slug}/`)}" data-internal>${escapeHtml(r.title)}</a></aside>`;
-        out = out.slice(0, at) + note + out.slice(at);
-      }
-    }
-    return out;
-  }, [body, related, news, lang, lp, g.article.alsoRead]);
-
-  useEffect(() => window.scrollTo(0, 0), [slug]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [card.slug]);
 
   const jsonLd = useMemo(
     () =>
-      article && v
-        ? {
-            '@context': 'https://schema.org',
-            '@type': news ? 'NewsArticle' : 'BlogPosting',
-            headline: v.title,
-            description: v.description,
-            datePublished: isoDate(v.date),
-            dateModified: isoDate(v.updated ?? v.date),
-            inLanguage: article.versions[lang] ? lang : Object.keys(article.versions)[0],
-            keywords: v.tags.join(', '),
-            url: `${site.url}${lp(`/articles/${article.slug}/`)}`,
-            mainEntityOfPage: `${site.url}${lp(`/articles/${article.slug}/`)}`,
-            image: site.url + (image ?? site.ogImage),
-            author: { '@id': `${site.url}/#person` },
-            publisher: { '@id': `${site.url}/#person` },
-          }
-        : undefined,
-    [article, v, lang, image, lp, news],
+      articleLd({
+        url,
+        title: card.title,
+        description: card.description,
+        date: card.date,
+        updated: data.updated,
+        lang: data.lang,
+        tags: data.tags,
+        images: [cover?.src, data.image].filter((x): x is string => !!x),
+        news,
+        section: rubricName(rubric),
+        crumbs: [
+          { name: g.front.frontPage, url: `${site.url}${lp('/')}` },
+          { name: rubricName(rubric), url: `${site.url}${rubricHref}` },
+        ],
+      }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [url, card, data.updated, data.lang, data.tags, cover, data.image, news, rubric, lang],
   );
 
-  useSeo(
-    v && article
-      ? {
-          title: `${v.title} — ${site.name}`,
-          description: v.description,
-          path: `/articles/${article.slug}/`,
-          type: 'article',
-          image,
-          // scheduled: reachable by link, but kept out of search results until its date
-          noindex: !isPublished(article.date),
-          langs: LANGS.filter((l) => article.versions[l]),
-          jsonLd,
-        }
-      : { title: t.seo.notFoundTitle, description: t.articles.notFound, path: `/articles/${slug ?? ''}/`, noindex: true },
-  );
+  useSeo({
+    title: `${card.title} | ${site.brand}`,
+    description: card.description,
+    path: articleHref(card.slug),
+    type: 'article',
+    image: data.image,
+    // scheduled: reachable by link, but kept out of search results until its date
+    noindex: !isPublished(card.date, now),
+    langs: data.langs,
+    jsonLd,
+  });
 
-  if (!article || !v) {
-    return (
-      <div className="grid min-h-[80vh] place-items-center px-6 text-center">
-        <div>
-          <div className="font-serif text-5xl font-bold">404</div>
-          <p className="mt-4 text-[15px] text-muted">{t.articles.notFound}</p>
-          <Link to={lp('/articles/')} className="mt-6 inline-block font-medium text-accent hover:underline">
-            ← {t.articles.back}
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
-  const rubricHref = `${lp('/articles/')}?topic=${rubric}`;
   const service = topic ? serviceById(topicService[topic]) : null;
   const project = topic ? projects.find((p) => p.id === topicProject[topic]) : undefined;
   const lab = topic && topicLab[topic] ? labs.find((l) => l.id === topicLab[topic]) : undefined;
-  const from = { slug: article.slug, topic: topic ?? 'news' };
+  const from = { slug: card.slug, topic: topic ?? 'news' };
 
   const nextSteps = [
     service && {
@@ -166,19 +143,22 @@ export default function Article() {
 
   const askContact = (e: React.MouseEvent) => {
     track('article_contact_click', from);
-    setContactOrigin({ slug: article.slug, title: v.title, topic: topic ?? 'news' });
+    setContactOrigin({ slug: card.slug, title: card.title, topic: topic ?? 'news' });
     goTo('contact')(e);
   };
 
+  const time = /(\d{2}:\d{2})/.exec(card.date)?.[1];
+  const moreTitle = g.article.moreIn.replace('{rubric}', rubricName(rubric));
+
   return (
     <article className="news-page relative mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36">
-      <div className="grid grid-cols-1 gap-x-12 xl:grid-cols-[minmax(0,1fr)_260px]">
-        <div className="mx-auto w-full max-w-[740px] xl:mx-0 xl:ml-auto">
+      <div className="grid grid-cols-1 gap-x-12 xl:grid-cols-[minmax(0,1fr)_300px]">
+        <div className="mx-auto w-full min-w-0 max-w-[740px] xl:mx-0 xl:ml-auto">
           <Breadcrumbs
             items={[
               { label: g.front.frontPage, to: lp('/') },
-              { label: rubricName(rubric), to: rubricHref, onClick: link(rubricHref, 'collapse', { slug: article.slug, prepare: ArticlesPage.preload }) },
-              { label: v.title },
+              { label: rubricName(rubric), to: rubricHref, onClick: link(rubricHref, 'collapse', { slug: card.slug, prepare: () => Promise.all([ArticlesPage.preload(), prefetchPage(rubricHref)]) }) },
+              { label: card.title },
             ]}
           />
 
@@ -191,13 +171,13 @@ export default function Article() {
                 <>
                   <span aria-hidden>·</span>
                   <span>
-                    {v.minutes} {t.articles.minutes}
+                    {card.minutes} {t.articles.minutes}
                   </span>
                 </>
               )}
             </div>
-            <h1 className="mt-3 font-serif text-[clamp(2rem,5.2vw,3.25rem)] font-bold leading-[1.08] tracking-[-0.015em] [text-wrap:balance]">{v.title}</h1>
-            {v.description && <p className="mt-4 font-serif text-[1.25rem] leading-[1.5] text-muted sm:text-[1.35rem]">{v.description}</p>}
+            <h1 className="mt-3 font-serif text-[clamp(1.9rem,5.2vw,3.1rem)] font-bold leading-[1.1] tracking-[-0.015em] [text-wrap:balance]">{card.title}</h1>
+            {card.description && <p className="mt-4 font-serif text-[1.2rem] leading-[1.5] text-muted sm:text-[1.3rem]">{card.description}</p>}
 
             {/* byline */}
             <div className="mt-6 flex flex-col gap-4 border-y border-line py-4 sm:flex-row sm:items-center sm:justify-between">
@@ -206,71 +186,84 @@ export default function Article() {
                 <div className="text-[14px] leading-snug">
                   <div>
                     {g.article.by}{' '}
-                    <a href={`${lp(PORTFOLIO)}#about`} onClick={goTo('about')} className="font-semibold text-text hover:text-accent">
+                    <a href={`${lp(PORTFOLIO)}#about`} onClick={goTo('about')} rel="author" className="font-semibold text-text hover:text-accent">
                       {t.ui.fullName}
                     </a>
                     <span className="text-muted">, {g.article.role}</span>
                   </div>
                   <div className="text-dim">
                     {t.articles.published}{' '}
-                    <time dateTime={isoDate(v.date)}>
-                      {formatDate(v.date, lang)}
-                      {/\d{2}:\d{2}/.test(v.date) ? ` ${/(\d{2}:\d{2})/.exec(v.date)![1]}` : ''}
+                    <time dateTime={isoDate(card.date)}>
+                      {formatDate(card.date, lang)}
+                      {time ? ` ${time}` : ''}
                     </time>
-                    {v.updated && (
+                    {data.updated && (
                       <>
                         {' · '}
-                        {t.articles.updated} <time dateTime={isoDate(v.updated)}>{formatDate(v.updated, lang)}</time>
+                        {t.articles.updated} <time dateTime={isoDate(data.updated)}>{formatDate(data.updated, lang)}</time>
                       </>
                     )}
                   </div>
                 </div>
               </div>
-              <ShareButtons url={`${site.url}${lp(`/articles/${article.slug}/`)}`} className="shrink-0" />
+              <ShareButtons url={url} className="shrink-0" />
             </div>
           </header>
 
-          {image && !news && (
-            <figure className="mt-8 aspect-[1200/630] overflow-hidden bg-surface2">
-              <img src={image} alt={v.title} width={1200} height={630} decoding="async" className="vt-media h-full w-full object-cover" />
+          {cover && (
+            <figure className="mt-8">
+              <div className="aspect-[16/9] overflow-hidden bg-surface2">
+                <img
+                  src={cover.src}
+                  srcSet={cover.srcSet}
+                  sizes={cover.srcSet ? '(min-width: 1024px) 740px, 100vw' : undefined}
+                  alt={cover.alt}
+                  width={1280}
+                  height={720}
+                  decoding="async"
+                  fetchPriority="high"
+                  className="vt-media h-full w-full object-cover"
+                />
+              </div>
+              {cover.credit && (
+                <figcaption className="mt-2 text-[12.5px] leading-snug text-dim">
+                  {cover.source ? (
+                    <a href={cover.source} target="_blank" rel="noopener noreferrer" className="underline decoration-line-strong underline-offset-2 hover:text-accent">
+                      {cover.credit}
+                    </a>
+                  ) : (
+                    cover.credit
+                  )}
+                </figcaption>
+              )}
             </figure>
           )}
 
-          <TableOfContents
-            root=".article-body"
-            title={t.ux.onThisPage}
-            deps={[html]}
-            className="mt-8 border border-line bg-surface p-5 xl:hidden"
+          {!news && <TableOfContents root=".article-body" title={t.ux.onThisPage} deps={[html]} items={data.toc} className="mt-8 border border-line bg-surface p-5 xl:hidden" />}
+
+          <div
+            data-article-body
+            className="article-body prose-article mt-8"
+            // the related-reading link inside the text stays within the app
+            onClick={(e) => {
+              const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[data-internal]');
+              if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+              e.preventDefault();
+              navigate(a.getAttribute('href')!);
+            }}
+            dangerouslySetInnerHTML={{ __html: html }}
           />
 
-          {body === null ? (
-            <div className="mt-10 grid gap-3" aria-busy="true">
-              {[92, 100, 84, 96, 70].map((w, i) => (
-                <div key={i} className="h-4 animate-pulse bg-surface2" style={{ width: `${w}%` }} />
+          {data.tags.length > 0 && (
+            <ul className="mt-10 flex flex-wrap gap-1.5" aria-label={g.hub.tag}>
+              {data.tags.map((tag) => (
+                <li key={tag}>
+                  <Link to={`${lp(SEARCH)}?tag=${encodeURIComponent(tag)}`} rel="nofollow" className="inline-block border border-line px-2.5 py-1 text-[13px] text-muted transition-colors hover:border-accent hover:text-accent">
+                    #{tag}
+                  </Link>
+                </li>
               ))}
-            </div>
-          ) : (
-            <div
-              className="article-body prose-article mt-10"
-              // the related-reading link inside the text stays within the app
-              onClick={(e) => {
-                const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[data-internal]');
-                if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
-                e.preventDefault();
-                navigate(a.getAttribute('href')!);
-              }}
-              dangerouslySetInnerHTML={{ __html: html }}
-            />
-          )}
-
-          {v.tags.length > 0 && (
-            <div className="mt-10 flex flex-wrap gap-1.5">
-              {v.tags.map((tag) => (
-                <Link key={tag} to={`${lp('/articles/')}?tag=${encodeURIComponent(tag)}`} className="border border-line px-2.5 py-1 text-[13px] text-muted transition-colors hover:border-accent hover:text-accent">
-                  #{tag}
-                </Link>
-              ))}
-            </div>
+            </ul>
           )}
 
           {/* what the reader can do next: the matching service, a case study and a demo */}
@@ -322,35 +315,48 @@ export default function Article() {
             </aside>
           )}
 
-          {news && <AuthorBox place="news-article" className="mt-12" />}
-
-          {related.length > 0 && (
+          {data.related.length > 0 && (
             <section aria-labelledby="related" className="mt-14">
               <div className="nw-sec-head">
                 <h2 id="related" className="nw-sec-title">
                   {t.ux.related}
                 </h2>
-                <Link to={rubricHref} className="nw-sec-more">
+                <Link to={rubricHref} className="nw-sec-more" aria-label={rubricName(rubric)}>
                   →
                 </Link>
               </div>
-              <ul className="grid gap-6 sm:grid-cols-3">
-                {related.map((a) => (
-                  <li key={a.slug}>
-                    <Teaser article={a} variant={news ? 'compact' : 'card'} showImage={!news} />
+              <ul className="grid gap-x-6 gap-y-8 sm:grid-cols-2">
+                {data.related.map((c) => (
+                  <li key={c.slug}>
+                    <Teaser card={c} variant="compact" />
                   </li>
                 ))}
               </ul>
             </section>
           )}
+
+          {/* the rubric's and the site's latest headlines: in the side column for briefs on wide screens */}
+          <div className={`mt-14 grid gap-10 sm:grid-cols-2 ${news ? 'xl:hidden' : ''}`}>
+            <HeadlineList id="more-m" title={moreTitle} cards={data.more} more={{ to: rubricHref, label: rubricName(rubric) }} />
+            <HeadlineList id="latest-m" title={g.article.latestNews} cards={latest.slice(0, 5)} />
+          </div>
+
+          {news && <AuthorBox place="news-article" className="mt-12" />}
         </div>
 
-        {/* right rail on wide screens: contents, then the author */}
+        {/* side column on wide screens: the contents and the author for long-form, the latest news and the rubric for briefs */}
         <aside className="hidden xl:block">
-          <div className="sticky top-32 grid max-h-[calc(100vh-9rem)] gap-8 overflow-y-auto pb-4">
-            <TableOfContents root=".article-body" title={t.ux.onThisPage} deps={[html]} />
-            {!news && <AuthorBox place="article-rail" />}
-          </div>
+          {news ? (
+            <div className="grid gap-10">
+              <HeadlineList id="latest" title={g.article.latestNews} cards={latest} more={{ to: lp(sectionPath('news')), label: g.front.allNews }} />
+              <HeadlineList id="more" title={moreTitle} cards={data.more} more={{ to: rubricHref, label: rubricName(rubric) }} />
+            </div>
+          ) : (
+            <div className="sticky top-32 grid max-h-[calc(100vh-9rem)] gap-8 overflow-y-auto pb-4">
+              <TableOfContents root=".article-body" title={t.ux.onThisPage} deps={[html]} items={data.toc} />
+              <AuthorBox place="article-rail" />
+            </div>
+          )}
         </aside>
       </div>
     </article>
