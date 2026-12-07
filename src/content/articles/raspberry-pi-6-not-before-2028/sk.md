@@ -2,7 +2,7 @@
 title: "Raspberry Pi 6 nepríde pred rokom 2028"
 description: "Firma v AMA uviedla, že ďalšia doska nebude mať integrovanú NPU."
 tags: [it-správy, hardvér, elektronika, maker]
-date: 2026-05-26 19:45
+date: 2026-05-26 20:15
 ---
 
 Zdroj: [OMG! Ubuntu](https://www.omgubuntu.co.uk/2026/05/raspberry-pi-6-2028-no-npu), 26. mája 2026

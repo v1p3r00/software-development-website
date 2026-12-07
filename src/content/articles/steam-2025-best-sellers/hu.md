@@ -1,0 +1,8 @@
+---
+title: "Az ARC Raiders és a Silksong is a Steam 2025-ös legjobban fogyó új játékai között"
+description: "A listán a Schedule I és a Battlefield 6 is szerepel."
+tags: [it-hírek, játékok, PC-s játék]
+date: 2025-12-29 22:15
+---
+
+Forrás: [Wccftech](https://wccftech.com/arc-raiders-schedule-i-hollow-knight-silksong-battlefield-6-steam-best-selling-new-games-2025/), 2025. december 29.
