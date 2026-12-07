@@ -127,7 +127,7 @@ export default function Teaser({
 
   if (variant === 'row') {
     return (
-      <Link {...linkProps} className={cx('group grid gap-4 sm:grid-cols-[200px_minmax(0,1fr)] sm:gap-6', !cover && 'sm:grid-cols-1', className)}>
+      <Link {...linkProps} className={cx('group grid gap-4 sm:gap-6', cover && 'sm:grid-cols-[200px_minmax(0,1fr)]', className)}>
         {cover && <div className="nw-media">{img}</div>}
         <div className="min-w-0">
           {kicker}

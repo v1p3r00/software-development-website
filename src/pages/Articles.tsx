@@ -224,7 +224,7 @@ export default function Articles() {
           )}
         </div>
         {front && chips.length > 0 && (
-          <nav aria-label={rubric === 'news' ? g.hub.topicsLabel : g.hub.tag} className="nw-chips mt-3 flex gap-2 overflow-x-auto pb-1">
+          <nav aria-label={rubric === 'news' ? g.hub.topicsLabel : g.hub.tag} className="nw-chips mt-3 flex flex-wrap gap-2 pb-1">
             {chips.map((c) => (
               <Link key={c.key} to={c.to} rel={rubric === 'news' ? undefined : 'nofollow'} className="nw-chip">
                 {c.label}

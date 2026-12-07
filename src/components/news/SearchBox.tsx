@@ -4,6 +4,7 @@ import { useI18n } from '../../i18n';
 import { SEARCH } from '../../lib/routes';
 import { SearchPage } from '../../pages/lazy';
 import { loadSearchIndex } from '../../data/searchIndex';
+import { useGrowth } from '../../i18n/growth';
 
 /**
  * The search field of the news pages. On a list page it sends the query to the search
@@ -12,6 +13,7 @@ import { loadSearchIndex } from '../../data/searchIndex';
  */
 export default function SearchBox({ value, onChange, autoFocus = false }: { value?: string; onChange?: (q: string) => void; autoFocus?: boolean }) {
   const { t, lp, lang } = useI18n();
+  const g = useGrowth();
   const navigate = useNavigate();
   const [own, setOwn] = useState('');
   const q = value ?? own;
@@ -45,7 +47,7 @@ export default function SearchBox({ value, onChange, autoFocus = false }: { valu
           autoFocus={autoFocus}
           onFocus={warm}
           onChange={(e) => (onChange ? onChange(e.target.value) : setOwn(e.target.value))}
-          placeholder={t.articles.searchPlaceholder}
+          placeholder={onChange ? t.articles.searchPlaceholder : g.hub.searchShort}
           enterKeyHint="search"
           autoComplete="off"
           className="w-full border border-line-strong bg-surface py-3 pl-10 pr-4 text-[16px] text-text outline-none transition-colors placeholder:text-dim focus:border-accent"

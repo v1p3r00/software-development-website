@@ -68,7 +68,9 @@ function ArticleView({ data }: { data: ArticleData }) {
   const rubricHref = lp(sectionPath(rubric));
   const latest = useMemo(() => data.latest.filter((c) => isPublished(c.date, now)).slice(0, 8), [data.latest, now]);
 
-  useEffect(() => window.scrollTo(0, 0), [card.slug]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [card.slug]);
 
   const jsonLd = useMemo(
     () =>
@@ -237,7 +239,7 @@ function ArticleView({ data }: { data: ArticleData }) {
             </figure>
           )}
 
-          {!news && <TableOfContents root=".article-body" title={t.ux.onThisPage} deps={[html]} className="mt-8 border border-line bg-surface p-5 xl:hidden" />}
+          {!news && <TableOfContents root=".article-body" title={t.ux.onThisPage} deps={[html]} items={data.toc} className="mt-8 border border-line bg-surface p-5 xl:hidden" />}
 
           <div
             data-article-body
@@ -351,7 +353,7 @@ function ArticleView({ data }: { data: ArticleData }) {
             </div>
           ) : (
             <div className="sticky top-32 grid max-h-[calc(100vh-9rem)] gap-8 overflow-y-auto pb-4">
-              <TableOfContents root=".article-body" title={t.ux.onThisPage} deps={[html]} />
+              <TableOfContents root=".article-body" title={t.ux.onThisPage} deps={[html]} items={data.toc} />
               <AuthorBox place="article-rail" />
             </div>
           )}

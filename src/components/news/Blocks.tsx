@@ -48,8 +48,13 @@ export function RubricHead({ rubric, id, label, to }: { rubric: Rubric | null; i
   );
 }
 
-/** the lead story, four headlines beside it (the first with its photo) and three under it */
+/**
+ * The lead story, four headlines beside it (the first with its photo) and three more.
+ * With a photo the lead fills its column and the three run in a row underneath; without
+ * one they stack under the lead's text, so the column does not end in empty space.
+ */
 export function TopStories({ lead, side, below, label, id }: { lead: Card; side: Card[]; below: Card[]; label: string; id: string }) {
+  const stacked = !lead.cover && below.length > 0;
   return (
     <section aria-labelledby={id} className="nw-top border-b border-line pb-8">
       <h2 id={id} className="sr-only">
@@ -58,6 +63,15 @@ export function TopStories({ lead, side, below, label, id }: { lead: Card; side:
       <div className="grid grid-cols-1 gap-8 md:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)]">
         <div className="min-w-0">
           <Teaser card={lead} variant="lead" />
+          {stacked && (
+            <ul className="mt-8 border-t-2 border-text">
+              {below.map((c) => (
+                <li key={c.slug} className="border-b border-line py-4 last:border-b-0">
+                  <Teaser card={c} variant="row" />
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
         {side.length > 0 && (
           <ul className="grid content-start gap-0 md:border-l md:border-line md:pl-8">
@@ -69,7 +83,7 @@ export function TopStories({ lead, side, below, label, id }: { lead: Card; side:
           </ul>
         )}
       </div>
-      {below.length > 0 && (
+      {!stacked && below.length > 0 && (
         <ul className="mt-7 grid grid-cols-1 border-t border-line sm:grid-cols-3 sm:gap-6">
           {below.map((c) => (
             <li key={c.slug} className="border-b border-line py-4 sm:border-b-0">

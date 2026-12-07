@@ -110,10 +110,11 @@ function later(now: string, hours: number) {
 }
 
 /**
- * Scheduled articles go into page data when they are due before the next build
- * (the site rebuilds daily and on every change), so the browser can show them on time.
+ * Scheduled articles go into page data when they are due before the next build, so the
+ * browser can show them on time. The site rebuilds every hour and on every change: six
+ * hours leaves room for a late or skipped scheduled run.
  */
-const LOOKAHEAD_HOURS = 30;
+const LOOKAHEAD_HOURS = 6;
 
 function split(c: Catalog, now: string) {
   const until = later(now, LOOKAHEAD_HOURS);
@@ -285,6 +286,41 @@ const ALSO_READ: Record<Lang, string> = { en: 'Also read', hu: 'Ezt is érdemes 
  * The article text as HTML. Links to other sites open in a new tab, and a long article
  * gets one quiet "also read" note before its second subheading.
  */
+const unescapeHtml = (s: string) =>
+  s
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&amp;/g, '&');
+
+const slugify = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '') || 'section';
+
+/**
+ * Gives every h2 of an article an id (for links into the text) and lists them for the
+ * "On this page" box, so the box is in the prerendered page and does not push the
+ * text down once the page has loaded.
+ */
+export function withHeadingIds(html: string): { html: string; toc: { id: string; text: string }[] } {
+  const used = new Set<string>();
+  const toc: { id: string; text: string }[] = [];
+  const out = html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, inner: string) => {
+    const text = unescapeHtml(inner.replace(/<[^>]+>/g, '')).trim();
+    let id = slugify(text);
+    while (used.has(id)) id += '-2';
+    used.add(id);
+    toc.push({ id, text });
+    return `<h2 id="${id}">${inner}</h2>`;
+  });
+  return { html: out, toc };
+}
+
 export function bodyHtml(a: CatalogArticle, lang: Lang, inline?: CatalogArticle): string {
   const shown = shownLang(a, lang);
   let out = (marked.parse(a.bodies[shown] ?? '', { async: false }) as string).replace(
@@ -345,7 +381,7 @@ export function articleData(c: Catalog, slug: string, lang: Lang, now = BUILD_NO
     ...(v.updated ? { updated: v.updated } : {}),
     image: shareImageOf(c, a, lang).src,
     ...(cover ? { cover } : {}),
-    html: bodyHtml(a, lang, related[0]),
+    ...withHeadingIds(bodyHtml(a, lang, related[0])),
     published: isPublished(a.date, now),
     related: related.map((r) => cardOf(r, lang)),
     more: more.map((r) => lineOf(r, lang)),

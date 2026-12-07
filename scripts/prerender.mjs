@@ -175,6 +175,31 @@ async function renderPages(files) {
     });
   }
 
+  /**
+   * The scrollbar's own rules (::-webkit-scrollbar) match no element, so beasties leaves
+   * them out. Without them the first paint has the browser's wider scrollbar, and when the
+   * full stylesheet arrives every centred block moves sideways (a layout shift).
+   */
+  const scrollbarCss = new Map();
+  function scrollbarRules(html) {
+    const href = /<link rel="stylesheet"[^>]*href="\/(assets\/[^"]+\.css)"/.exec(html)?.[1];
+    if (!href || !postcss) return '';
+    if (!scrollbarCss.has(href)) {
+      let out = '';
+      try {
+        postcss.parse(fs.readFileSync(path.join(dist, href), 'utf8')).walkRules((rule) => {
+          if (rule.parent?.type !== 'root') return;
+          const sel = rule.selectors.filter((x) => /::-webkit-scrollbar/.test(x) && !INTERACTIVE.test(x));
+          if (sel.length) out += `${sel.join(',')}{${rule.nodes.map(String).join(';')}}`;
+        });
+      } catch {
+        /* the page keeps working without them */
+      }
+      scrollbarCss.set(href, out);
+    }
+    return scrollbarCss.get(href);
+  }
+
   async function inlineCritical(html) {
     const cut = html.indexOf('<body');
     if (cut < 0) return beasties.process(html);
@@ -182,7 +207,9 @@ async function renderPages(files) {
     const processed = await beasties.process(firstScreen);
     const headEnd = processed.indexOf('<body');
     if (headEnd < 0) return beasties.process(html);
-    return dropInteractive(processed.slice(0, headEnd)) + html.slice(cut);
+    const extra = scrollbarRules(html);
+    const head = dropInteractive(processed.slice(0, headEnd));
+    return (extra ? head.replace('</style>', () => `${extra}</style>`) : head) + html.slice(cut);
   }
 
   let done = 0;

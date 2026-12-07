@@ -70,6 +70,8 @@ export interface ArticleData {
   html: string;
   /** whether the build counted it as published (scheduled ones are live by link only) */
   published: boolean;
+  /** the article's h2 headings, for "On this page" (the ids are in the html) */
+  toc: { id: string; text: string }[];
   related: Card[];
   /** the newest of the same rubric */
   more: Card[];
@@ -91,7 +93,21 @@ export type PageData = FrontData | ListData | ArticleData | RefsData | NoData;
 
 export const NO_DATA: NoData = { kind: 'none' };
 
-const cache = new Map<string, PageData | Promise<PageData>>();
+/**
+ * Every entry is a promise that React's use() can read: one that is already settled
+ * carries its value (status 'fulfilled'), so use() returns it without suspending.
+ * usePageData always goes through use(), whether the data is there yet or not: a hook
+ * that calls use() on one render and skips it on the next confuses React's hook order.
+ */
+type Entry = Promise<PageData> & { status?: 'pending' | 'fulfilled'; value?: PageData };
+const cache = new Map<string, Entry>();
+
+function settled(data: PageData): Entry {
+  const p: Entry = Promise.resolve(data);
+  p.status = 'fulfilled';
+  p.value = data;
+  return p;
+}
 
 /** the cache key of an address: its path with a trailing slash, no query or hash */
 export const dataKey = (to: string) => {
@@ -101,7 +117,7 @@ export const dataKey = (to: string) => {
 
 /** the data of a page, given by the build (server) or read from the page (browser) */
 export function seedPageData(path: string, data: PageData) {
-  cache.set(dataKey(path), data);
+  cache.set(dataKey(path), settled(data));
 }
 
 export function clearPageData() {
@@ -150,11 +166,12 @@ async function load(path: string): Promise<PageData> {
 export function prefetchPage(to: string, retry = true): Promise<PageData> {
   const key = dataKey(to);
   const hit = cache.get(key);
-  if (hit instanceof Promise) return hit;
-  if (hit && !(retry && failed.has(hit))) return Promise.resolve(hit);
-  const p = load(key).then((data) => {
-    cache.set(key, data);
-    return data;
+  if (hit && !(retry && hit.status === 'fulfilled' && hit.value && failed.has(hit.value))) return hit;
+  const p: Entry = load(key);
+  p.status = 'pending';
+  void p.then((data) => {
+    p.status = 'fulfilled';
+    p.value = data;
   });
   cache.set(key, p);
   return p;
@@ -164,6 +181,5 @@ export function prefetchPage(to: string, retry = true): Promise<PageData> {
 export function usePageData(): PageData {
   const { pathname } = useLocation();
   const key = dataKey(pathname);
-  const hit = cache.get(key) ?? prefetchPage(key, false);
-  return hit instanceof Promise ? use(hit) : hit;
+  return use(cache.get(key) ?? prefetchPage(key, false));
 }

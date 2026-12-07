@@ -141,6 +141,8 @@ export interface GrowthCopy {
     total: string;
     /** the search page */
     searchTitle: string;
+    /** placeholder of the narrow search field in a side column */
+    searchShort: string;
     searchIntro: string;
     searchCount: string;
     searchMore: string;
@@ -336,6 +338,7 @@ const hu: GrowthCopy = {
     older: 'Régebbiek',
     total: '{n} cikk',
     searchTitle: 'Keresés',
+    searchShort: 'Keresés a hírek között',
     searchIntro: 'Keresés az összes cikk és hír címében, bevezetőjében és címkéiben.',
     searchCount: '{n} találat',
     searchMore: 'Továbbiak',
@@ -546,6 +549,7 @@ const en: GrowthCopy = {
     older: 'Older',
     total: '{n} articles',
     searchTitle: 'Search',
+    searchShort: 'Search the news',
     searchIntro: 'Search every article and news brief by title, standfirst and tag.',
     searchCount: '{n} results',
     searchMore: 'Show more',
@@ -756,6 +760,7 @@ const sk: GrowthCopy = {
     older: 'Staršie',
     total: '{n} článkov',
     searchTitle: 'Hľadať',
+    searchShort: 'Hľadať v správach',
     searchIntro: 'Hľadanie vo všetkých článkoch a správach podľa nadpisu, úvodu a štítkov.',
     searchCount: '{n} výsledkov',
     searchMore: 'Zobraziť ďalšie',
