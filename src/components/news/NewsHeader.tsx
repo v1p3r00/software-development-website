@@ -142,7 +142,7 @@ export default function NewsHeader() {
             type="button"
             onClick={() => setOpen((o) => !o)}
             aria-expanded={open}
-            aria-controls="news-menu"
+            aria-controls={open ? 'news-menu' : undefined}
             aria-label={open ? t.nav.close : t.nav.menu}
             className="nh-icon xl:hidden"
           >
@@ -167,79 +167,81 @@ export default function NewsHeader() {
         </div>
       </nav>
 
-      {/* menu panel (below xl) */}
-      <div id="news-menu" hidden={!open} className="max-h-[calc(100svh-6rem)] overflow-y-auto overscroll-contain border-t border-line bg-bg xl:hidden">
-        <div className="mx-auto grid max-w-[1320px] gap-8 px-5 py-6 sm:grid-cols-2 sm:px-8">
-          <div>
-            <p className="nw-box-title">{g.front.frontPage}</p>
-            <ul className="mt-2">
-              {rubricLinks.map((l) => (
-                <li key={l.key}>
-                  <Link to={l.to} onClick={() => setOpen(false)} className="block border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent">
-                    {l.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <p className="nw-box-title">{g.nav.portfolio}</p>
-            <ul className="mt-2">
-              {[
-                ['projects', g.nav.work],
-                ['services', g.nav.services],
-                ['interactive', g.demos.pageTitle],
-                ['about', g.nav.about],
-              ].map(([id, label]) => (
-                <li key={id}>
-                  <a
-                    href={`${lp(PORTFOLIO)}#${id}`}
-                    onClick={(e) => {
-                      setOpen(false);
-                      goTo(id)(e);
-                    }}
-                    className="block border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent"
-                  >
-                    {label}
-                  </a>
-                </li>
-              ))}
-              <li>
-                <Link to={lp('/website-check/')} onClick={() => setOpen(false)} className="flex items-baseline justify-between border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent">
-                  {g.nav.websiteCheck}
-                  <span className="text-[12px] font-semibold uppercase tracking-wider text-accent">{g.nav.free}</span>
-                </Link>
-              </li>
-            </ul>
-            <p className="nw-box-title mt-8">{g.nav.demosDev}</p>
-            <ul className="mt-2 grid gap-1">
-              {labs
-                .filter((l) => ['course', 'interview', 'cv'].includes(l.id))
-                .map((l) => (
-                  <li key={l.id}>
-                    <Link to={lp(l.path)} onClick={() => setOpen(false)} className="block py-1.5 text-[15px] text-muted hover:text-accent">
-                      {l.title[lang]}
+      {/* menu panel (below xl), rendered only when open: closed it would add 14 KB to every prerendered page */}
+      {open && (
+        <div id="news-menu" className="max-h-[calc(100svh-6rem)] overflow-y-auto overscroll-contain border-t border-line bg-bg xl:hidden">
+          <div className="mx-auto grid max-w-[1320px] gap-8 px-5 py-6 sm:grid-cols-2 sm:px-8">
+            <div>
+              <p className="nw-box-title">{g.front.frontPage}</p>
+              <ul className="mt-2">
+                {rubricLinks.map((l) => (
+                  <li key={l.key}>
+                    <Link to={l.to} onClick={() => setOpen(false)} className="block border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent">
+                      {l.label}
                     </Link>
                   </li>
                 ))}
-            </ul>
-            <a href={`${lp(PORTFOLIO)}#contact`} onClick={contact('menu')} className="nw-btn mt-8 w-full">
-              {g.nav.cta}
-            </a>
-            <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-              <a href={`mailto:${site.email}`} className="break-all text-[13.5px] text-muted hover:text-accent">
-                {site.email}
+              </ul>
+            </div>
+            <div>
+              <p className="nw-box-title">{g.nav.portfolio}</p>
+              <ul className="mt-2">
+                {[
+                  ['projects', g.nav.work],
+                  ['services', g.nav.services],
+                  ['interactive', g.demos.pageTitle],
+                  ['about', g.nav.about],
+                ].map(([id, label]) => (
+                  <li key={id}>
+                    <a
+                      href={`${lp(PORTFOLIO)}#${id}`}
+                      onClick={(e) => {
+                        setOpen(false);
+                        goTo(id)(e);
+                      }}
+                      className="block border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent"
+                    >
+                      {label}
+                    </a>
+                  </li>
+                ))}
+                <li>
+                  <Link to={lp('/website-check/')} onClick={() => setOpen(false)} className="flex items-baseline justify-between border-b border-line py-3 font-serif text-xl font-semibold hover:text-accent">
+                    {g.nav.websiteCheck}
+                    <span className="text-[12px] font-semibold uppercase tracking-wider text-accent">{g.nav.free}</span>
+                  </Link>
+                </li>
+              </ul>
+              <p className="nw-box-title mt-8">{g.nav.demosDev}</p>
+              <ul className="mt-2 grid gap-1">
+                {labs
+                  .filter((l) => ['course', 'interview', 'cv'].includes(l.id))
+                  .map((l) => (
+                    <li key={l.id}>
+                      <Link to={lp(l.path)} onClick={() => setOpen(false)} className="block py-1.5 text-[15px] text-muted hover:text-accent">
+                        {l.title[lang]}
+                      </Link>
+                    </li>
+                  ))}
+              </ul>
+              <a href={`${lp(PORTFOLIO)}#contact`} onClick={contact('menu')} className="nw-btn mt-8 w-full">
+                {g.nav.cta}
               </a>
-              <div className="flex items-center gap-2">
-                <button type="button" onClick={toggle} aria-label={t.palette.theme} className="nh-icon border-line">
-                  <ThemeIcon dark={theme === 'dark'} />
-                </button>
-                <LanguageSwitcher />
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+                <a href={`mailto:${site.email}`} className="break-all text-[13.5px] text-muted hover:text-accent">
+                  {site.email}
+                </a>
+                <div className="flex items-center gap-2">
+                  <button type="button" onClick={toggle} aria-label={t.palette.theme} className="nh-icon border-line">
+                    <ThemeIcon dark={theme === 'dark'} />
+                  </button>
+                  <LanguageSwitcher />
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
+      )}
     </header>
   );
 }

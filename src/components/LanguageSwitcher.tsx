@@ -1,6 +1,6 @@
 import { useI18n } from '../i18n';
-import { LANGS } from '../data/projects';
-import type { Lang } from '../data/projects';
+import { LANGS } from '../data/lang';
+import type { Lang } from '../data/lang';
 import { cx } from './ui';
 
 /**

@@ -5,8 +5,8 @@ import { en } from './en';
 import { hu } from './hu';
 import { sk } from './sk';
 import type { Dict } from './en';
-import { LANGS } from '../data/projects';
-import type { L10n, Lang } from '../data/projects';
+import { LANGS } from '../data/lang';
+import type { L10n, Lang } from '../data/lang';
 import { langOfPath, localePath } from './paths';
 
 // the letter-morph engine is fetched once the visitor starts using the page;

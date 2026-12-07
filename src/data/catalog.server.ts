@@ -96,6 +96,12 @@ export function cardOf(a: CatalogArticle, lang: Lang): Card {
   };
 }
 
+/** a card for a headline-only list: no description and no photo, to keep page data small */
+export function lineOf(a: CatalogArticle, lang: Lang): Card {
+  const v = inLang(a, lang);
+  return { slug: a.slug, date: a.date, title: v.title, description: '', minutes: v.minutes, rubric: a.rubric, news: a.news };
+}
+
 /** a clock reading `hours` later, in the site's isoDate shape */
 function later(now: string, hours: number) {
   const d = new Date(`${now.slice(0, 19)}Z`);
@@ -134,7 +140,7 @@ function view(c: Catalog, now: string) {
 function latestCards(c: Catalog, lang: Lang, now: string, n: number, except?: string) {
   const { published, upcoming } = view(c, now);
   const pick = (list: CatalogArticle[]) => list.filter((a) => a.news && a.slug !== except);
-  return [...pick(upcoming), ...pick(published).slice(0, n)].map((a) => cardOf(a, lang));
+  return [...pick(upcoming), ...pick(published).slice(0, n)].map((a) => lineOf(a, lang));
 }
 
 /* ---------- the front page ---------- */
@@ -209,7 +215,7 @@ export function listData(c: Catalog, rubric: Rubric | null, page: number, lang: 
       data.features = published
         .filter((a) => !a.news)
         .slice(0, 5)
-        .map((a) => cardOf(a, lang));
+        .map((a) => lineOf(a, lang));
     }
   }
   return data;
@@ -342,7 +348,7 @@ export function articleData(c: Catalog, slug: string, lang: Lang, now = BUILD_NO
     html: bodyHtml(a, lang, related[0]),
     published: isPublished(a.date, now),
     related: related.map((r) => cardOf(r, lang)),
-    more: more.map((r) => cardOf(r, lang)),
+    more: more.map((r) => lineOf(r, lang)),
     latest: latestCards(c, lang, now, 8, a.slug),
   };
 }

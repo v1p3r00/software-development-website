@@ -4,7 +4,7 @@ import { useGrowth } from '../i18n/growth';
 import { useGoToSection } from '../hooks/useGoToSection';
 import { site } from '../data/site';
 import { RUBRICS } from '../data/news';
-import { featuredIndustries } from '../data/industries';
+import { featuredIndustries } from '../data/featuredIndustries';
 import { useCursorPref } from '../hooks/useCursorPref';
 import { PORTFOLIO, sectionPath } from '../lib/routes';
 import { useRubricName } from './news/Teaser';

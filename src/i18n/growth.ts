@@ -1,5 +1,5 @@
 import { useI18n } from '.';
-import type { Lang } from '../data/projects';
+import type { Lang } from '../data/lang';
 import type { TopicId, WorkStatus } from '../data/growth';
 import type { Desk } from '../data/news';
 
