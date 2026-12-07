@@ -86,7 +86,9 @@ export default function App() {
       {!showcase && <ScrollProgress />}
       {showcase || stage ? <Navigation onOpenPalette={() => setPaletteOpen(true)} /> : <NewsHeader onOpenPalette={() => setPaletteOpen(true)} />}
 
-      <main id="main" tabIndex={-1} className="outline-none">
+      {/* from xl the news header also shows the rubric strip under the masthead (41 px):
+          the same extra room here keeps every page's own top spacing */}
+      <main id="main" tabIndex={-1} className={showcase || stage ? 'outline-none' : 'outline-none xl:pt-[41px]'}>
         <Suspense fallback={<div className="min-h-screen" />}>
           <Routes>
             {/* every route also exists under /hu and /sk for the Hungarian and Slovak versions */}

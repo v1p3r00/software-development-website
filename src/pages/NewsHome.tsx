@@ -71,7 +71,7 @@ export default function NewsHome() {
   }, [listed, lang]);
 
   return (
-    <div className="news-page mx-auto w-full max-w-[1320px] px-4 pb-20 pt-32 sm:px-6 lg:px-8 lg:pt-36 xl:pt-44">
+    <div className="news-page mx-auto w-full max-w-[1320px] px-4 pb-20 pt-32 sm:px-6 lg:px-8 lg:pt-36">
       <h1 className="sr-only">
         {site.domain}: {g.front.tagline}
       </h1>

@@ -28,7 +28,7 @@ export default function CompanyStrip() {
         <p className="label shrink-0 lg:w-[220px]">
           <span className="text-accent">//</span> {LABEL[lang]}
         </p>
-        <ul className="grid flex-1 grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-3 lg:flex lg:items-center lg:justify-between lg:gap-8">
+        <ul className="grid flex-1 grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-3 xl:flex xl:items-center xl:justify-between xl:gap-8">
           {COMPANIES.map((c) => (
             <li key={c.name} className="group min-w-0">
               {c.logo ? (

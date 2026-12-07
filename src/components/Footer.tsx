@@ -49,8 +49,9 @@ export default function Footer() {
       <div className="mx-auto w-full max-w-[1320px] px-4 py-10 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-4 border-b border-line pb-8 sm:flex-row sm:items-end sm:justify-between">
           <Link to={lp('/')} className="flex items-center gap-3" aria-label={site.domain}>
-            <LogoMark className="h-11 w-11" />
-            <span className="font-serif text-[1.7rem] font-bold leading-none tracking-[-0.02em] text-text">
+            <LogoMark className="h-9 w-9 shrink-0 sm:h-11 sm:w-11" />
+            {/* scales down on small phones so the name never runs past the screen */}
+            <span className="font-serif text-[clamp(1.1rem,5.6vw,1.7rem)] font-bold leading-none tracking-[-0.02em] text-text">
               SoftwareDevelopment<span className="text-accent">.hu</span>
             </span>
           </Link>

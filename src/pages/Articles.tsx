@@ -121,7 +121,7 @@ export default function Articles() {
   });
 
   return (
-    <div className="news-page mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36 xl:pt-44">
+    <div className="news-page mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36">
       <header className="border-b-[3px] border-text pb-5">
         {audience && <p className="label-a mb-2">{audience}</p>}
         <h1 className="font-serif text-[clamp(2.2rem,5vw,3.4rem)] font-bold leading-[1.05] tracking-[-0.015em]">{title}</h1>
