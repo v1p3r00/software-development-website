@@ -2,8 +2,8 @@ import { Suspense, lazy, useEffect, useState } from 'react';
 import { useI18n } from './i18n';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import Navigation from './components/Navigation';
+import NewsHeader from './components/news/NewsHeader';
 import Footer from './components/Footer';
-import SystemStatus from './components/SystemStatus';
 import ScrollProgress from './components/ScrollProgress';
 import TechnicalCursor from './components/TechnicalCursor';
 import BackToTop from './components/BackToTop';
@@ -11,6 +11,7 @@ import MobileTalk from './components/MobileTalk';
 import SupportBot from './components/support/SupportBot';
 import NotFound from './pages/NotFound';
 import Home from './pages/Home';
+import NewsHome from './pages/NewsHome';
 import { ProjectDetailPage, ArticlePage, ArticlesPage, CourseLessonPage, CoursePage, CvMakerPage, GarageDesignerPage, InterviewPage, InterviewTrackPage, LandingPagesPage, LandingStagePage, ModernizationPage, ShirtDesignerPage, CameraStudyPage, WebsiteCheckPage, IndustryPage, EffectsPage } from './pages/lazy';
 import { stripLang } from './i18n/paths';
 import { labFor } from './data/labs';
@@ -83,14 +84,15 @@ export default function App() {
       </a>
 
       {!showcase && <ScrollProgress />}
-      <Navigation onOpenPalette={() => setPaletteOpen(true)} />
+      {showcase || stage ? <Navigation onOpenPalette={() => setPaletteOpen(true)} /> : <NewsHeader onOpenPalette={() => setPaletteOpen(true)} />}
 
       <main id="main" tabIndex={-1} className="outline-none">
         <Suspense fallback={<div className="min-h-screen" />}>
           <Routes>
             {/* every route also exists under /hu and /sk for the Hungarian and Slovak versions */}
             {LANG_PREFIXES.flatMap((pre) => [
-              <Route key={pre || '/'} path={pre || '/'} element={<Home />} />,
+              <Route key={pre || '/'} path={pre || '/'} element={<NewsHome />} />,
+              <Route key={`${pre}/portfolio`} path={`${pre}/portfolio`} element={<Home />} />,
               <Route key={`${pre}/project/:id`} path={`${pre}/project/:id`} element={<ProjectDetailPage />} />,
               <Route key={`${pre}/articles`} path={`${pre}/articles`} element={<ArticlesPage />} />,
               <Route key={`${pre}/articles/:slug`} path={`${pre}/articles/:slug`} element={<ArticlePage />} />,
@@ -116,7 +118,6 @@ export default function App() {
       </main>
 
       {!showcase && <Footer />}
-      {!showcase && <SystemStatus />}
       {paletteUsed && (
         <Suspense fallback={null}>
           <CommandPalette open={paletteOpen} setOpen={setPaletteOpen} />

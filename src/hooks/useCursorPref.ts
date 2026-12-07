@@ -1,14 +1,14 @@
 import { useEffect, useState } from 'react';
 
-/** whether the decorative cursor ring is on; the normal system cursor always stays visible */
+/** whether the decorative cursor ring is on (off unless the visitor switches it on); the normal system cursor always stays visible */
 const KEY = 'dm.cursor';
 const EVENT = 'dm-cursor-pref';
 
 function read(): boolean {
   try {
-    return window.localStorage.getItem(KEY) !== 'off';
+    return window.localStorage.getItem(KEY) === 'on';
   } catch {
-    return true;
+    return false;
   }
 }
 

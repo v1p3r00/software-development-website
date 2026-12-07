@@ -5,6 +5,7 @@ import { stripLang } from '../i18n/paths';
 import { useGoToSection } from '../hooks/useGoToSection';
 import { useScrollFrame } from '../hooks/useMisc';
 import { cx } from './ui';
+import { PORTFOLIO } from '../lib/routes';
 
 /**
  * Phones hide the header's "Let's talk" button, so after the first screen a small
@@ -29,7 +30,7 @@ export default function MobileTalk() {
   if (!allowed) return null;
   return (
     <a
-      href={`${lp('/')}#contact`}
+      href={`${lp(PORTFOLIO)}#contact`}
       onClick={goTo('contact')}
       tabIndex={show ? 0 : -1}
       className={cx(

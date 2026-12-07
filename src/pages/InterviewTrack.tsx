@@ -11,6 +11,7 @@ import { Arrow, CornerMarks, Section, SectionHeader, cx } from '../components/ui
 import { scrollBehavior } from '../lib/motion';
 import { SupportShare } from '../components/ShareButtons';
 import { site } from '../data/site';
+import { PORTFOLIO } from '../lib/routes';
 
 const LEVELS: Level[] = ['junior', 'medior', 'senior'];
 const QUICK = 20;
@@ -347,7 +348,7 @@ export default function InterviewTrack() {
           <div className="font-display text-2xl font-extrabold uppercase tracking-tight">{ti.ctaTitle}</div>
           <p className="mt-2 text-sm leading-relaxed text-muted">{ti.ctaText}</p>
           <a
-            href={`${lp('/')}#contact`}
+            href={`${lp(PORTFOLIO)}#contact`}
             onClick={goTo('contact')}
             data-cursor="follow"
             className="group mt-6 inline-flex items-center gap-3 bg-accent px-5 py-3 font-mono text-[12.5px] uppercase tracking-tech text-onaccent transition-colors hover:bg-text"

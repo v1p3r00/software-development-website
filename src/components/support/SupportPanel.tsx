@@ -14,6 +14,7 @@ import { faqs, popular } from './faq';
 import type { Next } from './faq';
 import { byKind, faqItem, itemById, search, tokens } from './knowledge';
 import type { Item } from './knowledge';
+import { PORTFOLIO } from '../../lib/routes';
 
 /* ------------------------------------------------------------------ *
  * The site assistant: answers from the site's own content and a set   *
@@ -913,7 +914,7 @@ function Message({
 }
 
 function CardView({ c, T, lp, onLike, onNavigate, single }: { c: Card; T: Text; lp: (p: string) => string; onLike: (t: string) => void; onNavigate: () => void; single: boolean }) {
-  const href = c.path ? (c.path.startsWith('/#') ? `${lp('/')}${c.path.slice(1)}` : lp(c.path)) : undefined;
+  const href = c.path ? (c.path.startsWith('/#') ? `${lp(PORTFOLIO)}${c.path.slice(1)}` : lp(c.path)) : undefined;
   return (
     <article className={cx('flex shrink-0 snap-start flex-col border border-line bg-surface', single ? 'w-[88%]' : 'w-[230px]')}>
       {c.image ? (

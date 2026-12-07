@@ -9,7 +9,7 @@ const T = {
   en: {
     label: 'Free website check',
     title: 'How does your website do today?',
-    text: 'Speed, Google basics, mobile and security — an instant report with a fix for every issue.',
+    text: 'Speed, Google basics, mobile and security: an instant report with a fix for every issue.',
     ph: 'yourwebsite.hu',
     run: 'Check it',
     for: 'Websites for',
@@ -17,7 +17,7 @@ const T = {
   hu: {
     label: 'Ingyenes weboldal-ellenőrzés',
     title: 'Hogy teljesít ma a weboldalad?',
-    text: 'Sebesség, Google-alapok, mobil és biztonság — azonnali jelentés, minden hibához javítási javaslattal.',
+    text: 'Sebesség, Google-alapok, mobil és biztonság: azonnali jelentés, minden hibához javítási javaslattal.',
     ph: 'weboldalad.hu',
     run: 'Ellenőrzés',
     for: 'Weboldal:',
@@ -25,7 +25,7 @@ const T = {
   sk: {
     label: 'Bezplatná kontrola webu',
     title: 'Ako si dnes vedie váš web?',
-    text: 'Rýchlosť, základy pre Google, mobil a bezpečnosť — okamžitá správa s riešením ku každému problému.',
+    text: 'Rýchlosť, základy pre Google, mobil a bezpečnosť: okamžitá správa s riešením ku každému problému.',
     ph: 'vasweb.sk',
     run: 'Skontrolovať',
     for: 'Weby pre',
@@ -44,12 +44,12 @@ export default function CheckBand() {
     navigate(`${lp('/website-check/')}${url ? `?url=${encodeURIComponent(url)}` : ''}`);
   };
   return (
-    <section id="website-check-band" className="relative mx-auto w-full max-w-[1500px] px-5 py-10 sm:px-8 lg:px-12">
+    <div id="website-check-band" className="relative">
       <div className="relative grid gap-6 border border-line-strong bg-surface p-6 sm:p-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:gap-12">
         <CornerMarks />
         <div>
           <div className="label mb-2">// {t.label}</div>
-          <h2 className="display text-[clamp(1.7rem,6vw,2.8rem)] leading-[0.92]">{t.title}</h2>
+          <h3 className="display text-[clamp(1.6rem,5vw,2.4rem)] leading-[1.05]">{t.title}</h3>
           <p className="mt-3 max-w-[52ch] text-[14.5px] leading-relaxed text-muted">{t.text}</p>
         </div>
         <div>
@@ -77,6 +77,6 @@ export default function CheckBand() {
           </div>
         </div>
       </div>
-    </section>
+    </div>
   );
 }

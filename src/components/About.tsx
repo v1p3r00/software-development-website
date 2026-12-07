@@ -1,4 +1,5 @@
 import { useI18n } from '../i18n';
+import { useGrowth } from '../i18n/growth';
 import { usePrefersReducedMotion, useCountUp } from '../hooks/useMisc';
 import { Section, SectionHeader } from './ui';
 
@@ -20,14 +21,14 @@ function Stat({ value, label }: { value: string; label: string }) {
 
 export default function About() {
   const { t } = useI18n();
+  const g = useGrowth();
 
   return (
     <Section id="about">
       <SectionHeader
-        index={t.about.index}
+        index="05"
         title={t.about.title}
-        subtitle={t.about.subtitle}
-        right={<span className="label">/ profile.read()</span>}
+        subtitle={g.about.methodTitle}
       />
 
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-8">
@@ -35,6 +36,19 @@ export default function About() {
           <p className="max-w-[62ch] text-lg leading-relaxed text-text sm:text-xl">{t.about.p1}</p>
           <p className="mt-6 max-w-[64ch] text-sm leading-relaxed text-muted sm:text-base">{t.about.p2}</p>
           <p className="mt-5 max-w-[64ch] text-sm leading-relaxed text-muted sm:text-base">{t.about.p3}</p>
+
+          <h3 className="mt-12 font-serif text-2xl font-semibold">{g.about.methodTitle}</h3>
+          <ol className="mt-5 grid grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2">
+            {g.about.steps.map((step, i) => (
+              <li key={step.title} className="border-t border-line pt-3">
+                <div className="flex items-baseline gap-3">
+                  <span className="font-mono text-2xs tracking-tech text-accent">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="text-[16px] font-semibold text-text">{step.title}</span>
+                </div>
+                <p className="mt-1.5 text-[14.5px] leading-relaxed text-muted">{step.text}</p>
+              </li>
+            ))}
+          </ol>
 
           <div className="mt-10 grid grid-cols-3 gap-4 sm:gap-8">
             {t.about.stats.map((s) => (

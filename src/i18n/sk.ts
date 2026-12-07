@@ -146,7 +146,7 @@ export const sk: Dict = {
   },
 
   labs: {
-    index: '02',
+    index: '04',
     title: 'Projekty',
     subtitle: 'Interaktívne',
     hint: 'Vlastný vývoj, beží priamo na tomto webe',
@@ -201,7 +201,7 @@ export const sk: Dict = {
   },
 
   stack: {
-    index: '05',
+    index: '06',
     title: 'Technológie',
     subtitle: 'Mapa systému',
     hint: 'Ťahaním otáčajte, vyberte uzol a pozrite si detaily',
@@ -317,6 +317,9 @@ export const sk: Dict = {
   },
 
   seo: {
+    frontTitle: 'Správy a analýzy o weboch, softvéri na mieru a AI | Dávid Mészáros',
+    frontDescription:
+      'Správy a praktické analýzy o weboch, vývoji softvéru na mieru, integrácii systémov a umelej inteligencii. Píše budapeštiansky full-stack vývojár Dávid Mészáros.',
     homeTitle: 'Tvorba webových stránok a webových aplikácií — David Mészáros',
     homeDescription:
       'Tvorba webových stránok a vývoj webových aplikácií na mieru: rýchle firemné weby pre mobil, e-shopy a webové systémy od návrhu až po spustenie.',

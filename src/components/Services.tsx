@@ -1,143 +1,90 @@
-import { useLayoutEffect, useRef, useState } from 'react';
-import { services } from '../data/services';
+import { Link } from 'react-router-dom';
+import { serviceGroups } from '../data/growth';
+import { projects } from '../data/projects';
+import { labs } from '../data/labs';
+import { articles, inLang } from '../data/articles';
 import { useI18n } from '../i18n';
-import { Section, SectionHeader, cx } from './ui';
+import { useGrowth } from '../i18n/growth';
+import { useGoToSection } from '../hooks/useGoToSection';
+import { PORTFOLIO } from '../lib/routes';
+import { track } from '../lib/track';
+import CheckBand from './CheckBand';
+import { Section, SectionHeader } from './ui';
 
+/**
+ * Portfolio section 3: three service directions. Each starts from a business
+ * situation, says what I build for it, and links one piece of proof of each kind:
+ * a case study, a demo and an article.
+ */
 export default function Services() {
-  const { t, pick } = useI18n();
-  const [active, setActive] = useState(0);
-  const current = services[active];
-  // phones (accordion): opening a service closes the one above it, which moves it up —
-  // once the change is on screen, bring it back under the header if it went past it
-  const tapped = useRef<HTMLButtonElement | null>(null);
-  useLayoutEffect(() => {
-    const el = tapped.current;
-    tapped.current = null;
-    if (!el || !window.matchMedia('(max-width: 767px)').matches) return;
-    const top = el.getBoundingClientRect().top;
-    if (top < 72) window.scrollBy({ top: top - 84, behavior: 'instant' });
-  }, [active]);
-
-  const steps = [
-    { key: 'input', label: t.services.flow.input, value: pick(current.flow.input) },
-    { key: 'process', label: t.services.flow.process, value: pick(current.flow.process) },
-    { key: 'system', label: t.services.flow.system, value: pick(current.flow.system) },
-    { key: 'output', label: t.services.flow.output, value: pick(current.flow.output) },
-  ];
+  const { lang, pick, lp } = useI18n();
+  const g = useGrowth();
+  const goTo = useGoToSection();
 
   return (
     <Section id="services">
-      <SectionHeader
-        index={t.services.index}
-        title={t.services.title}
-        subtitle={t.services.subtitle}
-        right={<span className="label hidden sm:block">{t.services.hint}</span>}
-      />
+      <SectionHeader index="03" title={g.services.title} subtitle={g.services.subtitle} right={<p className="max-w-[46ch] text-sm leading-relaxed text-muted sm:text-right">{g.services.intro}</p>} />
 
-      <div className="grid grid-cols-1 gap-0 lg:grid-cols-12">
-        {/* list */}
-        <ul className="hp-services border-t border-line lg:col-span-7">
-          {services.map((service, i) => {
-            const on = i === active;
-            return (
-              <li key={service.id} className="border-b border-line">
-                <button
-                  type="button"
-                  onMouseEnter={() => setActive(i)}
-                  onFocus={() => setActive(i)}
-                  onPointerDown={(e) => (tapped.current = e.currentTarget)}
-                  onClick={() => {
-                    setActive(i);
-                    tapped.current = null;
-                  }}
-                  aria-expanded={on}
-                  data-cursor="follow"
-                  className={cx(
-                    'group sv-row',
-                    on ? 'text-text' : 'text-muted',
-                  )}
-                >
-                  <span
-                    className={cx(
-                      'sv-num',
-                      on ? 'text-accent' : 'text-dim',
-                    )}
-                  >
-                    {service.num}
-                  </span>
-                  <span className="flex-1">
-                    <span className="sv-title">
-                      {pick(service.title)}
-                    </span>
-                    <span
-                      className={cx(
-                        'sv-text',
-                        on ? 'text-muted' : 'text-dim',
-                      )}
-                    >
-                      {pick(service.desc)}
-                    </span>
-                  </span>
-                  <span
-                    className={cx(
-                      'mt-2 h-px transition-all duration-500 ease-tech',
-                      on ? 'w-10 bg-accent' : 'w-4 bg-line-strong',
-                    )}
-                  />
-                </button>
-                {/* phones: the list is an accordion, the open service shows its process inline (the panel is hidden) */}
-                {on && (
-                  <ol className="hp-sv-flow md:hidden">
-                    {steps.map((step, j) => (
-                      <li key={step.key}>
-                        <span className={cx('hp-sv-dot', j === 3 && 'is-end')} aria-hidden />
-                        <span className="label block">{step.label}</span>
-                        <span className="mt-0.5 block font-mono text-[12.5px] uppercase tracking-tech text-text">{step.value}</span>
-                      </li>
-                    ))}
-                  </ol>
-                )}
-              </li>
-            );
-          })}
-        </ul>
+      <ol className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+        {serviceGroups.map((s) => {
+          const project = projects.find((p) => p.id === s.projectId);
+          const lab = s.labId ? labs.find((l) => l.id === s.labId) : undefined;
+          const article = articles.find((a) => a.slug === s.articleSlug);
+          const proof: [string, string, string][] = [
+            ...(project ? [[g.services.proofWork, project.kind ? pick(project.kind) : project.title, lp(`/project/${project.id}/`)] as [string, string, string]] : []),
+            ...(lab ? [[g.services.proofDemo, lab.title[lang], lp(lab.path)] as [string, string, string]] : []),
+            ...(article ? [[g.services.proofArticle, inLang(article, lang).title, lp(`/articles/${article.slug}/`)] as [string, string, string]] : []),
+          ];
+          return (
+            <li key={s.id} id={`service-${s.id}`} className="flex flex-col border border-line bg-surface p-6 sm:p-7">
+              <span className="font-mono text-2xs tracking-tech text-accent">{s.num}</span>
+              <h3 className="mt-2 font-serif text-[1.6rem] font-semibold leading-tight">{s.title[lang]}</h3>
 
-        {/* process panel */}
-        <div className="hp-sv-panel mt-8 lg:col-span-5 lg:mt-0 lg:border-l lg:border-t lg:border-line lg:pl-8 lg:pt-6">
-          <div className="sticky top-28">
-            <div className="label-a mb-1">// {t.ui.process}</div>
-            <div className="display mb-6 text-xl">{pick(current.title)}</div>
+              <p className="mt-5 label">{g.services.situation}</p>
+              <p className="mt-1.5 text-[16px] leading-relaxed text-text">{s.situation[lang]}</p>
 
-            {/* the vertical rail is drawn by ::before, so the <ol> holds only <li> items */}
-            <ol className="relative before:absolute before:bottom-3 before:left-[5px] before:top-3 before:w-px before:bg-line before:content-['']">
-              {steps.map((step, i) => (
-                <li key={step.key} className="relative flex gap-4 pb-6 last:pb-0">
-                  <span
-                    className={cx(
-                      'relative z-10 mt-1 h-[11px] w-[11px] shrink-0 border transition-colors duration-500',
-                      i === 3 ? 'border-accent bg-accent' : 'border-line-strong bg-bg',
-                    )}
-                  />
-                  <span className="flex-1">
-                    <span className="label block">
-                      {i > 0 && '→ '}
-                      {step.label}
-                    </span>
-                    <span
-                      key={`${current.id}-${step.key}`}
-                      className="mt-1 block font-mono text-[13px] uppercase tracking-tech text-text"
-                      style={{ animation: 'fadeUp .45s cubic-bezier(.16,1,.3,1) both', animationDelay: `${i * 60}ms` }}
-                    >
-                      {step.value}
-                    </span>
-                  </span>
-                </li>
-              ))}
-            </ol>
+              <p className="mt-5 label">{g.services.offer}</p>
+              <p className="mt-1.5 text-[15px] leading-relaxed text-muted">{s.offer[lang]}</p>
+              <ul className="mt-3 grid gap-1.5">
+                {s.points[lang].map((pt) => (
+                  <li key={pt} className="flex gap-2.5 text-[14.5px] text-text/85">
+                    <span className="mt-[0.55em] h-1.5 w-1.5 shrink-0 bg-accent" aria-hidden />
+                    {pt}
+                  </li>
+                ))}
+              </ul>
 
-            <div className="ticks-x mt-8 h-2 opacity-40" aria-hidden />
-          </div>
-        </div>
+              <dl className="mt-6 grid gap-0 border-t border-line">
+                {proof.map(([k, label, to]) => (
+                  <div key={k} className="border-b border-line py-2.5">
+                    <dt className="label">{k}</dt>
+                    <dd className="mt-0.5">
+                      <Link to={to} className="text-[14.5px] font-medium text-text underline decoration-line-strong underline-offset-4 transition-colors hover:text-accent hover:decoration-accent">
+                        {label}
+                      </Link>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+
+              <a
+                href={`${lp(PORTFOLIO)}#contact`}
+                onClick={(e) => {
+                  track('contact_cta_click', { place: `service-${s.id}` });
+                  goTo('contact')(e);
+                }}
+                className="nw-btn mt-auto self-start"
+                style={{ marginTop: '1.75rem' }}
+              >
+                {g.services.ask} →
+              </a>
+            </li>
+          );
+        })}
+      </ol>
+
+      <div className="mt-10">
+        <CheckBand />
       </div>
     </Section>
   );

@@ -144,7 +144,7 @@ export const en = {
   },
 
   labs: {
-    index: '02',
+    index: '04',
     title: 'Projects',
     subtitle: 'Interactive',
     hint: 'Built by me, running on this site',
@@ -199,7 +199,7 @@ export const en = {
   },
 
   stack: {
-    index: '05',
+    index: '06',
     title: 'Tech stack',
     subtitle: 'System map',
     hint: 'Drag to rotate, select a node to inspect it',
@@ -315,6 +315,9 @@ export const en = {
   },
 
   seo: {
+    frontTitle: 'Software development news and analysis: websites, custom software and AI | Dávid Mészáros',
+    frontDescription:
+      'News and practical analysis on websites, custom software, system integration and artificial intelligence, written by Budapest full-stack developer Dávid Mészáros.',
     homeTitle: 'Website & Web App Development — David Mészáros, Budapest',
     homeDescription:
       'Website and web app development in Budapest: fast, mobile-first business websites, webshops and custom web applications, designed and built end to end.',

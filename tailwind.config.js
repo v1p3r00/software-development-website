@@ -22,7 +22,8 @@ export default {
         sand: c('sand'),
       },
       fontFamily: {
-        display: ['"Archivo Variable"', 'Archivo', 'Arial Narrow', 'sans-serif'],
+        display: ['"Fraunces Variable"', 'Fraunces', 'Georgia', '"Times New Roman"', 'serif'],
+        serif: ['"Fraunces Variable"', 'Fraunces', 'Georgia', '"Times New Roman"', 'serif'],
         sans: ['"Inter Variable"', 'Inter', 'system-ui', 'sans-serif'],
         mono: ['"JetBrains Mono Variable"', '"JetBrains Mono"', 'ui-monospace', 'monospace'],
         hand: ['"Caveat"', 'cursive'],

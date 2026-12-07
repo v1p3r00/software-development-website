@@ -9,6 +9,7 @@ import { clip, useSeo } from '../hooks/useSeo';
 import { site } from '../data/site';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { useGoToSection } from '../hooks/useGoToSection';
+import { PORTFOLIO } from '../lib/routes';
 
 function Loader({ num, label, progress }: { num: string; label: string; progress: number }) {
   const cells = 20;
@@ -95,7 +96,7 @@ export default function ProjectDetail() {
         <div className="tech-grid pointer-events-none absolute inset-x-0 top-0 h-[420px] opacity-50" aria-hidden />
 
         <div className="relative mx-auto w-full max-w-[1500px] px-5 sm:px-8 lg:px-12">
-          <Breadcrumbs items={[{ label: t.ux.home, to: lp('/') }, { label: t.ux.projects, to: `${lp('/')}#projects`, onClick: goTo('projects') }, { label: project.title }]} />
+          <Breadcrumbs items={[{ label: t.ux.home, to: lp('/') }, { label: t.ux.projects, to: `${lp(PORTFOLIO)}#projects`, onClick: goTo('projects') }, { label: project.title }]} />
 
           <header className="mt-8 border-b border-line pb-8">
             <div className="flex flex-wrap items-baseline gap-4">

@@ -117,7 +117,7 @@ const both = (bare: string) => ({ en: bare, hu: localePath(bare, 'hu'), sk: loca
 const whereExists = (bare: string, exists: (l: Lang) => boolean) =>
   Object.fromEntries(LANGS.filter(exists).map((l) => [l, localePath(bare, l)])) as Partial<Record<Lang, string>>;
 
-const home: Page = { path: '/', lang: 'en', alternates: both('/'), title: en.seo.homeTitle, description: en.seo.homeDescription };
+const home: Page = { path: '/', lang: 'en', alternates: both('/'), title: en.seo.frontTitle, description: en.seo.frontDescription };
 
 function readArticles(root: string) {
   const dir = path.join(root, 'src/content/articles');
@@ -156,7 +156,9 @@ function pages(root: string): Page[] {
     const og = (base: string) => ogFor(root, base, lang);
     const at = (bare: string) => localePath(bare, lang);
 
-    list.push({ path: at('/'), lang, alternates: both('/'), title: t.seo.homeTitle, description: t.seo.homeDescription });
+    // the news front page, and the portfolio (work, services, contact) on its own page
+    list.push({ path: at('/'), lang, alternates: both('/'), title: t.seo.frontTitle, description: t.seo.frontDescription, image: og('front') });
+    list.push({ path: at('/portfolio/'), lang, alternates: both('/portfolio/'), title: t.seo.homeTitle, description: t.seo.homeDescription, image: og('portfolio') });
 
     for (const p of projects) {
       const bare = `/project/${p.id}/`;

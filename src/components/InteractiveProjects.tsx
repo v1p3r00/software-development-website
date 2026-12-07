@@ -16,6 +16,9 @@ import LandingCover from './LandingCover';
 import { landings, readyLandings } from '../data/landings';
 import { Arrow, CornerMarks, Section, SectionHeader, cx } from './ui';
 import { site } from '../data/site';
+import { businessLabIds, developerLabIds, labStatus } from '../data/growth';
+import { useGrowth } from '../i18n/growth';
+import StatusBadge from './StatusBadge';
 import type { Lang } from '../data/projects';
 
 /** a generic person silhouette for the sample CV photos */
@@ -547,7 +550,7 @@ function LabCard({ lab }: { lab: Lab }) {
               <span className="mx-2">/</span>
               {tl.live}
             </span>
-            <span className="text-accent">● {lab.short}</span>
+            <StatusBadge status={labStatus[lab.id]} />
           </div>
           <div className="mt-6 flex items-start gap-4">
             <span className="lab-icon">
@@ -605,24 +608,43 @@ function LabCard({ lab }: { lab: Lab }) {
 /** Home-page section listing the interactive projects that run on this site. */
 export default function InteractiveProjects() {
   const { t } = useI18n();
+  const g = useGrowth();
   const tl = t.labs;
-  const row = useRef<HTMLUListElement>(null);
+  const groups = [
+    { id: 'business', title: g.demos.business, text: g.demos.businessText, ids: businessLabIds },
+    { id: 'dev', title: g.demos.dev, text: g.demos.devText, ids: developerLabIds },
+  ];
   return (
     <Section id="interactive">
       <SectionHeader
         index={tl.index}
-        title={tl.title}
-        subtitle={tl.subtitle}
-        right={<span className="label hidden sm:block">{tl.hint}</span>}
+        title={g.demos.pageTitle}
+        subtitle={g.demos.subtitle}
+        right={<p className="max-w-[46ch] text-sm leading-relaxed text-muted sm:text-right">{g.demos.intro}</p>}
       />
+      {groups.map((group) => (
+        <LabGroup key={group.id} title={group.title} text={group.text} ids={group.ids} />
+      ))}
+    </Section>
+  );
+}
+
+function LabGroup({ title, text, ids }: { title: string; text: string; ids: string[] }) {
+  const row = useRef<HTMLUListElement>(null);
+  const list = ids.map((id) => labs.find((l) => l.id === id)).filter((l): l is Lab => !!l);
+  return (
+    <div className="mb-14 last:mb-0">
+      <div className="mb-5 flex flex-col gap-1 border-t-[3px] border-text pt-3 sm:flex-row sm:items-baseline sm:justify-between">
+        <h3 className="font-serif text-2xl font-semibold">{title}</h3>
+        <p className="text-[14px] text-muted">{text}</p>
+      </div>
       {/* phones: a sideways swipe row of compact cards (homeApp.css) */}
       <ul ref={row} className="hp-labs lp-swipe grid grid-cols-1 gap-5">
-        {labs.map((lab) => (
+        {list.map((lab) => (
           <LabCard key={lab.id} lab={lab} />
         ))}
       </ul>
-      <SwipeDots row={row} count={labs.length} />
-      <p className="label mt-6">{tl.more}</p>
-    </Section>
+      <SwipeDots row={row} count={list.length} />
+    </div>
   );
 }

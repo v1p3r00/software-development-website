@@ -6,6 +6,7 @@ import { LanguageProvider } from './i18n';
 import { applyInitialLang } from './i18n/initialUrl';
 import { ThemeProvider } from './hooks/useTheme';
 import '@fontsource-variable/archivo';
+import '@fontsource-variable/fraunces';
 import '@fontsource-variable/inter';
 import '@fontsource-variable/jetbrains-mono';
 import '@fontsource/caveat/500.css';
