@@ -1,0 +1,8 @@
+---
+title: "Mód Shader Injector pre Final Fantasy 7 Rebirth dosiahol verziu 2.0"
+description: "Aktualizácia od dddd5 prináša lepšie svetelné shadery a odrazy v priestore obrazu."
+tags: [it-správy, hry, modding, grafika]
+date: 2026-07-17 14:45
+---
+
+Zdroj: [DSOGaming](https://www.dsogaming.com/mods/final-fantasy-7-rebirth-shader-injector-mod-2-0-released/), 17. júla 2026
