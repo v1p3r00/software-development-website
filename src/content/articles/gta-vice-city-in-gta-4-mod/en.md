@@ -19,7 +19,7 @@ The base game must be Grand Theft Auto 4: Complete Edition. The mod does not nee
 
 ## Building on an older project
 
-The mod follows Vice City: The NextGen Edition, a fan project by a Russian team that ported the whole of Vice City into GTA 4's engine and came out on PC in January 2025. At the time the GTA news account GameRollGTA wrote on Twitter that it was that version "the closest thing to a Vice City remaster that we'll get." Its trailer drew nearly 100,000 views in one day.
+The mod follows Vice City: The NextGen Edition, a fan project by a Russian team that ported the whole of Vice City into GTA 4's engine and came out on PC in January 2025. At the time the GTA news account GameRollGTA wrote on Twitter that it was "the closest thing to a Vice City remaster that we'll get." Its trailer drew nearly 100,000 views in one day.
 
 Mods like these sit in a grey area. Rockstar has sent copyright takedown notices to GTA modders before, including for a project that rebuilt Liberty City in GTA 5. Rockstar's own remaster, GTA: The Trilogy Definitive Edition, had a troubled launch, which helps explain why fan ports attract so much attention.
 
