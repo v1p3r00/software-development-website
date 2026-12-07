@@ -109,7 +109,7 @@ export default function NewsHome() {
               <ul className="grid grid-cols-1 gap-x-8 sm:grid-cols-2 xl:grid-cols-4">
                 {news.map((a) => (
                   <li key={a.slug} className="border-t border-line py-4 first:border-t-0 sm:[&:nth-child(2)]:border-t-0 xl:[&:nth-child(-n+4)]:border-t-0">
-                    <Teaser article={a} variant="compact" showImage={false} />
+                    <Teaser article={a} variant="compact" />
                   </li>
                 ))}
               </ul>

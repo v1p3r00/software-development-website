@@ -3,7 +3,7 @@ import type { Article } from '../../data/articles';
 import { BUILD_NOW, formatDate, inLang, loadBody } from '../../data/articles';
 import { useHydrated } from '../../hooks/useHydrated';
 import { isoDate, nowIso } from '../../content/frontmatter';
-import { imageOf, isDesk, isNews, rubricOf, timeOf } from '../../data/news';
+import { coverOf, isDesk, isNews, rubricOf, timeOf } from '../../data/news';
 import type { Rubric } from '../../data/news';
 import { useI18n } from '../../i18n';
 import { useGrowth } from '../../i18n/growth';
@@ -53,7 +53,12 @@ export default function Teaser({ article, variant = 'card', showImage = true, cl
   const { link } = usePageTransition();
   const v = inLang(article, lang);
   const to = lp(`/articles/${article.slug}/`);
-  const image = showImage ? imageOf(article, lang) : undefined;
+  const cover = showImage ? coverOf(article, lang) : undefined;
+  const image = cover?.src;
+  // how wide the picture is shown, so the browser picks the 800 px or the 1600 px file
+  const sizes = { lead: '(min-width: 1024px) 680px, 100vw', feature: '(min-width: 768px) 360px, 100vw', card: '(min-width: 768px) 300px, 100vw', compact: '(min-width: 1280px) 220px, (min-width: 640px) 45vw, 100vw', row: '(min-width: 640px) 220px, 100vw', line: '1px' }[variant];
+  const img = (eager = false) =>
+    cover && <img src={cover.src} srcSet={cover.srcSet} sizes={cover.srcSet ? sizes : undefined} alt="" width={1600} height={900} loading={eager ? 'eager' : 'lazy'} decoding="async" />;
   const rubric = rubricOf(article);
   const open = link(to, 'slide', { prepare: () => Promise.all([ArticlePage.preload(), loadBody(article.slug, lang)]) });
   const H = headingLevel === 2 ? 'h2' : 'h3';
@@ -78,9 +83,7 @@ export default function Teaser({ article, variant = 'card', showImage = true, cl
     return (
       <Link to={to} onClick={open} className={cx('group grid gap-4 sm:grid-cols-[220px_minmax(0,1fr)] sm:gap-6', !image && 'sm:grid-cols-1', className)}>
         {image && (
-          <div className="nw-media">
-            <img src={image} alt="" width={1200} height={630} loading="lazy" decoding="async" />
-          </div>
+          <div className="nw-media">{img()}</div>
         )}
         <div>
           {kicker}
@@ -103,9 +106,7 @@ export default function Teaser({ article, variant = 'card', showImage = true, cl
   return (
     <Link to={to} onClick={open} className={cx('group block', `nw-${variant}`, className)}>
       {image && (
-        <div className="nw-media">
-          <img src={image} alt="" width={1200} height={630} loading={variant === 'lead' ? 'eager' : 'lazy'} decoding="async" />
-        </div>
+        <div className="nw-media">{img(variant === 'lead')}</div>
       )}
       <div className="nw-body">
         {kicker}
