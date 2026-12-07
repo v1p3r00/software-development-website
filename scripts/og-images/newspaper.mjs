@@ -73,6 +73,15 @@ const COPY = {
     hu: ['Hírek', 'Weboldal', 'Szoftver', 'Integráció', 'AI'],
     sk: ['Správy', 'Weby', 'Softvér', 'Integrácia', 'AI'],
   },
+  // the Facebook cover names the news desks, since the page now mostly shares news
+  fbRubrics: {
+    en: ['News', 'AI', 'Hardware', 'Gaming', 'Security', 'Linux', 'Software'],
+    hu: ['Hírek', 'AI', 'Hardver', 'Gaming', 'Biztonság', 'Linux', 'Szoftver'],
+  },
+  fbTagline: {
+    en: 'IT news every day: software, AI, hardware, games, security and open source',
+    hu: 'IT hírek minden nap: szoftver, AI, hardver, játékok, biztonság és nyílt forrás',
+  },
   tagline: {
     en: 'News and analysis on websites, software development and artificial intelligence',
     hu: 'Hírek és elemzések weboldalakról, szoftverfejlesztésről és mesterséges intelligenciáról',
@@ -207,8 +216,8 @@ function fbCover(lang) {
       ${wordmark(104)}
       <div style="width:1060px;margin:36px auto 0;height:4px;background:${C.ink}"></div>
       <div style="width:1060px;margin:5px auto 0;height:1.5px;background:${C.ink}"></div>
-      <div class="kicker" style="font-size:25px;margin-top:28px;display:flex;justify-content:center;gap:46px;color:${C.ink}">${COPY.rubrics[lang].map((r) => `<span>${esc(r)}</span>`).join('')}</div>
-      <p class="serif" style="font-size:36px;line-height:1.3;margin:34px auto 0;max-width:1000px;color:${C.muted};font-weight:420">${esc(COPY.tagline[lang])}</p>
+      <div class="kicker" style="font-size:25px;margin-top:28px;display:flex;justify-content:center;gap:40px;color:${C.ink}">${COPY.fbRubrics[lang].map((r) => `<span>${esc(r)}</span>`).join('')}</div>
+      <p class="serif" style="font-size:36px;line-height:1.3;margin:34px auto 0;max-width:1000px;color:${C.muted};font-weight:420">${esc(COPY.fbTagline[lang])}</p>
     </div>
   </div>`;
 }
