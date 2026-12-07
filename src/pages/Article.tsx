@@ -14,6 +14,7 @@ import { useGrowth } from '../i18n/growth';
 import { useSeo } from '../hooks/useSeo';
 import { useGoToSection } from '../hooks/useGoToSection';
 import { usePageTransition } from '../lib/pageTransition';
+import { startEmbed } from '../lib/embeds';
 import { PORTFOLIO, SEARCH, articleHref, sectionPath } from '../lib/routes';
 import { articleLd } from '../lib/seo-shared';
 import { setContactOrigin, track } from '../lib/track';
@@ -244,8 +245,10 @@ function ArticleView({ data }: { data: ArticleData }) {
           <div
             data-article-body
             className="article-body prose-article mt-8"
-            // the related-reading link inside the text stays within the app
+            // embedded videos and posts start on a click, and the related-reading link
+            // inside the text stays within the app
             onClick={(e) => {
+              if (startEmbed(e.target, e)) return;
               const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[data-internal]');
               if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
               e.preventDefault();
