@@ -3,7 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { articles as allArticles, inLang, loadBody, useListedArticles } from '../data/articles';
 import type { Article } from '../data/articles';
 import { featuredArticleSlugs, topicAudience } from '../data/growth';
-import { RUBRICS, rubricOf } from '../data/news';
+import { RUBRICS, inRubric, isDesk, rubricOf } from '../data/news';
 import type { Rubric } from '../data/news';
 import { useI18n } from '../i18n';
 import { useGrowth } from '../i18n/growth';
@@ -84,7 +84,7 @@ export default function Articles() {
     [articles, lang, texts],
   );
 
-  const inTopic = topic ? indexed.filter((x) => x.rubric === topic) : indexed;
+  const inTopic = topic ? indexed.filter((x) => inRubric(x.article, topic)) : indexed;
   const tagCounts = useMemo(() => {
     const m = new Map<string, { label: string; n: number }>();
     for (const { v } of inTopic)
@@ -110,8 +110,8 @@ export default function Articles() {
   );
 
   const title = topic ? rubricName(topic) : t.articles.title;
-  const intro = topic ? (topic === 'news' ? g.front.tagline : g.topics[topic].desc) : g.hub.intro;
-  const audience = topic && topic !== 'news' ? g.audience[topicAudience[topic]] : null;
+  const intro = topic ? (topic === 'news' ? g.front.tagline : isDesk(topic) ? g.desks[topic].desc : g.topics[topic].desc) : g.hub.intro;
+  const audience = topic && topic !== 'news' && !isDesk(topic) ? g.audience[topicAudience[topic]] : null;
 
   useSeo({
     title: topic ? `${title} | ${t.seo.articlesTitle}` : t.seo.articlesTitle,
@@ -121,7 +121,7 @@ export default function Articles() {
   });
 
   return (
-    <div className="news-page mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36">
+    <div className="news-page mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36 xl:pt-44">
       <header className="border-b-[3px] border-text pb-5">
         {audience && <p className="label-a mb-2">{audience}</p>}
         <h1 className="font-serif text-[clamp(2.2rem,5vw,3.4rem)] font-bold leading-[1.05] tracking-[-0.015em]">{title}</h1>

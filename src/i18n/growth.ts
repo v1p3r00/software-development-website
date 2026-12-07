@@ -1,6 +1,7 @@
 import { useI18n } from '.';
 import type { Lang } from '../data/projects';
 import type { TopicId, WorkStatus } from '../data/growth';
+import type { Desk } from '../data/news';
 
 /**
  * Copy for the client-facing parts of the site: hero, navigation, highlighted work,
@@ -88,6 +89,8 @@ export interface GrowthCopy {
     read: string;
   };
   topics: Record<TopicId, { name: string; short: string; desc: string }>;
+  /** the news desks: short IT news briefs by field */
+  desks: Record<Desk, { name: string; short: string; desc: string }>;
   /** the news front page */
   front: {
     tagline: string;
@@ -255,6 +258,14 @@ const hu: GrowthCopy = {
     software: { name: 'Egyedi szoftver és digitalizálás', short: 'Szoftver', desc: 'Mikor éri meg saját rendszer, mennyibe kerül, és mit érdemes automatizálni.' },
     integration: { name: 'Integráció és modernizálás', short: 'Integráció', desc: 'Rendszerek összekötése, API-k és régi szoftverek fokozatos kiváltása.' },
     ai: { name: 'AI és technológia', short: 'AI', desc: 'Nyelvi modellek, ügynökök, RAG és MCP részletesebben, technikai olvasóknak.' },
+  },
+  desks: {
+    gaming: { name: 'Gaming és modding', short: 'Gaming', desc: 'Játékok, játékipar, játékfejlesztés és rajongói modok.' },
+    hardware: { name: 'Hardver és kütyük', short: 'Hardver', desc: 'Chipek, PC-alkatrészek, telefonok, mini PC-k és más eszközök.' },
+    maker: { name: '3D nyomtatás és maker', short: '3D nyomtatás', desc: '3D-nyomtatás, elektronika és házi építésű projektek.' },
+    security: { name: 'Biztonság és visszafejtés', short: 'Biztonság', desc: 'Támadások, sérülékenységek, adatszivárgások és hardver-visszafejtés.' },
+    linux: { name: 'Linux és open source', short: 'Linux', desc: 'Kernel, disztribúciók, nyílt forrású programok és Linuxos játék.' },
+    creative: { name: 'Kreatív eszközök', short: 'Kreatív', desc: 'Videóvágás, kamerák, 3D-grafika, VFX és hangtechnika.' },
   },
   front: {
     tagline: 'Hírek és elemzések weboldalakról, szoftverfejlesztésről és mesterséges intelligenciáról',
@@ -440,6 +451,14 @@ const en: GrowthCopy = {
     integration: { name: 'Integration and modernisation', short: 'Integration', desc: 'Connecting systems, APIs and replacing old software step by step.' },
     ai: { name: 'AI and technology', short: 'AI', desc: 'Language models, agents, RAG and MCP in more depth, for technical readers.' },
   },
+  desks: {
+    gaming: { name: 'Gaming and modding', short: 'Gaming', desc: 'Games, the games industry, game development and fan mods.' },
+    hardware: { name: 'Hardware and gadgets', short: 'Hardware', desc: 'Chips, PC parts, phones, mini PCs and other devices.' },
+    maker: { name: '3D printing and maker', short: '3D printing', desc: '3D printing, electronics and home-built projects.' },
+    security: { name: 'Security and reverse engineering', short: 'Security', desc: 'Attacks, vulnerabilities, data breaches and hardware reverse engineering.' },
+    linux: { name: 'Linux and open source', short: 'Linux', desc: 'The kernel, distributions, open-source software and gaming on Linux.' },
+    creative: { name: 'Creative tools', short: 'Creative', desc: 'Video editing, cameras, 3D graphics, VFX and audio.' },
+  },
   front: {
     tagline: 'News and analysis on websites, software development and artificial intelligence',
     frontPage: 'Front page',
@@ -623,6 +642,14 @@ const sk: GrowthCopy = {
     software: { name: 'Softvér na mieru a digitalizácia', short: 'Softvér', desc: 'Kedy sa oplatí vlastný systém, koľko stojí a čo automatizovať.' },
     integration: { name: 'Integrácia a modernizácia', short: 'Integrácia', desc: 'Prepájanie systémov, API a postupná náhrada starého softvéru.' },
     ai: { name: 'AI a technológie', short: 'AI', desc: 'Jazykové modely, agenti, RAG a MCP podrobnejšie, pre technických čitateľov.' },
+  },
+  desks: {
+    gaming: { name: 'Gaming a modding', short: 'Gaming', desc: 'Hry, herný priemysel, vývoj hier a fanúšikovské módy.' },
+    hardware: { name: 'Hardvér a gadgety', short: 'Hardvér', desc: 'Čipy, PC komponenty, telefóny, mini PC a ďalšie zariadenia.' },
+    maker: { name: '3D tlač a maker', short: '3D tlač', desc: '3D tlač, elektronika a projekty postavené doma.' },
+    security: { name: 'Bezpečnosť a reverzné inžinierstvo', short: 'Bezpečnosť', desc: 'Útoky, zraniteľnosti, úniky dát a spätná analýza hardvéru.' },
+    linux: { name: 'Linux a open source', short: 'Linux', desc: 'Jadro, distribúcie, open-source softvér a hranie na Linuxe.' },
+    creative: { name: 'Kreatívne nástroje', short: 'Kreatívne', desc: 'Strih videa, kamery, 3D grafika, VFX a zvuk.' },
   },
   front: {
     tagline: 'Správy a analýzy o weboch, vývoji softvéru a umelej inteligencii',

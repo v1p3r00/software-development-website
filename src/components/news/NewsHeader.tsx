@@ -120,19 +120,8 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
       <div className={cx('mx-auto flex max-w-[1320px] items-center gap-4 px-4 transition-[padding] duration-300 sm:px-6 lg:px-8 xl:gap-6', compact ? 'py-1.5' : 'py-2 sm:py-3')}>
         <Wordmark compact={compact} />
 
-        <nav aria-label={g.front.frontPage} className="hidden min-w-0 flex-1 items-center justify-end gap-0.5 xl:flex">
-          {rubricLinks.map((l) => (
-            <Link key={l.key} to={l.to} aria-current={l.on ? 'page' : undefined} className={cx('nh-link', l.on && 'is-on')}>
-              {l.label}
-            </Link>
-          ))}
-          <span className="mx-2 h-5 w-px bg-line-strong" aria-hidden />
-          <Link to={lp(PORTFOLIO)} aria-current={onPortfolio ? 'page' : undefined} className={cx('nh-link', onPortfolio && 'is-on')}>
-            {g.nav.portfolio}
-          </Link>
-        </nav>
 
-        <div className="ml-auto flex shrink-0 items-center gap-1.5 xl:ml-0">
+        <div className="ml-auto flex shrink-0 items-center gap-1.5">
           <button type="button" onClick={onOpenPalette} aria-label={t.ux.searchHint} title={t.ux.searchHint} className="nh-icon">
             <svg viewBox="0 0 20 20" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
               <circle cx="8.5" cy="8.5" r="5.5" />
@@ -161,8 +150,8 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
         </div>
       </div>
 
-      {/* phones and tablets: the rubrics as a scrolling strip under the masthead */}
-      <nav aria-label={g.front.frontPage} className="nh-strip border-t border-line xl:hidden">
+      {/* the rubrics as a strip under the masthead (scrolls sideways where it does not fit) */}
+      <nav aria-label={g.front.frontPage} className="nh-strip border-t border-line">
         <div className="mx-auto flex max-w-[1320px] gap-1 overflow-x-auto px-3 sm:px-5">
           {rubricLinks.map((l) => (
             <Link key={l.key} to={l.to} aria-current={l.on ? 'page' : undefined} className={cx('nh-link shrink-0', l.on && 'is-on')}>
