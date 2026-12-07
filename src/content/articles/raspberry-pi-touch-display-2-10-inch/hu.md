@@ -1,0 +1,8 @@
+---
+title: "80 dolláros, 10 colos Touch Display 2-t adott ki a Raspberry Pi"
+description: "A 10,1 colos kijelző 1200 x 1920 képpontos, tízujjas érintést kezel."
+tags: [it-hírek, hardver, elektronika, maker]
+date: 2026-07-22 17:45
+---
+
+Forrás: [OMG! Ubuntu](https://www.omgubuntu.co.uk/2026/07/raspberry-pi-10-inch-touch-display), 2026. július 22.

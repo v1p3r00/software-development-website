@@ -1,0 +1,8 @@
+---
+title: "AMD sets Advancing AI 2026 for 22 and 23 July"
+description: "Lisa Su will give the keynote."
+tags: [it-news, hardware, ai, chips]
+date: 2026-04-01 03:15
+---
+
+Source: [Wccftech](https://wccftech.com/amd-advancing-ai-2026-event-to-take-place-on-22-23-july-heres-what-to-expect/), 31 March 2026
