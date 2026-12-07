@@ -2,7 +2,7 @@ import { useEffect, useMemo } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { articles as allArticles, useListedArticles } from '../data/articles';
 import type { Article } from '../data/articles';
-import { featuredArticleSlugs, serviceGroups } from '../data/growth';
+import { featuredArticleSlugs } from '../data/growth';
 import { RUBRICS, imageOf, isNews, rubricOf } from '../data/news';
 import type { Rubric } from '../data/news';
 import { site } from '../data/site';
@@ -11,7 +11,6 @@ import { useGrowth } from '../i18n/growth';
 import { useSeo } from '../hooks/useSeo';
 import { PORTFOLIO } from '../lib/routes';
 import Teaser, { useRubricName } from '../components/news/Teaser';
-import AuthorBox from '../components/news/AuthorBox';
 
 /** section ids that used to live on the home page: old links like /#contact go on to the portfolio */
 const PORTFOLIO_SECTIONS = new Set(['contact', 'projects', 'services', 'interactive', 'about', 'stack']);
@@ -114,9 +113,6 @@ export default function NewsHome() {
             )}
           </section>
 
-          {/* the author box sits high on phones, in the sidebar on wide screens */}
-          <AuthorBox place="front-mobile" className="my-8 lg:hidden" />
-
           {/* questions business owners ask: the bridge to the services */}
           {picks.length > 0 && (
             <section aria-labelledby="front-faq" className="nw-faq my-8 border border-line bg-surface p-5 sm:p-7">
@@ -176,22 +172,6 @@ export default function NewsHome() {
                   </li>
                 ))}
               </ol>
-            </section>
-            <AuthorBox place="front-sidebar" />
-            <section aria-labelledby="front-services">
-              <h2 id="front-services" className="nw-box-title">
-                {g.front.services}
-              </h2>
-              <ul className="mt-2">
-                {serviceGroups.map((s) => (
-                  <li key={s.id} className="border-b border-line last:border-b-0">
-                    <Link to={`${lp(PORTFOLIO)}#services`} className="group block py-3">
-                      <span className="block font-serif text-[16px] font-semibold leading-snug text-text group-hover:text-accent">{s.title[lang]}</span>
-                      <span className="mt-1 block text-[13.5px] leading-snug text-muted">{s.situation[lang]}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
             </section>
           </div>
         </aside>
