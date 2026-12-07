@@ -27,6 +27,8 @@ export const ProjectDetailPage = lazyPage(() => import('./ProjectDetail'));
 // the article pages (and the Markdown renderer) load only when visited
 export const ArticlesPage = lazyPage(() => import('./Articles'));
 export const ArticlePage = lazyPage(() => import('./Article'));
+// the IT job listings
+export const JobsPage = lazyPage(() => import('./Jobs'));
 // the interview simulator and its question sets
 export const InterviewPage = lazyPage(() => import('./Interview'));
 export const InterviewTrackPage = lazyPage(() => import('./InterviewTrack'));

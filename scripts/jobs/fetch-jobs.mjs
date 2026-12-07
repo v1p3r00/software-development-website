@@ -158,18 +158,23 @@ const ADAPTERS = {
   async smartrecruiters({ token }) {
     const out = [];
     for (const country of ['hu', 'sk']) {
-      const data = await getJson(`https://api.smartrecruiters.com/v1/companies/${encodeURIComponent(token)}/postings?country=${country}&limit=100`);
-      for (const j of data.content ?? []) {
-        const loc = j.location ?? {};
-        out.push({
-          id: j.id,
-          title: j.name,
-          location: [loc.city, loc.region, loc.country].filter(Boolean).join(', '),
-          remote: Boolean(loc.remote),
-          url: `https://jobs.smartrecruiters.com/${encodeURIComponent(token)}/${j.id}`,
-          posted: iso(j.releasedDate),
-          company: j.company?.name,
-        });
+      for (let offset = 0; offset < 1000; offset += 100) {
+        const data = await getJson(`https://api.smartrecruiters.com/v1/companies/${encodeURIComponent(token)}/postings?country=${country}&limit=100&offset=${offset}`);
+        for (const j of data.content ?? []) {
+          // big employers list factory and office jobs too: keep the IT function only
+          if (j.function?.id && j.function.id !== 'information_technology') continue;
+          const loc = j.location ?? {};
+          out.push({
+            id: j.id,
+            title: j.name,
+            location: (loc.fullLocation || [loc.city, loc.country].filter(Boolean).join(', ')).replace(/(,\s*)+/g, ', '),
+            remote: Boolean(loc.remote),
+            url: `https://jobs.smartrecruiters.com/${encodeURIComponent(token)}/${j.id}`,
+            posted: iso(j.releasedDate),
+            company: j.company?.name,
+          });
+        }
+        if ((data.content ?? []).length < 100 || offset + 100 >= (data.totalFound ?? 0)) break;
       }
     }
     return out;
@@ -326,17 +331,22 @@ const PLACE = {
 };
 const DAY = { hu: 'hu-HU', en: 'en-GB', sk: 'sk-SK' };
 const fmtDay = (lang) => new Date(`${TODAY}T12:00:00Z`).toLocaleDateString(DAY[lang], { month: 'long', day: 'numeric' });
-const pick = [...fresh].sort((a, b) => (a.country === b.country ? 0 : a.country === 'HU' ? -1 : 1)).slice(0, 8);
-const line = (j, lang) => `• ${j.title}, ${j.company} (${j.location.split(/\s*[,/]\s*/)[0] || PLACE[lang][j.country]})`;
+// local jobs first (Hungary before Slovakia), then remote ones
+const pick = [...fresh.sort((a, b) => (a.country === b.country ? 0 : a.country === 'HU' ? -1 : 1)), ...freshRemote].slice(0, 8);
+const where = (j, lang) => (j.country === 'REMOTE' ? { hu: 'távmunka', en: 'remote', sk: 'na diaľku' }[lang] : j.location.split(/\s*[,/]\s*/)[0] || PLACE[lang][j.country]);
+const line = (j, lang) => `• ${j.title}, ${j.company} (${where(j, lang)})`;
 const link = (lang) => `${SITE}${lang === 'en' ? '' : `/${lang}`}/jobs/`;
+const skN = (n, one, few, many) => `${n} ${n === 1 ? one : n < 5 ? few : many}`;
 
 function digest(lang) {
-  if (!fresh.length && !freshRemote.length) return null;
-  const more = fresh.length - pick.length;
+  const a = fresh.length;
+  const r = freshRemote.length;
+  if (!a && !r) return null;
+  const more = a + r - pick.length;
   const head = {
-    hu: `Friss IT-állások, ${fmtDay('hu')}: ${fresh.length} új hirdetés Magyarországról és Szlovákiából${freshRemote.length ? `, plusz ${freshRemote.length} távmunka` : ''}.`,
-    en: `New IT jobs, ${fmtDay('en')}: ${fresh.length} new openings in Hungary and Slovakia${freshRemote.length ? `, plus ${freshRemote.length} remote jobs` : ''}.`,
-    sk: `Nové IT pracovné ponuky, ${fmtDay('sk')}: ${fresh.length} nových ponúk z Maďarska a Slovenska${freshRemote.length ? `, k tomu ${freshRemote.length} práca na diaľku` : ''}.`,
+    hu: `Friss IT-állások, ${fmtDay('hu')}: ${[a && `${a} új hirdetés Magyarországról és Szlovákiából`, r && `${r} új távmunka`].filter(Boolean).join(', plusz ')}.`,
+    en: `New IT jobs, ${fmtDay('en')}: ${[a && `${a} new ${a === 1 ? 'opening' : 'openings'} in Hungary and Slovakia`, r && `${r} new remote ${r === 1 ? 'job' : 'jobs'}`].filter(Boolean).join(', plus ')}.`,
+    sk: `Nové IT pracovné ponuky, ${fmtDay('sk')}: ${[a && `${skN(a, 'nová ponuka', 'nové ponuky', 'nových ponúk')} zo Slovenska a Maďarska`, r && `${skN(r, 'nová ponuka', 'nové ponuky', 'nových ponúk')} na diaľku`].filter(Boolean).join(', k tomu ')}.`,
   }[lang];
   const tail = {
     hu: `${more > 0 ? `És még ${more} másik. ` : ''}Mindegyiknél a cég saját oldalán lehet jelentkezni. Az összes állás itt van: ${link('hu')}`,
