@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
 import { articlePath, isoDate, isPublished, parseArticle, readingMinutes } from '../content/frontmatter.ts';
+import { embedLinks } from '../content/embeds.ts';
 import type { Article, ArticleVersion } from './articles.ts';
 import { BUILD_NOW, inLang, shownLang } from './articles.ts';
 import { coverOf, DESKS, inRubric, isNews, RUBRICS, rubricOf } from './news.ts';
@@ -323,7 +324,8 @@ export function withHeadingIds(html: string): { html: string; toc: { id: string;
 
 export function bodyHtml(a: CatalogArticle, lang: Lang, inline?: CatalogArticle): string {
   const shown = shownLang(a, lang);
-  let out = (marked.parse(a.bodies[shown] ?? '', { async: false }) as string).replace(
+  // a YouTube or X link on its own line becomes an embed (see src/content/embeds.ts)
+  let out = embedLinks(marked.parse(a.bodies[shown] ?? '', { async: false }) as string, lang).replace(
     /<a href="(https?:\/\/(?!softwaredevelopment\.hu)[^"]+)"/g,
     '<a href="$1" target="_blank" rel="noopener noreferrer"',
   );

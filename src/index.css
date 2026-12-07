@@ -2141,3 +2141,131 @@ html[data-vt='collapse']::view-transition-new(root) {
 .prose-article .prose-related a:hover {
   text-decoration: underline;
 }
+
+/* ---- embedded YouTube videos and X posts in articles (src/content/embeds.ts) ---- */
+.prose-article .embed {
+  margin: 2em 0;
+}
+.prose-article .embed-yt-frame {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000;
+  text-decoration: none;
+}
+.prose-article .embed-yt.is-short .embed-yt-frame {
+  aspect-ratio: 9 / 16;
+  max-width: 340px;
+}
+.prose-article .embed-yt-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+  transition: opacity 0.2s;
+}
+.prose-article .embed-yt-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.prose-article .embed-yt-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 68px;
+  height: 48px;
+  transform: translate(-50%, -50%);
+  border-radius: 12px;
+  background: rgb(0 0 0 / 0.72);
+  transition: background-color 0.2s;
+}
+.prose-article .embed-yt-play::after {
+  content: '';
+  position: absolute;
+  left: 27px;
+  top: 14px;
+  border-style: solid;
+  border-width: 10px 0 10px 17px;
+  border-color: transparent transparent transparent #fff;
+}
+.prose-article a.embed-yt-frame:hover .embed-yt-play,
+.prose-article a.embed-yt-frame:focus-visible .embed-yt-play {
+  background: #e00;
+}
+.prose-article a.embed-yt-frame:hover img {
+  opacity: 0.9;
+}
+.prose-article .embed figcaption {
+  margin-top: 0.6em;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: rgb(var(--c-muted));
+}
+.prose-article .embed-caption {
+  display: block;
+  color: rgb(var(--c-text));
+}
+.prose-article .embed-note {
+  display: block;
+  font-size: 12.5px;
+  color: rgb(var(--c-dim));
+}
+.prose-article .embed-x-card {
+  max-width: 550px;
+  border: 1px solid rgb(var(--c-line-strong));
+  background: rgb(var(--c-surface));
+  padding: 1em 1.2em;
+}
+.prose-article .embed-x-head {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: rgb(var(--c-text));
+}
+.prose-article .embed-x-logo {
+  width: 18px;
+  height: 18px;
+}
+.prose-article .embed-x-text {
+  margin: 0.7em 0 0;
+  border: 0;
+  padding: 0;
+  background: none;
+  font-style: normal;
+  color: rgb(var(--c-text));
+}
+.prose-article .embed-x-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6em 1.2em;
+  margin-top: 0.9em;
+  font-size: 0.92rem;
+}
+.prose-article .embed-x-load {
+  min-height: 40px;
+  padding: 0.45em 1em;
+  background: rgb(var(--c-text));
+  color: rgb(var(--c-bg));
+  font-weight: 600;
+}
+.prose-article .embed-x-load:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+.prose-article .embed-x-load:hover {
+  background: rgb(var(--c-accent));
+  color: #fff;
+}
+.prose-article .embed-x .embed-note {
+  margin-top: 0.7em;
+}
+.prose-article .embed-x-post {
+  max-width: 550px;
+}

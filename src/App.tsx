@@ -9,6 +9,7 @@ import TechnicalCursor from './components/TechnicalCursor';
 import BackToTop from './components/BackToTop';
 import MobileTalk from './components/MobileTalk';
 import SupportBot from './components/support/SupportBot';
+import FacebookFollow from './components/FacebookFollow';
 import NotFound from './pages/NotFound';
 import { NewsHomePage, HomePage, SearchPage, ProjectDetailPage, ArticlePage, ArticlesPage, JobsPage, CourseLessonPage, CoursePage, CvMakerPage, GarageDesignerPage, InterviewPage, InterviewTrackPage, LandingPagesPage, LandingStagePage, ModernizationPage, ShirtDesignerPage, CameraStudyPage, WebsiteCheckPage, IndustryPage, EffectsPage } from './pages/lazy';
 import { stripLang } from './i18n/paths';
@@ -131,6 +132,7 @@ export default function App() {
       {!stage && <TechnicalCursor />}
       {!showcase && <BackToTop />}
       {!showcase && <MobileTalk />}
+      {!stage && <FacebookFollow />}
       {!stage && <SupportBot />}
     </div>
   );
