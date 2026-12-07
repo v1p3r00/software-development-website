@@ -33,6 +33,8 @@ export const ProjectDetailPage = lazyPage(() => import('./ProjectDetail'));
 export const ArticlesPage = lazyPage(() => import('./Articles'));
 export const ArticlePage = lazyPage(() => import('./Article'));
 export const SearchPage = lazyPage(() => import('./Search'));
+// the IT job listings
+export const JobsPage = lazyPage(() => import('./Jobs'));
 // the interview simulator and its question sets
 export const InterviewPage = lazyPage(() => import('./Interview'));
 export const InterviewTrackPage = lazyPage(() => import('./InterviewTrack'));
@@ -77,6 +79,7 @@ const BY_PREFIX: [RegExp, Page, string][] = [
   [/^\/$/, NewsHomePage, 'NewsHome'],
   [/^\/portfolio\b/, HomePage, 'Home'],
   [/^\/search\b/, SearchPage, 'Search'],
+  [/^\/jobs\b/, JobsPage, 'Jobs'],
   [/^\/project\//, ProjectDetailPage, 'ProjectDetail'],
   [/^\/interview\/[^/]+/, InterviewTrackPage, 'InterviewTrack'],
   [/^\/interview\b/, InterviewPage, 'Interview'],

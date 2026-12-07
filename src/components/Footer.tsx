@@ -7,6 +7,7 @@ import { RUBRICS } from '../data/news';
 import { featuredIndustries } from '../data/featuredIndustries';
 import { useCursorPref } from '../hooks/useCursorPref';
 import { PORTFOLIO, sectionPath } from '../lib/routes';
+import { JOBS_SEO } from '../data/jobsSeo';
 import { useRubricName } from './news/Teaser';
 import LogoMark from './news/LogoMark';
 
@@ -69,6 +70,11 @@ export default function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link to={lp('/jobs/')} className={linkCls}>
+                {JOBS_SEO[lang].label}
+              </Link>
+            </li>
             <li>
               <Link to={lp('/articles/')} className={linkCls}>
                 {g.front.archive}

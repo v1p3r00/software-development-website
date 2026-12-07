@@ -12,6 +12,7 @@ import { site } from '../../data/site';
 import { labs } from '../../data/labs';
 import { PORTFOLIO, SEARCH, parseListPath, sectionPath } from '../../lib/routes';
 import { SearchPage } from '../../pages/lazy';
+import { JOBS_SEO } from '../../data/jobsSeo';
 import { track } from '../../lib/track';
 import LanguageSwitcher from '../LanguageSwitcher';
 import { useRubricName } from './Teaser';
@@ -92,6 +93,7 @@ export default function NewsHeader() {
   const rubricLinks = [
     { key: 'front', label: g.front.frontPage, to: lp('/'), on: onFront },
     ...RUBRICS.map((r) => ({ key: r, label: rubricName(r, true), to: lp(sectionPath(r)), on: topic === r })),
+    { key: 'jobs', label: JOBS_SEO[lang].label, to: lp('/jobs/'), on: path.startsWith('/jobs') },
   ];
 
   const contact = (place: string) => (e: React.MouseEvent) => {
@@ -121,7 +123,6 @@ export default function NewsHeader() {
       {/* masthead + rubric bar */}
       <div className={cx('mx-auto flex max-w-[1320px] items-center gap-2 px-4 transition-[padding] duration-300 sm:gap-4 sm:px-6 lg:px-8', compact ? 'py-1.5' : 'py-2 sm:py-3')}>
         <Wordmark compact={compact} />
-
 
         <div className="ml-auto flex shrink-0 items-center gap-1.5">
           {/* the search page; ⌘K / Ctrl+K still opens the quick palette */}

@@ -10,7 +10,7 @@ import BackToTop from './components/BackToTop';
 import MobileTalk from './components/MobileTalk';
 import SupportBot from './components/support/SupportBot';
 import NotFound from './pages/NotFound';
-import { NewsHomePage, HomePage, SearchPage, ProjectDetailPage, ArticlePage, ArticlesPage, CourseLessonPage, CoursePage, CvMakerPage, GarageDesignerPage, InterviewPage, InterviewTrackPage, LandingPagesPage, LandingStagePage, ModernizationPage, ShirtDesignerPage, CameraStudyPage, WebsiteCheckPage, IndustryPage, EffectsPage } from './pages/lazy';
+import { NewsHomePage, HomePage, SearchPage, ProjectDetailPage, ArticlePage, ArticlesPage, JobsPage, CourseLessonPage, CoursePage, CvMakerPage, GarageDesignerPage, InterviewPage, InterviewTrackPage, LandingPagesPage, LandingStagePage, ModernizationPage, ShirtDesignerPage, CameraStudyPage, WebsiteCheckPage, IndustryPage, EffectsPage } from './pages/lazy';
 import { stripLang } from './i18n/paths';
 import { labFor } from './data/labs';
 import { isLandingStage } from './data/landings';
@@ -100,6 +100,7 @@ export default function App() {
               <Route key={`${pre}/section/:rubric/page/:page`} path={`${pre}/section/:rubric/page/:page`} element={<ArticlesPage />} />,
               <Route key={`${pre}/search`} path={`${pre}/search`} element={<SearchPage />} />,
               <Route key={`${pre}/articles/:slug`} path={`${pre}/articles/:slug`} element={<ArticlePage />} />,
+              <Route key={`${pre}/jobs`} path={`${pre}/jobs`} element={<JobsPage />} />,
               <Route key={`${pre}/interview`} path={`${pre}/interview`} element={<InterviewPage />} />,
               <Route key={`${pre}/interview/:id`} path={`${pre}/interview/:id`} element={<InterviewTrackPage />} />,
               <Route key={`${pre}/cv-maker`} path={`${pre}/cv-maker`} element={<CvMakerPage />} />,
