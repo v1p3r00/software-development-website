@@ -20,7 +20,9 @@ export type TrackEvent =
   | 'article_to_case_study'
   | 'article_to_demo'
   | 'article_contact_click'
-  | 'article_lead';
+  | 'article_lead'
+  | 'job_click'
+  | 'jobs_hire_click';
 
 type Props = Record<string, string | number | undefined>;
 

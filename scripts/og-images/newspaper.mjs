@@ -7,7 +7,7 @@
 //   articles  public/articles/<slug>/share.jpg, share-hu.jpg, share-sk.jpg for every article
 //             whose frontmatter sets `image:` (the title, the rubric and the byline)
 //   pages     public/og.png, public/og/{front,portfolio,news}.{en,hu,sk}.png
-//   more      public/og/project-<id>, industry-<slug>, industries and website-check .{en,hu,sk}.png
+//   more      public/og/project-<id>, industry-<slug>, industries, website-check and jobs .{en,hu,sk}.png
 //   icons     public/apple-touch-icon.png, public/icon-512.png
 //   --facebook <dir>  also the Facebook page's profile picture and cover photo
 //
@@ -254,6 +254,7 @@ const PAGE_LABEL = {
   work: { en: 'Case study', hu: 'Esettanulmány', sk: 'Prípadová štúdia' },
   industries: { en: 'Industries', hu: 'Iparágak', sk: 'Odvetvia' },
   check: { en: 'Free tool', hu: 'Ingyenes eszköz', sk: 'Nástroj zadarmo' },
+  jobs: { en: 'Jobs', hu: 'Állások', sk: 'Práca' },
 };
 const STATUS = {
   client: { en: 'Client work', hu: 'Ügyfélmunka', sk: 'Klientska práca' },
@@ -273,6 +274,7 @@ async function moreJobs() {
   const { projects } = await load('projects.ts');
   const { industries, INDUSTRIES_SEO } = await load('industries.ts');
   const { CHECK_SEO } = await load('siteCheck.ts');
+  const { JOBS_SEO } = await load('jobsSeo.ts');
   const out = (base, lang) => path.join(PUB, 'og', `${base}.${lang}.png`);
   const jobs = [];
   for (const lang of LANGS) {
@@ -289,6 +291,8 @@ async function moreJobs() {
     jobs.push({ out: out('industries', lang), html: pageCard({ lang, label: PAGE_LABEL.industries[lang], kicker: PAGE_LABEL.industries[lang], title: it, dek: idek }), w: 1200, h: 630 });
     const [ct, cdek] = splitSeo(CHECK_SEO[lang].title);
     jobs.push({ out: out('website-check', lang), html: pageCard({ lang, label: PAGE_LABEL.check[lang], kicker: PAGE_LABEL.check[lang], title: ct, dek: cdek }), w: 1200, h: 630 });
+    const [jt, jdek] = splitSeo(JOBS_SEO[lang].title);
+    jobs.push({ out: out('jobs', lang), html: pageCard({ lang, label: PAGE_LABEL.jobs[lang], kicker: PAGE_LABEL.jobs[lang], title: jt, dek: jdek }), w: 1200, h: 630 });
   }
   return jobs;
 }

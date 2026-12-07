@@ -11,6 +11,7 @@ import { LOCALE } from '../../data/articles';
 import { site } from '../../data/site';
 import { labs } from '../../data/labs';
 import { PORTFOLIO } from '../../lib/routes';
+import { JOBS_SEO } from '../../data/jobsSeo';
 import { track } from '../../lib/track';
 import LanguageSwitcher from '../LanguageSwitcher';
 import { useRubricName } from './Teaser';
@@ -91,6 +92,7 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
   const rubricLinks = [
     { key: 'front', label: g.front.frontPage, to: lp('/'), on: onFront },
     ...RUBRICS.map((r) => ({ key: r, label: rubricName(r, true), to: `${lp('/articles/')}?topic=${r}`, on: topic === r })),
+    { key: 'jobs', label: JOBS_SEO[lang].label, to: lp('/jobs/'), on: path.startsWith('/jobs') },
   ];
 
   const contact = (place: string) => (e: React.MouseEvent) => {
