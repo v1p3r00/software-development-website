@@ -1,6 +1,10 @@
 ---
 title: Mennyibe kerül egy weboldal 2026-ban – és mennyit ér valójában egy vállalkozásnak?
 description: Irányárak landing page-től vállalati rendszerig, és egyszerű számítások ügyfélértékről, megtérülésről (ROI) és teljes birtoklási költségről (TCO).
+cover: "/articles/how-much-does-a-website-cost-2026/cover.webp"
+coverAlt: "Asztali számológép"
+coverCredit: "Fotó: Coyau / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_02.jpg"
 date: 2026-09-30 15:21
 tags: [weboldal ár, webshop, roi, ügyfélérték, tco]
 image: /articles/how-much-does-a-website-cost-2026/share-hu.jpg

@@ -1,6 +1,10 @@
 ---
 title: "SEO or Google Ads? Which does a business need?"
 description: "SEO or Google Ads? Understand the costs, speed, benefits and limitations of both, and when using them together makes sense."
+cover: "/articles/seo-or-google-ads/cover.webp"
+coverAlt: "Billboards and screens on Times Square"
+coverCredit: "Photo: Kevani for Wikimedia Foundation / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Wikipedia_Times_Square_Billboard_10.jpg"
 tags: [seo, google-ads, marketing, website, business]
 date: 2026-10-05 08:00
 image: /articles/seo-or-google-ads/share.jpg

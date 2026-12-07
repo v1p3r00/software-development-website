@@ -1,6 +1,10 @@
 ---
 title: "Čo dokáže moderný web v roku 2026?"
 description: "AI, chatboty, automatizácia, online rezervácie, platby, CRM, 3D a personalizácia: čo malej firme naozaj pomáha a čo je len hype?"
+cover: "/articles/what-a-modern-website-can-do-2026/cover.webp"
+coverAlt: "Displej smartfónu zblízka"
+coverCredit: "Foto: Skitterphoto / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg"
 tags: [ai, automation, chatbot, crm, web-development]
 date: 2026-10-07 08:00
 image: /articles/what-a-modern-website-can-do-2026/share-sk.jpg

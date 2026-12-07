@@ -1,6 +1,10 @@
 ---
 title: "Why a mobile-friendly website matters: the problems with desktop-only sites"
 description: "Why can a website that works well on desktop still lose visitors on mobile? UX, speed, conversions and Google Search explained."
+cover: "/articles/why-a-mobile-friendly-website-matters/cover.webp"
+coverAlt: "Three people looking at their phones in a waiting area"
+coverCredit: "Photo: Chris Olszewski / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Young_people_texting_on_smartphones.jpg"
 tags: [mobile-friendly, website, ux, seo, performance]
 date: 2026-10-06 08:00
 image: /articles/why-a-mobile-friendly-website-matters/share.jpg

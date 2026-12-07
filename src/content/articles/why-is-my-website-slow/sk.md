@@ -1,6 +1,10 @@
 ---
 title: "Prečo je môj web pomalý? Najčastejšie technické príčiny"
 description: "Je váš web pomalý? Najčastejšie technické príčiny – od hostingu a obrázkov cez JavaScript a databázy až po cache a CDN."
+cover: "/articles/why-is-my-website-slow/cover.webp"
+coverAlt: "Autá uviaznuté v zápche na horskej ceste"
+coverCredit: "Foto: Biswarup Ganguly / Wikimedia Commons, CC BY 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Traffic_Jam_-_Leh%E2%80%93Manali_Highway_-_Gulaba_-_Kullu_2014-05-10_2320.JPG"
 tags: [website, performance, pagespeed, development, seo]
 date: 2026-10-04 08:00
 image: /articles/why-is-my-website-slow/share-sk.jpg

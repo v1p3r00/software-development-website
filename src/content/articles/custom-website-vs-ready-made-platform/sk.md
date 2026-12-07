@@ -1,6 +1,10 @@
 ---
 title: Web na mieru alebo hotová platforma? Čo je správna voľba pre vašu firmu?
 description: Wix, WordPress, Shopify, Webflow alebo vývoj na mieru? Kedy stačí hotová platforma, kedy sa oplatí web na mieru a kedy hybridné riešenie.
+cover: "/articles/custom-website-vs-ready-made-platform/cover.webp"
+coverAlt: "Ruky píšu kód na klávesnici notebooku"
+coverCredit: "Foto: @matylda / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Website_Coding.jpg"
 date: 2026-09-30 14:20
 tags: [websites, e-commerce, wordpress, shopify, custom development]
 image: /articles/custom-website-vs-ready-made-platform/share-sk.jpg

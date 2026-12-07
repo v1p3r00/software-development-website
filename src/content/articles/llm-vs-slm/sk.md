@@ -1,6 +1,10 @@
 ---
 title: "LLM vs SLM: aký je rozdiel a kedy použiť ktorý?"
 description: "LLM alebo SLM? Praktický sprievodca výberom medzi veľkými a malými jazykovými modelmi podľa nákladov, rýchlosti, ochrany dát a infraštruktúry."
+cover: "/articles/llm-vs-slm/cover.webp"
+coverAlt: "Jednodoskový počítač Raspberry Pi 4"
+coverCredit: "Foto: Laserlicht / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Side.jpg"
 tags: [ai, llm, slm, privacy, automation]
 date: 2026-10-19 08:00
 image: /articles/llm-vs-slm/share-sk.jpg

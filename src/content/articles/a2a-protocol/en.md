@@ -1,6 +1,10 @@
 ---
 title: "The A2A Protocol: How Do AI Agents Talk to Each Other?"
 description: "Learn how A2A lets AI agents discover each other, delegate tasks and collaborate, and how it differs from MCP in multi-agent systems."
+cover: "/articles/a2a-protocol/cover.webp"
+coverAlt: "Telephone operators connecting calls at a switchboard"
+coverCredit: "Photo: David Bedard / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:JBER_telephone_operators_connect_calls,_people_120124-A-ZY202-001.jpg"
 tags: [a2a, ai-agent, multi-agent, mcp, automation]
 date: 2026-10-30 08:00
 image: /articles/a2a-protocol/share.jpg

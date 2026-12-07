@@ -1,6 +1,10 @@
 ---
 title: "AI-native weboldal: hogyan változik meg egy weboldal, ha már az AI-agentek is használják?"
 description: "Mit jelent az AI-native weboldal? AI-olvasható tartalom, strukturált adatok, API-k, MCP, agentbarát UX és a web következő fejlődése."
+cover: "/articles/ai-native-websites/cover.webp"
+coverAlt: "Laptop, a böngészőben egy weboldal látszik"
+coverCredit: "Fotó: Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_G500s_laptop-2905.jpg"
 tags: [ai-native, ai-agent, mcp, webfejlesztés, strukturált-adatok]
 date: 2026-11-06 08:00
 image: /articles/ai-native-websites/share-hu.jpg

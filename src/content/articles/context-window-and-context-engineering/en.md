@@ -1,6 +1,10 @@
 ---
 title: "Context windows and context engineering: what can an AI actually “see”?"
 description: "What can an AI actually see? Learn how context windows, tokens, memory and context engineering shape what an AI application can use."
+cover: "/articles/context-window-and-context-engineering/cover.webp"
+coverAlt: "Library reading room desks with green lamps"
+coverCredit: "Photo: Stephen Bain / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:SLV_Latrobe_Reading_Room_desks.jpg"
 tags: [ai, context-window, context-engineering, llm, agents]
 date: 2026-10-25 08:00
 image: /articles/context-window-and-context-engineering/share.jpg

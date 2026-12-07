@@ -1,6 +1,10 @@
 ---
 title: "A2A Protocol: hogyan beszélgetnek egymással az AI agentek?"
 description: "Az A2A szabványos módot ad arra, hogy különböző AI agentek felfedezzék egymást, feladatokat delegáljanak és együtt dolgozzanak."
+cover: "/articles/a2a-protocol/cover.webp"
+coverAlt: "Telefonközpontosok kapcsolják a hívásokat egy kézi központban"
+coverCredit: "Fotó: David Bedard / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:JBER_telephone_operators_connect_calls,_people_120124-A-ZY202-001.jpg"
 tags: [a2a, ai-agent, multi-agent, mcp, automatizáció]
 date: 2026-10-30 08:00
 image: /articles/a2a-protocol/share-hu.jpg

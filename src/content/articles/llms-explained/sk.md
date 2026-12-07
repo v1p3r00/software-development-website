@@ -1,6 +1,10 @@
 ---
 title: "LLM zrozumiteľne: ako vlastne funguje veľký jazykový model?"
 description: "Praktické vysvetlenie tokenov, tréningu, inferencie, kontextového okna, teploty a halucinácií – bez zbytočného AI žargónu."
+cover: "/articles/llms-explained/cover.webp"
+coverAlt: "Rady skríň superpočítača"
+coverCredit: "Foto: Oak Ridge National Laboratory / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Jaguar_Supercomputer_(4101196244).jpg"
 tags: [ai, llm, machine-learning, chatbots, technology]
 date: 2026-10-18 08:00
 image: /articles/llms-explained/share-sk.jpg

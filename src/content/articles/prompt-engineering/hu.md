@@ -1,6 +1,10 @@
 ---
 title: "Prompt Engineering: hogyan adjunk olyan utasítást az AI-nak, amit valóban jól ért?"
 description: "A jó AI-válasz nem csak a modelltől függ. Megmutatjuk, hogyan használj kontextust, szerepet, példákat, korlátokat és strukturált kimenetet."
+cover: "/articles/prompt-engineering/cover.webp"
+coverAlt: "Sötétben háttérvilágítású billentyűzeten gépelő kezek"
+coverCredit: "Fotó: Colin / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg"
 tags: [prompt-engineering, prompting, ai, llm, mesterséges-intelligencia]
 date: 2026-11-01 08:00
 image: /articles/prompt-engineering/share-hu.jpg

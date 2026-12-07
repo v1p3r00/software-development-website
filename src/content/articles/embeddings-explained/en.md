@@ -1,6 +1,10 @@
 ---
 title: "Embeddings: how does AI “know” that two texts mean similar things?"
 description: "Embeddings turn meaning into vectors. Learn how semantic similarity and cosine similarity power search, recommendations and duplicate detection."
+cover: "/articles/embeddings-explained/cover.webp"
+coverAlt: "Rows of drawers of a library card catalogue"
+coverCredit: "Photo: Michael Holley Swtpc6800 / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Copyright_Card_Catalog_Files.jpg"
 tags: [ai, embeddings, vectors, semantic-search, machine-learning]
 date: 2026-10-23 08:00
 image: /articles/embeddings-explained/share.jpg

@@ -1,6 +1,10 @@
 ---
 title: "Vibe Coding: hogyan lehet AI segítségével alkalmazást fejleszteni programozás nélkül?"
 description: "A vibe coding lehetővé teszi, hogy AI segítségével alkalmazást építs programozás nélkül. Megmutatjuk, mire jó, és hol vannak a határai."
+cover: "/articles/vibe-coding/cover.webp"
+coverAlt: "Programozó kódon dolgozik egy laptopon"
+coverCredit: "Fotó: Tirza van Dijk tirzavandijk / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_coding_programs_(Unsplash).jpg"
 tags: [vibe-coding, ai-fejlesztés, programozás, ai-agent, szoftverfejlesztés]
 date: 2026-11-04 08:00
 image: /articles/vibe-coding/share-hu.jpg

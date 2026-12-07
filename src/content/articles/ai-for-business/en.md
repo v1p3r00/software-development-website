@@ -1,6 +1,10 @@
 ---
 title: "AI for businesses: opportunities, risks and prohibited uses"
 description: Where AI creates real business value, and where it must not be used. Practical examples, the EU AI Act's prohibited practices and data protection risks.
+cover: "/articles/ai-for-business/cover.webp"
+coverAlt: "Laptop, calculator and notes on an office desk"
+coverCredit: "Photo: AnonymousUnknown author / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg"
 date: 2026-09-30 17:05
 tags: [artificial intelligence, ai act, automation, data protection, digitalisation]
 image: /articles/ai-for-business/share.jpg

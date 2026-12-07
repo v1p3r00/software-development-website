@@ -1,6 +1,10 @@
 ---
 title: "LLM vs SLM: what is the difference and when should you use which?"
 description: "LLM or SLM? A practical guide to choosing between large and small language models based on cost, speed, privacy and infrastructure."
+cover: "/articles/llm-vs-slm/cover.webp"
+coverAlt: "Raspberry Pi 4 single-board computer"
+coverCredit: "Photo: Laserlicht / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Side.jpg"
 tags: [ai, llm, slm, privacy, automation]
 date: 2026-10-19 08:00
 image: /articles/llm-vs-slm/share.jpg

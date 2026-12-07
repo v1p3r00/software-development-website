@@ -1,6 +1,10 @@
 ---
 title: "Function calling a tool use: ako môže AI používať API a databázy?"
 description: "Ako môžu AI systémy používať API, databázy a externé nástroje? Function calling a tool use na praktickom príklade, vrátane bezpečnostných zásad."
+cover: "/articles/function-calling-and-tool-use/cover.webp"
+coverAlt: "Ručné náradie zavesené v rade na stene dielne"
+coverCredit: "Foto: Tom.koehler / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Werkzeugwand.jpg"
 tags: [function-calling, tool-use, ai-agent, api, mcp]
 date: 2026-11-02 08:00
 image: /articles/function-calling-and-tool-use/share-sk.jpg

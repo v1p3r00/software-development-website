@@ -1,6 +1,10 @@
 ---
 title: "RAG érthetően: hogyan adhatunk saját tudást egy AI-nak?"
 description: "Hogyan tud egy AI a céged saját dokumentumaiból válaszolni? Megmutatjuk a RAG működését, az embeddinget, a vector database-t és a korlátokat."
+cover: "/articles/rag-explained/cover.webp"
+coverAlt: "Hosszú folyosó könyvtári polcok között"
+coverCredit: "Fotó: Asturio Cantabrio / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Kanazawa_Umimirai_Library_2F_bookshelves_ac_(2).jpg"
 tags: [ai, rag, embeddings, vectordatabase, llm]
 date: 2026-10-22 08:00
 image: /articles/rag-explained/share-hu.jpg

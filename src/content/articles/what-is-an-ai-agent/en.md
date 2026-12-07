@@ -1,6 +1,10 @@
 ---
 title: "What Is an AI Agent and How Is It Different from a Chatbot?"
 description: "AI agents do more than chat. Learn how models, reasoning, tools, memory and action loops turn AI into a system that can complete real tasks."
+cover: "/articles/what-is-an-ai-agent/cover.webp"
+coverAlt: "Small humanoid robot standing in a room"
+coverCredit: "Photo: Kartverket / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:UBTECH_Alpha_1PRO_Humanoid_Robot_-_hack4no_2016.jpg"
 tags: [ai-agent, chatbot, ai, automation, business]
 date: 2026-10-26 08:00
 image: /articles/what-is-an-ai-agent/share.jpg

@@ -1,6 +1,10 @@
 ---
 title: "SEO vagy Google Ads? – Melyikre van szüksége egy vállalkozásnak?"
 description: "SEO vagy Google Ads? Ismerd meg a két megközelítés költségeit, előnyeit, korlátait és azt, mikor érdemes kombinálni őket."
+cover: "/articles/seo-or-google-ads/cover.webp"
+coverAlt: "Óriásplakátok és kijelzők a Times Square-en"
+coverCredit: "Fotó: Kevani for Wikimedia Foundation / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Wikipedia_Times_Square_Billboard_10.jpg"
 tags: [seo, google-ads, marketing, weboldal, vállalkozás]
 date: 2026-10-05 08:00
 image: /articles/seo-or-google-ads/share-hu.jpg

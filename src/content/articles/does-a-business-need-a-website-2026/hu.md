@@ -1,6 +1,10 @@
 ---
 title: Szüksége van egy vállalkozásnak weboldalra 2026-ban?
 description: Facebook, Instagram, Google Cégprofil – elég ennyi? Mikor nincs szükség weboldalra, mikor válik fontossá, és milyen üzleti célt kell kiszolgálnia.
+cover: "/articles/does-a-business-need-a-website-2026/cover.webp"
+coverAlt: "Kis üzletek egy főutca mentén"
+coverCredit: "Fotó: Tyler A. McNeil / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Broad_Street_storefronts_in_Waterford,_New_York.jpg"
 date: 2026-09-30 15:00
 tags: [weboldal, online jelenlét, seo, közösségi média, kisvállalkozás]
 image: /articles/does-a-business-need-a-website-2026/share-hu.jpg

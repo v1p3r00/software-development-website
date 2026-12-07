@@ -1,6 +1,10 @@
 ---
 title: "Generative AI: how does a simple prompt become text, images, audio or code?"
 description: "How does a prompt become text, an image, audio or code? A plain-English guide to generative AI, Transformers, diffusion models and their limits."
+cover: "/articles/generative-ai-explained/cover.webp"
+coverAlt: "Old print shop with type cases and a hand press"
+coverCredit: "Photo: Rodw / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Printing_press_(Albion).JPG"
 tags: [ai, generative-ai, transformers, diffusion, automation]
 date: 2026-10-20 08:00
 image: /articles/generative-ai-explained/share.jpg

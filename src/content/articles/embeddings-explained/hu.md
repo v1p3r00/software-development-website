@@ -1,6 +1,10 @@
 ---
 title: "Embeddings: hogyan „érti” az AI, hogy két szöveg hasonló jelentésű?"
 description: "Az embeddingek számmá alakítják a jelentést. Megmutatjuk, hogyan működik a szemantikus hasonlóság, a cosine similarity és a vektorkeresés."
+cover: "/articles/embeddings-explained/cover.webp"
+coverAlt: "Könyvtári katalógus fiókjainak sorai"
+coverCredit: "Fotó: Michael Holley Swtpc6800 / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Copyright_Card_Catalog_Files.jpg"
 tags: [ai, embeddings, vectors, semantic-search, machine-learning]
 date: 2026-10-23 08:00
 image: /articles/embeddings-explained/share-hu.jpg

@@ -1,6 +1,10 @@
 ---
 title: Legacy software vagy modernizált rendszer? Mikor érdemes továbbfejleszteni a régi szoftvert?
 description: Rehost, replatform, refactoring, rearchitect vagy fokozatos kiváltás? Mikor érdemes modernizálni egy legacy rendszert, és hogyan lehet lépésről lépésre.
+cover: "/articles/legacy-software-modernization/cover.webp"
+coverAlt: "Operátor egy régi számítógép-terminálnál a gépteremben"
+coverCredit: "Fotó: Department of Defense. American Forces Information Service. Defense Visual Infor / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A_computer_operator_works_at_an_IBM_4381_four-window_work_station_in_a_computer_room_at_the_Arnold_Engineering_Development_Center,_where_numerous_mainframe_and_super_computers_are_u_-_DPLA_-_b8ef28c4e9b101b7ccc7f2e5ee1a68ed.jpeg"
 date: 2026-09-30 14:40
 tags: [legacy, modernizáció, architektúra, refactoring, vállalati szoftver]
 image: /articles/legacy-software-modernization/share-hu.jpg

@@ -1,6 +1,10 @@
 ---
 title: "AI chatbot or a real AI assistant? What is the difference?"
 description: "What is the difference between an FAQ chatbot and an AI assistant connected to CRM, bookings, orders and other business systems?"
+cover: "/articles/ai-chatbot-or-ai-assistant/cover.webp"
+coverAlt: "Large call centre floor with rows of workstations"
+coverCredit: "Photo: Petiatil (talk) on Wikipedia-en. / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Callcentre.jpg"
 tags: [ai, chatbot, ai-assistant, automation, data-protection]
 date: 2026-10-08 08:00
 image: /articles/ai-chatbot-or-ai-assistant/share.jpg

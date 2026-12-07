@@ -1,6 +1,10 @@
 ---
 title: "Mennyibe kerül egy saját szoftver fejlesztése? – Mitől függ az ár?"
 description: "Mennyibe kerül egy egyedi szoftver? Megmutatjuk, mi határozza meg az árat, milyen költségekkel számolj, és hogyan csökkentheted a kockázatot."
+cover: "/articles/how-much-does-custom-software-cost/cover.webp"
+coverAlt: "Fejhallgatós szoftverfejlesztő laptopon dolgozik"
+coverCredit: "Fotó: Daudi mukiibi / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Software_Developer_at_work_01.jpg"
 tags: [egyedi-szoftver, szoftverfejlesztés, fejlesztési-költség, mvp, digitalizáció]
 date: 2026-10-15 08:00
 image: /articles/how-much-does-custom-software-cost/share-hu.jpg

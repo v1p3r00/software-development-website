@@ -1,6 +1,10 @@
 ---
 title: "Cloud or your own server? Which is worth it for a business?"
 description: "Shared hosting, VPS, cloud or your own server? A practical guide to choosing the right infrastructure for your business."
+cover: "/articles/cloud-or-own-server/cover.webp"
+coverAlt: "Aisle between server racks lit by status lights"
+coverCredit: "Photo: The National Archives (UK) / Wikimedia Commons, CC BY 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg"
 tags: [cloud, server, hosting, vps, digitalisation]
 date: 2026-10-14 08:00
 image: /articles/cloud-or-own-server/share.jpg

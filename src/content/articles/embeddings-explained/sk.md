@@ -1,6 +1,10 @@
 ---
 title: "Embeddingy: ako AI „vie“, že dva texty znamenajú niečo podobné?"
 description: "Embeddingy menia význam na vektory. Zistite, ako sémantická a kosínusová podobnosť poháňajú vyhľadávanie, odporúčania a hľadanie duplikátov."
+cover: "/articles/embeddings-explained/cover.webp"
+coverAlt: "Rady zásuviek knižničného katalógu"
+coverCredit: "Foto: Michael Holley Swtpc6800 / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Copyright_Card_Catalog_Files.jpg"
 tags: [ai, embeddings, vectors, semantic-search, machine-learning]
 date: 2026-10-23 08:00
 image: /articles/embeddings-explained/share-sk.jpg

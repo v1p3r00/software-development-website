@@ -1,6 +1,10 @@
 ---
 title: "What can a modern website do in 2026?"
 description: "AI, chatbots, automation, online booking, payments, CRM, 3D and personalisation: what actually helps a small business and what is just hype?"
+cover: "/articles/what-a-modern-website-can-do-2026/cover.webp"
+coverAlt: "Close-up of a smartphone screen"
+coverCredit: "Photo: Skitterphoto / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg"
 tags: [ai, automation, chatbot, crm, web-development]
 date: 2026-10-07 08:00
 image: /articles/what-a-modern-website-can-do-2026/share.jpg

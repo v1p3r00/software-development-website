@@ -1,6 +1,10 @@
 ---
 title: "When is it worth building your own customer portal?"
 description: "Documents, statuses, invoices, orders and communication in one place. When should a business build its own customer portal?"
+cover: "/articles/when-to-build-a-customer-portal/cover.webp"
+coverAlt: "Self-service ordering kiosks in a fast-food restaurant"
+coverCredit: "Photo: Tdorante10 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Burger_King_164th_St_td_(2019-01-08)_01_-_Self_Service_Kiosks.jpg"
 tags: [customer-portal, web-development, crm, gdpr, digitalisation]
 date: 2026-10-13 08:00
 image: /articles/when-to-build-a-customer-portal/share.jpg

@@ -1,6 +1,10 @@
 ---
 title: "Vector Database: miért nem elég egy hagyományos SQL-adatbázis az AI-hoz?"
 description: "Mit tud egy vector database, amit egy hagyományos SQL-adatbázis nem? Vektoros keresés, szűrés, hybrid search és pgvector egyszerűen."
+cover: "/articles/vector-databases/cover.webp"
+coverAlt: "Merevlemez belseje: lemezek és olvasófej"
+coverCredit: "Fotó: Alchemist-hp (talk) www.pse-mendelejew.de / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hard_disk_head_crash.jpg"
 tags: [ai, vectordatabase, vectors, postgresql, semantic-search]
 date: 2026-10-24 08:00
 image: /articles/vector-databases/share-hu.jpg

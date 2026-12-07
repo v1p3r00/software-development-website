@@ -1,6 +1,10 @@
 ---
 title: "LLM érthetően: hogyan működik valójában egy nagy nyelvi modell?"
 description: "Mi történik a háttérben, amikor egy LLM választ ad? Tokenek, tanítás, inference, context window, temperature és hallucináció közérthetően."
+cover: "/articles/llms-explained/cover.webp"
+coverAlt: "Szuperszámítógép szekrénysorai"
+coverCredit: "Fotó: Oak Ridge National Laboratory / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Jaguar_Supercomputer_(4101196244).jpg"
 tags: [ai, llm, gépi-tanulás, chatbot, technológia]
 date: 2026-10-18 08:00
 image: /articles/llms-explained/share-hu.jpg

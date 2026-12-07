@@ -1,6 +1,10 @@
 ---
 title: "Miért lassú a weboldalam? – A leggyakoribb technikai okok"
 description: "Lassú a weboldalad? Megmutatjuk a leggyakoribb technikai okokat a tárhelytől a képeken át a JavaScriptig és a gyorsítótárazásig."
+cover: "/articles/why-is-my-website-slow/cover.webp"
+coverAlt: "Dugóban álló autók egy hegyi úton"
+coverCredit: "Fotó: Biswarup Ganguly / Wikimedia Commons, CC BY 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Traffic_Jam_-_Leh%E2%80%93Manali_Highway_-_Gulaba_-_Kullu_2014-05-10_2320.JPG"
 tags: [weboldal, teljesítmény, pagespeed, fejlesztés, seo]
 date: 2026-10-04 08:00
 image: /articles/why-is-my-website-slow/share-hu.jpg

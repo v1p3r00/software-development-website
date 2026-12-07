@@ -1,6 +1,10 @@
 ---
 title: "What is an API and why does it matter for your business?"
 description: "APIs connect your website to payments, invoicing, CRM and shipping systems. Here's why that matters when choosing business software."
+cover: "/articles/what-is-an-api/cover.webp"
+coverAlt: "Waiter carrying drinks on a tray"
+coverCredit: "Photo: Florian Plag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Waiter_in_a_restaurant,_Paris_2011.jpg"
 tags: [api, integration, automation, digitalisation, web-development]
 date: 2026-10-10 08:00
 image: /articles/what-is-an-api/share.jpg

@@ -1,6 +1,10 @@
 ---
 title: Custom website vagy kész megoldás? Melyik a megfelelő a vállalkozásodnak?
 description: Wix, WordPress, Shopify, Webflow vagy egyedi fejlesztés? Mikor elég egy kész platform, mikor éri meg a custom weboldal, és mikor a hibrid megoldás.
+cover: "/articles/custom-website-vs-ready-made-platform/cover.webp"
+coverAlt: "Kéz kódot gépel egy laptop billentyűzetén"
+coverCredit: "Fotó: @matylda / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Website_Coding.jpg"
 date: 2026-09-30 14:20
 tags: [weboldal, webshop, wordpress, shopify, egyedi fejlesztés]
 image: /articles/custom-website-vs-ready-made-platform/share-hu.jpg

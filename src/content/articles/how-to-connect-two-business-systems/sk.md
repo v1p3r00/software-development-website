@@ -1,6 +1,10 @@
 ---
 title: "Ako prepojiť dva samostatné firemné systémy?"
 description: "API, webhooky, middleware, Zapier, Make alebo vývoj na mieru? Praktický sprievodca prepájaním samostatných firemných systémov."
+cover: "/articles/how-to-connect-two-business-systems/cover.webp"
+coverAlt: "Patch panel s úhľadne vedenými sieťovými káblami"
+coverCredit: "Foto: Inisheer / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CERN-20060225-01.jpg"
 tags: [api, webhook, automation, integration, business]
 date: 2026-10-11 08:00
 image: /articles/how-to-connect-two-business-systems/share-sk.jpg

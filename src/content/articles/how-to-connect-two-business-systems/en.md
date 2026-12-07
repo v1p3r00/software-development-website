@@ -1,6 +1,10 @@
 ---
 title: "How can you connect two separate business systems?"
 description: "APIs, webhooks, middleware, Zapier, Make or custom development? A practical guide to connecting separate business systems."
+cover: "/articles/how-to-connect-two-business-systems/cover.webp"
+coverAlt: "Patch panel with neatly routed network cables"
+coverCredit: "Photo: Inisheer / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CERN-20060225-01.jpg"
 tags: [api, webhook, automation, integration, business]
 date: 2026-10-11 08:00
 image: /articles/how-to-connect-two-business-systems/share.jpg

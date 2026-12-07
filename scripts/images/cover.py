@@ -42,6 +42,7 @@ wait as long as Wikimedia asks (Retry-After) before trying again.
 """
 import argparse
 import base64
+import hashlib
 import html
 import json
 import os
@@ -78,9 +79,19 @@ HOUSE_PROMPT = (
 )
 
 
-def get(url, data=None, headers=None, timeout=60, tries=4):
+# the least time between two requests to one host (Wikimedia asks for a slow, steady pace)
+PACE = {'commons.wikimedia.org': 1.0, 'upload.wikimedia.org': 2.5}
+_last = {}
+
+
+def get(url, data=None, headers=None, timeout=60, tries=5):
     req = urllib.request.Request(url, data=data, headers={'User-Agent': UA, **(headers or {})})
+    host = urllib.parse.urlsplit(url).hostname
     for attempt in range(tries):
+        gap = PACE.get(host, 0) - (time.time() - _last.get(host, 0))
+        if gap > 0:
+            time.sleep(gap)
+        _last[host] = time.time()
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
@@ -94,7 +105,6 @@ def get(url, data=None, headers=None, timeout=60, tries=4):
 
 
 def commons(params):
-    time.sleep(1.0)  # be gentle
     q = urllib.parse.urlencode({'format': 'json', 'formatversion': '2', **params})
     return json.loads(get(f'{COMMONS}?{q}'))
 
@@ -103,10 +113,23 @@ def strip_html(s):
     return html.unescape(re.sub(r'<[^>]+>', '', s or '')).strip()
 
 
+def plain(url):
+    """Thumbnails are served from upload.wikimedia.org too; drop the tracking query."""
+    if not url:
+        return url
+    return url.split('?')[0].replace('://thumb.wikimedia.org/', '://upload.wikimedia.org/')
+
+
+def small_of(original):
+    """330 px is one of the thumbnail widths Wikimedia serves without rendering a new one."""
+    m = re.match(r'(https://upload\.wikimedia\.org/wikipedia/commons)/(\w/\w\w)/([^/]+)$', original or '')
+    return f'{m.group(1)}/thumb/{m.group(2)}/{m.group(3)}/330px-{m.group(3)}' if m else None
+
+
 def info_for(titles):
     data = commons({
         'action': 'query', 'titles': '|'.join(titles), 'prop': 'imageinfo',
-        'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': '2400',
+        'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': '1920',
     })
     out = []
     for p in data.get('query', {}).get('pages', []):
@@ -116,7 +139,9 @@ def info_for(titles):
         out.append({
             'title': p.get('title'),
             'width': ii.get('width'), 'height': ii.get('height'), 'mime': ii.get('mime'),
-            'url': ii.get('thumburl') or ii.get('url'),
+            'url': plain(ii.get('thumburl') or ii.get('url')),
+            'small': small_of(plain(ii.get('url'))),
+            'desc': strip_html(meta.get('ImageDescription', {}).get('value', ''))[:160],
             'page': ii.get('descriptionurl'),
             'author': strip_html(meta.get('Artist', {}).get('value', ''))[:80] or 'unknown',
             'licence': lic,
@@ -138,6 +163,53 @@ def cmd_search(a):
             print(json.dumps(r, ensure_ascii=False))
 
 
+def cmd_sheet(a):
+    """Contact sheets to choose from: one row of candidates per query, numbered."""
+    from PIL import Image, ImageDraw
+    os.makedirs(a.out, exist_ok=True)
+    found = json.load(open(os.path.join(a.out, 'candidates.json'))) if os.path.exists(os.path.join(a.out, 'candidates.json')) else {}
+    jobs = [l.split('|', 1) for l in open(a.queries, encoding='utf8').read().splitlines() if '|' in l and not l.startswith('#')]
+    for key, query in jobs:
+        key, query = key.strip(), query.strip()
+        if key in found and (found[key]['query'] == query or not a.retry_empty) and (found[key]['items'] or not a.retry_empty):
+            continue
+        data = commons({'action': 'query', 'list': 'search', 'srsearch': f'{query} filetype:bitmap', 'srnamespace': '6', 'srlimit': '20'})
+        titles = [r['title'] for r in data.get('query', {}).get('search', [])]
+        good = [r for r in (info_for(titles) if titles else []) if r['ok'] and (r['width'] or 0) >= 1600 and (r['width'] or 0) >= 1.2 * (r['height'] or 1)]
+        found[key] = {'query': query, 'items': good[: a.per]}
+        json.dump(found, open(os.path.join(a.out, 'candidates.json'), 'w'), ensure_ascii=False, indent=1)
+        print(key, len(good), file=sys.stderr)
+    keys = [k.strip() for k, _ in jobs]
+    if a.no_thumbs:
+        print('candidates in', a.out)
+        return
+    W, H, pad = 330, 186, 6
+    for page in range(0, len(keys), a.rows):
+        chunk = keys[page: page + a.rows]
+        sheet = Image.new('RGB', (pad + a.per * (W + pad), len(chunk) * (H + 22 + pad) + pad), (235, 235, 235))
+        d = ImageDraw.Draw(sheet)
+        for r, key in enumerate(chunk):
+            y = pad + r * (H + 22 + pad)
+            d.text((pad, y + 2), f'{key}: {found[key]["query"]}', fill=(0, 0, 0))
+            for c, item in enumerate(found[key]['items'][: a.per]):
+                x = pad + c * (W + pad)
+                cache = os.path.join(a.out, 'thumbs', re.sub(r'[^\w.-]', '_', item['title'])[:120] + '.jpg')
+                os.makedirs(os.path.dirname(cache), exist_ok=True)
+                if not os.path.exists(cache) and item.get('small'):
+                    try:
+                        open(cache, 'wb').write(get(item['small']))
+                    except Exception as e:  # noqa: BLE001
+                        print('thumb failed', item['title'], e, file=sys.stderr)
+                        continue
+                if os.path.exists(cache):
+                    im = house_style.crop_16_9(Image.open(cache).convert('RGB'), 0.5, 0.45).resize((W, H))
+                    sheet.paste(im, (x, y + 20))
+                    d.rectangle((x, y + 20, x + 22, y + 36), fill=(0, 0, 0))
+                    d.text((x + 6, y + 22), str(c), fill=(255, 255, 255))
+        sheet.save(os.path.join(a.out, f'sheet-{page // a.rows + 1:02d}.png'))
+    print('sheets in', a.out)
+
+
 def set_frontmatter(slug, fields_by_lang):
     for lang, fields in fields_by_lang.items():
         path = os.path.join(ARTICLES, slug, f'{lang}.md')
@@ -154,7 +226,7 @@ def set_frontmatter(slug, fields_by_lang):
         open(path, 'w', encoding='utf8').write('\n'.join(lines) + body)
 
 
-NEWS_TAGS = {'ai-news', 'it-news', 'news'}
+NEWS_TAGS = {'ai-news', 'it-news', 'news', 'ai-hírek', 'it-hírek', 'ai-správy', 'it-správy', 'hírek', 'správy'}
 
 
 def is_news(slug):
@@ -191,6 +263,73 @@ def finish(slug, source_file, credits, source_url, alts, focus, library=None):
         for lang in ('en', 'hu', 'sk')
     })
     print(f'ok {slug}: {credits["en"]}')
+
+
+def article_meta(slug):
+    path = os.path.join(ARTICLES, slug, 'en.md')
+    if not os.path.exists(path):
+        return None
+    head = open(path, encoding='utf8').read().split('\n---', 1)[0]
+    title = re.search(r'^title:\s*(.+)$', head, re.M)
+    tags = re.search(r'^tags:\s*\[(.*)\]', head, re.M)
+    return {
+        'title': title.group(1).strip().strip('"\'') if title else '',
+        'tags': [t.strip().strip('"\'').lower() for t in tags.group(1).split(',')] if tags else [],
+        'cover': (re.search(r'^cover:\s*"?([^"\n]+)', head, re.M) or [None, None])[1],
+    }
+
+
+def pick_from_library(slug, meta, lib):
+    """Pick a shared picture for a news brief. A company or product named in the title wins,
+    then pictures of the brief's main topic (its first tag that a picture knows), then the sum
+    of tag weights, rarer tags weighing more. With no fitting tag a fallback picture for the
+    news tag is used. Among equally good pictures the slug decides, so neighbours rarely match."""
+    title = meta['title']
+    tags = [t for t in meta['tags'] if t not in NEWS_TAGS]
+    known = {t for item in lib.values() for t in (item.get('match') or {}).get('weight', {})}
+    main = next((t for t in tags if t in known), None)
+    scored = []
+    for pid, item in lib.items():
+        m = item.get('match') or {}
+        w = m.get('weight', {})
+        named = any(re.search(r'\b' + re.escape(x) + r'\b', title) for x in m.get('words', []))
+        # every picture of a named company or product fits equally well
+        scored.append(((True, True, 0) if named else (False, main in w, sum(w[t] for t in tags if t in w)), pid))
+    top = max((s for s, _ in scored), default=(False, False, 0))
+    if top[0] or top[2]:
+        best = [pid for s, pid in scored if s == top]
+    else:
+        best = [pid for pid, item in lib.items() if set((item.get('match') or {}).get('fallback', [])) & set(meta['tags'])]
+    if not best:
+        return None
+    return sorted(best)[int(hashlib.sha1(slug.encode()).hexdigest(), 16) % len(best)]
+
+
+def cmd_auto(a):
+    lib = load_library()
+    slugs = a.slugs or sorted(d for d in os.listdir(ARTICLES) if not d.startswith('_'))
+    done = 0
+    for slug in slugs:
+        meta = article_meta(slug)
+        if not meta or not is_news(slug):
+            continue
+        # an article's own picture always stays, a library one only changes with --redo
+        if meta['cover'] and not (a.redo and meta['cover'].startswith('/images/library/')):
+            continue
+        pid = pick_from_library(slug, meta, lib)
+        if not pid:
+            print(f'no match {slug}: {meta["tags"]}', file=sys.stderr)
+            continue
+        item = lib[pid]
+        if not a.dry_run:
+            set_frontmatter(slug, {
+                lang: {'cover': item['cover'], 'coverAlt': item['alt'].get(lang), 'coverCredit': item['credit'][lang], 'coverSource': item.get('source')}
+                for lang in ('en', 'hu', 'sk')
+            })
+        done += 1
+        if a.verbose:
+            print(f'{slug} -> {pid}')
+    print(f'{done} news briefs got a library picture{" (dry run)" if a.dry_run else ""}')
 
 
 def cmd_use(a):
@@ -268,6 +407,20 @@ def main():
         p.add_argument('--alt-sk', required=True)
         p.add_argument('--focus', default='0.5,0.45')
         p.set_defaults(fn=fn)
+    sh = sub.add_parser('sheet', help='contact sheets of candidates for a list of "key|query" lines')
+    sh.add_argument('queries')
+    sh.add_argument('--out', default='/tmp/cover-sheets')
+    sh.add_argument('--per', type=int, default=4)
+    sh.add_argument('--rows', type=int, default=6)
+    sh.add_argument('--retry-empty', action='store_true', help='search again for keys that found nothing or whose query changed')
+    sh.add_argument('--no-thumbs', action='store_true', help='only collect candidates, draw no sheets')
+    sh.set_defaults(fn=cmd_sheet)
+    au = sub.add_parser('auto', help='give news briefs without a picture one from the library, by title and tags')
+    au.add_argument('slugs', nargs='*')
+    au.add_argument('--redo', action='store_true', help='also replace library pictures already set')
+    au.add_argument('--dry-run', action='store_true')
+    au.add_argument('--verbose', '-v', action='store_true')
+    au.set_defaults(fn=cmd_auto)
     u = sub.add_parser('use', help='point articles at a library picture')
     u.add_argument('id')
     u.add_argument('slugs', nargs='+')

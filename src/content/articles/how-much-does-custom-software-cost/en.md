@@ -1,6 +1,10 @@
 ---
 title: "How much does custom software cost? What drives the price?"
 description: "How much does custom software cost? Learn what drives the price, what you need to budget for, and how an MVP can reduce project risk."
+cover: "/articles/how-much-does-custom-software-cost/cover.webp"
+coverAlt: "Software developer with headphones working on a laptop"
+coverCredit: "Photo: Daudi mukiibi / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Software_Developer_at_work_01.jpg"
 tags: [custom-software, software-development, development-cost, mvp, digitalisation]
 date: 2026-10-15 08:00
 image: /articles/how-much-does-custom-software-cost/share.jpg
