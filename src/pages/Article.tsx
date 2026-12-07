@@ -8,7 +8,7 @@ import { site } from '../data/site';
 import { LANGS, projects } from '../data/projects';
 import { labs } from '../data/labs';
 import { serviceById, topicLab, topicProject, topicService } from '../data/growth';
-import { imageOf, isNews, isTopic, rubricOf } from '../data/news';
+import { coverOf, isNews, isTopic, rubricOf } from '../data/news';
 import { useI18n } from '../i18n';
 import { useGrowth } from '../i18n/growth';
 import { useSeo } from '../hooks/useSeo';
@@ -36,8 +36,17 @@ export default function Article() {
   const navigate = useNavigate();
   const article = articles.find((a) => a.slug === slug);
   const v = article ? inLang(article, lang) : null;
-  const image = article ? imageOf(article, lang) : undefined;
+  const cover = article ? coverOf(article, lang) : undefined;
   const news = article ? isNews(article) : false;
+  // link previews: a long-form article with a photo shares it with the site's mark
+  // (photo-share.jpg), news briefs share the news card, the rest their title card
+  const image = !article
+    ? undefined
+    : news && !(v?.image ?? article.versions.en?.image)
+      ? `/og/news.${lang}.png`
+      : cover?.srcSet
+        ? cover.src.replace(/cover\.\w+$/, 'photo-share.jpg')
+        : (v?.image ?? article.versions.en?.image ?? article.versions.hu?.image ?? article.versions.sk?.image);
   const rubric = article ? rubricOf(article) : 'news';
   const topic = isTopic(rubric) ? rubric : null;
 
@@ -90,12 +99,12 @@ export default function Article() {
             keywords: v.tags.join(', '),
             url: `${site.url}${lp(`/articles/${article.slug}/`)}`,
             mainEntityOfPage: `${site.url}${lp(`/articles/${article.slug}/`)}`,
-            image: site.url + (image ?? site.ogImage),
+            image: site.url + (cover?.src ?? image ?? site.ogImage),
             author: { '@id': `${site.url}/#person` },
             publisher: { '@id': `${site.url}/#person` },
           }
         : undefined,
-    [article, v, lang, image, lp, news],
+    [article, v, lang, image, cover, lp, news],
   );
 
   useSeo(
@@ -230,9 +239,32 @@ export default function Article() {
             </div>
           </header>
 
-          {image && !news && (
-            <figure className="mt-8 aspect-[1200/630] overflow-hidden bg-surface2">
-              <img src={image} alt={v.title} width={1200} height={630} decoding="async" className="vt-media h-full w-full object-cover" />
+          {cover && (
+            <figure className="mt-8">
+              <div className="aspect-[16/9] overflow-hidden bg-surface2">
+                <img
+                  src={cover.src}
+                  srcSet={cover.srcSet}
+                  sizes={cover.srcSet ? '(min-width: 1024px) 760px, 100vw' : undefined}
+                  alt={cover.alt}
+                  width={1280}
+                  height={720}
+                  decoding="async"
+                  fetchPriority="high"
+                  className="vt-media h-full w-full object-cover"
+                />
+              </div>
+              {cover.credit && (
+                <figcaption className="mt-2 text-[12.5px] leading-snug text-dim">
+                  {cover.source ? (
+                    <a href={cover.source} target="_blank" rel="noopener noreferrer" className="underline decoration-line-strong underline-offset-2 hover:text-accent">
+                      {cover.credit}
+                    </a>
+                  ) : (
+                    cover.credit
+                  )}
+                </figcaption>
+              )}
             </figure>
           )}
 

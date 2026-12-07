@@ -264,7 +264,11 @@ function pages(root: string): Page[] {
       const own = meta.image ?? a.versions.en?.meta.image ?? a.versions.hu?.meta.image ?? a.versions.sk?.meta.image;
       // news briefs have no picture of their own: they share with the news rubric's card
       const brief = !own && meta.tags.some((tag) => NEWS_TAGS.has(tag.trim().toLowerCase()));
-      const image = own ?? (brief ? og('news') : undefined);
+      // an article with a photo shares the photo (with the site's mark: photo-share.jpg next to cover.webp)
+      const cover = meta.cover ?? a.versions.en?.meta.cover ?? a.versions.hu?.meta.cover ?? a.versions.sk?.meta.cover;
+      const photoShare = cover && /\/cover\.(webp|jpg)$/.test(cover) ? cover.replace(/cover\.\w+$/, 'photo-share.jpg') : undefined;
+      const hasPhotoShare = !!photoShare && fs.existsSync(path.join(root, 'public', photoShare));
+      const image = (hasPhotoShare ? photoShare : undefined) ?? own ?? (brief ? og('news') : undefined);
       list.push({
         path: at(bare),
         lang,
@@ -276,7 +280,7 @@ function pages(root: string): Page[] {
         // search and the sitemap until the daily rebuild after their date
         noindex: !isPublished(articleDate(a)),
         image,
-        imageAlt: own ? meta.title : undefined,
+        imageAlt: hasPhotoShare ? (meta.coverAlt ?? meta.title) : own ? meta.title : undefined,
         lastmod: isoDate(meta.updated ?? meta.date).slice(0, 10),
         jsonLd: {
           '@context': 'https://schema.org',
@@ -289,7 +293,7 @@ function pages(root: string): Page[] {
           keywords: meta.tags.join(', '),
           url,
           mainEntityOfPage: url,
-          image: site.url + (image ?? site.ogImage),
+          image: site.url + (cover ?? image ?? site.ogImage),
           author: { '@id': `${site.url}/#person` },
           publisher: { '@id': `${site.url}/#person` },
         },

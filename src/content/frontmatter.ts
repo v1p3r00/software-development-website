@@ -9,7 +9,10 @@
  *   updated: 2026-11-02        (optional)
  *   tags: [web apps, planning]  (optional)
  *   image: /articles/<slug>/share.jpg  (optional; 1200×630 link-preview picture in public/)
- *   cover: /articles/<slug>/photo.jpg  (optional; a photo without text, shown on the site's listings and article page)
+ *   cover: /articles/<slug>/cover.webp  (optional; a photo without text, shown on the site's listings and article page)
+ *   coverAlt: What the photo shows      (optional; alt text in this language, else the title)
+ *   coverCredit: Photo: Jane Doe / Pexels (optional; shown under the photo on the article page)
+ *   coverSource: https://…              (optional; the photo's page at its source, linked from the credit)
  *   draft: true                 (optional; drafts only show in `npm run dev`)
  *
  * A date in the future schedules the article: its page is live at its URL straight
@@ -27,6 +30,9 @@ export interface ArticleMeta {
   image?: string;
   /** photo for the site's own pages (listings, top of the article): a picture without text in it */
   cover?: string;
+  coverAlt?: string;
+  coverCredit?: string;
+  coverSource?: string;
   draft: boolean;
 }
 
@@ -68,6 +74,9 @@ export function parseArticle(raw: string): ParsedArticle {
       tags,
       image: fields.image ? unquote(fields.image) : undefined,
       cover: fields.cover ? unquote(fields.cover) : undefined,
+      coverAlt: fields.coverAlt ? unquote(fields.coverAlt) : undefined,
+      coverCredit: fields.coverCredit ? unquote(fields.coverCredit) : undefined,
+      coverSource: fields.coverSource ? unquote(fields.coverSource) : undefined,
       draft: unquote(fields.draft ?? '') === 'true',
     },
     body,
