@@ -246,8 +246,6 @@ Más esetben viszont a desktop-only kialakítás annyira mélyen be van építve
 
 ## A mobilbarát weboldal nem „mobilverzió”
 
-Ez talán a legfontosabb gondolat.
-
 A mai weboldalt nem érdemes úgy elképzelni, hogy van egy desktop verzió, és annak készítünk egy kisebb mobilváltozatot.
 
 **Egyetlen weboldalt érdemes tervezni, amely különböző környezetekben működik jól.**

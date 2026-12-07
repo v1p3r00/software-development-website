@@ -241,7 +241,7 @@ Egy dedikált vector database általában eleve olyan problémákra van optimali
 
 A Qdrant például kifejezetten vektoros keresőmotor, és a dokumentációja szerint dense és sparse vektorokat, filteringet és többféle keresési stratégiát is támogat. ([qdrant.tech](https://qdrant.tech/documentation/search/search/)) ([qdrant.tech](https://qdrant.tech/documentation/search/filtering/))
 
-**A dedikált vector database nem azért létezik, mert a PostgreSQL „rossz”, hanem mert bizonyos keresési problémákra más infrastruktúra lehet célszerűbb.**
+**A dedikált vector database bizonyos keresési problémákra célszerűbb infrastruktúra lehet, mint a PostgreSQL.**
 
 ---
 
@@ -284,7 +284,7 @@ A pgvector ugyanezt SQL `WHERE` feltételekkel is lehetővé teszi. ([github.com
 
 ## Ez az egyik legerősebb kombináció
 
-Az igazán hasznos AI-kereső gyakran nem csak azt kérdezi:
+Egy hasznos AI-kereső gyakran nem csak azt kérdezi:
 
 > „Mi hasonlít ehhez?”
 
@@ -563,7 +563,7 @@ Ezért érdemes a legegyszerűbb olyan architektúrából indulni, amely megoldj
 
 ---
 
-## A vector database nem varázslatos AI-adatbázis
+## Mit nem tud a vector database
 
 Fontos egy másik félreértést is eloszlatni.
 

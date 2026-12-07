@@ -285,8 +285,6 @@ Van egy fontos félreértés, amit érdemes elkerülni.
 
 A reasoning javíthatja a problémamegoldást, de a modell továbbra is hibázhat.
 
-Ez különösen fontos üzleti alkalmazásoknál.
-
 Ha például egy AI:
 
 - pénzügyi döntést támogat,

@@ -227,7 +227,7 @@ Ez kevésbé elegáns, mint egy valós idejű API-integráció, de ettől még l
 
 Ha például egy rendszerben naponta egyszer kell átadni a könyvelési adatokat, nincs feltétlenül szükség másodpercenkénti szinkronizációra.
 
-**Az integrációt nem attól kell jónak tekinteni, hogy technikailag modern, hanem attól, hogy megfelel az üzleti folyamatnak.**
+**Az az integráció jó, amelyik megfelel az üzleti folyamatnak.**
 
 ---
 
@@ -372,7 +372,7 @@ Ha valami véglegesen hibázik, szükség lehet külön hibasorra vagy dead-lett
 
 ## Ne csak működjön – legyen megfigyelhető
 
-Egy integráció akkor igazán használható, ha tudod, mi történik vele.
+Egy integráció akkor használható, ha tudod, mi történik vele.
 
 Legalább ezeket érdemes látni:
 

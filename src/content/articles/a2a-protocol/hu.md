@@ -30,8 +30,6 @@ Az A2A egy nyílt szabvány, amelynek célja, hogy különböző AI agentek komm
 
 ## A2A nem egy újabb chatbot
 
-Fontos különbséget tenni.
-
 Az A2A nem egy AI-modell.
 
 Nem egy agent framework.
@@ -54,8 +52,6 @@ Az egyik agent feladatot adhat a másiknak, információt kérhet, további kont
 
 A hivatalos dokumentáció szerint az A2A egyik fontos célja, hogy az agenteknek ne kelljen hozzáférniük egymás belső állapotához, memóriájához vagy tooljaihoz ahhoz, hogy együtt tudjanak működni. ([A2A Protocol – Specification](https://a2a-protocol.org/dev/specification/))
 
-Ez nagyon fontos.
-
 Egy agent lehet egy fekete doboz.
 
 A másik agentnek elég tudnia:
@@ -69,8 +65,6 @@ A másik agentnek elég tudnia:
 ---
 
 ## MCP és A2A: mi a különbség?
-
-Ez az egyik legfontosabb különbség az új AI-protokollok között.
 
 **MCP az agent és a toolok vagy erőforrások között teremt kapcsolatot.**
 
@@ -200,8 +194,6 @@ Nem kell tudnia:
 
 **Csak a képességeit és az A2A interfészét kell ismernie.**
 
-Ez a multi-agent rendszerek egyik fontos előnye.
-
 ---
 
 ## 3. Nem minden agent egyszerű function call
@@ -238,7 +230,7 @@ Az A2A ezért nem egyszerű function callingként kezeli az agenteket. A hivatal
 
 Az A2A-ban a **Task** egy állapottal rendelkező munkafolyamat.
 
-Ez különösen akkor fontos, amikor egy agent nem tud azonnal válaszolni.
+Erre akkor van szükség, amikor egy agent nem tud azonnal válaszolni.
 
 Például:
 
@@ -421,7 +413,7 @@ Hosszabb folyamatnál viszont szükség lehet:
 
 A hivatalos A2A dokumentáció request/response kommunikációt, Server-Sent Events alapú streaminget és push notificationöket is dokumentál. ([A2A Protocol – Key Concepts](https://a2a-protocol.org/latest/topics/key-concepts/))
 
-Ez különösen fontos hosszabb ideig futó üzleti feladatoknál.
+Ez hosszabb ideig futó üzleti feladatoknál hasznos.
 
 Például:
 
@@ -476,7 +468,7 @@ Egy agent card például tartalmazhatja a hitelesítési követelményeket.
 
 Az A2A dokumentáció szerint a hitelesítési adatok jellemzően a HTTP-fejlécekben kerülnek továbbításra, az A2A üzenet tartalmától elkülönítve. ([A2A Protocol – Key Concepts](https://a2a-protocol.org/latest/topics/key-concepts/))
 
-Fontos kérdések:
+Kérdések, amelyekre választ kell adni:
 
 * Ki hívhatja meg az agentet?
 * Milyen feladatokat fogadhat el?
@@ -489,7 +481,7 @@ Egy multi-agent rendszerben a jogosultságok különösen fontosak, mert **egy a
 
 ---
 
-## A2A + MCP: együtt lesz igazán érdekes
+## A2A és MCP együtt
 
 A két protokollt nem érdemes egymás alternatívájaként kezelni.
 

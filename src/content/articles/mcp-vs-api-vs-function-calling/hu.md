@@ -229,7 +229,7 @@ REST API
 Database
 ```
 
-Ez fontos felismerés:
+Ebből látszik:
 
 **A function calling és az API nem feltétlenül versenytársak. A function calling mögött ugyanúgy lehet API.**
 

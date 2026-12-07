@@ -92,7 +92,7 @@ Inkább úgy képzeld el, mint egy hatalmas matematikai hálózatot, amely megta
 
 ---
 
-## 3. A Transformer tette igazán használhatóvá a modern LLM-eket
+## 3. A Transformer tette használhatóvá a modern LLM-eket
 
 A mai nagy nyelvi modellek mögött jellemzően Transformer-alapú architektúrák állnak.
 
@@ -189,8 +189,6 @@ A nagyobb context window tehát nem egyszerűen azt jelenti, hogy „okosabb” 
 Azt jelenti, hogy több információt lehet egyetlen feldolgozás során elé tenni.
 
 A Google dokumentációja például külön kezeli a kontextus szerepét a nyelvi modellek működésében, és a modern rendszerek egyre nagyobb kontextusablakokat támogatnak. ([Google for Developers](https://developers.google.com/machine-learning/crash-course/llm))
-
-Ez üzleti alkalmazásoknál különösen fontos lehet.
 
 Egy belső vállalati asszisztens például dolgozhat:
 
@@ -292,7 +290,7 @@ Minél jobb és relevánsabb információt kap a modell, annál jobb eséllyel t
 
 ### 3. Az AI nem tud automatikusan mindent a cégedről
 
-Ha egy modellnek nincs hozzáférése a belső dokumentumaidhoz, CRM-edhez vagy adatbázisodhoz, nem fogja ezeket varázsütésre ismerni.
+Ha egy modellnek nincs hozzáférése a belső dokumentumaidhoz, CRM-edhez vagy adatbázisodhoz, nem fogja ezeket ismerni.
 
 ### 4. A modell és az alkalmazás nem ugyanaz
 
@@ -314,7 +312,7 @@ LLM
 válasz vagy művelet
 ```
 
-**A valódi üzleti érték sokszor nem magában az LLM-ben, hanem az LLM és a vállalati rendszerek összekapcsolásában van.**
+**Az üzleti érték sokszor az LLM és a vállalati rendszerek összekapcsolásában van.**
 
 ---
 

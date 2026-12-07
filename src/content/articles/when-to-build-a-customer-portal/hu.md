@@ -215,8 +215,6 @@ Portál frissül
 
 Ilyenkor a portál nem maga kezeli feltétlenül a bankkártyaadatokat. A fizetést egy erre kialakított fizetési szolgáltató kezelheti.
 
-Ez biztonsági és fejlesztési szempontból is fontos különbség.
-
 ---
 
 ## Kommunikáció e-mail helyett
@@ -268,7 +266,7 @@ Ugyanez igaz lehet:
 
 A Salesforce például a customer portal egyik céljaként az önkiszolgálást és a támogatási megkeresések csökkentését emeli ki.
 
-**A jó ügyfélportál nem több munkát ad az ügyfélszolgálatnak. A gyakran ismétlődő kérdéseket próbálja kivonni a folyamatból.**
+**A jó ügyfélportál kivonja a folyamatból a gyakran ismétlődő kérdéseket.**
 
 ---
 
@@ -298,8 +296,6 @@ Egy jó teszt:
 ---
 
 ## Saját portál vagy kész megoldás?
-
-Ez az egyik legfontosabb döntés.
 
 Nem biztos, hogy saját fejlesztésre van szükség.
 
@@ -355,7 +351,7 @@ De ha a vállalkozásnak saját, speciális folyamatai vannak, egy egyedi portá
 
 A portál önmagában nem túl érdekes.
 
-Az válik igazán hasznossá, amikor össze van kötve a háttérrendszerekkel.
+Akkor hasznos, amikor össze van kötve a háttérrendszerekkel.
 
 Például:
 

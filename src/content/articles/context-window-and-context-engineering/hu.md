@@ -16,7 +16,7 @@ Egy nyelvi modell egy adott válasz elkészítésekor egy **context window**, va
 
 Anthropic ezt a kontextust úgy definiálja, mint azokat a tokeneket, amelyek az adott inference során a modell rendelkezésére állnak. A context engineering pedig éppen arról szól, hogyan válogassuk ki és tartsuk karban ezt az információt. ([anthropic.com](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents))
 
-**Az AI tehát nem egyszerűen „mindent lát”. Azt látja, amit az adott pillanatban a rendszer a kontextusába betesz.**
+**Az AI azt látja, amit az adott pillanatban a rendszer a kontextusába betesz.**
 
 ---
 
@@ -91,8 +91,6 @@ Ez vezet el a context engineeringhez.
 ---
 
 ## Context window ≠ memória
-
-Ez egy különösen fontos különbség.
 
 A **context** az adott feldolgozás során rendelkezésre álló információ.
 
@@ -209,7 +207,7 @@ De a nagyobb ablak önmagában nem oldja meg a relevancia problémáját.
 
 Anthropic saját context engineering útmutatója is arra hívja fel a figyelmet, hogy még nagyon nagy context window esetén is számít a kontextus szennyeződése és az információ relevanciája. ([anthropic.com](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents))
 
-**A cél nem az, hogy minél több adat legyen a contextben. A cél az, hogy a megfelelő adat legyen benne.**
+**A cél az, hogy a megfelelő adat legyen a contextben.**
 
 ---
 
@@ -488,7 +486,7 @@ A modellnek meg kell értenie:
 
 Ezért egy jól tervezett agent gyakran csak a feladat szempontjából releváns toolokat kapja meg.
 
-**A context nem csak adat. A rendelkezésre álló műveletek és azok leírása is része annak, amit a modell „lát”.**
+**A rendelkezésre álló műveletek és azok leírása is része annak, amit a modell „lát”.**
 
 ---
 
@@ -685,7 +683,7 @@ State ───────┤
 Instructions ┘
 ```
 
-**Egy jó AI-rendszer nem egyszerűen egy jó modellből áll. A modell és a számára összeállított context együtt határozza meg, hogy az alkalmazás mit tud megoldani.**
+**A modell és a számára összeállított context együtt határozza meg, hogy az alkalmazás mit tud megoldani.**
 
 ---
 

@@ -229,8 +229,6 @@ A fejlesztőnek meg kell mérnie, melyik lekérdezés mennyi időt vesz igénybe
 
 ## 6. Frontend- vagy backendprobléma?
 
-Ez az egyik legfontosabb kérdés.
-
 ### Frontendprobléma
 
 A szerver gyorsan válaszol, de a böngésző sok munkát végez.
@@ -390,8 +388,6 @@ A „Diagnostics” és az ajánlások sokkal fontosabbak lehetnek, mert megmuta
 ---
 
 ## Mit javíts először?
-
-Ez az egyik legfontosabb kérdés.
 
 Nem minden PageSpeed-ajánlást érdemes azonnal megvalósítani.
 

@@ -370,7 +370,7 @@ Például dokumentumok keresése, riportok előkészítése, adatok összegyűjt
 
 ## És hol nem működik jól?
 
-Az agentic AI nem varázslat.
+Az agentic AI is hibázhat.
 
 A Microsoft Research 2025-ös kutatási beszámolója szerint az agentek a komplex, több lépéses feladatokban egyre nagyobb képességeket mutatnak, de továbbra is elmaradnak az emberi teljesítménytől számos területen, többek között számítógép-használatban, szoftverfejlesztésben és kutatásban. ([Microsoft Research](https://www.microsoft.com/en-us/research/publication/magentic-ui-report/))
 
@@ -446,13 +446,13 @@ Közben mérni kell a hibákat is.
 
 Az Anthropic 2026-os agent-evaluációs útmutatója külön hangsúlyozza, hogy az agentek értékelése nehezebb, mert több lépésen keresztül használnak toolokat, módosítanak állapotot és alkalmazkodnak a köztes eredményekhez. ([Anthropic](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents))
 
-**A cél nem a maximális autonómia. A cél a megfelelő mértékű autonómia.**
+**A cél a megfelelő mértékű autonómia.**
 
 ---
 
 ## Hol van az agentic AI valódi helye?
 
-Az agentic AI akkor válik igazán érdekessé, amikor egy üzleti feladat már túl összetett egy egyszerű chatbot számára, de még elég jól körülhatárolható ahhoz, hogy szabályokkal, jogosultságokkal és emberi kontrollal biztonságosan működtessük.
+Az agentic AI akkor hasznos, amikor egy üzleti feladat már túl összetett egy egyszerű chatbot számára, de még elég jól körülhatárolható ahhoz, hogy szabályokkal, jogosultságokkal és emberi kontrollal biztonságosan működtessük.
 
 A következő években valószínűleg nem az lesz a legfontosabb kérdés, hogy „van-e AI a rendszerben”, hanem az, hogy **melyik feladatot érdemes AI-ra bízni, melyiket kell továbbra is determinisztikusan kezelni, és hol kell az embernek döntő szerepet megtartania.**
 

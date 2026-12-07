@@ -89,13 +89,13 @@ Válasz a látogatónak
 
 Itt történik a fontos váltás.
 
-**Az AI már nem csak információt közöl, hanem egy külső rendszerből adatot kér le.**
+**Itt az AI már egy külső rendszerből kér le adatot.**
 
 ---
 
 ## Mitől lesz egy AI-asszisztens valódi asszisztens?
 
-Egy AI-asszisztens akkor válik igazán érdekessé, amikor nem csak beszélgetni tud, hanem **eszközöket is használhat**.
+Egy AI-asszisztens akkor tud többet egy chatbotnál, amikor **eszközöket is használhat**.
 
 Például:
 
@@ -185,7 +185,7 @@ Az OpenAI fejlesztői dokumentációja is olyan agenteket ír le, amelyek eszkö
 
 ## Mit nem szabad rábízni vakon?
 
-Itt kezd igazán fontossá válni a különbség egy látványos demo és egy éles üzleti rendszer között.
+Itt látszik a különbség egy látványos demo és egy éles üzleti rendszer között.
 
 Egy AI válasza lehet hibás.
 
@@ -238,8 +238,6 @@ A modern ügyfél-agent rendszerekben már külön beállítható a human handof
 ---
 
 ## Mi történik, ha az AI rosszat mond?
-
-Ez az egyik legfontosabb kérdés.
 
 Egy FAQ oldalon egy hibás válasz kellemetlen.
 
@@ -304,8 +302,6 @@ Ha egy chatbotból CRM-be kerülnek adatok, azt ugyanúgy adatkezelési folyamat
 ## És meg kell mondani, hogy AI-val beszélünk?
 
 Igen.
-
-Ez 2026-ban különösen fontos.
 
 Az EU AI Act 50. cikkéhez kapcsolódó átláthatósági szabályok 2026. augusztus 2-től alkalmazandók. Az Európai Bizottság iránymutatása szerint az embereket tájékoztatni kell arról, hogy AI-rendszerrel lépnek kapcsolatba, ha a rendszer közvetlenül kommunikál velük – kivéve, ha ez az adott helyzetben nyilvánvaló.
 
@@ -421,7 +417,7 @@ Foglalás létrehozása
 Visszaigazolás
 ```
 
-Ez már valódi üzleti automatizálás.
+Ez már üzleti automatizálás.
 
 ---
 
@@ -479,7 +475,7 @@ A lényeg, hogy a rendszer képességei legyenek arányban az üzleti problémá
 
 Ne az AI-technológiából indulj ki. Először nézd meg, milyen kérdéseket kapsz, milyen feladatokat végeznek el most kézzel a kollégák, és mely folyamatokat kellene gyorsabbá tenni.
 
-Egy egyszerű chatbot lehet a megfelelő megoldás. Más esetben viszont egy CRM-hez, foglalási rendszerhez vagy webshophoz kapcsolódó AI-asszisztens adhat valódi értéket. **A jó megoldás nem a legtöbb AI-t használja, hanem a megfelelő helyen használja.**
+Egy egyszerű chatbot lehet a megfelelő megoldás. Más esetben viszont egy CRM-hez, foglalási rendszerhez vagy webshophoz kapcsolódó AI-asszisztens a jobb választás. **A jó megoldás nem a legtöbb AI-t használja, hanem a megfelelő helyen használja.**
 
 **softwaredevelopment.hu: AI chatbotok és üzleti rendszerekhez kapcsolódó AI-asszisztensek tervezése és fejlesztése.**
 

@@ -72,7 +72,7 @@ Ajánlat elküldése
 
 Nem feltétlenül egy előre megírt, merev workflow minden egyes lépése határozza meg ezt. Az agent képes lehet a rendelkezésére álló információ és eszközök alapján kiválasztani a következő műveletet.
 
-Ez az egyik legfontosabb különbség egy klasszikus automatizációhoz képest.
+Ebben különbözik egy klasszikus automatizációtól.
 
 ---
 
@@ -96,7 +96,7 @@ Egy agent tooljai lehetnek például:
 
 Az OpenAI agent útmutatója a toolokat többek között adatlekérdezésre, külső rendszerek módosítására és más agentek bevonására használható képességekként írja le. ([OpenAI](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/))
 
-**Ez választja el igazán a „beszélgető AI-t” a cselekvő AI-tól.**
+**Ez választja el a „beszélgető AI-t” a cselekvő AI-tól.**
 
 ---
 
@@ -282,7 +282,7 @@ E-mail küldés
 CRM frissítés
 ```
 
-Ez már valódi üzleti folyamat automatizálása.
+Ez már üzleti folyamat automatizálása.
 
 ---
 

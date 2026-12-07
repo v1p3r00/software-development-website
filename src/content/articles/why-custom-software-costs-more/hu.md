@@ -151,7 +151,7 @@ Ez lehet például:
 
 Minél jobban eltér a vállalkozásod működése a kész alkalmazás által feltételezett folyamattól, annál több egyedi fejlesztésre lehet szükség.
 
-> **A kérdés nem az, hogy „kell-e nekünk egy CRM?”, hanem az, hogy a vállalkozásunknak szüksége van-e olyan CRM-re, amelyet a meglévő termékek nem tudnak megfelelően kezelni.**
+> **A kérdés az, hogy a vállalkozásodnak olyan CRM kell-e, amit a meglévő termékek nem tudnak megfelelően kezelni.**
 
 ---
 

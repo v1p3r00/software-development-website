@@ -185,7 +185,7 @@ Nem feltétlenül kell az első napon egy többmilliós digitális platformot é
 
 ---
 
-## Mikor válik igazán fontossá a weboldal?
+## Mikor van a legnagyobb szükség weboldalra?
 
 Érdemes komolyabban foglalkozni saját weboldallal, ha:
 
@@ -204,8 +204,6 @@ Nem feltétlenül kell az első napon egy többmilliós digitális platformot é
 ---
 
 ## Nem minden weboldalnak kell bonyolultnak lennie
-
-Ez legalább olyan fontos, mint maga a weboldal szükségessége.
 
 ```text
 Helyi szolgáltató    5 oldalas bemutatkozó weboldal
@@ -306,8 +304,6 @@ Ha viszont új ügyfeleket szeretnél elérni, online értékesíteni, automatiz
 ---
 
 ## A jó weboldal nem cél. Eszköz.
-
-Ez talán a legfontosabb gondolat.
 
 Nem azért van szükséged weboldalra, mert:
 

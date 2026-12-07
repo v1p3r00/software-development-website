@@ -197,8 +197,6 @@ Ezért egy AI-native rendszerben érdemes feltenni a kérdést:
 
 ## 5. A weboldalból eszköz is lehet
 
-Itt kezd igazán érdekessé válni a történet.
-
 Egy agent nemcsak információt akarhat olvasni.
 
 Lehet, hogy:

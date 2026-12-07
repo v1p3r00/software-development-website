@@ -35,7 +35,7 @@ Vállalati környezetben azonban ennél jóval szélesebb lehet a felhasználás
 - adatok elemzése,
 - ismétlődő folyamatok automatizálása.
 
-Az igazán érdekes megoldások pedig nem önmagukban használják az AI-t, hanem összekötik a vállalkozás meglévő rendszereivel.
+A leghasznosabb megoldások az AI-t a vállalkozás meglévő rendszereivel kötik össze.
 
 ```text
 CRM + AI + webshop + számlázás + e-mail + belső adatbázis
@@ -149,7 +149,7 @@ A rendszer az elérhető adatok alapján összefoglalhatja a változásokat, és
 
 ## AI + automatizáció
 
-Az AI önmagában is hasznos lehet, de igazán nagy értéket sok esetben akkor teremt, amikor egy automatizált folyamat része. Például:
+Az AI önmagában is hasznos lehet, de a legtöbbet sok esetben akkor hozza, amikor egy automatizált folyamat része. Például:
 
 ```text
 Ajánlatkérés érkezik

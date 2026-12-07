@@ -16,7 +16,7 @@ A válasz viszont nem az, hogy „egy webalkalmazás ennyibe kerül”. Két lá
 
 Egy egyszerű belső nyilvántartás és egy olyan rendszer, amely ügyfeleket kezel, számláz, külső rendszerekhez kapcsolódik, jogosultságokat kezel és automatikusan riportokat készít, technikailag teljesen más nagyságrend.
 
-**A szoftver ára elsősorban nem a képernyők számától, hanem a mögöttük lévő üzleti logikától, integrációktól, biztonsági követelményektől és üzemeltetéstől függ.**
+**A szoftver ára elsősorban a képernyők mögötti üzleti logikától, integrációktól, biztonsági követelményektől és üzemeltetéstől függ.**
 
 A 2026-os magyar piacon egy kisebb, jól körülhatárolt egyedi üzleti alkalmazás néhány millió forintos projekt lehet, míg egy összetettebb CRM, vállalatirányítási rendszer vagy ügyfélplatform könnyen elérheti a több tízmillió forintos nagyságrendet. Magyar fejlesztői piaci becslések alapján a projektek körülbelül 1,5–50+ millió Ft között is mozoghatnak, a rendszertől és a hatókörtől függően. Ez piaci irányszám, nem hivatalos tarifa. [AppForge – Custom Software Development Costs in 2026](https://appforge.hu/en/blog/custom-software-development-cost-2026/)
 
@@ -54,8 +54,6 @@ Ha a 10 oldal mögött összetett jogosultságok, automatizmusok, számlázás, 
 ---
 
 ## 1. A funkciók mennyisége és összetettsége
-
-Ez az egyik legfontosabb költségtényező.
 
 Egy egyszerű ügyféllista például lehet:
 

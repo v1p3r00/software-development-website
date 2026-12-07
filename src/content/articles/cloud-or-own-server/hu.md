@@ -22,7 +22,7 @@ Vagy a cég irodájában álljon egy saját szerver?
 
 A válasz nem egyszerűen technológiai kérdés.
 
-**A megfelelő infrastruktúrát nem az alapján érdemes kiválasztani, hogy melyik hangzik a legmodernebbnek, hanem hogy mennyi kontrollra, teljesítményre, rugalmasságra és üzemeltetésre van valóban szükséged.**
+**A megfelelő infrastruktúrát az alapján érdemes kiválasztani, hogy mennyi kontrollra, teljesítményre, rugalmasságra és üzemeltetésre van szükséged.**
 
 ---
 
@@ -321,7 +321,7 @@ Egy EC2 virtuális gépnél például az operációs rendszer frissítése és k
 
 Egy magasabb szintű menedzselt szolgáltatásnál viszont a szolgáltató több infrastruktúra-réteget kezel.
 
-**A cloud nem elveszi az üzemeltetést, hanem megváltoztatja, hogy melyik része kihez tartozik.**
+**A cloud átrendezi, hogy az üzemeltetés melyik része kihez tartozik.**
 
 ---
 

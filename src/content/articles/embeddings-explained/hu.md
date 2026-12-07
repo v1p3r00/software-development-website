@@ -101,8 +101,6 @@ A valós rendszerben ezt nem tudjuk egyszerűen lerajzolni, mert az embeddingnek
 
 ## Nem a szavakat, hanem a jelentést hasonlítjuk
 
-Ez a szemantikus keresés egyik legfontosabb különbsége a hagyományos kereséshez képest.
-
 Tegyük fel, hogy van egy webáruházad.
 
 A felhasználó ezt írja:
@@ -362,8 +360,6 @@ A Sentence Transformers például külön `encode_query` és `encode_document` h
 ---
 
 ## Az embedding nem ugyanaz, mint az LLM
-
-Fontos különválasztani a fogalmakat.
 
 Egy LLM elsősorban szöveg generálására használható.
 

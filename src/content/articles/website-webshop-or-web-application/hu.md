@@ -233,7 +233,7 @@ Egy webalkalmazás ára ennél jóval szélesebb tartományban mozoghat.
 
 Egy egyszerűbb belső rendszer **1–3 millió Ft** körüli irányárból indulhat, míg egy összetett, több felhasználói szerepkört, integrációt és üzleti folyamatot kezelő rendszer ennél lényegesen többe kerülhet.
 
-**A fejlesztési költséget elsősorban nem az oldalak száma, hanem a megoldandó probléma összetettsége határozza meg.**
+**A fejlesztési költséget elsősorban a megoldandó probléma összetettsége határozza meg.**
 
 ---
 

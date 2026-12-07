@@ -85,8 +85,6 @@ De jól mutatja a gondolkodásmódot:
 
 ## Egy weboldal nem feltétlenül közvetlenül termel pénzt
 
-Ez egy fontos különbség.
-
 Egy weboldal értéke nem mindig úgy jelenik meg, hogy:
 
 **látogató → vásárlás → bevétel**
@@ -186,7 +184,7 @@ Egy webshopnak pedig:
 - készletkezelésre,
 - szállítási integrációkra.
 
-**A weboldal értékét ezért nem a kód mennyisége határozza meg, hanem az üzleti probléma, amit megold.**
+**A weboldal értékét ezért az az üzleti probléma határozza meg, amit megold.**
 
 ---
 
@@ -364,8 +362,6 @@ Egy olcsó weboldal lehet drága, ha:
 ---
 
 ## Mikor nem érdemes sokat költeni egy weboldalra?
-
-Ez legalább olyan fontos kérdés.
 
 Ha egy vállalkozásnak:
 

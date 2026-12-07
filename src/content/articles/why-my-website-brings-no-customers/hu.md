@@ -10,7 +10,7 @@ Egy weboldal elkészítése önmagában még nem jelenti azt, hogy ügyfeleket i
 
 Lehet modern a dizájn, lehetnek rajta szép animációk, és akár sok pénzt is költhettél a fejlesztésére. Ha azonban a megfelelő emberek nem találják meg, nem értik néhány másodperc alatt, mivel foglalkozol, nem bíznak benned, vagy egyszerűen nem tudják, mi legyen a következő lépés, akkor a weboldal üzleti szempontból nem végzi el a feladatát.
 
-**A jó weboldal nem attól jó, hogy látványos, hanem attól, hogy segíti a látogatót eljutni a következő lépésig.**
+**A jó weboldal segíti a látogatót eljutni a következő lépésig.**
 
 A Google saját dokumentációja is hangsúlyozza, hogy a keresőoptimalizálás célja nem pusztán a keresőmotorok kiszolgálása, hanem az is, hogy a megfelelő emberek megtalálják a hasznos tartalmat. ([Google Search Central – SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide))
 
@@ -434,7 +434,7 @@ Lehet, hogy a weboldal:
 - nem mobilbarát,
 - vagy egyszerűen nem vezeti tovább a látogatót.
 
-**Érdemes ezért nem azt kérdezni, hogy „Hogyan szerezzek több látogatót?”, hanem azt is, hogy „Mi történik azokkal, akik már megérkeztek?”**
+**Érdemes azt is megkérdezni: „Mi történik azokkal, akik már megérkeztek?”**
 
 ---
 

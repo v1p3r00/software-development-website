@@ -108,7 +108,7 @@ A fontos változás tehát nem az, hogy egy chatbot tud-e JavaScriptet generáln
 
 ---
 
-## Mire jó igazán a vibe coding?
+## Mire jó a vibe coding?
 
 Elsősorban olyan projektekhez, ahol gyorsan szeretnél eljutni egy működő prototípusig.
 
@@ -274,8 +274,6 @@ Hanem hogy feltárja az összes releváns üzleti szabályt.
 ---
 
 ## A prompt nem specifikáció
-
-Ez egy fontos különbség.
 
 Egy prompt lehet:
 
@@ -474,8 +472,6 @@ De nem feltétlenül ő hozza meg az összes döntést.
 
 ## A fejlesztő szerepe megváltozik
 
-Ez talán a vibe coding legfontosabb következménye.
-
 A fejlesztő szerepe nem feltétlenül:
 
 > „Én gépelem be az összes kódot.”
@@ -555,7 +551,7 @@ Szakmai fejlesztés
 Éles rendszer
 ```
 
-**Az AI egyik legnagyobb értéke nem feltétlenül az, hogy kiváltja a fejlesztőt. Hanem az, hogy olcsóbban és gyorsabban lehet eljutni az első működő verzióig.**
+**Az AI egyik legnagyobb értéke, hogy olcsóbban és gyorsabban lehet eljutni az első működő verzióig.**
 
 ---
 

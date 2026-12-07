@@ -52,7 +52,7 @@ A Google Search kampányokat kifejezetten olyan emberek elérésére használhat
 
 A költségmodell kampánytípustól függhet. A CPC, vagyis cost-per-click modell esetén kattintásonként fizetsz. ([Google Ads Help – Cost-per-click](https://support.google.com/google-ads/answer/116495))
 
-Ez fontos különbség:
+A különbség:
 
 ```text
 SEO → tartalom + technikai munka → organikus megjelenés
@@ -159,8 +159,6 @@ A Google Ads Search kampányai kifejezetten olyan keresőket célozhatnak, akik 
 
 ## A Google Ads sem jelent automatikusan ügyfeleket
 
-Ez legalább olyan fontos, mint az előző pont.
-
 Attól, hogy fizetsz a kattintásokért, még nem biztos, hogy értékesítés vagy ajánlatkérés történik.
 
 A folyamat inkább így néz ki:
@@ -202,8 +200,6 @@ Egyszerűen más módon működnek.
 ---
 
 ## Mi történik, ha leállítod az Ads kampányt?
-
-Ez az egyik legfontosabb üzleti különbség.
 
 Ha CPC-alapú Google Ads kampányt futtatsz, a kattintásokért fizetsz. Ha a kampányt leállítod, az abból származó fizetett forgalom is megszűnik.
 

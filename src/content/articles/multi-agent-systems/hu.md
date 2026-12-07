@@ -42,7 +42,7 @@ A **multi-agent rendszer** más megközelítést használ: több, szűkebb felad
 
 Az OpenAI jelenlegi dokumentációja is két alapvető mintát különböztet meg: egy manager agent specialistákat hívhat toolként, vagy az egyik agent átadhatja a feladatot egy másik specialistának. [OpenAI – Orchestration and handoffs](https://developers.openai.com/api/docs/guides/agents/orchestration)
 
-**A cél nem az, hogy minél több agentünk legyen. A cél az, hogy minden feladatot a megfelelő komponens végezzen.**
+**A cél az, hogy minden feladatot a megfelelő komponens végezzen.**
 
 ---
 

@@ -214,7 +214,7 @@ Hanem:
 
 Természetesen csak akkor írj számot, ha van hozzá megbízható forrásod.
 
-**A GEO nem azt jelenti, hogy minél több számot kell beleírni a cikkbe. Hanem azt, hogy amit állítasz, legyen konkrét és ellenőrizhető.**
+**A GEO azt jelenti, hogy amit állítasz, legyen konkrét és ellenőrizhető.**
 
 ---
 
@@ -268,7 +268,7 @@ A jó oldalélmény szintén számít: a Google többek között a Core Web Vita
 
 ---
 
-## 6. Strukturált adatok: hasznosak, de nem varázsgombok
+## 6. Strukturált adatok: hasznosak, de nem garantálnak megjelenést
 
 A strukturált adatok segítenek a keresőknek megérteni az oldal tartalmát.
 
@@ -358,7 +358,7 @@ Ha egy webhely tiltja az OAI-SearchBot hozzáférését, az oldal nem jelenik me
 
 Az OpenAI külön kezeli az OAI-SearchBot és a GPTBot szerepét.
 
-Ez azért fontos, mert:
+Ennek következménye:
 
 **a ChatGPT Searchben való megjelenéshez nem ugyanazt a robotot kell kezelned, mint a modelltréninggel kapcsolatos beállításokhoz.**
 
@@ -500,8 +500,6 @@ A jelenlegi kutatási irodalom alapján a mérés több különböző szintet é
 ---
 
 ## A cél nem az, hogy „becsapd” az AI-t
-
-Ez talán a legfontosabb gondolat.
 
 A GEO nem akkor működik jól, ha megtalálsz egy trükköt, amellyel ráveszed a rendszert, hogy téged idézzen.
 

@@ -14,7 +14,7 @@ Mintha azt jelentené, hogy egyszerre kell új weboldal, CRM, ERP, mobilalkalmaz
 
 A legtöbb KKV-nál azonban nem ez a jó kiindulópont.
 
-**A digitalizáció általában nem egyetlen nagy beruházás, hanem egymásra épülő kisebb lépések sorozata.**
+**A digitalizáció általában egymásra épülő kisebb lépések sorozata.**
 
 Magyarországon erre különösen érdemes figyelni. Az Európai Bizottság 2026-os Digital Decade országjelentése szerint a magyar KKV-k digitális technológiaátvétele több területen továbbra is elmarad az uniós partnerektől. A jelentés kifejezetten a KKV-k alapvető digitalizációjának javítását emeli ki. [European Commission – Hungary 2026 Digital Decade Country Report](https://digital-strategy.ec.europa.eu/hu/factpages/hungarys-2026-digital-decade-country-report)
 
@@ -58,7 +58,7 @@ Lehet például:
 - kalkulátor,
 - konfigurátor.
 
-**A weboldal akkor válik igazán üzleti rendszerré, amikor nem csak információt közöl, hanem folyamatot is kezel.**
+**A weboldal akkor válik üzleti rendszerré, amikor folyamatot is kezel.**
 
 ---
 

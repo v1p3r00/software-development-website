@@ -142,8 +142,6 @@ A rendszeres eseménynaplózás és az auditálható események meghatározása 
 
 ## 4. Ugyanazt az adatot több helyre be kell írni
 
-Ez talán még fontosabb jel.
-
 Például egy új ügyfél érkezik:
 
 ```text
@@ -422,8 +420,6 @@ A 25 különböző automatikus értesítés ráér.
 
 ## 4. lépés: tisztítsd meg az adatokat
 
-Ez az átállás egyik legfontosabb része.
-
 Az Excelben lehetnek:
 
 - duplikált ügyfelek,
@@ -525,8 +521,6 @@ A folyamat köré épített munka viszont egyáltalán nem az.
 
 ## Nem kell abbahagyni az Excel használatát
 
-Ez is fontos.
-
 Egy vállalkozás akkor is használhat Excelt, amikor már van saját CRM-je, ERP-je vagy belső rendszere.
 
 Például:
@@ -545,7 +539,7 @@ Az Excel ilyenkor elemzőeszköz.
 
 Nem pedig az egész vállalkozás adatbázisa.
 
-**Az Excel helye nem feltétlenül eltűnik. A szerepe változik meg.**
+**Az Excel megmaradhat, csak a szerepe változik meg.**
 
 ---
 

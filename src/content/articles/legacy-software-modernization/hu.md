@@ -241,8 +241,6 @@ A fejlesztők kevesebb időt tölthetnek a legacy korlátainak kezelésével.
 
 ## Nem kell mindent egyszerre modernizálni
 
-Ez az egyik legfontosabb szempont.
-
 Egy nagy vállalati rendszer esetében lehet, hogy nincs szükség teljes újraírásra.
 
 Lehet, hogy elegendő először:

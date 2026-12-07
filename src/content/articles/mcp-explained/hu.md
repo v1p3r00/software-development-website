@@ -318,8 +318,6 @@ De **maga a kapcsolat módja szabványosítható**, ezért nem kell minden klien
 
 ## Egy MCP server akár több AI-alkalmazással is használható
 
-Ez az MCP egyik legfontosabb gyakorlati előnye.
-
 Egy cég elkészíthet például egy belső `company-mcp-server` szolgáltatást:
 
 ```text
@@ -340,9 +338,7 @@ Az MCP hivatalos SDK-i több nyelven is elérhetők, és a TypeScript, Python, G
 
 ---
 
-## De az MCP nem biztonsági varázspálca
-
-Ez az egyik legfontosabb rész.
+## Az MCP önmagában nem old meg biztonsági kérdéseket
 
 Ha egy AI számára toolokat adsz, akkor **nem egyszerűen adatot adsz neki, hanem potenciálisan műveleti jogosultságot is.**
 

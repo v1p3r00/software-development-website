@@ -32,7 +32,7 @@ A probléma sokszor nem maga a modell.
 
 **Egyszerűen túl kevés információt adtál neki ahhoz, hogy pontosan tudja, mit jelent számodra a „jó”.**
 
-A prompt engineering, vagyis prompttervezés lényege nem valamilyen titkos varázsformula.
+A prompt engineering, vagyis prompttervezés lényege nem valamilyen titkos formula.
 
 Arról szól, hogy **egyértelműen meghatározd a feladatot, a kontextust, a korlátokat és az elvárt eredményt.**
 
@@ -41,8 +41,6 @@ Az OpenAI, az Anthropic és a Google hivatalos útmutatói is hasonló alapelvek
 ---
 
 ## A jó prompt nem feltétlenül hosszú
-
-Ez fontos.
 
 Nem az a cél, hogy minden kérdéshez egy 2000 szavas promptot írj.
 
@@ -66,7 +64,7 @@ Milyen hosszban?
 Milyen esetben ne találjon ki információt?
 ```
 
-**A jó prompt nem attól jó, hogy hosszú, hanem attól, hogy kevés fontos dolgot hagy bizonytalanul.**
+**A jó prompt kevés fontos dolgot hagy bizonytalanul.**
 
 ---
 

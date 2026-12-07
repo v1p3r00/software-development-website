@@ -104,8 +104,6 @@ Inkább különböző problémákra kínálnak megoldást.
 
 ## Egyedi webshop sem mindig jelent teljesen egyedi rendszert
 
-Ez egy fontos különbség.
-
 Egy webshop esetében például lehet használni **Shopifyt**, miközben bizonyos részeket egyedileg fejlesztünk hozzá.
 
 Más esetben viszont indokolt lehet egy teljesen saját rendszer:

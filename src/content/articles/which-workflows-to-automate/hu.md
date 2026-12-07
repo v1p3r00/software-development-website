@@ -28,7 +28,7 @@ El kell készíteni egy riportot.
 
 Ki kell állítani egy számlát.
 
-**Az automatizálás elsősorban ezeknél a kiszámítható, ismétlődő folyamatoknál tud igazán értéket teremteni.** A Microsoft és az IBM útmutatói is a gyakori, ismétlődő, időigényes és hibára hajlamos folyamatokat emelik ki jó automatizálási jelöltként.
+**Az automatizálás elsősorban ezeknél a kiszámítható, ismétlődő folyamatoknál térül meg a leginkább.** A Microsoft és az IBM útmutatói is a gyakori, ismétlődő, időigényes és hibára hajlamos folyamatokat emelik ki jó automatizálási jelöltként.
 
 ---
 
@@ -229,7 +229,7 @@ A Microsoft dokumentációja szerint az automatizált számlázásnál a folyama
 
 Magyarországon ráadásul a számlázási folyamatokhoz kapcsolódik a NAV Online Számla rendszere is, ezért a technikai automatizálás mellett a jogszabályi és adózási megfelelésre is figyelni kell.
 
-**A számlázást nem érdemes pusztán azért automatizálni, hogy „ne kelljen vele foglalkozni”. A folyamatnak ellenőrizhetőnek és megfelelően kontrollálhatónak is kell lennie.**
+**Az automatizált számlázásnak is ellenőrizhetőnek és kontrollálhatónak kell maradnia.**
 
 ---
 
@@ -333,15 +333,13 @@ a megtérülési idő.
 
 A valóság ennél összetettebb lehet, mert számolni kell a fenntartással, hibakezeléssel, licencdíjakkal és azzal is, hogy a felszabaduló időt valóban értékesebb munkára használják-e.
 
-**A cél nem az, hogy minden automatizálásnak öt hónap alatt meg kell térülnie. A cél az, hogy legyen egy ésszerű kapcsolat a beruházás és az elérhető üzleti érték között.**
+**A cél az, hogy legyen egy ésszerű kapcsolat a beruházás és az elérhető üzleti érték között.**
 
 A Microsoft is a megtakarított idő, hibaarány, tranzakciós költség és ciklusidő mérését javasolja az automatizálás eredményének értékelésére.
 
 ---
 
 ## Mikor nem érdemes automatizálni?
-
-Ez legalább olyan fontos, mint az, hogy mit automatizálj.
 
 ### Ritkán végzett feladat
 
@@ -356,8 +354,6 @@ Ha hetente változik a szabály, a kivételek száma és az üzleti logika, az a
 Ha a feladat tapasztalatot, tárgyalást, empátiát vagy komoly mérlegelést igényel, nem biztos, hogy teljesen automatizálható.
 
 ### Rosszul működő folyamat
-
-Ez különösen fontos.
 
 > **Ne automatizálj egy rossz folyamatot csak azért, mert automatizálható.**
 
