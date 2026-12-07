@@ -340,7 +340,7 @@ Now consider:
 
 Here, semantic meaning is much more important.
 
-This is where **hybrid search** comes in.
+**Hybrid search** covers both cases.
 
 It combines semantic and lexical search.
 
@@ -629,7 +629,7 @@ That is much closer to how a serious AI application should be designed.
 
 ---
 
-## Does your project actually need a vector database?
+## Does your project need a vector database?
 
 If you are only working with structured business data, probably not.
 
@@ -639,9 +639,9 @@ If you are building natural-language search, RAG, document similarity, recommend
 
 A good architecture does not become modern by containing as many AI components as possible.
 
-**It becomes good by choosing the simplest technology that actually solves the search problem.**
+**It becomes good by choosing the simplest technology that solves the search problem.**
 
-**softwaredevelopment.hu — AI solutions, intelligent search and custom software development for businesses.**
+**softwaredevelopment.hu: AI solutions, intelligent search and custom software development for businesses.**
 
 ---
 

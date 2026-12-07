@@ -22,7 +22,7 @@ In Hungary in 2026, a small, well-defined business application can be a project 
 
 ---
 
-## What are you actually paying for?
+## What are you paying for?
 
 Custom software development is not simply paying someone to write code.
 
@@ -460,7 +460,7 @@ A custom application can be a relatively small project if it solves one clearly 
 
 Costs increase when you add complex business rules, multiple user roles, external integrations, custom UX, significant data requirements, high availability and more demanding security requirements.
 
-**The most effective cost reduction is often not finding a cheaper developer. It is deciding what the first version actually needs to do.**
+**The most effective way to cut cost is often to decide what the first version needs to do.**
 
 ### So, how much should you build first?
 
@@ -476,7 +476,7 @@ The goal is not to build as much software as possible.
 
 **The goal is to build enough software to create measurable business value.**
 
-**softwaredevelopment.hu — Custom web applications, business systems and integrations for growing businesses.**
+**softwaredevelopment.hu: Custom web applications, business systems and integrations for growing businesses.**
 
 ---
 

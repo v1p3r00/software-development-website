@@ -30,7 +30,7 @@ One of the easiest analogies is a restaurant.
 
 You are the customer.
 
-The kitchen is the system that actually does the work.
+The kitchen is the system that does the work.
 
 The waiter is the intermediary.
 
@@ -199,7 +199,7 @@ NAV's current guidance states that the Online Invoice system is used for the req
 
 An online shop quickly raises another question:
 
-> How does an order actually become a parcel?
+> How does an order become a parcel?
 
 A shipping provider's API can allow the shop or back-office system to communicate directly with the carrier.
 
@@ -509,7 +509,7 @@ Also ask **how it can work with the other systems you already use**. Does it hav
 
 These are not merely developer questions. A system that is easy to integrate can make future automation, growth and new digital services much easier.
 
-**softwaredevelopment.hu — Integrating websites, online shops and business systems through APIs.**
+**softwaredevelopment.hu: Integrating websites, online shops and business systems through APIs.**
 
 ---
 

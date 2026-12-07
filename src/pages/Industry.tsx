@@ -14,7 +14,7 @@ import NotFound from './NotFound';
 const T = {
   en: {
     start: 'Start a project',
-    check: 'Check my current site — free',
+    check: 'Check my current site for free',
     demo: 'Open the demo',
     like: 'I want a site like this',
     problemsLabel: 'Why customers slip away',
@@ -30,7 +30,7 @@ const T = {
     processLabel: 'How it works',
     process: [
       ['Free consultation', 'A short call about your business, goals and what you have today.'],
-      ['Written proposal', 'Scope, price and schedule in writing — no surprises later.'],
+      ['Written proposal', 'Scope, price and schedule agreed in writing before work starts.'],
       ['Design and build', 'Step by step, with previews you can click through on your phone.'],
       ['Launch and care', 'Go live, a short handover, then support as you need it.'],
     ],

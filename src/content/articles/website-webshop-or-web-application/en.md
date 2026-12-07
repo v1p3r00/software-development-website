@@ -14,9 +14,9 @@ From the outside, they can look quite similar. All three can run in a browser, u
 
 From a business perspective, however, they solve different problems.
 
-**The right choice is not the one with the most features. It is the one that solves the actual problem your business has.**
+**The right choice is the one that solves the problem your business has.**
 
-> Do you need to present information, sell products, or let people actually perform tasks online?
+> Do you need to present information, sell products, or let people perform tasks online?
 
 ---
 
@@ -95,7 +95,7 @@ Baymard's research also identifies checkout complexity and usability problems as
 
 [Baymard Institute – Cart & Checkout Usability Research](https://baymard.com/research/checkout-usability)
 
-**An online shop is therefore not simply a product catalogue. It is an online sales process.**
+**An online shop is therefore an online sales process.**
 
 ---
 
@@ -153,7 +153,7 @@ The boundaries are not absolute.
 
 A website can include an appointment system. A shop can have a customer portal. A web application can have a public marketing website.
 
-**These are not three completely separate technologies. They are three useful ways of describing the main business purpose of a web project.**
+**The three terms describe the main business purpose of a web project rather than three separate technologies.**
 
 ---
 
@@ -271,7 +271,7 @@ Ten simple pages can be easier to build than one complicated business workflow.
 
 ---
 
-## Do you actually need custom development?
+## Do you need custom development?
 
 Not necessarily.
 
@@ -294,7 +294,7 @@ Custom development becomes more attractive when your business process does not f
 
 For example, you might have unusual pricing rules, complicated approval processes, several types of users, specific integrations or a workflow that is unique to your company.
 
-**Custom software is not automatically better. It is useful when the standard options stop fitting the business.**
+**Custom software pays off when the standard options stop fitting the business.**
 
 ---
 
@@ -332,7 +332,7 @@ A small business does not automatically need a custom web application because it
 
 Equally, a business selling physical products should not assume that a basic website is enough.
 
-The right answer depends on what the online system actually needs to accomplish.
+The right answer depends on what the online system needs to accomplish.
 
 A local professional service may need nothing more than an excellent website and a straightforward enquiry process.
 
@@ -344,13 +344,13 @@ A company with complex internal processes may benefit from a web application tha
 
 ---
 
-## Which part of your business would you actually like to improve?
+## Which part of your business would you like to improve?
 
 If you're unsure whether your next project should be a website, online shop or custom web application, start by describing the business process rather than the technology you think you need.
 
 Write down what customers currently do, what your employees currently do, and where information gets copied or handled manually. That usually reveals much more than a list of desired features.
 
-**softwaredevelopment.hu — Websites, online shops and custom web applications for businesses in Budapest and beyond.**
+**softwaredevelopment.hu: Websites, online shops and custom web applications for businesses in Budapest and beyond.**
 
 ---
 

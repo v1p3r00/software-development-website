@@ -22,7 +22,7 @@ For a small business, the more useful question is:
 
 ---
 
-## What does “modern website” actually mean today?
+## What does “modern website” mean today?
 
 A modern website is not necessarily the most visually impressive one.
 
@@ -52,7 +52,7 @@ In this model, the website is not the end of the process.
 
 ---
 
-## AI and chatbots: do you actually need one?
+## AI and chatbots: do you need one?
 
 In 2026, AI is no longer just a marketing buzzword.
 
@@ -84,7 +84,7 @@ It is not useful simply because it has “AI” in its description.
 
 ---
 
-## When can a chatbot actually help?
+## When can a chatbot help?
 
 A chatbot can work well when a business receives many repetitive questions.
 
@@ -361,7 +361,7 @@ It may need better product photography.
 
 It may not need a chatbot.
 
-It may need a clearly visible phone number and a contact form that actually works.
+It may need a clearly visible phone number and a contact form that works.
 
 **The value of technology does not depend on how complicated the technology is.**
 
@@ -460,7 +460,7 @@ Start by asking **where your business is losing time, money or potential custome
 
 A modern website is not modern because it contains lots of features. It is modern because the technology supports the business instead of becoming the business itself.
 
-**softwaredevelopment.hu — Websites and digital systems where technology is a business tool, not the goal.**
+**softwaredevelopment.hu: Websites and digital systems built as business tools.**
 
 ---
 

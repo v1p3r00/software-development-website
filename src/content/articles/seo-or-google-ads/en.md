@@ -329,7 +329,7 @@ For example:
 
 That tells you much more than the advertising spend on its own.
 
-To assess the economics properly, you need to understand the cost of acquiring a customer, the value of that customer and how many leads actually become paying customers.
+To assess the economics properly, you need to understand the cost of acquiring a customer, the value of that customer and how many leads become paying customers.
 
 ---
 
@@ -408,11 +408,11 @@ Start by asking:
 
 ## SEO or Google Ads – which problem should you solve first?
 
-If Google is not currently generating enough enquiries, do not automatically buy an SEO package or launch an Ads campaign. First look at which searches actually matter to your business, whether your website can turn visitors into enquiries, and whether you can measure the journey from click to customer.
+If Google is not currently generating enough enquiries, do not automatically buy an SEO package or launch an Ads campaign. First look at which searches matter to your business, whether your website can turn visitors into enquiries, and whether you can measure the journey from click to customer.
 
 A good strategy is not the one that spends the most money on one channel. **It is the one that fits the business objective and gives you measurable information about what happens next.**
 
-**softwaredevelopment.hu — Websites, SEO and measurable digital solutions for businesses in Budapest and beyond.**
+**softwaredevelopment.hu: Websites, SEO and measurable digital solutions for businesses in Budapest and beyond.**
 
 ---
 

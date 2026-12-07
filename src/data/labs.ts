@@ -23,13 +23,13 @@ export interface Lab {
 export const labs: Lab[] = [
   {
     id: 'landing',
-    tagline: { en: 'Ten premium landing pages, each shown full screen', hu: 'Tíz prémium landing oldal, teljes képernyőn', sk: 'Desať prémiových landing pages, každá na celú obrazovku' },
+    tagline: { en: 'Ten landing pages, each shown full screen', hu: 'Tíz prémium landing oldal, teljes képernyőn', sk: 'Desať prémiových landing pages, každá na celú obrazovku' },
     num: '01',
     short: 'LP',
     path: '/landing-pages/',
     title: { en: 'Landing pages', hu: 'Bemutató oldalak', sk: 'Landing pages' },
     desc: {
-      en: 'Visitors make a decision within seconds about whether a business feels worth their attention. These ten landing pages showcase how I approach modern web design: distinctive visual direction, smooth animations, and interactive features that are not only engaging, but also designed to support real business goals — from bookings and price calculators to product configurators.\n\nEach concept opens as a full-screen, standalone website. Explore the one that feels closest to your business and imagine what the same approach could look like for your own brand.',
+      en: 'Visitors decide within seconds whether a business looks worth their time. These ten landing pages show how I approach web design: each one has its own visual direction and motion, and its interactive parts do a business job, such as taking a booking, calculating a price or configuring a product.\n\nEach concept opens as a full-screen, standalone website. Open the one closest to your business and picture the same approach for your own brand.',
       hu: 'A látogatók néhány másodperc alatt eldöntik, hogy egy vállalkozás felkelti-e az érdeklődésüket. Ez a tíz landing oldal azt mutatja meg, hogyan gondolkodom a modern webdesignról: karakteres vizuális világ, letisztult animációk és olyan interaktív funkciók, amelyek nemcsak látványosak, hanem valódi üzleti célokat is szolgálnak — legyen szó foglalásról, árkalkulátorról vagy konfigurátorról.\n\nMindegyik oldal teljes képernyős, önálló weboldalként nyílik meg. Nézd meg azt, amelyik a legközelebb áll a vállalkozásodhoz, és képzeld el, hogyan működhetne ugyanez a saját márkáddal.',
       sk: 'Návštevníci sa v priebehu niekoľkých sekúnd rozhodnú, či im firma stojí za pozornosť. Týchto desať landing pages ukazuje, ako pristupujem k modernému webdizajnu: výrazný vizuálny smer, plynulé animácie a interaktívne prvky, ktoré nie sú len pútavé, ale slúžia aj skutočným obchodným cieľom — od rezervácií a cenových kalkulačiek až po produktové konfigurátory.\n\nKaždý koncept sa otvorí ako samostatný web na celú obrazovku. Pozrite si ten, ktorý má najbližšie k vášmu podnikaniu, a predstavte si, ako by rovnaký prístup mohol vyzerať pre vašu vlastnú značku.',
     },
@@ -44,7 +44,7 @@ export const labs: Lab[] = [
     path: '/modernization/',
     title: { en: 'Website modernization', hu: 'Weboldal-modernizálás', sk: 'Modernizácia webu' },
     desc: {
-      en: 'Dated small-business websites and their redesigns in one frame — a confectionery, a law firm and a webshop. Drag the divider to compare; the new versions are working mockups with menus, forms and a cart.',
+      en: 'A confectionery, a law firm and a webshop: dated small-business websites and their redesigns in one frame. Drag the divider to compare. The new versions are working mockups with menus, forms and a cart.',
       hu: 'Elavult kisvállalkozói weboldalak és újratervezett változataik egy keretben — cukrászda, ügyvédi iroda és webshop. Húzd az elválasztót; az új verziók működő mockupok menükkel, űrlapokkal és kosárral.',
       sk: 'Zastarané weby malých firiem a ich nové verzie v jednom rámčeku — cukráreň, advokátska kancelária a e-shop. Posuňte deliacu čiaru a porovnajte; nové verzie sú funkčné makety s menu, formulármi a košíkom.',
     },
@@ -104,7 +104,7 @@ export const labs: Lab[] = [
     path: '/cv-maker/',
     title: { en: 'CV Maker', hu: 'Önéletrajz-készítő', sk: 'Tvorca životopisu' },
     desc: {
-      en: 'Build a professional CV step by step with a live preview. 24 modern, creative and classic layouts, reorderable sections, an optional photo and a print-ready PDF — plus a practical guide to writing a CV that gets read.',
+      en: 'Build a professional CV step by step with a live preview. 24 modern, creative and classic layouts, reorderable sections, an optional photo and a print-ready PDF, plus a practical guide to writing a CV that gets read.',
       hu: 'Készíts profi önéletrajzot lépésről lépésre, élő előnézettel. 24 modern, kreatív és klasszikus elrendezés, átrendezhető szakaszok, opcionális fotó és nyomtatásra kész PDF — gyakorlati útmutatóval ahhoz, hogy el is olvassák.',
       sk: 'Vytvorte si profesionálny životopis krok za krokom so živým náhľadom. 24 moderných, kreatívnych a klasických rozložení, sekcie s nastaviteľným poradím, voliteľná fotografia a PDF pripravené na tlač — a k tomu praktický návod, ako napísať životopis, ktorý si niekto naozaj prečíta.',
     },
@@ -119,7 +119,7 @@ export const labs: Lab[] = [
     path: '/course/',
     title: { en: 'Full-stack developer course', hu: 'Full-stack fejlesztő kurzus', sk: 'Kurz full-stack vývojára' },
     desc: {
-      en: 'A free, hands-on path from the basics of the web to a deployed React + Spring Boot application — with quizzes, coding exercises that run in your browser, and a progress map.',
+      en: 'A free, hands-on path from the basics of the web to a deployed React + Spring Boot application, with quizzes, coding exercises that run in your browser and a progress map.',
       hu: 'Ingyenes, gyakorlatias út a web alapjaitól egy élesített React + Spring Boot alkalmazásig — kvízekkel, böngészőben futó kódolási feladatokkal és haladási térképpel.',
       sk: 'Bezplatná praktická cesta od základov webu až po nasadenú aplikáciu v React + Spring Boot — s kvízmi, programátorskými úlohami, ktoré bežia priamo v prehliadači, a mapou pokroku.',
     },
@@ -134,7 +134,7 @@ export const labs: Lab[] = [
     path: '/interview/',
     title: { en: 'Interview simulator', hu: 'Interjú-szimulátor', sk: 'Simulátor pohovoru' },
     desc: {
-      en: 'Technical interview practice that feels like the real thing: read code, predict output, spot bugs and explain trade-offs — then see where you stand by level and topic.',
+      en: 'Technical interview practice modelled on real interviews: read code, predict output, spot bugs and explain trade-offs, then see where you stand by level and topic.',
       hu: 'Technikai interjú gyakorlás, ami úgy zajlik, mint a valóságban: kódolvasás, output kitalálása, hibakeresés és döntések indoklása — a végén pedig szintenként és témakörönként látod, hol tartasz.',
       sk: 'Tréning technického pohovoru, ktorý pôsobí ako skutočný: čítanie kódu, odhad výstupu, hľadanie chýb a zdôvodňovanie kompromisov — a na konci uvidíte, kde sa nachádzate podľa úrovne a témy.',
     },

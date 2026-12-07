@@ -39,7 +39,7 @@ It might simply need to know:
 
 And after finding the answer, it may want to **take the next action as well**.
 
-That is where the idea of an AI-native website comes in.
+An AI-native website is built with that kind of visitor in mind.
 
 It does not mean that websites will stop being designed for people.
 
@@ -47,7 +47,7 @@ It means that **software agents are becoming another potential type of user for 
 
 ---
 
-## What does AI-native actually mean?
+## What does AI-native mean?
 
 AI-native website is not an official web standard.
 
@@ -542,7 +542,7 @@ The next major change to the web may not be that websites disappear.
 
 **It may be that, alongside human visitors, an increasing number of software agents start actively working on the web.**
 
-**softwaredevelopment.hu — AI-native websites, APIs, integrations and agent-ready business systems.**
+**softwaredevelopment.hu: AI-native websites, APIs, integrations and agent-ready business systems.**
 
 ---
 

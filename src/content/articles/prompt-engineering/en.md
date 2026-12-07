@@ -78,7 +78,7 @@ One of the most common weak prompts is:
 Write something about my website.
 ```
 
-What does the AI actually know?
+What does the AI know?
 
 Not much.
 
@@ -691,7 +691,7 @@ Prompt engineering is therefore not really about “tricking AI”.
 
 And the more important the task, the more you should think of the prompt as a specification rather than a casual question.
 
-**softwaredevelopment.hu — AI integration, automation and custom AI solutions for businesses.**
+**softwaredevelopment.hu: AI integration, automation and custom AI solutions for businesses.**
 
 ---
 

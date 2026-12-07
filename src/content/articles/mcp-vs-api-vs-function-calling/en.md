@@ -599,7 +599,7 @@ These three technologies are not necessarily competitors.
 
 Once you understand the three layers, designing an AI agent or enterprise AI architecture becomes much easier.
 
-**softwaredevelopment.hu — AI, automation and custom software solutions for businesses.**
+**softwaredevelopment.hu: AI, automation and custom software solutions for businesses.**
 
 ---
 

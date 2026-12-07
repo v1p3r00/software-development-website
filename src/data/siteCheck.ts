@@ -289,7 +289,7 @@ export const CHECKS: Record<CheckId, CheckText> = {
   },
   robots: {
     name: { en: 'robots.txt', hu: 'robots.txt', sk: 'robots.txt' },
-    bad: { en: 'The robots.txt file is missing — or it blocks search engines from the whole site.', hu: 'A robots.txt hiányzik — vagy az egész oldalt letiltja a keresők elől.', sk: 'Súbor robots.txt chýba — alebo vyhľadávačom blokuje celý web.' },
+    bad: { en: 'The robots.txt file is missing, or it blocks search engines from the whole site.', hu: 'A robots.txt hiányzik — vagy az egész oldalt letiltja a keresők elől.', sk: 'Súbor robots.txt chýba — alebo vyhľadávačom blokuje celý web.' },
     fix: { en: 'Publish a robots.txt that allows crawling and lists the sitemap.', hu: 'Olyan robots.txt, ami engedi a feltérképezést és megadja az oldaltérképet.', sk: 'Zverejnite robots.txt, ktorý povoľuje prehľadávanie a uvádza mapu stránok.' },
   },
   sitemap: {
@@ -403,11 +403,11 @@ export const CAT_NAMES: Record<Cat, L10n> = {
 };
 
 export const GRADE_TEXT: Record<Report['grade'], L10n> = {
-  A: { en: 'Excellent — only fine-tuning left.', hu: 'Kiváló — csak finomhangolás maradt.', sk: 'Výborné — zostáva už len doladenie.' },
+  A: { en: 'Excellent: only fine-tuning left.', hu: 'Kiváló — csak finomhangolás maradt.', sk: 'Výborné — zostáva už len doladenie.' },
   B: { en: 'Good, with a few things worth fixing.', hu: 'Jó, néhány javítanivalóval.', sk: 'Dobré, s niekoľkými vecami, ktoré sa oplatí opraviť.' },
-  C: { en: 'Average — visitors and Google notice the gaps.', hu: 'Átlagos — a látogatók és a Google is észreveszik a hiányosságokat.', sk: 'Priemerné — nedostatky si všímajú návštevníci aj Google.' },
-  D: { en: 'Weak — the site is likely costing you customers.', hu: 'Gyenge — az oldal valószínűleg ügyfeleket veszít.', sk: 'Slabé — web vás pravdepodobne pripravuje o zákazníkov.' },
-  F: { en: 'Poor — a modern rebuild would pay off quickly.', hu: 'Rossz — egy modern újraépítés gyorsan megtérülne.', sk: 'Zlé — moderná prestavba by sa rýchlo vrátila.' },
+  C: { en: 'Average: visitors and Google notice the gaps.', hu: 'Átlagos — a látogatók és a Google is észreveszik a hiányosságokat.', sk: 'Priemerné — nedostatky si všímajú návštevníci aj Google.' },
+  D: { en: 'Weak: the site is likely costing you customers.', hu: 'Gyenge — az oldal valószínűleg ügyfeleket veszít.', sk: 'Slabé — web vás pravdepodobne pripravuje o zákazníkov.' },
+  F: { en: 'Poor: a rebuild would pay off quickly.', hu: 'Rossz — egy modern újraépítés gyorsan megtérülne.', sk: 'Zlé — moderná prestavba by sa rýchlo vrátila.' },
 };
 
 export const CHECK_SEO: Record<Lang, { title: string; description: string }> = {

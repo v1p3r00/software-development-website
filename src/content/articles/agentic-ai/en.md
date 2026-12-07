@@ -129,7 +129,7 @@ These might include:
 - GitHub,
 - internal company applications.
 
-Google Cloud lists tools as one of the core building blocks of agents because they define what an agent can actually do beyond generating text. ([Google Cloud](https://cloud.google.com/resources/core-concepts-ai-agents))
+Google Cloud lists tools as one of the core building blocks of agents because they define what an agent can do beyond generating text. ([Google Cloud](https://cloud.google.com/resources/core-concepts-ai-agents))
 
 This means that an agent's capabilities are not determined only by the model behind it.
 
@@ -274,7 +274,7 @@ Refund
 → approval required
 ```
 
-**A useful agent is not one that can do everything. It is one that knows how far it is allowed to go.**
+**A useful agent knows how far it is allowed to go.**
 
 ---
 
@@ -437,7 +437,7 @@ Task arrives
 
 then an agentic approach may make sense.
 
-**Agents are not replacements for workflows. They are useful when part of the workflow cannot be fully specified in advance.**
+**Agents are useful when part of a workflow cannot be fully specified in advance.**
 
 ---
 
@@ -469,7 +469,7 @@ Anthropic's 2026 guidance on agent evaluations highlights why agents are harder 
 
 ---
 
-## So where does agentic AI actually belong?
+## So where does agentic AI belong?
 
 Agentic AI becomes particularly useful when a task is too complex for a simple chatbot but still structured enough to operate safely with clear permissions, rules and human oversight.
 
@@ -477,7 +477,7 @@ The important question for a business is therefore not simply whether it should 
 
 It is **which tasks should be handled by AI, which should remain deterministic, and where human judgement should remain part of the process.**
 
-**softwaredevelopment.hu — AI, automation and custom software solutions for businesses.**
+**softwaredevelopment.hu: AI, automation and custom software solutions for businesses.**
 
 ---
 

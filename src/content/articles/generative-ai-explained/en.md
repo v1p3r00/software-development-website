@@ -6,7 +6,7 @@ date: 2026-10-20 08:00
 image: /articles/generative-ai-explained/share.jpg
 ---
 
-## What does generative AI actually mean?
+## What does generative AI mean?
 
 You type something into an AI tool such as:
 
@@ -314,7 +314,7 @@ So when you talk to an AI assistant, there may be several separate processing st
 
 ---
 
-## Where can businesses actually use this?
+## Where can businesses use this?
 
 The technology itself is not the business value.
 
@@ -363,7 +363,7 @@ It can assist with:
 - debugging,
 - code explanation.
 
-**The strongest business use cases are usually not “let's do something with AI”. They are specific processes where unnecessary manual work can be reduced.**
+**The strongest business use cases are usually specific processes where unnecessary manual work can be reduced.**
 
 ---
 
@@ -437,7 +437,7 @@ The model is only one component.
 
 ## A simple mental model for generative AI
 
-If you want to keep the whole subject straight in your head, think about it like this:
+In short:
 
 **Text and code:** a language model processes tokens and progressively predicts the next tokens.
 
@@ -463,9 +463,9 @@ Perhaps your customer-service team spends hours writing first-draft replies. Per
 
 The best starting point is usually the workflow itself.
 
-Look for the repetitive, time-consuming or expensive part first. Then decide whether generative AI is actually the right tool for that part of the process.
+Look for the repetitive, time-consuming or expensive part first. Then decide whether generative AI is the right tool for that part of the process.
 
-**softwaredevelopment.hu — If you want to identify where generative AI could have a real, measurable role in your business, start with the problem rather than the latest AI tool.**
+**softwaredevelopment.hu: If you want to identify where generative AI could have a real, measurable role in your business, start with the problem rather than the latest AI tool.**
 
 ---
 

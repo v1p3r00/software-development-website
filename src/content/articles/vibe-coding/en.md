@@ -44,7 +44,7 @@ That distinction matters.
 
 ---
 
-## What actually happens during vibe coding?
+## What happens during vibe coding?
 
 A traditional software development process might look like:
 
@@ -162,7 +162,7 @@ Changes
 MVP
 ```
 
-That can reduce the risk of investing heavily in a product nobody actually wants.
+That can reduce the risk of investing heavily in a product nobody wants.
 
 ---
 
@@ -387,7 +387,7 @@ Be particularly careful with:
 
 A good rule is:
 
-> **Give the AI only the access it actually needs for the task.**
+> **Give the AI only the access it needs for the task.**
 
 If you are building a prototype, use a development or test environment.
 
@@ -539,7 +539,7 @@ Show it to potential users.
 
 Test it.
 
-Measure whether people actually want it.
+Measure whether people want it.
 
 Then decide whether it deserves serious investment.
 
@@ -629,7 +629,7 @@ And more:
 
 That is the difference between a fast prototype and reliable software.
 
-**softwaredevelopment.hu — AI-assisted development, prototypes, MVPs and professional custom software for businesses.**
+**softwaredevelopment.hu: AI-assisted development, prototypes, MVPs and professional custom software for businesses.**
 
 ---
 

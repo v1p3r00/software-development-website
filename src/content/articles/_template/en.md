@@ -17,4 +17,4 @@ Body text. Keep paragraphs short; use lists where they help:
 
 ## Another section
 
-Close with what the reader should do next — for example, get in touch.
+Close with what the reader should do next, for example how to get in touch.

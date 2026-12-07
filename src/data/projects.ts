@@ -78,7 +78,7 @@ export const projects: Project[] = [
       sk: 'Podnikový produkt s dlhým životným cyklom, ktorý prevádzkové tímy používajú na riadenie a monitorovanie zložitých procesov. Systém musí zostať predvídateľný naprieč vydaniami a zároveň priebežne vstrebávať nové požiadavky konkrétnych zákazníkov.',
     },
     approach: {
-      en: 'Worked across the entire stack: domain modelling and Spring services on the backend, an Angular front end built on the Clarity design system, and Automic integration for scheduling and job control. A large part of the work was architectural — keeping modules isolated enough that features could ship independently.',
+      en: 'Worked across the entire stack: domain modelling and Spring services on the backend, an Angular front end built on the Clarity design system, and Automic integration for scheduling and job control. A large part of the work was architectural: keeping modules isolated enough that features could be released independently.',
       hu: 'A teljes technológiai stacken dolgoztam: a backend domainmodelljeinek és Spring-alapú szolgáltatásainak kialakításától az Angular és Clarity Design System alapú frontend fejlesztésén át az Automic integrációjáig. A munka jelentős része rendszertervezési és architekturális feladat volt: a modulokat úgy alakítottam ki, hogy azok megfelelően elkülönüljenek, és a funkciók egymástól függetlenül is fejleszthetők és szállíthatók legyenek.',
       sk: 'Pracoval som naprieč celým stackom: od doménového modelu a Spring služieb na backende cez Angular frontend postavený na dizajnovom systéme Clarity až po integráciu s Automic na plánovanie a riadenie úloh. Veľká časť práce bola architektonická — moduly som oddelil tak, aby sa jednotlivé funkcie dali vyvíjať a nasadzovať nezávisle.',
     },
@@ -106,12 +106,12 @@ export const projects: Project[] = [
     },
     role: { en: 'Full-stack developer', hu: 'Full-stack fejlesztő', sk: 'Full-stack vývojár' },
     context: {
-      en: 'Financial systems where correctness is not negotiable and where most of the difficulty lives in the seams between existing platforms rather than in any single application.',
+      en: 'Financial systems where every figure has to be right, and where most of the difficulty is in the integrations between existing platforms rather than in any single application.',
       hu: 'Pénzügyi rendszerek, ahol a pontosság és megbízhatóság alapkövetelmény. A komplexitás jelentős része a meglévő rendszerek és platformok közötti integrációkból adódott, nem pedig egyetlen alkalmazás működéséből.',
       sk: 'Finančné systémy, kde presnosť nie je predmetom kompromisu a kde väčšina zložitosti nespočíva v jednej aplikácii, ale v prepojeniach medzi existujúcimi platformami.',
     },
     approach: {
-      en: 'Built Spring Boot services and Angular interfaces around existing core banking processes, with careful attention to data validation, auditability and integration contracts. Requirements were refined directly with business stakeholders before a line of code was written.',
+      en: 'Built Spring Boot services and Angular interfaces around existing core banking processes, with careful attention to data validation, auditability and integration contracts. Requirements were refined directly with business stakeholders before development started.',
       hu: 'Spring Boot alapú backend szolgáltatásokat és Angular felületeket fejlesztettem a meglévő banki folyamatokra építve. Kiemelt figyelmet fordítottam az adatvalidációra, az auditálhatóságra és az integrációs szerződések pontos kialakítására. A követelményeket közvetlenül az üzleti szereplőkkel egyeztettük és pontosítottuk már a fejlesztés megkezdése előtt.',
       sk: 'Vyvíjal som Spring Boot služby a Angular rozhrania nadväzujúce na existujúce bankové procesy, s dôrazom na validáciu dát, auditovateľnosť a presne definované integračné kontrakty. Požiadavky sme spresňovali priamo s biznisom ešte predtým, než vznikol prvý riadok kódu.',
     },
@@ -139,7 +139,7 @@ export const projects: Project[] = [
     },
     role: { en: 'Full-stack developer', hu: 'Full-stack fejlesztő', sk: 'Full-stack vývojár' },
     context: {
-      en: 'A public-sector system handling sensitive personal data under real time pressure, used by caseworkers who cannot afford an interface that slows them down.',
+      en: 'A public-sector system handling sensitive personal data under time pressure, used by caseworkers who need an interface that does not slow them down.',
       hu: 'Közszférában használt rendszer érzékeny személyes adatok kezelésére, ahol az ügyintézők napi munkáját valós időben támogató, gyors és megbízható működés alapvető követelmény volt.',
       sk: 'Systém verejného sektora, ktorý pracuje s citlivými osobnými údajmi pod skutočným časovým tlakom a ktorý používajú referenti, ktorí si nemôžu dovoliť rozhranie, ktoré ich brzdí.',
     },
@@ -166,7 +166,7 @@ export const projects: Project[] = [
     period: '2021 — 2022',
     tags: ['Node.js', 'Angular', 'TypeScript', 'REST'],
     summary: {
-      en: 'Backend infrastructure in Node.js, front end in Angular — one owner across both.',
+      en: 'Backend infrastructure in Node.js and an Angular front end, both built by me.',
       hu: 'Node.js alapú backend és Angular frontend fejlesztése, a teljes technológiai réteg átfogó felelősségével.',
       sk: 'Backendová infraštruktúra v Node.js, frontend v Angulari — jeden zodpovedný človek za obe strany.',
     },
@@ -177,12 +177,12 @@ export const projects: Project[] = [
       sk: 'Burzová aplikácia, v ktorej musí rozhranie zostať čitateľné, aj keď sa čísla neustále menia, a backend musí stíhať dáta, ktoré ich živia.',
     },
     approach: {
-      en: 'Built the backend infrastructure in Node.js — services, data handling and the API the client reads from — and the Angular front end on top of it. Owning both sides meant the API contract was shaped by what the interface actually needed, rather than negotiated after the fact.',
+      en: 'Built the backend infrastructure in Node.js (services, data handling and the API the client reads from) and the Angular front end on top of it. Owning both sides meant the API contract was shaped by what the interface needed instead of being negotiated after the fact.',
       hu: 'Node.js alapú backend infrastruktúrát fejlesztettem, beleértve a szolgáltatásokat, az adatkezelést és a frontend által használt API-kat, valamint az erre épülő Angular felületet. Mivel a frontend és a backend fejlesztése egy kézben volt, az API-k kialakítása közvetlenül a tényleges felhasználói és frontend igényekhez igazodhatott.',
       sk: 'Postavil som backendovú infraštruktúru v Node.js — služby, prácu s dátami a API, z ktorého klient číta — a nad ňou Angular frontend. Keďže som mal na starosti obe strany, API sa formovalo podľa toho, čo rozhranie skutočne potrebovalo, a nie dohadovalo dodatočne.',
     },
     outcome: {
-      en: 'A front end and a backend designed together instead of across team boundaries, with market data reaching the screen through one owner rather than three handovers.',
+      en: 'A front end and a backend designed together instead of across team boundaries, so market data reaches the screen without handovers between teams.',
       hu: 'A frontend és backend egymással összehangoltan készült, így az adatmodell, az API-k és a felhasználói felület nem különálló rétegekként, hanem egy egységes rendszer részeként fejlődtek.',
       sk: 'Frontend a backend navrhnuté spoločne, nie cez hranice tímov — trhové dáta sa na obrazovku dostávajú cez jedného zodpovedného človeka namiesto troch odovzdávok.',
     },
@@ -205,12 +205,12 @@ export const projects: Project[] = [
     },
     role: { en: 'Developer / data engineer', hu: 'Fejlesztő / adatmérnök', sk: 'Vývojár / dátový inžinier' },
     context: {
-      en: 'Operational and financial data spread across several systems, needed in a form that management could actually act on.',
+      en: 'Operational and financial data spread across several systems, needed in a form that management could act on.',
       hu: 'Több különböző rendszerben rendelkezésre álló működési és pénzügyi adatok, amelyeket a vezetőség számára egységes, megbízható és döntéstámogatásra alkalmas formában kellett elérhetővé tenni.',
       sk: 'Prevádzkové a finančné dáta roztrúsené v niekoľkých systémoch, ktoré bolo treba dostať do podoby, podľa ktorej môže vedenie skutočne rozhodovať.',
     },
     approach: {
-      en: 'Worked inside the company\u2019s own LIMS (laboratory information management system), with SQL for the data work. Designed ETL routines to consolidate sources, then built reporting layers on top with an emphasis on reproducibility — the same report run twice has to produce the same numbers, and it has to be possible to explain where each figure came from.',
+      en: 'Worked inside the company\u2019s own LIMS (laboratory information management system), with SQL for the data work. Designed ETL routines to consolidate sources, then built reporting layers on top with an emphasis on reproducibility: the same report run twice has to produce the same numbers, and it has to be possible to explain where each figure came from.',
       hu: 'A munka a vállalat saját LIMS-rendszerén (laboratóriumi információkezelő rendszer) belül zajlott, SQL-lel. ETL-folyamatokat terveztem és fejlesztettem a különböző adatforrások konszolidálására, majd ezekre építettem a riportálási réteget. Kiemelt szempont volt a reprodukálhatóság: ugyanannak a riportnak azonos adatokból mindig ugyanazt az eredményt kellett adnia, miközben az egyes értékek eredete is visszakövethető maradt.',
       sk: 'Pracoval som priamo vo firemnom systéme LIMS (laboratórny informačný manažérsky systém) a na prácu s dátami som používal SQL. Navrhol som ETL procesy na konsolidáciu zdrojov a nad nimi vybudoval reportingovú vrstvu s dôrazom na reprodukovateľnosť — ten istý report spustený dvakrát musí dať rovnaké čísla a pri každej hodnote musí byť možné vysvetliť, odkiaľ pochádza.',
     },
@@ -237,7 +237,7 @@ export const projects: Project[] = [
     },
     role: { en: 'Full-stack developer / analyst', hu: 'Full-stack fejlesztő / elemző', sk: 'Full-stack vývojár / analytik' },
     context: {
-      en: 'A business whose accounting process did not fit any off-the-shelf package without expensive compromises in how the company actually works.',
+      en: 'A business whose accounting process did not fit any off-the-shelf package without expensive compromises in how the company works.',
       hu: 'Olyan vállalati környezet, ahol a meglévő könyvelési folyamatok nem illeszkedtek megfelelően a kész, dobozos megoldásokhoz anélkül, hogy a vállalkozás működésében jelentős kompromisszumokat kellett volna kötni.',
       sk: 'Firma, ktorej účtovné procesy nezapadali do žiadneho krabicového riešenia bez drahých kompromisov v tom, ako skutočne funguje.',
     },
@@ -263,7 +263,7 @@ export const projects: Project[] = [
     period: '2018 — present',
     tags: ['WordPress', 'Shopify', 'WooCommerce', 'React', 'Next.js', 'UI/UX'],
     summary: {
-      en: 'Modern websites, e-commerce experiences and custom web interfaces.',
+      en: 'Websites, webshops and custom web interfaces.',
       hu: 'Modern weboldalak, e-kereskedelmi megoldások és egyedi webes felületek tervezése és fejlesztése.',
       sk: 'Moderné webstránky, e-shopy a webové rozhrania na mieru.',
     },
@@ -274,7 +274,7 @@ export const projects: Project[] = [
       sk: 'Klienti, ktorí potrebujú web, ktorý pôsobí premyslene a dobre funguje — nie šablónu, do ktorej niekto vložil ich logo.',
     },
     approach: {
-      en: 'Design and build in one pass: layout and type decisions made with the implementation in mind, then built in React or Next.js with real attention to performance, accessibility and the editing experience for whoever maintains it.',
+      en: 'Design and build in one pass: layout and type decisions made with the implementation in mind, then built in React or Next.js with attention to performance, accessibility and the editing experience for whoever maintains it.',
       hu: 'A tervezést és a fejlesztést szorosan összekapcsolva végzem: a layout- és tipográfiai döntések már a technikai megvalósítás figyelembevételével születnek. A megoldásokat React vagy Next.js alapon építem fel, külön figyelmet fordítva a teljesítményre, az akadálymentességre és arra, hogy az átadás után a tartalom kezelése és a rendszer karbantartása is egyszerű maradjon.',
       sk: 'Návrh a vývoj v jednom kroku: rozhodnutia o rozložení a typografii vznikajú s ohľadom na implementáciu, potom web postavím v Reacte alebo Next.js so skutočným dôrazom na výkon, prístupnosť a pohodlnú správu obsahu pre toho, kto sa oň bude starať.',
     },
@@ -294,13 +294,13 @@ export const projects: Project[] = [
     visual: 'cube',
     tags: ['Java', 'Angular', 'React', 'AI', 'Cloud', 'Docker'],
     summary: {
-      en: 'Tailor-made digital products and web applications for unique business challenges.',
+      en: 'Digital products and web applications built around one business’s specific needs.',
       hu: 'Egyedi digitális termékek és webalkalmazások fejlesztése speciális üzleti problémákra.',
       sk: 'Digitálne produkty a webové aplikácie na mieru pre jedinečné podnikateľské výzvy.',
     },
     role: { en: 'Product builder', hu: 'Termékfejlesztő', sk: 'Tvorca produktov' },
     context: {
-      en: 'Problems that do not have a product category yet — internal tools, one-off platforms, automation that only makes sense for one company.',
+      en: 'Problems that do not have a product category yet: internal tools, one-off platforms, automation that only makes sense for one company.',
       hu: 'Olyan problémák, amelyekre nincs kész termékkategória vagy megfelelő dobozos megoldás: belső vállalati eszközök, egyedi platformok és olyan automatizációk, amelyek egy adott vállalkozás működésére szabva teremtenek valódi értéket.',
       sk: 'Problémy, pre ktoré ešte neexistuje produktová kategória — interné nástroje, jedinečné platformy a automatizácia, ktorá dáva zmysel len pre jednu konkrétnu firmu.',
     },
@@ -310,7 +310,7 @@ export const projects: Project[] = [
       sk: 'Krátka úvodná analýza, čo najskôr funkčný prototyp a potom iterácie podľa reálneho používania. Kontajnerizované nasadenie od prvého dňa, aby prechod z prototypu do produkcie bol otázkou konfigurácie, nie prepisovania.',
     },
     outcome: {
-      en: 'Products that exist because someone needed them, not because the market had a slot for them.',
+      en: 'Software built because a specific business needed it, and used for that job every day.',
       hu: 'Célzott digitális termékek és megoldások, amelyeket konkrét üzleti problémákra építünk — nem egy meglévő termékkategóriába próbáljuk beleilleszteni az igényt.',
       sk: 'Produkty, ktoré existujú preto, že ich niekto potreboval — nie preto, že na trhu bolo pre ne voľné miesto.',
     },
@@ -325,18 +325,18 @@ export const projects: Project[] = [
     visual: 'compass',
     tags: ['Discovery', 'Digital strategy', 'AI', 'Automation', 'Process mapping', 'Roadmap'],
     summary: {
-      en: 'Consulting on where digital tools, automation and AI can create real value — before anything is built.',
+      en: 'Consulting on where digital tools, automation and AI would pay off for a business, before anything is built.',
       hu: 'Tanácsadás arról, hol teremthetnek valódi értéket a digitális eszközök, az automatizáció és az AI — még mielőtt bármi elkészülne.',
       sk: 'Konzultácie o tom, kde môžu digitálne nástroje, automatizácia a AI priniesť skutočnú hodnotu — ešte predtým, než sa čokoľvek začne stavať.',
     },
     role: { en: 'Consultant', hu: 'Tanácsadó', sk: 'Konzultant' },
     context: {
-      en: 'Businesses that know something could work better — more enquiries, less admin, a system they have outgrown — but are not sure whether the answer is a website, an automation, AI, an integration or custom software.',
+      en: 'Businesses that know something could work better (more enquiries, less admin, a system they have outgrown) but are not sure whether the answer is a website, an automation, AI, an integration or custom software.',
       hu: 'Olyan vállalkozások, amelyek érzik, hogy valami jobban is működhetne — több érdeklődő, kevesebb adminisztráció, egy kinőtt rendszer —, de nem biztosak benne, hogy a megoldás weboldal, automatizáció, AI, rendszerintegráció vagy egyedi szoftver.',
       sk: 'Firmy, ktoré cítia, že by niečo mohlo fungovať lepšie — viac dopytov, menej administratívy, systém, z ktorého už vyrástli —, no nie sú si isté, či je riešením web, automatizácia, AI, integrácia alebo softvér na mieru.',
     },
     approach: {
-      en: 'Start from the business, not the technology: map the current processes, find where time, money or leads are lost, then compare the options on cost, risk and expected return. The result is a prioritised, realistic roadmap — including the things that are not worth building.',
+      en: 'Start from the business, not the technology: map the current processes, find where time, money or leads are lost, then compare the options on cost, risk and expected return. The result is a prioritised roadmap that also names what is not worth building.',
       hu: 'Az üzletből indulok ki, nem a technológiából: feltérképezem a jelenlegi folyamatokat, megkeresem, hol vész el idő, pénz vagy érdeklődő, majd költség, kockázat és várható megtérülés alapján összevetem a lehetőségeket. Az eredmény egy priorizált, reális ütemterv — benne azzal is, amit nem érdemes megépíteni.',
       sk: 'Vychádzam z biznisu, nie z technológie: zmapujem súčasné procesy, nájdem miesta, kde sa strácajú čas, peniaze alebo potenciálni zákazníci, a potom porovnám možnosti podľa nákladov, rizika a očakávanej návratnosti. Výsledkom je prioritizovaný a realistický plán — vrátane vecí, ktoré sa neoplatí stavať.',
     },
@@ -367,12 +367,12 @@ export const projects: Project[] = [
       sk: 'Nový web je len taký presvedčivý ako jeho obsah. Mnohé firmy nemajú jednotné logo, farby ani typografiu a nemajú vlastné fotografie svojich produktov či ľudí.',
     },
     approach: {
-      en: 'Identity first: logo, colour palette, typography and simple usage rules that work on the web, in print and on social media. Then photography planned for the site itself — product shots on consistent backgrounds and portraits in a matching style, edited and exported for fast loading.',
+      en: 'Identity first: logo, colour palette, typography and simple usage rules that work on the web, in print and on social media. Then photography planned for the site itself: product shots on consistent backgrounds and portraits in a matching style, edited and exported for fast loading.',
       hu: 'Először az arculat: logó, színpaletta, tipográfia és egyszerű használati szabályok, amelyek weben, nyomtatásban és a közösségi médiában is működnek. Ezután a fotózás, kifejezetten a weboldalhoz tervezve — egységes hátterű termékfotók és hozzájuk illő stílusú portrék, gyors betöltésre optimalizálva.',
       sk: 'Najprv identita: logo, farebná paleta, typografia a jednoduché pravidlá používania, ktoré fungujú na webe, v tlači aj na sociálnych sieťach. Potom fotografie plánované priamo pre web — produktové zábery na jednotnom pozadí a portréty v zladenom štýle, upravené a exportované pre rýchle načítanie.',
     },
     outcome: {
-      en: 'A consistent, recognisable brand and authentic images that build more trust than stock photos.',
+      en: 'A consistent, recognisable brand, and photos of the business’s own products and people in place of stock images.',
       hu: 'Egységes, felismerhető arculat és hiteles képek, amelyek több bizalmat építenek, mint a stockfotók.',
       sk: 'Jednotná, rozpoznateľná značka a autentické fotografie, ktoré budujú viac dôvery než zábery z fotobánk.',
     },
@@ -393,7 +393,7 @@ export const projects: Project[] = [
     },
     role: { en: 'Business analyst', hu: 'Üzleti elemző', sk: 'Biznis analytik' },
     context: {
-      en: "Projects rarely fail on code alone; they fail on unclear requirements and on systems whose logic lives only in a few people's heads. Before a rebuild, a modernisation or a handover, someone has to write down what the system does and what the business really needs.",
+      en: "Projects rarely fail on code alone. They fail on unclear requirements and on systems whose logic lives only in a few people's heads. Before a rebuild, a modernisation or a handover, someone has to write down what the system does and what the business really needs.",
       hu: 'A projektek ritkán csak a kódon buknak el; sokkal gyakrabban a tisztázatlan követelményeken és azokon a rendszereken, amelyek logikája csak néhány ember fejében létezik. Egy újraírás, modernizáció vagy átadás előtt valakinek le kell írnia, mit csinál a rendszer, és mire van valójában szüksége az üzletnek.',
       sk: 'Projekty len zriedka zlyhajú iba na kóde; zlyhávajú na nejasných požiadavkách a na systémoch, ktorých logika existuje len v hlavách niekoľkých ľudí. Pred prestavbou, modernizáciou či odovzdaním musí niekto spísať, čo systém robí a čo biznis naozaj potrebuje.',
     },

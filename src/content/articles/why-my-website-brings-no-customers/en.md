@@ -33,7 +33,7 @@ It does not necessarily mean that your site has "no SEO". The problem can be muc
 - Google cannot properly crawl or index parts of the site,
 - internal linking is weak.
 
-Google recommends using words that people actually search for in prominent and descriptive parts of a page, while keeping the content natural and useful. ([Google Search Essentials](https://developers.google.com/search/docs/essentials))
+Google recommends using words that people search for in prominent and descriptive parts of a page, while keeping the content natural and useful. ([Google Search Essentials](https://developers.google.com/search/docs/essentials))
 
 ### What should you do?
 
@@ -47,13 +47,13 @@ Then check whether your relevant pages clearly address that search intent.
 
 Google Search Console can help you understand which searches are already bringing people to your website. ([Google Search Central – Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start))
 
-**SEO is not about putting more keywords on a page. It is about making the right content discoverable for the right searches.**
+**SEO is about making the right content discoverable for the right searches.**
 
 ---
 
 ## 2. Visitors cannot understand what you do quickly
 
-A common problem with business websites is that the homepage tries to say too much without actually explaining anything clearly.
+A common problem with business websites is that the homepage tries to say too much without explaining anything clearly.
 
 For example:
 
@@ -63,7 +63,7 @@ It sounds polished.
 
 But a potential customer still does not know:
 
-- what you actually do,
+- what you do,
 - who it is for,
 - what problem you solve,
 - or why they should keep reading.
@@ -395,7 +395,7 @@ But you should periodically check:
 - which pages perform well,
 - where visitors leave.
 
-**A website is not just a one-off project. It is a business tool that should occasionally be reviewed and improved.**
+**A website is a business tool that should be reviewed and improved from time to time.**
 
 ---
 
@@ -405,7 +405,7 @@ If your website is not generating enough enquiries, you do not necessarily need 
 
 Start with this checklist:
 
-- [ ] Can your customers find you using the searches they actually make?
+- [ ] Can your customers find you using the searches they make?
 - [ ] Is it obvious what you offer within the first few seconds?
 - [ ] Does the website load quickly on mobile?
 - [ ] Does every important page have a clear next step?
@@ -453,7 +453,7 @@ If your website generates fewer enquiries than you expected, the first step is t
 
 Look at your website today as if you were a potential customer seeing it for the first time. **What do you understand within the first 30 seconds, and do you know exactly what to do next?**
 
-**softwaredevelopment.hu — Websites, web applications and digital solutions for businesses in Budapest and beyond.**
+**softwaredevelopment.hu: Websites, web applications and digital solutions for businesses in Budapest and beyond.**
 
 ---
 

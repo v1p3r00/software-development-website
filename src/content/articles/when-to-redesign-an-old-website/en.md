@@ -22,7 +22,7 @@ There is also an important distinction between a redesign and a complete rebuild
 
 ---
 
-## What does "redesigning a website" actually mean?
+## What does "redesigning a website" mean?
 
 People often use "redesign" to describe several very different projects.
 
@@ -245,7 +245,7 @@ Before deleting them, look at:
 - which pages receive organic traffic,
 - which pages have external links,
 - which pages generate enquiries,
-- which pages customers actually use.
+- which pages customers use.
 
 A redesign is an opportunity to improve good content, not automatically replace it.
 
@@ -452,13 +452,13 @@ In other cases, repeatedly patching an old platform costs more in the long run t
 
 If your website feels old, do not start by ordering a new visual design.
 
-First find out **what still works and what is actually causing the problems.** A good redesign does not need to throw away everything that has already created value.
+First find out **what still works and what is causing the problems.** A good redesign does not need to throw away everything that has already created value.
 
 In particular, map your existing content, important URLs and organic search traffic before making permanent changes.
 
 That preparation can make the difference between a controlled website migration and an unnecessary SEO and technical headache.
 
-**softwaredevelopment.hu — If your website no longer keeps up with your business, the first step is to determine whether you need a redesign or a complete rebuild.**
+**softwaredevelopment.hu: If your website no longer keeps up with your business, the first step is to determine whether you need a redesign or a complete rebuild.**
 
 ---
 

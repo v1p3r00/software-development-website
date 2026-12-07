@@ -24,7 +24,7 @@ But how does it do that?
 
 One important part of the answer is **embeddings**.
 
-An embedding is a numerical representation of data — such as text, images or other inputs — produced by a model. The resulting vector allows a system to compare pieces of data mathematically based on their learned representation. Sentence Transformers, for example, uses embeddings for semantic similarity, semantic search, clustering and paraphrase mining. ([sbert.net](https://www.sbert.net/docs/quickstart.html))
+An embedding is a numerical representation of data (such as text, images or other inputs) produced by a model. The resulting vector allows a system to compare pieces of data mathematically based on their learned representation. Sentence Transformers, for example, uses embeddings for semantic similarity, semantic search, clustering and paraphrase mining. ([sbert.net](https://www.sbert.net/docs/quickstart.html))
 
 ---
 
@@ -192,7 +192,7 @@ The meaning of a similarity score depends on things such as:
 
 For example, the Sentence Transformers documentation shows that semantically related sentences can receive much higher cosine similarity scores than unrelated sentences. But the score is not a universal percentage of semantic equivalence. ([sbert.net](https://sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html))
 
-For a production system, it is therefore useful to evaluate your own data and determine which similarity thresholds actually work for your use case.
+For a production system, it is therefore useful to evaluate your own data and determine which similarity thresholds work for your use case.
 
 ---
 
@@ -273,7 +273,7 @@ You can then combine that signal with other information:
 - ratings,
 - customer preferences.
 
-**An embedding is therefore not the entire recommendation system. It is one useful signal within it.**
+**An embedding is therefore one useful signal within a recommendation system.**
 
 ---
 
@@ -480,7 +480,7 @@ It can instead learn a mathematical representation in which semantically related
 
 **From that relatively simple idea, we can build semantic search, recommendation systems, RAG pipelines and AI assistants that work with large collections of information.**
 
-**softwaredevelopment.hu — AI solutions, intelligent search and custom software development for businesses.**
+**softwaredevelopment.hu: AI solutions, intelligent search and custom software development for businesses.**
 
 ---
 

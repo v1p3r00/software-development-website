@@ -292,7 +292,7 @@ OpenAI function tools use a name, description and JSON Schema-style parameter de
 
 Google's documentation similarly highlights the importance of the function name, purpose, parameters and parameter descriptions. [Google – Function calling](https://ai.google.dev/gemini-api/docs/generate-content/function-calling)
 
-**A tool description is not merely documentation. It is part of the information the model uses to decide whether and how to use the tool.**
+**The model reads the tool description to decide whether and how to use the tool.**
 
 ---
 
@@ -498,7 +498,7 @@ It should check:
 
 - whether the order exists,
 - whether the user is authorised,
-- whether that amount is actually refundable,
+- whether that amount is refundable,
 - whether the order is eligible,
 - whether a refund has already been issued.
 
@@ -808,11 +808,11 @@ With several tools available, an AI system can coordinate increasingly complex w
 
 But one rule remains essential:
 
-> **The AI can decide what it wants to try. Your system must decide whether it is actually allowed to do it.**
+> **The AI can decide what it wants to try. Your system must decide whether it is allowed to do it.**
 
 That is the difference between an interesting demo and a business AI system that can be used safely.
 
-**softwaredevelopment.hu — AI agents, API integrations, MCP and custom business automation.**
+**softwaredevelopment.hu: AI agents, API integrations, MCP and custom business automation.**
 
 ---
 

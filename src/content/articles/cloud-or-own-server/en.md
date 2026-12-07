@@ -8,7 +8,7 @@ image: /articles/cloud-or-own-server/share.jpg
 
 When a business needs a website, online shop or custom business system, one question eventually comes up:
 
-> **Where should it actually run?**
+> **Where should it run?**
 
 On cheap shared hosting?
 
@@ -24,11 +24,11 @@ There is no single answer.
 
 The right infrastructure should not be chosen because one option sounds more modern than another.
 
-**It should be chosen according to how much control, performance, flexibility and operational responsibility your business actually needs.**
+**It should be chosen according to how much control, performance, flexibility and operational responsibility your business needs.**
 
 ---
 
-## First, what does “cloud” actually mean?
+## First, what does “cloud” mean?
 
 The cloud does not mean that something simply exists “somewhere on the internet”.
 
@@ -643,7 +643,7 @@ You are choosing availability, backups, monitoring and a recovery strategy.
 
 Most small businesses do not need their own server infrastructure. In many cases, good shared hosting, a VPS or managed cloud infrastructure is simpler and easier to operate.
 
-**softwaredevelopment.hu — The question is not whether cloud or your own server is “better”. It is how much infrastructure you actually need, and who is going to operate it.**
+**softwaredevelopment.hu: Before choosing between cloud and your own server, decide how much infrastructure you need and who is going to operate it.**
 
 ---
 

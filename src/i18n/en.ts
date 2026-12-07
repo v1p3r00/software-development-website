@@ -57,19 +57,19 @@ export const en = {
   hero: {
     visitors: 'Visitors',
     visitorsTitle: 'Visits since launch, counted once per browser session',
-    kicker: 'Website & web app development · Budapest',
+    kicker: 'Website & web app development in Budapest',
     l1: 'Build.',
     l2: 'Solve.',
     l3: 'Improve.',
     intro:
-      'I design and build fast websites and custom web applications — from a company’s first site to the tools a team works in every day. Full-stack developer and web designer.',
+      'I design and build fast websites and custom web applications, from a company’s first site to the tools its team works in every day. Full-stack developer and web designer.',
     cta: 'Interactive projects',
-    ctaSub: 'live demos — try them in your browser',
+    ctaSub: 'live demos you can try in your browser',
     scroll: 'Scroll',
     roles: ['Website developer', 'Web app developer', 'Full-stack developer', 'Web designer'],
     note: 'Same curiosity,\ndifferent problems.',
     inspectModel: 'Inspect the 3D model',
-    inspectHint: 'Drag to rotate · scroll to zoom · Esc to close',
+    inspectHint: 'Drag to rotate, scroll to zoom, Esc to close',
     portraitTag: 'Subject / D.M.',
   },
 
@@ -77,8 +77,8 @@ export const en = {
     index: '06',
     title: 'About',
     subtitle: 'System profile',
-    p1: 'I have spent the last eight years building software that other people depend on — enterprise platforms, banking integrations, government systems and the interfaces that sit on top of them.',
-    p2: 'I work across the whole stack: architecture and backend services in Java and Spring Boot, interfaces in Angular and React, and the design work that decides how the thing actually feels to use. I am comfortable in the space between business analysis and implementation, which is usually where projects are won or lost.',
+    p1: 'For the last eight years I have built software that other people depend on: enterprise platforms, banking integrations, government systems and the interfaces their users work in.',
+    p2: 'I work across the whole stack: architecture and backend services in Java and Spring Boot, interfaces in Angular and React, and the design work that decides how the thing feels to use. I am comfortable in the space between business analysis and implementation, which is usually where projects are won or lost.',
     p3: 'I prefer systems that are understandable over systems that are clever, and I would rather ask one uncomfortable question early than rewrite a module later.',
     stats: [
       { value: '08+', label: 'Years experience' },
@@ -161,7 +161,7 @@ export const en = {
     subtitle: 'Premium one-page sites',
     live: 'Live',
     intro:
-      'Visitors make a decision within seconds about whether a business feels worth their attention. These ten landing pages showcase how I approach modern web design: distinctive visual direction, smooth animations, and interactive features that are not only engaging, but also designed to support real business goals — from bookings and price calculators to product configurators.\n\nEach concept opens as a full-screen, standalone website. Explore the one that feels closest to your business and imagine what the same approach could look like for your own brand.',
+      'Visitors decide within seconds whether a business looks worth their time. These ten landing pages show how I approach web design: each one has its own visual direction and motion, and its interactive parts do a business job, such as taking a booking, calculating a price or configuring a product.\n\nEach concept opens as a full-screen, standalone website. Open the one closest to your business and picture the same approach for your own brand.',
     open: 'Open full screen',
     upcoming: 'In production',
     loading: 'Loading the page',
@@ -170,20 +170,20 @@ export const en = {
     next: 'Next',
     all: 'All landing pages',
     ctaTitle: 'Looking for a website like this for your business?',
-    ctaText: 'I design and build landing pages that make a strong first impression, build trust, and help turn visitors into enquiries — whether it’s for a product launch, a campaign, or a business looking to refresh its online presence. The first consultation is free.',
+    ctaText: 'I design and build landing pages for product launches, campaigns and businesses that want a new site, with one aim: turning visitors into enquiries. The first consultation is free.',
     ctaAsk: 'Like what you see?',
     ctaBtn: 'Let’s talk',
     ctaShort: 'Let’s talk',
     ctaHide: 'Hide',
     seoTitle: 'landing page concept by David Mészáros',
-    seoDescription: 'A premium landing page concept designed and built by David Mészáros.',
+    seoDescription: 'A landing page concept designed and built by David Mészáros.',
   },
 
   modern: {
     title: 'Website modernization',
     subtitle: 'Before / after',
     concept: 'Live redesign demos',
-    intro: 'Three typical small-business sites, as they often still look — and redesigned. The new versions are working mockups: open the menus, fill in the forms, use the cart.',
+    intro: 'Three typical small-business sites as they often still look, next to their redesigns. The new versions are working mockups: open the menus, fill in the forms, use the cart.',
     examples: 'Examples',
     before: 'Before',
     after: 'After',
@@ -202,7 +202,7 @@ export const en = {
     index: '05',
     title: 'Tech stack',
     subtitle: 'System map',
-    hint: 'Drag to rotate \u2014 select a node to inspect it',
+    hint: 'Drag to rotate, select a node to inspect it',
     connections: 'Connections',
     prev: 'Previous',
     next: 'Next',
@@ -221,7 +221,7 @@ export const en = {
   contact: {
     survey: {
       steps: ['What are you planning?', 'What budget are you thinking of?', 'When would you like to start?', 'Tell me about the project', 'How should I reach you?', 'Your details', 'Almost done'],
-      hints: ['Pick the closest one — you can explain in a moment.', 'A rough range is enough. You can skip this.', 'You can skip this too.', 'A few sentences are plenty: what it should do and for whom.', '', 'So I know who to reply to.', 'Check your answers, then send.'],
+      hints: ['Pick the closest one. You can explain in a moment.', 'A rough range is enough. You can skip this.', 'You can skip this too.', 'A few sentences are plenty: what it should do and for whom.', '', 'So I know who to reply to.', 'Check your answers, then send.'],
       next: 'Next',
       back: 'Back',
       skip: 'Skip',
@@ -235,7 +235,7 @@ export const en = {
     title: 'Contact',
     subtitle: 'Open a channel',
     boot: 'initializing connection',
-    ready: 'channel ready — describe your project',
+    ready: 'channel ready: describe your project',
     name: 'Name',
     email: 'Email',
     project: 'Project',
@@ -277,7 +277,7 @@ export const en = {
   },
 
   footer: {
-    tagline: 'Designing systems. Building products. Solving problems.',
+    tagline: 'Websites and web apps, designed and built in Budapest.',
     rights: 'All rights reserved.',
     colophon: 'Built with React, TypeScript and now let\u2019s start it over rm -rf.',
     version: 'v2.6',
@@ -332,13 +332,13 @@ export const en = {
       'Learn full-stack web development step by step: HTML, CSS, JavaScript, React, Spring Boot, SQL, security, testing and deployment. Free lessons with quizzes and in-browser coding exercises.',
     cvTitle: 'Free CV Maker with templates and PDF export — David Mészáros',
     cvDescription:
-      'Build a professional CV step by step with a live preview, 24 layouts and PDF export — plus a practical guide to writing a CV that gets read. Free, no sign-up.',
+      'Build a professional CV step by step with a live preview, 24 layouts and PDF export, plus a practical guide to writing a CV that gets read. Free, no sign-up.',
     landingTitle: 'Landing page showcase: 10 premium one-page sites — David Mészáros',
     landingDescription:
-      'Premium landing pages for fictional brands — fintech, hospitality, clinics, real estate and more. Designed and built by David Mészáros, full screen and interactive.',
+      'Landing pages for fictional brands in fintech, hospitality, clinics, real estate and more, designed and built by David Mészáros. Each opens full screen and is interactive.',
     modernTitle: 'Website modernization: before & after redesigns — David Mészáros',
     modernDescription:
-      'Drag the divider to compare dated small-business websites — a confectionery, a law firm and a webshop — with working, mobile-first redesigns.',
+      'Drag the divider to compare dated small-business websites (a confectionery, a law firm and a webshop) with working, mobile-first redesigns.',
     garageTitle: '3D garage designer with a live estimate — David Mészáros',
     garageDescription:
       'An interactive 3D configurator: garage size, roof, door, cladding, colours and extras, with a live price estimate. I build custom configurators for your own products too.',
@@ -375,7 +375,7 @@ export const en = {
     updated: 'Updated',
     back: 'All articles',
     emptyTitle: 'No entries yet',
-    emptyText: 'The first articles are on the way — practical notes on planning, building and running web software.',
+    emptyText: 'The first articles are on the way: practical notes on planning, building and running web software.',
     emptyCta: 'Meanwhile, tell me about your project',
     ctaTitle: 'Working on something similar?',
     ctaText: 'Tell me what you are trying to build and I will get back to you within a day.',
@@ -442,7 +442,7 @@ export const en = {
     ctaTitle: 'Hiring JavaScript developers, or need one?',
     ctaText: 'I build web applications and help teams with technical interviews and code quality.',
     ctaButton: 'Get in touch',
-    note: 'Questions are for practice; your answers stay in this browser.',
+    note: 'Questions are for practice. Your answers stay in this browser.',
   },
 
   cursor: { open: 'Open case', follow: 'Follow', inspect: 'Inspect' },

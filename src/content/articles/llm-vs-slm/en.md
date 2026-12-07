@@ -164,7 +164,7 @@ That can be useful for applications that need fast interaction or need to contin
 
 For European businesses, this is often one of the most important considerations.
 
-If you send company or personal data to a cloud AI service, you need to understand how that data is processed, what contractual and privacy arrangements apply, and whether you are sending more information than is actually necessary.
+If you send company or personal data to a cloud AI service, you need to understand how that data is processed, what contractual and privacy arrangements apply, and whether you are sending more information than is necessary.
 
 The European Commission's GDPR guidance includes the principle of data minimisation: organisations should process personal data that is adequate, relevant and limited to what is necessary for the purpose. ([European Commission](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en))
 
@@ -413,7 +413,7 @@ This is sometimes described as model routing: the application decides which mode
 
 That means you do not necessarily have to send every simple task to an expensive, resource-intensive model.
 
-You can reserve the larger model for the cases where its additional capabilities are actually useful.
+You can reserve the larger model for the cases where its additional capabilities are useful.
 
 ---
 
@@ -473,7 +473,7 @@ If you are considering AI for your business, it is tempting to start with the bi
 
 A better approach is to define the actual task first: what data is involved, how accurate the system needs to be, how quickly it must respond, what privacy requirements apply and what operating cost makes sense. Once those questions are clear, choosing between an LLM, SLM, local model or a combination becomes much easier.
 
-**softwaredevelopment.hu — The best AI solution is not necessarily the one using the largest model. It is the one that uses the right technology to solve the right problem.**
+**softwaredevelopment.hu: The best AI solution uses the technology that fits the problem, whatever the model size.**
 
 ---
 

@@ -197,7 +197,7 @@ Now we have many chunks, each with an embedding.
 
 We need somewhere to store them.
 
-This is where a **vector database** comes in.
+That is the job of a **vector database**.
 
 A RAG system will typically store more than the vector itself. It may also keep the original text and metadata associated with it.
 
@@ -449,7 +449,7 @@ For an internal knowledge base, relevance is not the only question.
 
 You also need to ask:
 
-> “Is this user actually allowed to see this information?”
+> “Is this user allowed to see this information?”
 
 Imagine one system containing:
 
@@ -585,7 +585,7 @@ But a good solution does not start by choosing a vector database.
 
 **It starts by understanding what knowledge the AI needs, which questions it should answer, and which users should be allowed to access which information.**
 
-**softwaredevelopment.hu — AI solutions, automation and custom software development for businesses.**
+**softwaredevelopment.hu: AI solutions, automation and custom software development for businesses.**
 
 ---
 

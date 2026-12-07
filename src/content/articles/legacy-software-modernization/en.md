@@ -379,4 +379,4 @@ And not every problem has to be solved at once.
 
 I can help map your current architecture, identify the technical problems, and work out whether **refactoring, replatforming, rearchitecting or gradual replacement** is the right direction.
 
-**softwaredevelopment.hu — Modernising legacy systems, step by step.**
+**softwaredevelopment.hu: Modernising legacy systems, step by step.**
