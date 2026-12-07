@@ -1,0 +1,8 @@
+---
+title: "Creality predstavil na CES 2026 viacfarebnú tlačiareň SPARKX i7"
+description: "Sľubuje jednoduchšie nastavenie a menej odpadu."
+tags: [it-správy, maker, 3D tlač]
+date: 2026-01-08 12:45
+---
+
+Zdroj: [VoxelMatters](https://www.voxelmatters.com/creality-introduces-sparkx-i7-desktop-3d-printer-with-for-affordable-multicolor-printing/), 8. januára 2026

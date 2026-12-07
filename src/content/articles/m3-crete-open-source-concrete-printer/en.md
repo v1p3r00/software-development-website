@@ -1,0 +1,8 @@
+---
+title: "Sunnyday releases M3-CRETE, an open source concrete 3D printer"
+description: "It is meant for field and research use."
+tags: [it-news, maker, 3d-printing, open-source]
+date: 2026-02-18 12:15
+---
+
+Source: [VoxelMatters](https://www.voxelmatters.com/sunnyday-technologies-releases-m3-crete-open-source-3d-concrete-printer/), 18 February 2026

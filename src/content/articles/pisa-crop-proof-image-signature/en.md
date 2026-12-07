@@ -1,0 +1,8 @@
+---
+title: "New image signature survives cropping"
+description: "University of Pisa researchers aim to stop deepfakes from borrowing trust."
+tags: [it-news, security, research, ai]
+date: 2025-12-09 08:15
+---
+
+Source: [Help Net Security](https://www.helpnetsecurity.com/2025/12/09/cropped-photo-deepfake-authentication/), 9 December 2025

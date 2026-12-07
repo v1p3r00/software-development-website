@@ -1,0 +1,8 @@
+---
+title: "Több mint 10 milliárd dollárt fektet tajvani partnereibe az AMD"
+description: "A pénz a hatodik generációs EPYC és az MI450X chipeket szolgálja a Helios AI-rackekhez."
+tags: [it-hírek, hardver, chipek, üzlet]
+date: 2026-05-21 10:45
+---
+
+Forrás: [Wccftech](https://wccftech.com/amd-injects-over-10b-in-fresh-investments-to-taiwanese-firms-as-it-preps-its-6th-gen-epyc-mi450x-for-multi-gw-ai-deployments/), 2026. május 21.

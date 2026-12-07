@@ -1,0 +1,8 @@
+---
+title: "Árat emel a Raspberry Pi, és jön egy 3 GB-os Pi 4"
+description: "A memóriaárak miatt a 16 GB-os Raspberry Pi 5 290 font fölé drágul."
+tags: [it-hírek, hardver, maker, Raspberry Pi]
+date: 2026-04-01 20:15
+---
+
+Forrás: [OMG! Ubuntu](https://www.omgubuntu.co.uk/2026/04/raspberry-pi-4-3gb-announced), 2026. április 1.
