@@ -3,7 +3,7 @@ title: Legacy softvér, alebo modernizovaný systém? Kedy sa oplatí ďalej roz
 description: Rehost, replatform, refaktoring, rearchitect alebo postupná náhrada? Kedy sa oplatí modernizovať legacy systém a ako na to bez veľkého prepisu naraz.
 date: 2026-09-30 14:40
 tags: [legacy, modernisation, architecture, refactoring, enterprise software]
-image: /articles/legacy-software-modernization/share.jpg
+image: /articles/legacy-software-modernization/share-sk.jpg
 ---
 
 V mnohých firmách je ten istý softvér srdcom podnikania celé roky, niekedy aj desaťročia.

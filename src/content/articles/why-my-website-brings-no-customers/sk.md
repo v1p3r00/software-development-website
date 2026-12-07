@@ -3,7 +3,7 @@ title: "Prečo mi web neprináša zákazníkov? 10 častých chýb"
 description: "10 častých chýb webu, ktoré vás môžu stáť zákazníkov – od slabého SEO a pomalých stránok po vágny obsah, mobilný UX a chýbajúce meranie."
 tags: [website, seo, ux, conversion, marketing]
 date: 2026-10-02 08:00
-image: /articles/why-my-website-brings-no-customers/share.jpg
+image: /articles/why-my-website-brings-no-customers/share-sk.jpg
 ---
 
 To, že máte web, ešte automaticky neznamená, že vám bude prinášať zákazníkov.

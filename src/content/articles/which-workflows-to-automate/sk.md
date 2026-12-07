@@ -3,7 +3,7 @@ title: "Ktoré firemné procesy sa oplatí automatizovať?"
 description: "E-maily, cenové ponuky, fakturácia, reporty a administratíva: ako nájsť procesy, pri ktorých automatizácia naozaj ušetrí čas aj peniaze."
 tags: [automation, workflows, efficiency, ai, digitalisation]
 date: 2026-10-09 08:00
-image: /articles/which-workflows-to-automate/share.jpg
+image: /articles/which-workflows-to-automate/share-sk.jpg
 ---
 
 ## Nemusíte automatizovať všetko

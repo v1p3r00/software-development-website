@@ -107,7 +107,7 @@ export default function Hero() {
           </div>
 
           {/* facts that back the message up, and the old three-word motto as a small brand line */}
-          <dl style={reveal(420)} className="hero-facts hero-rise mt-10 grid max-w-[560px] grid-cols-3 gap-4 border-t border-line pt-5">
+          <dl style={reveal(420)} className="hero-facts hero-rise mt-10 grid max-w-[560px] grid-cols-2 gap-4 border-t border-line pt-5 sm:grid-cols-3">
             <div>
               <dt className="sr-only">{g.hero.years}</dt>
               <dd className="display text-3xl sm:text-4xl">8+</dd>
@@ -118,7 +118,7 @@ export default function Hero() {
               <dd className="display text-3xl sm:text-4xl">50+</dd>
               <dd className="label mt-1.5">{g.hero.projects}</dd>
             </div>
-            <div className="flex flex-col justify-end">
+            <div className="col-span-2 flex flex-col justify-end sm:col-span-1">
               <dt className="sr-only">{t.ui.location}</dt>
               <dd className="flex items-center gap-2 text-[14px] font-semibold text-text">
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />

@@ -3,7 +3,7 @@ title: "Kontextové okno a context engineering: čo AI v skutočnosti „vidí�
 description: "Čo AI v skutočnosti vidí? Ako kontextové okno, tokeny, pamäť a context engineering určujú, s čím môže AI aplikácia pracovať."
 tags: [ai, context-window, context-engineering, llm, agents]
 date: 2026-10-25 08:00
-image: /articles/context-window-and-context-engineering/share.jpg
+image: /articles/context-window-and-context-engineering/share-sk.jpg
 ---
 
 ## Čo AI „vidí“?

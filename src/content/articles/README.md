@@ -34,6 +34,11 @@ draft: true
   it, the site's general card (`public/og.png`) is used. The Hungarian version can
   have its own (`share-hu.jpg`, set in `hu.md`); if `hu.md` has none, it uses the
   English one.
+- `cover` is an optional photo for the site's own pages: the front page, the
+  archive and the top of the article. Use a picture with no text in it (the share
+  picture has the title printed on it, so it is not shown on the site). Landscape,
+  at least 1600 px wide, saved as `public/articles/<slug>/photo.jpg`. Without it,
+  the article is listed as text only.
 - `draft: true` shows the article in `npm run dev` only. Remove it to publish.
 
 The body is ordinary Markdown: `##` headings, lists, links, **bold**, `code`,

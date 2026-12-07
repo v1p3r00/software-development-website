@@ -3,7 +3,7 @@ title: "Čo je AI agent a čím sa líši od chatbota?"
 description: "AI agenti nielen konverzujú. Ako z AI robia model, uvažovanie, nástroje, pamäť a akčná slučka systém, ktorý dokáže dokončiť skutočné úlohy."
 tags: [ai-agent, chatbot, ai, automation, business]
 date: 2026-10-26 08:00
-image: /articles/what-is-an-ai-agent/share.jpg
+image: /articles/what-is-an-ai-agent/share-sk.jpg
 ---
 
 ## Chatbot odpovedá. AI agent veci vybaví.

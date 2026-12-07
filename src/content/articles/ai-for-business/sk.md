@@ -3,7 +3,7 @@ title: "Umelá inteligencia vo firme: príležitosti, riziká a zakázané použ
 description: Kde prináša AI firme skutočnú hodnotu a kde sa nesmie použiť. Praktické príklady, zakázané praktiky podľa AI Act a riziká v oblasti ochrany údajov.
 date: 2026-09-30 17:05
 tags: [artificial intelligence, ai act, automation, data protection, digitalisation]
-image: /articles/ai-for-business/share.jpg
+image: /articles/ai-for-business/share-sk.jpg
 ---
 
 Umelá inteligencia už dávno nie je technológia len pre veľké korporácie. Pribúda nástrojov, ktoré si aj menšia firma dokáže zapojiť do každodennej prevádzky.

@@ -45,12 +45,15 @@ export default function NewsHome() {
     if (PORTFOLIO_SECTIONS.has(id)) navigate(`${lp(PORTFOLIO)}#${id}`, { replace: true });
   }, [navigate, lp]);
 
-  const { lead, seconds, news, latest, byRubric, picks } = useMemo(() => {
+  const { lead, seconds, more, news, latest, byRubric, picks } = useMemo(() => {
     const features = listed.filter((a) => !isNews(a));
     const withImage = features.filter((a) => imageOf(a, lang));
     const lead = withImage[0] ?? features[0];
-    const seconds = withImage.filter((a) => a !== lead).slice(0, 2);
-    const used = new Set<Article>([lead, ...seconds].filter(Boolean));
+    // features with a photo first, then the newest ones
+    const seconds = [...withImage, ...features].filter((a, i, all) => a !== lead && all.indexOf(a) === i).slice(0, 2);
+    // three more headlines under the lead story
+    const more = features.filter((a) => a !== lead && !seconds.includes(a)).slice(0, 3);
+    const used = new Set<Article>([lead, ...seconds, ...more].filter(Boolean));
     const news = listed.filter(isNews).slice(0, 8);
     const latest = listed.slice(0, 10);
     const byRubric = RUBRICS.filter((r) => r !== 'news').map((r) => ({
@@ -60,7 +63,7 @@ export default function NewsHome() {
     const picks = featuredArticleSlugs
       .map((s) => allArticles.find((a) => a.slug === s))
       .filter((a): a is Article => !!a && listed.includes(a));
-    return { lead, seconds, news, latest, byRubric, picks };
+    return { lead, seconds, more, news, latest, byRubric, picks };
   }, [listed, lang]);
 
   return (
@@ -75,7 +78,18 @@ export default function NewsHome() {
           {/* lead story and two features */}
           {lead && (
             <section aria-label={g.front.lead} className="nw-top grid grid-cols-1 gap-8 border-b border-line pb-8 md:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)]">
-              <Teaser article={lead} variant="lead" headingLevel={2} />
+              <div className="min-w-0">
+                <Teaser article={lead} variant="lead" headingLevel={2} />
+                {more.length > 0 && (
+                  <ul className="mt-7 grid grid-cols-1 border-t border-line sm:grid-cols-3 sm:gap-6 md:grid-cols-1 md:gap-0 xl:grid-cols-3 xl:gap-6">
+                    {more.map((a) => (
+                      <li key={a.slug} className="border-b border-line py-4 sm:border-b-0 md:border-b xl:border-b-0">
+                        <Teaser article={a} variant="line" />
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
               <div className="grid content-start gap-6 md:border-l md:border-line md:pl-8">
                 {seconds.map((a) => (
                   <Teaser key={a.slug} article={a} variant="feature" />

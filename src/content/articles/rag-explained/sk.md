@@ -3,7 +3,7 @@ title: "RAG zrozumiteľne: ako dať AI vaše vlastné znalosti?"
 description: "RAG umožňuje AI odpovedať na základe vašich vlastných dokumentov a dát. Ako funguje chunking, embeddingy, vektorové vyhľadávanie a grounding."
 tags: [ai, rag, embeddings, vectordatabase, llm]
 date: 2026-10-22 08:00
-image: /articles/rag-explained/share.jpg
+image: /articles/rag-explained/share-sk.jpg
 ---
 
 ## Čo ak AI nepozná vašu firmu?

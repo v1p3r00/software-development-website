@@ -3,7 +3,7 @@ title: "LLM zrozumiteľne: ako vlastne funguje veľký jazykový model?"
 description: "Praktické vysvetlenie tokenov, tréningu, inferencie, kontextového okna, teploty a halucinácií – bez zbytočného AI žargónu."
 tags: [ai, llm, machine-learning, chatbots, technology]
 date: 2026-10-18 08:00
-image: /articles/llms-explained/share.jpg
+image: /articles/llms-explained/share-sk.jpg
 ---
 
 ## Čo sa deje, keď sa AI na niečo opýtate?

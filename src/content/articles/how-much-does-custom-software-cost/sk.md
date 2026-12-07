@@ -3,7 +3,7 @@ title: "Koľko stojí softvér na mieru? Od čoho závisí cena?"
 description: "Koľko stojí softvér na mieru? Zistite, čo ovplyvňuje cenu, s akými nákladmi treba počítať a ako MVP znižuje riziko projektu."
 tags: [custom-software, software-development, development-cost, mvp, digitalisation]
 date: 2026-10-15 08:00
-image: /articles/how-much-does-custom-software-cost/share.jpg
+image: /articles/how-much-does-custom-software-cost/share-sk.jpg
 ---
 
 ## Softvér na mieru nemá jednu cenu

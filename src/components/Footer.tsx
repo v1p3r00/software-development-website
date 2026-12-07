@@ -1,161 +1,136 @@
+import { Link } from 'react-router-dom';
 import { useI18n } from '../i18n';
+import { useGrowth } from '../i18n/growth';
 import { useGoToSection } from '../hooks/useGoToSection';
 import { site } from '../data/site';
-import { Link } from 'react-router-dom';
-import { usePageTransition } from '../lib/pageTransition';
-import { ArticlesPage } from '../pages/lazy';
-import { useCursorPref } from '../hooks/useCursorPref';
+import { RUBRICS } from '../data/news';
 import { featuredIndustries } from '../data/industries';
+import { useCursorPref } from '../hooks/useCursorPref';
+import { PORTFOLIO } from '../lib/routes';
+import { useRubricName } from './news/Teaser';
+import LogoMark from './news/LogoMark';
 
+function Column({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <div>
+      <h2 className="mb-3 border-t-2 border-text pt-2 text-[12.5px] font-semibold uppercase tracking-[0.08em] text-text">{title}</h2>
+      <ul className="space-y-2 text-[14.5px]">{children}</ul>
+    </div>
+  );
+}
+
+const linkCls = 'text-muted transition-colors hover:text-accent';
+
+/** Newspaper footer: masthead, the rubrics, the portfolio sections, the free tools and the industry pages. */
 export default function Footer() {
   const { t, lp, lang } = useI18n();
-  const { link } = usePageTransition();
-  const year = new Date().getFullYear();
+  const g = useGrowth();
+  const rubricName = useRubricName();
   const goTo = useGoToSection();
   const [cursorFx, setCursorFx] = useCursorPref();
+  const year = new Date().getFullYear();
+
+  const portfolio: [string, string][] = [
+    ['projects', g.nav.work],
+    ['services', t.nav.services],
+    ['interactive', t.nav.labs],
+    ['about', t.nav.about],
+    ['contact', t.nav.contact],
+  ];
+  const tools: [string, string][] = [
+    ['/website-check/', g.nav.websiteCheck],
+    ['/interview/', t.nav.interview],
+    ['/cv-maker/', t.palette.goCv],
+    ['/course/', t.palette.goCourse],
+  ];
 
   return (
-    <footer className="site-footer relative border-t border-line">
-      <div className="mx-auto w-full max-w-[1500px] px-5 py-10 sm:px-8 lg:px-12">
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-start lg:justify-between">
-          <div className="flex items-start gap-4">
-            <span className="relative grid h-10 w-10 place-items-center border border-line-strong font-display text-lg font-extrabold leading-none">
-              DM
-              <span className="absolute -bottom-px -right-px h-1.5 w-1.5 bg-accent" />
+    <footer className="site-footer relative mt-10 border-t-4 border-text bg-surface2">
+      <div className="mx-auto w-full max-w-[1320px] px-4 py-10 sm:px-6 lg:px-8">
+        <div className="flex flex-col gap-4 border-b border-line pb-8 sm:flex-row sm:items-end sm:justify-between">
+          <Link to={lp('/')} className="flex items-center gap-3" aria-label={site.domain}>
+            <LogoMark className="h-11 w-11" />
+            <span className="font-serif text-[1.7rem] font-bold leading-none tracking-[-0.02em] text-text">
+              SoftwareDevelopment<span className="text-accent">.hu</span>
             </span>
-            <div>
-              <div className="font-mono text-[12.5px] uppercase tracking-tech text-text">{t.ui.fullName}</div>
-              <div className="label mt-1">{t.ui.roleLine}</div>
-              <p className="mt-3 max-w-[38ch] text-[13px] leading-relaxed text-muted">{t.footer.tagline}</p>
-            </div>
-          </div>
-
-          <nav aria-label="Footer" className="site-footer-nav flex flex-wrap gap-x-6 gap-y-2">
-            {[
-              ['home', t.nav.home],
-              ['interactive', t.nav.labs],
-              ['projects', t.nav.projects],
-              ['services', t.nav.services],
-              ['stack', t.nav.capabilities],
-              ['about', t.nav.about],
-              ['contact', t.nav.contact],
-            ].map(([id, label]) => (
-              <a
-                key={id}
-                href={`#${id}`}
-                onClick={goTo(id)}
-                data-cursor="follow"
-                className="flink"
-              >
-                {label}
-              </a>
-            ))}
-            <Link
-              to={lp('/articles/')}
-              onClick={link(lp('/articles/'), 'slide', { prepare: ArticlesPage.preload })}
-              data-cursor="follow"
-              className="flink"
-            >
-              {t.nav.articles}
-            </Link>
-            <Link
-              to={lp('/interview/')}
-              data-cursor="follow"
-              className="flink"
-            >
-              {t.nav.interview}
-            </Link>
-            <Link
-              to={lp('/cv-maker/')}
-              data-cursor="follow"
-              className="flink"
-            >
-              {t.palette.goCv}
-            </Link>
-            <Link
-              to={lp('/course/')}
-              data-cursor="follow"
-              className="flink"
-            >
-              {t.palette.goCourse}
-            </Link>
-            <Link
-              to={lp('/website-check/')}
-              data-cursor="follow"
-              className="font-mono text-2xs uppercase tracking-tech text-accent transition-colors hover:text-text"
-            >
-              {{ en: 'Free website check', hu: 'Ingyenes weboldal-ellenőrzés', sk: 'Bezplatná kontrola webu' }[lang]}
-            </Link>
-            {featuredIndustries.map((ind) => (
-              <Link
-                key={ind.slug}
-                to={lp(`/industries/${ind.slug}/`)}
-                data-cursor="follow"
-                className="flink"
-              >
-                {ind.nav[lang]}
-              </Link>
-            ))}
-            <Link
-              to={lp('/industries/')}
-              data-cursor="follow"
-              className="font-mono text-2xs uppercase tracking-tech text-text transition-colors hover:text-accent"
-            >
-              {{ en: 'All industries', hu: 'Összes iparág', sk: 'Všetky odvetvia' }[lang]} →
-            </Link>
-          </nav>
-
-          <div className="flex gap-2">
-            {site.links.map((l) => (
-              <a
-                key={l.label}
-                href={l.href}
-                target={l.href.startsWith('http') ? '_blank' : undefined}
-                rel="noreferrer"
-                aria-label={l.label}
-                data-cursor="follow"
-                className="grid h-9 w-9 place-items-center border border-line font-mono text-2xs tracking-tech text-muted transition-colors hover:border-accent hover:text-accent"
-              >
-                {l.short}
-              </a>
-            ))}
-            {site.showEffectsPatreon && (
-              <a
-                href={`${site.patreon}?utm_source=site-footer&utm_medium=referral&utm_campaign=effects-pack`}
-                target="_blank"
-                rel="noreferrer"
-                aria-label="Patreon"
-                data-cursor="follow"
-                className="grid h-9 w-9 place-items-center border border-line font-mono text-2xs tracking-tech text-muted transition-colors hover:border-accent hover:text-accent"
-              >
-                PA
-              </a>
-            )}
-          </div>
+          </Link>
+          <p className="max-w-[52ch] text-[14px] leading-relaxed text-muted sm:text-right">
+            {g.front.tagline}. {g.footer.editor}
+          </p>
         </div>
 
-        <div className="site-footer-ticks ticks-x mt-10 h-2 opacity-30" aria-hidden />
+        <div className="grid grid-cols-2 gap-x-6 gap-y-8 py-8 md:grid-cols-4">
+          <Column title={g.footer.rubrics}>
+            {RUBRICS.map((r) => (
+              <li key={r}>
+                <Link to={`${lp('/articles/')}?topic=${r}`} className={linkCls}>
+                  {rubricName(r)}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link to={lp('/articles/')} className={linkCls}>
+                {g.front.archive}
+              </Link>
+            </li>
+          </Column>
 
-        <div className="mt-4 flex flex-col gap-2 border-t border-line pt-4 font-mono text-2xs uppercase tracking-tech text-dim sm:flex-row sm:items-center sm:justify-between">
+          <Column title={g.footer.portfolio}>
+            {portfolio.map(([id, label]) => (
+              <li key={id}>
+                <a href={`${lp(PORTFOLIO)}#${id}`} onClick={goTo(id)} className={linkCls}>
+                  {label}
+                </a>
+              </li>
+            ))}
+          </Column>
+
+          <Column title={g.footer.tools}>
+            {tools.map(([to, label]) => (
+              <li key={to}>
+                <Link to={lp(to)} className={linkCls}>
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </Column>
+
+          <Column title={g.footer.industries}>
+            {featuredIndustries.map((ind) => (
+              <li key={ind.slug}>
+                <Link to={lp(`/industries/${ind.slug}/`)} className={linkCls}>
+                  {ind.nav[lang]}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link to={lp('/industries/')} className="font-semibold text-text transition-colors hover:text-accent">
+                {{ en: 'All industries', hu: 'Összes iparág', sk: 'Všetky odvetvia' }[lang]}
+              </Link>
+            </li>
+          </Column>
+        </div>
+
+        <div className="flex flex-col gap-3 border-t border-line pt-5 text-[13px] text-dim sm:flex-row sm:items-center sm:justify-between">
           <span>
             © {year} {t.ui.fullName}. {t.footer.rights}
           </span>
-          <span className="hidden sm:block">{t.footer.colophon}</span>
-          <span className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <button
-              type="button"
-              aria-pressed={cursorFx}
-              onClick={() => setCursorFx(!cursorFx)}
-              className="hidden uppercase transition-colors hover:text-accent lg:inline"
-            >
-              {t.ux.cursorFx}: <span className={cursorFx ? 'text-accent' : ''}>{cursorFx ? t.ux.cursorOn : t.ux.cursorOff}</span>
-            </button>
-            <a href={lp('/feed.xml')} className="transition-colors hover:text-accent">
+          <span className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <span className="text-muted">{g.footer.follow}:</span>
+            <a href={site.facebook} target="_blank" rel="noreferrer" className={linkCls}>
+              Facebook
+            </a>
+            {site.links.map((l) => (
+              <a key={l.label} href={l.href} target={l.href.startsWith('http') ? '_blank' : undefined} rel="noreferrer" className={linkCls}>
+                {l.label}
+              </a>
+            ))}
+            <a href={lp('/feed.xml')} className={linkCls}>
               RSS
             </a>
-            <span>
-              {site.version} / build {site.build}
-            </span>
+            <button type="button" aria-pressed={cursorFx} onClick={() => setCursorFx(!cursorFx)} className="hidden transition-colors hover:text-accent lg:inline">
+              {t.ux.cursorFx}: {cursorFx ? t.ux.cursorOn : t.ux.cursorOff}
+            </button>
           </span>
         </div>
       </div>

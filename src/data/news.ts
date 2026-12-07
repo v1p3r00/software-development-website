@@ -21,10 +21,10 @@ export function isNews(article: Article): boolean {
 
 export const rubricOf = (article: Article): Rubric => (isNews(article) ? 'news' : topicOf(article.slug));
 
-/** the share picture of the language shown, else another language's */
+/** the photo (`cover`) of the language shown, else another language's: never the share picture, which has the title printed on it */
 export function imageOf(article: Article, lang: Lang): string | undefined {
   const v = inLang(article, lang);
-  return v.image ?? article.versions.en?.image ?? article.versions.hu?.image ?? article.versions.sk?.image;
+  return v.cover ?? article.versions.en?.cover ?? article.versions.hu?.cover ?? article.versions.sk?.cover;
 }
 
 /** "08:00" when the article was published today (Budapest time), else null */

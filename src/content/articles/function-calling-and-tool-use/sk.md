@@ -3,7 +3,7 @@ title: "Function calling a tool use: ako môže AI používať API a databázy?"
 description: "Ako môžu AI systémy používať API, databázy a externé nástroje? Function calling a tool use na praktickom príklade, vrátane bezpečnostných zásad."
 tags: [function-calling, tool-use, ai-agent, api, mcp]
 date: 2026-11-02 08:00
-image: /articles/function-calling-and-tool-use/share.jpg
+image: /articles/function-calling-and-tool-use/share-sk.jpg
 ---
 
 ## Čo sa stane, keď AI dokáže viac než len odpovedať?

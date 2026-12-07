@@ -49,6 +49,8 @@ export interface GrowthCopy {
     open: string;
     others: string;
     illustration: string;
+    ctaTitle: string;
+    ctaText: string;
   };
   services: {
     subtitle: string;
@@ -108,6 +110,14 @@ export interface GrowthCopy {
     yesterday: string;
   };
   audience: { business: string; tech: string };
+  footer: {
+    rubrics: string;
+    portfolio: string;
+    tools: string;
+    industries: string;
+    follow: string;
+    editor: string;
+  };
   hub: {
     intro: string;
     featured: string;
@@ -200,6 +210,8 @@ const hu: GrowthCopy = {
     open: 'Az esettanulmány elolvasása',
     others: 'További esettanulmányok',
     illustration: 'Szemléltető ábra, nem ügyfélképernyő',
+    ctaTitle: 'Hasonló feladat előtt állsz?',
+    ctaText: 'Írd le pár mondatban, mi a helyzet. Megírom, hogyan kezdenék neki.',
   },
   services: {
     subtitle: 'Miben segítek',
@@ -265,6 +277,14 @@ const hu: GrowthCopy = {
     yesterday: 'tegnap',
   },
   audience: { business: 'Cégvezetőknek', tech: 'Technikai olvasóknak' },
+  footer: {
+    rubrics: 'Rovatok',
+    portfolio: 'Portfólió',
+    tools: 'Ingyenes eszközök',
+    industries: 'Iparágak',
+    follow: 'Kövesd',
+    editor: 'Írja és szerkeszti Mészáros Dávid, full-stack fejlesztő, Budapest.',
+  },
   hub: {
     intro:
       'Gyakorlati írások weboldalakról, egyedi szoftverekről és rendszerintegrációról. Az első három téma cégvezetőknek szól, az AI-témák technikai mélységben haladnak.',
@@ -328,7 +348,7 @@ const hu: GrowthCopy = {
 
 const en: GrowthCopy = {
   hero: {
-    eyebrow: 'Dávid Mészáros · Full-stack developer',
+    eyebrow: 'David Mészáros · Full-stack developer',
     title: ['Websites and business applications,', 'from design to launch.'],
     intro:
       'I design and build company websites, customer portals and custom internal systems. I take care of both the interface and the system behind it.',
@@ -374,6 +394,8 @@ const en: GrowthCopy = {
     open: 'Read the case study',
     others: 'More case studies',
     illustration: 'Illustration, not a client screen',
+    ctaTitle: 'Facing a similar task?',
+    ctaText: 'Describe the situation in a few sentences. I will tell you how I would start.',
   },
   services: {
     subtitle: 'How I can help',
@@ -401,7 +423,7 @@ const en: GrowthCopy = {
     devText: 'Free tools for learning, interview practice and writing a CV.',
     tools: 'Free tools for businesses',
     toolsText: 'A quick check and industry examples to help you think about your own site.',
-    seoTitle: 'Demos and free tools: web, 3D and developer projects | Dávid Mészáros',
+    seoTitle: 'Demos and free tools: web, 3D and developer projects | David Mészáros',
     seoDescription:
       'Demos you can try in the browser: landing pages, before and after website redesigns, 3D configurators, plus a free developer course, interview practice and a CV maker.',
   },
@@ -439,6 +461,14 @@ const en: GrowthCopy = {
     yesterday: 'yesterday',
   },
   audience: { business: 'For business owners', tech: 'For technical readers' },
+  footer: {
+    rubrics: 'Sections',
+    portfolio: 'Portfolio',
+    tools: 'Free tools',
+    industries: 'Industries',
+    follow: 'Follow',
+    editor: 'Written and edited by David Mészáros, full-stack developer, Budapest.',
+  },
   hub: {
     intro:
       'Practical writing about websites, custom software and system integration. The first three topics are for business owners, the AI topic goes into technical depth.',
@@ -502,7 +532,7 @@ const en: GrowthCopy = {
 
 const sk: GrowthCopy = {
   hero: {
-    eyebrow: 'Dávid Mészáros · Full-stack vývojár',
+    eyebrow: 'David Mészáros · Full-stack vývojár',
     title: ['Weby a biznis aplikácie,', 'od návrhu po spustenie.'],
     intro:
       'Navrhujem a vyvíjam firemné weby, zákaznícke portály a interné systémy na mieru. Mám pod kontrolou rozhranie aj systém, ktorý za ním beží.',
@@ -548,6 +578,8 @@ const sk: GrowthCopy = {
     open: 'Prečítať prípadovú štúdiu',
     others: 'Ďalšie prípadové štúdie',
     illustration: 'Ilustračná schéma, nie obrazovka klienta',
+    ctaTitle: 'Stojíte pred podobnou úlohou?',
+    ctaText: 'Opíšte situáciu v pár vetách. Napíšem vám, ako by som začal.',
   },
   services: {
     subtitle: 'S čím pomôžem',
@@ -575,7 +607,7 @@ const sk: GrowthCopy = {
     devText: 'Bezplatné nástroje na učenie, prípravu na pohovor a písanie životopisu.',
     tools: 'Bezplatné nástroje pre firmy',
     toolsText: 'Rýchla kontrola a príklady z odvetví, ktoré pomôžu premyslieť váš vlastný web.',
-    seoTitle: 'Ukážky a bezplatné nástroje: webové, 3D a vývojárske projekty | Dávid Mészáros',
+    seoTitle: 'Ukážky a bezplatné nástroje: webové, 3D a vývojárske projekty | David Mészáros',
     seoDescription:
       'Ukážky na vyskúšanie v prehliadači: landing pages, redizajn webov pred a po, 3D konfigurátory, k tomu bezplatný kurz pre vývojárov, tréning pohovorov a tvorca životopisu.',
   },
@@ -613,6 +645,14 @@ const sk: GrowthCopy = {
     yesterday: 'včera',
   },
   audience: { business: 'Pre majiteľov firiem', tech: 'Pre technických čitateľov' },
+  footer: {
+    rubrics: 'Rubriky',
+    portfolio: 'Portfólio',
+    tools: 'Nástroje zadarmo',
+    industries: 'Odvetvia',
+    follow: 'Sledujte',
+    editor: 'Píše a redaguje David Mészáros, full-stack vývojár, Budapešť.',
+  },
   hub: {
     intro:
       'Praktické texty o weboch, softvéri na mieru a integrácii systémov. Prvé tri témy sú pre majiteľov firiem, téma AI ide do technickej hĺbky.',

@@ -3,7 +3,7 @@ title: "Cloud, alebo vlastný server? Čo sa firme oplatí viac?"
 description: "Zdieľaný hosting, VPS, cloud alebo vlastný server? Praktický sprievodca výberom správnej infraštruktúry pre vašu firmu."
 tags: [cloud, server, hosting, vps, digitalisation]
 date: 2026-10-14 08:00
-image: /articles/cloud-or-own-server/share.jpg
+image: /articles/cloud-or-own-server/share-sk.jpg
 ---
 
 Keď firma potrebuje web, e-shop alebo vlastný podnikový systém, skôr či neskôr príde na rad jedna otázka:

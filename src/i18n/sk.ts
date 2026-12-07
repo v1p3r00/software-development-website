@@ -317,9 +317,9 @@ export const sk: Dict = {
   },
 
   seo: {
-    frontTitle: 'Správy a analýzy o weboch, softvéri na mieru a AI | Dávid Mészáros',
+    frontTitle: 'Správy a analýzy o weboch, softvéri na mieru a AI | David Mészáros',
     frontDescription:
-      'Správy a praktické analýzy o weboch, vývoji softvéru na mieru, integrácii systémov a umelej inteligencii. Píše budapeštiansky full-stack vývojár Dávid Mészáros.',
+      'Správy a praktické analýzy o weboch, vývoji softvéru na mieru, integrácii systémov a umelej inteligencii. Píše budapeštiansky full-stack vývojár David Mészáros.',
     homeTitle: 'Tvorba webových stránok a webových aplikácií — David Mészáros',
     homeDescription:
       'Tvorba webových stránok a vývoj webových aplikácií na mieru: rýchle firemné weby pre mobil, e-shopy a webové systémy od návrhu až po spustenie.',

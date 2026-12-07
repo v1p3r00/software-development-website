@@ -13,22 +13,14 @@ import { labFor, labs } from '../data/labs';
 import { isLandingStage, readyLandings } from '../data/landings';
 import { Arrow, cx } from './ui';
 import { PORTFOLIO } from '../lib/routes';
+import LogoMark from './news/LogoMark';
 
 function Monogram({ compact }: { compact: boolean }) {
-  const goTo = useGoToSection();
   const { lp } = useI18n();
   return (
-    <a href={lp('/')} onClick={goTo('home')} data-cursor="follow" className="group flex shrink-0 items-center gap-3" aria-label={site.name}>
-      <span
-        className={cx(
-          'relative grid place-items-center border border-line-strong font-display font-extrabold leading-none transition-all duration-300 ease-tech',
-          compact ? 'h-8 w-8 text-sm' : 'h-10 w-10 text-lg',
-        )}
-      >
-        <span className="text-text transition-colors group-hover:text-accent">DM</span>
-        <span className="absolute -bottom-px -right-px h-1.5 w-1.5 bg-accent" />
-      </span>
-    </a>
+    <Link to={lp('/')} data-cursor="follow" className="group flex shrink-0 items-center gap-3" aria-label={site.name}>
+      <LogoMark className={cx('transition-all duration-300 ease-tech', compact ? 'h-8 w-8' : 'h-10 w-10')} />
+    </Link>
   );
 }
 

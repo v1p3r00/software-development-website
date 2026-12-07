@@ -14,6 +14,7 @@ import { PORTFOLIO } from '../../lib/routes';
 import { track } from '../../lib/track';
 import LanguageSwitcher from '../LanguageSwitcher';
 import { useRubricName } from './Teaser';
+import LogoMark from './LogoMark';
 import { cx } from '../ui';
 
 /** today's date on the site's clock, written out like a newspaper dateline */
@@ -29,12 +30,15 @@ function Dateline({ className = '' }: { className?: string }) {
 
 function Wordmark({ compact }: { compact: boolean }) {
   const { lp } = useI18n();
+  // on xl the rubrics share the row with the masthead, so it is a little smaller there
+  const size = compact ? 'text-[1.12rem] sm:text-[1.35rem]' : 'text-[1.12rem] sm:text-[1.9rem] xl:text-[1.5rem] 2xl:text-[1.9rem]';
   return (
-    <Link to={lp('/')} className="group flex shrink-0 items-baseline" aria-label={`${site.domain}: ${site.name}`}>
-      <span className={cx('font-serif font-bold leading-none tracking-[-0.02em] text-text transition-[font-size] duration-300', compact ? 'text-[1.2rem] sm:text-[1.35rem]' : 'text-[1.2rem] sm:text-[1.9rem]')}>
-        SoftwareDevelopment
+    <Link to={lp('/')} className="group flex shrink-0 items-center gap-2 sm:gap-3" aria-label={`${site.domain}: ${site.name}`}>
+      <LogoMark className={cx('transition-[width,height] duration-300', compact ? 'h-7 w-7 sm:h-8 sm:w-8' : 'h-7 w-7 sm:h-11 sm:w-11 xl:h-9 xl:w-9 2xl:h-11 2xl:w-11')} />
+      <span className="flex items-baseline">
+        <span className={cx('font-serif font-bold leading-none tracking-[-0.02em] text-text transition-[font-size] duration-300', size)}>SoftwareDevelopment</span>
+        <span className={cx('font-serif font-bold leading-none text-accent transition-[font-size] duration-300', size)}>.hu</span>
       </span>
-      <span className={cx('font-serif font-bold leading-none text-accent transition-[font-size] duration-300', compact ? 'text-[1.2rem] sm:text-[1.35rem]' : 'text-[1.2rem] sm:text-[1.9rem]')}>.hu</span>
     </Link>
   );
 }
@@ -97,7 +101,7 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
   return (
     <header ref={headerRef} style={{ viewTransitionName: 'site-header' }} className={cx('site-header news-header fixed inset-x-0 top-0 z-50 border-b border-line bg-bg/95 backdrop-blur-sm', compact && 'is-compact')}>
       {/* dateline bar: hidden once the page scrolls */}
-      <div className={cx('hidden overflow-hidden border-b border-line transition-[max-height,opacity] duration-300 md:block', compact ? 'max-h-0 opacity-0' : 'max-h-10 opacity-100')}>
+      <div className={cx('hidden overflow-hidden border-b border-line transition-[max-height,opacity] duration-300 xl:block', compact ? 'max-h-0 opacity-0' : 'max-h-10 opacity-100')}>
         <div className="mx-auto flex h-9 max-w-[1320px] items-center justify-between gap-4 px-4 text-[12.5px] text-muted sm:px-6 lg:px-8">
           <div className="flex min-w-0 items-center gap-3">
             <Dateline className="shrink-0 capitalize text-text" />
@@ -138,8 +142,9 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
           <button type="button" onClick={toggle} aria-label={t.palette.theme} title={t.palette.theme} className="nh-icon max-sm:hidden">
             <ThemeIcon dark={theme === 'dark'} />
           </button>
-          <a href={`${lp(PORTFOLIO)}#contact`} onClick={contact('header')} className="nw-btn ml-2 hidden !min-h-[40px] sm:inline-flex">
-            {g.nav.cta}
+          <a href={`${lp(PORTFOLIO)}#contact`} onClick={contact('header')} className="nw-btn ml-2 !min-h-[40px] max-sm:!hidden">
+            <span className="xl:hidden 2xl:inline">{g.nav.cta}</span>
+            <span className="hidden xl:inline 2xl:hidden">{g.nav.ctaShort}</span>
           </a>
           <button
             type="button"

@@ -315,9 +315,9 @@ export const en = {
   },
 
   seo: {
-    frontTitle: 'Software development news and analysis: websites, custom software and AI | Dávid Mészáros',
+    frontTitle: 'Software development news and analysis: websites, custom software and AI | David Mészáros',
     frontDescription:
-      'News and practical analysis on websites, custom software, system integration and artificial intelligence, written by Budapest full-stack developer Dávid Mészáros.',
+      'News and practical analysis on websites, custom software, system integration and artificial intelligence, written by Budapest full-stack developer David Mészáros.',
     homeTitle: 'Website & Web App Development — David Mészáros, Budapest',
     homeDescription:
       'Website and web app development in Budapest: fast, mobile-first business websites, webshops and custom web applications, designed and built end to end.',

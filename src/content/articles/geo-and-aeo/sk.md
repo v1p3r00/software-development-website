@@ -3,7 +3,7 @@ title: "GEO a AEO: ako sa môže váš web objaviť v odpovediach AI?"
 description: "GEO, AEO a AI Search zrozumiteľne: čo pomáha webu objaviť sa v odpovediach AI, čo zostáva neisté a ktorým mýtom o SEO neveriť."
 tags: [geo, aeo, ai-search, seo, ai]
 date: 2026-11-05 08:00
-image: /articles/geo-and-aeo/share.jpg
+image: /articles/geo-and-aeo/share-sk.jpg
 ---
 
 ## Vyhľadávanie sa mení z odkazov na odpovede

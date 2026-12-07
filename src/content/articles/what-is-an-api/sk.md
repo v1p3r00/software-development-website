@@ -3,7 +3,7 @@ title: "Čo je API a prečo je dôležité pre vašu firmu?"
 description: "API prepája váš web s platbami, fakturáciou, CRM a doručovaním. Prečo na tom záleží, keď vyberáte firemný softvér."
 tags: [api, integration, automation, digitalisation, web-development]
 date: 2026-10-10 08:00
-image: /articles/what-is-an-api/share.jpg
+image: /articles/what-is-an-api/share-sk.jpg
 ---
 
 ## API nie je len vývojársky pojem

@@ -3,7 +3,7 @@ title: "Ako prepojiť dva samostatné firemné systémy?"
 description: "API, webhooky, middleware, Zapier, Make alebo vývoj na mieru? Praktický sprievodca prepájaním samostatných firemných systémov."
 tags: [api, webhook, automation, integration, business]
 date: 2026-10-11 08:00
-image: /articles/how-to-connect-two-business-systems/share.jpg
+image: /articles/how-to-connect-two-business-systems/share-sk.jpg
 ---
 
 Predstavte si, že prevádzkujete internetový obchod, CRM a fakturačný systém.
