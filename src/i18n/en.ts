@@ -315,15 +315,15 @@ export const en = {
   },
 
   seo: {
-    frontTitle: 'Software development news and analysis: websites, custom software and AI | David Mészáros',
+    frontTitle: 'SoftwareDevelopment.hu: IT news on software, AI, hardware, games and security',
     frontDescription:
-      'News and practical analysis on websites, custom software, system integration and artificial intelligence, written by Budapest full-stack developer David Mészáros.',
+      'IT news every day on software, AI, hardware, games, security and open source, plus practical analysis on websites and custom software. Edited by David Mészáros, Budapest.',
     homeTitle: 'Website & Web App Development — David Mészáros, Budapest',
     homeDescription:
       'Website and web app development in Budapest: fast, mobile-first business websites, webshops and custom web applications, designed and built end to end.',
-    articlesTitle: 'Articles on website & web app development — David Mészáros',
+    articlesTitle: 'All articles and news | SoftwareDevelopment.hu',
     articlesDescription:
-      'Practical notes on website and web app development: planning, costs, speed, SEO, architecture and lessons from real projects.',
+      'Every news brief and article on SoftwareDevelopment.hu, newest first: software, AI, hardware, games, security, Linux and web development.',
     interviewTitle: 'Technical Interview Simulator — David Mészáros',
     interviewDescription:
       'Free technical interview practice for software engineers: realistic questions with explanations, scored by level and topic.',

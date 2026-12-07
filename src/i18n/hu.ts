@@ -326,15 +326,15 @@ export const hu: Dict = {
   },
 
   seo: {
-    frontTitle: 'Hírek és elemzések weboldalakról, egyedi szoftverekről és AI-ról | Mészáros Dávid',
+    frontTitle: 'SoftwareDevelopment.hu: IT hírek szoftverről, AI-ról, hardverről, játékokról és biztonságról',
     frontDescription:
-      'Hírek és gyakorlati elemzések weboldalakról, egyedi szoftverfejlesztésről, rendszerintegrációról és mesterséges intelligenciáról. Írja Mészáros Dávid budapesti full-stack fejlesztő.',
+      'IT hírek minden nap szoftverről, AI-ról, hardverről, játékokról, biztonságról és nyílt forrású programokról, valamint gyakorlati elemzések weboldalakról és egyedi szoftverekről. Szerkeszti Mészáros Dávid, Budapest.',
     homeTitle: 'Weboldal-készítés és webalkalmazás-fejlesztés — Mészáros Dávid',
     homeDescription:
       'Weboldal-készítés és egyedi webalkalmazás-fejlesztés Budapesten: gyors, mobilbarát céges weboldalak, webshopok és webes rendszerek, tervezéstől az élesítésig.',
-    articlesTitle: 'Cikkek weboldal-készítésről és webalkalmazás-fejlesztésről — Mészáros Dávid',
+    articlesTitle: 'Minden cikk és hír | SoftwareDevelopment.hu',
     articlesDescription:
-      'Gyakorlati írások weboldal-készítésről és webalkalmazás-fejlesztésről: tervezés, költségek, sebesség, SEO, architektúra és tanulságok valós projektekből.',
+      'A SoftwareDevelopment.hu összes híre és cikke, a legújabbal kezdve: szoftver, AI, hardver, játékok, biztonság, Linux és webfejlesztés.',
     interviewTitle: 'Technikai interjú szimulátor — Mészáros Dávid',
     interviewDescription:
       'Ingyenes technikai interjú gyakorlás fejlesztőknek: valósághű kérdések magyarázattal, szint és témakör szerinti kiértékeléssel.',

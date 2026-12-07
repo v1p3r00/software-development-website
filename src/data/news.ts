@@ -71,7 +71,7 @@ export interface Cover {
 }
 
 /** `/articles/x/cover.webp` → "…/cover-640.webp 640w, …/cover.webp 1280w" */
-const srcSetOf = (src: string) => (/\/cover\.(webp|jpg)$/.test(src) ? `${src.replace(/cover\.(\w+)$/, 'cover-640.$1')} 640w, ${src} 1280w` : undefined);
+export const srcSetOf = (src: string) => (/\/cover\.(webp|jpg)$/.test(src) ? `${src.replace(/cover\.(\w+)$/, 'cover-640.$1')} 640w, ${src} 1280w` : undefined);
 
 /**
  * The photo of an article (`cover` in the frontmatter) in the language shown, else another

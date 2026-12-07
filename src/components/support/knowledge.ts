@@ -3,7 +3,7 @@ import { LANGS, projects } from '../../data/projects';
 import { services } from '../../data/services';
 import { labs } from '../../data/labs';
 import { readyLandings } from '../../data/landings';
-import { listedArticles, inLang } from '../../data/articles';
+import type { Card } from '../../data/pageData';
 import { technologies } from '../../data/technologies';
 import { tracks } from '../../data/interview/tracks';
 import { modules } from '../../data/courseSyllabus';
@@ -244,6 +244,13 @@ const CASES = [
 ];
 
 let cache: Partial<Record<Lang, Item[]>> = {};
+
+/** the long-form articles, per language: loaded from the search index when the chat opens */
+const articleCards: Partial<Record<Lang, Card[]>> = {};
+export function setArticles(lang: Lang, cards: Card[]) {
+  articleCards[lang] = cards.filter((c) => !c.news);
+  delete cache[lang];
+}
 /** how specific each word is: words found in many items count for less */
 const idf: Partial<Record<Lang, Map<string, number>>> = {};
 
@@ -374,26 +381,18 @@ export function knowledge(lang: Lang): Item[] {
     });
   }
 
-  for (const a of listedArticles()) {
-    const v = a.versions[lang] ?? inLang(a, lang);
-    if (!v) continue;
+  for (const a of articleCards[lang] ?? []) {
     const words = new Map<string, number>();
-    addWords(words, v.title, 2.2);
-    for (const t of v.tags) addWords(words, t, 2);
-    addWords(words, v.description, 0.8);
-    // the other languages' titles help a query in one language find an article written only in another
-    for (const l of LANGS) {
-      const other = l === lang ? undefined : a.versions[l];
-      if (other) addWords(words, other.title, 1.2);
-    }
+    addWords(words, a.title, 2.2);
+    addWords(words, a.description, 0.8);
     items.push({
       id: `article:${a.slug}`,
       kind: 'article',
-      title: v.title,
-      text: v.description,
-      meta: `${tag({ en: 'ARTICLE', hu: 'CIKK', sk: 'ČLÁNOK' })} · ${v.minutes} MIN`,
+      title: a.title,
+      text: a.description,
+      meta: `${tag({ en: 'ARTICLE', hu: 'CIKK', sk: 'ČLÁNOK' })} · ${a.minutes} MIN`,
       path: `/articles/${a.slug}/`,
-      image: v.image,
+      image: a.cover,
       words,
     });
   }

@@ -1,5 +1,7 @@
 import { createElement, lazy, useState } from 'react';
 import type { ComponentType } from 'react';
+import { stripLang } from '../i18n/paths';
+import { parseArticlePath, parseListPath } from '../lib/routes';
 
 /**
  * React.lazy with a preload(): once preloaded, the page renders straight away
@@ -22,11 +24,15 @@ function lazyPage(load: () => Promise<{ default: ComponentType }>) {
   return Object.assign(Page, { preload });
 }
 
+// the news front page and the portfolio
+export const NewsHomePage = lazyPage(() => import('./NewsHome'));
+export const HomePage = lazyPage(() => import('./Home'));
 // the case-study pages
 export const ProjectDetailPage = lazyPage(() => import('./ProjectDetail'));
-// the article pages (and the Markdown renderer) load only when visited
+// the rubric pages and the archive, an article, and the search
 export const ArticlesPage = lazyPage(() => import('./Articles'));
 export const ArticlePage = lazyPage(() => import('./Article'));
+export const SearchPage = lazyPage(() => import('./Search'));
 // the interview simulator and its question sets
 export const InterviewPage = lazyPage(() => import('./Interview'));
 export const InterviewTrackPage = lazyPage(() => import('./InterviewTrack'));
@@ -62,4 +68,50 @@ export const labPreload: Record<string, () => Promise<void>> = {
   garage: GarageDesignerPage.preload,
   shirt: ShirtDesignerPage.preload,
   camera: CameraStudyPage.preload,
+};
+
+type Page = { preload: () => Promise<void> };
+
+/** the page component of an address, by the first part of its path, and its source file in src/pages */
+const BY_PREFIX: [RegExp, Page, string][] = [
+  [/^\/$/, NewsHomePage, 'NewsHome'],
+  [/^\/portfolio\b/, HomePage, 'Home'],
+  [/^\/search\b/, SearchPage, 'Search'],
+  [/^\/project\//, ProjectDetailPage, 'ProjectDetail'],
+  [/^\/interview\/[^/]+/, InterviewTrackPage, 'InterviewTrack'],
+  [/^\/interview\b/, InterviewPage, 'Interview'],
+  [/^\/cv-maker\b/, CvMakerPage, 'CvMaker'],
+  [/^\/course\/[^/]+/, CourseLessonPage, 'CourseLesson'],
+  [/^\/course\b/, CoursePage, 'Course'],
+  [/^\/modernization\b/, ModernizationPage, 'Modernization'],
+  [/^\/landing-pages\/[^/]+/, LandingStagePage, 'LandingStage'],
+  [/^\/landing-pages\b/, LandingPagesPage, 'LandingPages'],
+  [/^\/website-check\b/, WebsiteCheckPage, 'WebsiteCheck'],
+  [/^\/industries\b/, IndustryPage, 'Industry'],
+  [/^\/garage-designer\b/, GarageDesignerPage, 'GarageDesigner'],
+  [/^\/shirt-designer\b/, ShirtDesignerPage, 'ShirtDesigner'],
+  [/^\/camera-study\b/, CameraStudyPage, 'CameraStudy'],
+  [/^\/effects\b/, EffectsPage, 'Effects'],
+];
+
+function routeOf(url: string): [Page, string] | null {
+  const bare = stripLang(url.split(/[?#]/)[0]);
+  if (parseListPath(bare)) return [ArticlesPage, 'Articles'];
+  if (parseArticlePath(bare)) return [ArticlePage, 'Article'];
+  const hit = BY_PREFIX.find(([re]) => re.test(bare));
+  return hit ? [hit[1], hit[2]] : null;
+}
+
+/**
+ * Loads the code of the page at an address (with or without the /hu, /sk prefix).
+ * The browser calls it before hydrating, so the prerendered page is picked up at once.
+ */
+export function preloadRoute(url: string): Promise<void> {
+  return routeOf(url)?.[0].preload() ?? Promise.resolve();
+}
+
+/** the source file of the page at an address (src/pages/Article.tsx), for the prerenderer's preload links */
+export const routeFile = (url: string) => {
+  const r = routeOf(url);
+  return r ? `src/pages/${r[1]}.tsx` : null;
 };

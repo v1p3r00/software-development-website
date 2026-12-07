@@ -3,8 +3,10 @@
  *
  * For each dist/**\/index.html the app is rendered for that address and the
  * markup goes into <div id="root">, so the first paint needs no JavaScript;
- * main.tsx then hydrates it. The stylesheet the page needs above the fold is
- * inlined and the full one loads without blocking the render.
+ * main.tsx then hydrates it. The page's data (the articles it shows, see
+ * src/data/pageData.ts) goes in as <script id="page-data">, and the page's own
+ * code is preloaded next to the main script. The stylesheet the page needs above
+ * the fold is inlined and the full one loads without blocking the render.
  *
  * A page that fails to render keeps its empty root and simply renders in the
  * browser, as before.
@@ -23,7 +25,35 @@ const storage = { getItem: () => null, setItem: noop, removeItem: noop };
 globalThis.localStorage ??= storage;
 globalThis.sessionStorage ??= storage;
 
-const { render } = await import(pathToFileURL(server).href);
+const { render, routeFile } = await import(pathToFileURL(server).href);
+
+// which files each page's code needs, from the browser build's manifest
+const manifestFile = path.join(dist, '.vite/manifest.json');
+const manifest = fs.existsSync(manifestFile) ? JSON.parse(fs.readFileSync(manifestFile, 'utf8')) : {};
+const closure = (key, seen = new Set()) => {
+  const entry = manifest[key];
+  if (!entry || seen.has(key)) return seen;
+  seen.add(key);
+  for (const k of entry.imports ?? []) closure(k, seen);
+  return seen;
+};
+const entryKey = Object.keys(manifest).find((k) => manifest[k].isEntry);
+const inEntry = entryKey ? closure(entryKey) : new Set();
+const preloadCache = new Map();
+/** <link rel="modulepreload"> for the page's own chunk and what it imports beyond the main script */
+function preloadLinks(url) {
+  const file = routeFile(url);
+  if (!file || !manifest[file]) return '';
+  let links = preloadCache.get(file);
+  if (links === undefined) {
+    links = [...closure(file)]
+      .filter((k) => !inEntry.has(k))
+      .map((k) => `<link rel="modulepreload" crossorigin href="/${manifest[k].file}">`)
+      .join('');
+    preloadCache.set(file, links);
+  }
+  return links;
+}
 
 let Beasties = null;
 try {
@@ -132,8 +162,10 @@ for (const file of pagesIn(dist)) {
   const html = fs.readFileSync(file, 'utf8');
   if (!html.includes('<div id="root"></div>')) continue;
   try {
-    const app = await render(url);
-    let out = html.replace('<div id="root"></div>', () => `<div id="root">${app}</div>`);
+    const { html: app, json } = await render(url);
+    let out = html
+      .replace('<div id="root"></div>', () => `<div id="root">${app}</div><script type="application/json" id="page-data">${json}</script>`)
+      .replace('</head>', () => `${preloadLinks(url)}</head>`);
     if (beasties) out = await inlineCritical(out);
     fs.writeFileSync(file, out);
     done++;
@@ -141,5 +173,7 @@ for (const file of pagesIn(dist)) {
     failed.push(`${url}: ${String(err?.message ?? err).split('\n')[0]}`);
   }
 }
+// the manifest was only for the preload links: it is not part of the site
+fs.rmSync(path.join(dist, '.vite'), { recursive: true, force: true });
 console.log(`[prerender] ${done} pages in ${((Date.now() - started) / 1000).toFixed(1)}s`);
 if (failed.length) console.warn(`[prerender] ${failed.length} left to the browser:\n  ${failed.slice(0, 20).join('\n  ')}`);

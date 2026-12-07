@@ -317,15 +317,15 @@ export const sk: Dict = {
   },
 
   seo: {
-    frontTitle: 'Správy a analýzy o weboch, softvéri na mieru a AI | David Mészáros',
+    frontTitle: 'SoftwareDevelopment.hu: IT správy o softvéri, AI, hardvéri, hrách a bezpečnosti',
     frontDescription:
-      'Správy a praktické analýzy o weboch, vývoji softvéru na mieru, integrácii systémov a umelej inteligencii. Píše budapeštiansky full-stack vývojár David Mészáros.',
+      'IT správy každý deň o softvéri, AI, hardvéri, hrách, bezpečnosti a open source, k tomu praktické analýzy o weboch a softvéri na mieru. Rediguje David Mészáros, Budapešť.',
     homeTitle: 'Tvorba webových stránok a webových aplikácií — David Mészáros',
     homeDescription:
       'Tvorba webových stránok a vývoj webových aplikácií na mieru: rýchle firemné weby pre mobil, e-shopy a webové systémy od návrhu až po spustenie.',
-    articlesTitle: 'Články o tvorbe webov a webových aplikácií — David Mészáros',
+    articlesTitle: 'Všetky články a správy | SoftwareDevelopment.hu',
     articlesDescription:
-      'Praktické poznámky o tvorbe webov a vývoji webových aplikácií: plánovanie, náklady, rýchlosť, SEO, architektúra a skúsenosti z reálnych projektov.',
+      'Všetky správy a články na SoftwareDevelopment.hu od najnovších: softvér, AI, hardvér, hry, bezpečnosť, Linux a vývoj webov.',
     interviewTitle: 'Simulátor technického pohovoru — David Mészáros',
     interviewDescription:
       'Bezplatná príprava na technický pohovor pre vývojárov: realistické otázky s vysvetlením, vyhodnotené podľa úrovne a témy.',

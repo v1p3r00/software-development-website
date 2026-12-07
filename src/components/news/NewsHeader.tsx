@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, useLocation, useSearchParams } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { useI18n } from '../../i18n';
 import { useGrowth } from '../../i18n/growth';
 import { stripLang } from '../../i18n/paths';
@@ -10,7 +10,8 @@ import { RUBRICS } from '../../data/news';
 import { LOCALE } from '../../data/articles';
 import { site } from '../../data/site';
 import { labs } from '../../data/labs';
-import { PORTFOLIO } from '../../lib/routes';
+import { PORTFOLIO, SEARCH, parseListPath, sectionPath } from '../../lib/routes';
+import { SearchPage } from '../../pages/lazy';
 import { track } from '../../lib/track';
 import LanguageSwitcher from '../LanguageSwitcher';
 import { useRubricName } from './Teaser';
@@ -56,13 +57,12 @@ const ThemeIcon = ({ dark }: { dark: boolean }) => (
  * and the rubric bar (front page, the news and topic rubrics, the portfolio and the
  * contact button). Interactive projects and landing pages keep their own header.
  */
-export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => void }) {
+export default function NewsHeader() {
   const { t, lp, lang } = useI18n();
   const g = useGrowth();
   const rubricName = useRubricName();
   const { theme, toggle } = useTheme();
   const { pathname } = useLocation();
-  const [params] = useSearchParams();
   const path = stripLang(pathname);
   const goTo = useGoToSection();
   const [compact, setCompact] = useState(false);
@@ -84,13 +84,14 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
     return () => document.removeEventListener('keydown', onKey);
   }, [open]);
 
-  const topic = path.startsWith('/articles') ? params.get('topic') : null;
+  // the rubric of the list being read
+  const topic = parseListPath(path)?.rubric ?? null;
   const onFront = path === '/';
   const onPortfolio = path.startsWith('/portfolio') || path.startsWith('/project');
 
   const rubricLinks = [
     { key: 'front', label: g.front.frontPage, to: lp('/'), on: onFront },
-    ...RUBRICS.map((r) => ({ key: r, label: rubricName(r, true), to: `${lp('/articles/')}?topic=${r}`, on: topic === r })),
+    ...RUBRICS.map((r) => ({ key: r, label: rubricName(r, true), to: lp(sectionPath(r)), on: topic === r })),
   ];
 
   const contact = (place: string) => (e: React.MouseEvent) => {
@@ -123,12 +124,13 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
 
 
         <div className="ml-auto flex shrink-0 items-center gap-1.5">
-          <button type="button" onClick={onOpenPalette} aria-label={t.ux.searchHint} title={t.ux.searchHint} className="nh-icon">
+          {/* the search page; ⌘K / Ctrl+K still opens the quick palette */}
+          <Link to={lp(SEARCH)} onMouseEnter={() => void SearchPage.preload()} onFocus={() => void SearchPage.preload()} aria-label={g.hub.searchTitle} title={`${g.hub.searchTitle} (${t.ux.searchHint})`} className="nh-icon">
             <svg viewBox="0 0 20 20" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
               <circle cx="8.5" cy="8.5" r="5.5" />
               <path d="m13 13 4.5 4.5" strokeLinecap="round" />
             </svg>
-          </button>
+          </Link>
           <button type="button" onClick={toggle} aria-label={t.palette.theme} title={t.palette.theme} className="nh-icon max-md:hidden">
             <ThemeIcon dark={theme === 'dark'} />
           </button>

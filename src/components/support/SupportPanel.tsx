@@ -13,7 +13,8 @@ import { TEXT } from './text';
 import type { Text } from './text';
 import { faqs, popular } from './faq';
 import type { Next } from './faq';
-import { byKind, faqItem, itemById, search, tokens } from './knowledge';
+import { byKind, faqItem, itemById, search, setArticles, tokens } from './knowledge';
+import { loadSearchIndex } from '../../data/searchIndex';
 import type { Item } from './knowledge';
 import { PORTFOLIO } from '../../lib/routes';
 
@@ -112,6 +113,21 @@ const textSteps: Field[] = ['url', 'message', 'name', 'email', 'phone'];
 
 export default function SupportPanel({ open, onClose, request }: { open: boolean; onClose: () => void; request?: { n: number; interest?: string } | null }) {
   const { lang, lp } = useI18n();
+  // the articles the assistant can point to come from the search index, fetched once per language
+  const [, setArticlesReady] = useState(0);
+  useEffect(() => {
+    let live = true;
+    loadSearchIndex(lang).then(
+      (entries) => {
+        setArticles(lang, entries.map((e) => e.card));
+        if (live) setArticlesReady((n) => n + 1);
+      },
+      () => undefined,
+    );
+    return () => {
+      live = false;
+    };
+  }, [lang]);
   const T = TEXT[lang];
   const { pathname } = useLocation();
   const path = stripLang(pathname);

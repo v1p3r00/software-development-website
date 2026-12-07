@@ -96,6 +96,34 @@ export function isoDate(value: string) {
   return m[2] ? `${m[1]}T${m[2]}:00` : m[1];
 }
 
+/** the last Sunday of a month (0-based), as a UTC day number */
+const lastSunday = (year: number, month: number) => {
+  const d = new Date(Date.UTC(year, month + 1, 0));
+  return d.getUTCDate() - d.getUTCDay();
+};
+
+/**
+ * `2026-10-15 14:30` (Budapest time) → `2026-10-15T14:30:00+02:00`: a full timestamp with
+ * the offset of that day (CEST from the last Sunday of March, CET from the last Sunday of
+ * October), for structured data, feeds and the news sitemap.
+ */
+export function isoWithZone(value: string) {
+  const local = isoDate(value);
+  const m = /^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(local);
+  if (!m) return local;
+  const [y, mo, d, h = '00', mi = '00'] = m.slice(1);
+  const year = Number(y);
+  const month = Number(mo) - 1;
+  const day = Number(d);
+  const hour = Number(h);
+  // the switch happens at 02:00 local time in spring (03:00 in autumn): close enough at the hour
+  const summer =
+    (month > 2 && month < 9) ||
+    (month === 2 && (day > lastSunday(year, 2) || (day === lastSunday(year, 2) && hour >= 2))) ||
+    (month === 9 && (day < lastSunday(year, 9) || (day === lastSunday(year, 9) && hour < 3)));
+  return `${y}-${mo}-${d}T${h}:${mi}:00${summer ? '+02:00' : '+01:00'}`;
+}
+
 const siteClock = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Europe/Budapest',
   year: 'numeric',
