@@ -30,11 +30,12 @@ function Dateline({ className = '' }: { className?: string }) {
 
 function Wordmark({ compact }: { compact: boolean }) {
   const { lp } = useI18n();
-  // on xl the rubrics share the row with the masthead, so it is a little smaller there
-  const size = compact ? 'text-[1.12rem] sm:text-[1.35rem]' : 'text-[1.12rem] sm:text-[1.9rem] xl:text-[1.5rem] 2xl:text-[1.9rem]';
+  // the row also holds the search, theme, contact and menu buttons: on small phones the
+  // name scales with the screen, and it reaches full size only from lg, where all of them fit
+  const size = compact ? 'text-[clamp(0.8rem,4.1vw,1.12rem)] sm:text-[1.35rem]' : 'text-[clamp(0.8rem,4.1vw,1.12rem)] sm:text-[1.5rem] lg:text-[1.9rem]';
   return (
-    <Link to={lp('/')} className="group flex shrink-0 items-center gap-2 sm:gap-3" aria-label={`${site.domain}: ${site.name}`}>
-      <LogoMark className={cx('transition-[width,height] duration-300', compact ? 'h-7 w-7 sm:h-8 sm:w-8' : 'h-7 w-7 sm:h-11 sm:w-11 xl:h-9 xl:w-9 2xl:h-11 2xl:w-11')} />
+    <Link to={lp('/')} className="group flex shrink-0 items-center gap-1.5 sm:gap-3" aria-label={`${site.domain}: ${site.name}`}>
+      <LogoMark className={cx('transition-[width,height] duration-300', compact ? 'h-7 w-7 sm:h-8 sm:w-8' : 'h-7 w-7 sm:h-9 sm:w-9 lg:h-11 lg:w-11')} />
       <span className="flex items-baseline">
         <span className={cx('font-serif font-bold leading-none tracking-[-0.02em] text-text transition-[font-size] duration-300', size)}>SoftwareDevelopment</span>
         <span className={cx('font-serif font-bold leading-none text-accent transition-[font-size] duration-300', size)}>.hu</span>
@@ -117,7 +118,7 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
       </div>
 
       {/* masthead + rubric bar */}
-      <div className={cx('mx-auto flex max-w-[1320px] items-center gap-4 px-4 transition-[padding] duration-300 sm:px-6 lg:px-8 xl:gap-6', compact ? 'py-1.5' : 'py-2 sm:py-3')}>
+      <div className={cx('mx-auto flex max-w-[1320px] items-center gap-2 px-4 transition-[padding] duration-300 sm:gap-4 sm:px-6 lg:px-8', compact ? 'py-1.5' : 'py-2 sm:py-3')}>
         <Wordmark compact={compact} />
 
 
@@ -128,12 +129,12 @@ export default function NewsHeader({ onOpenPalette }: { onOpenPalette: () => voi
               <path d="m13 13 4.5 4.5" strokeLinecap="round" />
             </svg>
           </button>
-          <button type="button" onClick={toggle} aria-label={t.palette.theme} title={t.palette.theme} className="nh-icon max-sm:hidden">
+          <button type="button" onClick={toggle} aria-label={t.palette.theme} title={t.palette.theme} className="nh-icon max-md:hidden">
             <ThemeIcon dark={theme === 'dark'} />
           </button>
           <a href={`${lp(PORTFOLIO)}#contact`} onClick={contact('header')} className="nw-btn ml-2 !min-h-[40px] max-sm:!hidden">
-            <span className="xl:hidden 2xl:inline">{g.nav.cta}</span>
-            <span className="hidden xl:inline 2xl:hidden">{g.nav.ctaShort}</span>
+            <span className="max-lg:hidden">{g.nav.cta}</span>
+            <span className="lg:hidden">{g.nav.ctaShort}</span>
           </a>
           <button
             type="button"

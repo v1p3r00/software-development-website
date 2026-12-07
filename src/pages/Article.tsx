@@ -171,7 +171,7 @@ export default function Article() {
   };
 
   return (
-    <article className="news-page relative mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36 xl:pt-44">
+    <article className="news-page relative mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36">
       <div className="grid grid-cols-1 gap-x-12 xl:grid-cols-[minmax(0,1fr)_260px]">
         <div className="mx-auto w-full max-w-[740px] xl:mx-0 xl:ml-auto">
           <Breadcrumbs
