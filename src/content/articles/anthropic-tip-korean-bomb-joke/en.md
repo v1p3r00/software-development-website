@@ -25,6 +25,4 @@ Anthropic's privacy policy allows it to report violent threats that its automate
 
 The two cases show the trade-off AI companies face. Reporting too little can miss a real threat. Reporting too much can send armed police to people who typed an angry joke into a chatbot, and it reminds users that their conversations are not private when they contain threats.
 
-Also reported by [The Decoder](https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/).
-
 Source: [The Decoder](https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/), 2 December 2026

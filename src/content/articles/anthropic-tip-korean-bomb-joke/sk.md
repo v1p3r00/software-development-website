@@ -25,6 +25,4 @@ Zásady ochrany súkromia Anthropicu mu umožňujú hlásiť násilné hrozby, k
 
 Oba prípady ukazujú dilemu firiem s AI. Ak hlásia príliš málo, môžu prehliadnuť skutočnú hrozbu. Ak hlásia príliš veľa, môžu poslať ozbrojenú políciu k ľuďom, ktorí chatbotu napísali nahnevaný vtip, a pripomínajú používateľom, že rozhovory s hrozbami nie sú súkromné.
 
-Písal o tom aj [The Decoder](https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/).
-
 Zdroj: [The Decoder](https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/), 2. decembra 2026

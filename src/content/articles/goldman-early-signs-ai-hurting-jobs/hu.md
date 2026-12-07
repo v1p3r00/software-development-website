@@ -25,6 +25,4 @@ Ugyanez a felmérés alátámasztja a fiatalokkal kapcsolatos aggodalmat. Az AI 
 
 Az eredmények illeszkednek az idei más kutatások mintájába: az AI nem okoz tömeges munkanélküliséget, de nyomást gyakorol bizonyos munkakörökre és a pályájuk elején járókra. Ha a belépő szintű állások száma csökken, kevesebb fiatal szerzi meg az előrelépéshez szükséges tapasztalatot, ami hosszabb távon gondot okozhat a cégeknek és a gazdaságnak.
 
-Erről írt még a [Yahoo Finance](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html).
-
 Forrás: [Yahoo Finance](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html), 2026. december 2.

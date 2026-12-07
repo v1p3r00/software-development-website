@@ -27,6 +27,4 @@ F5 zaplatí z úverového rámca 500 miliónov dolárov a z hotovosti. Uzavretie
 
 Nákup nasleduje po ďalších veľkých bezpečnostných obchodoch. V novembri sa CrowdStrike dohodol na kúpe Zscaleru za 43,9 miliardy dolárov a týždeň pred oznámením F5 Palo Alto Networks uviedla, že kúpi Applied Compute za 4,5 miliardy dolárov. Ochrana agentov AI sa stala jednou z najrýchlejšie rastúcich oblastí odvetvia.
 
-Písal o tom aj [SiliconANGLE](https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/).
-
 Zdroj: [SiliconANGLE](https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/), 4. decembra 2026

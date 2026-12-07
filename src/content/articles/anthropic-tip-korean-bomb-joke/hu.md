@@ -25,6 +25,4 @@ Az Anthropic adatvédelmi szabályzata lehetővé teszi, hogy jelentse az automa
 
 A két eset megmutatja, milyen dilemmával szembesülnek az MI-cégek. Ha túl keveset jelentenek, elszalaszthatnak egy valódi fenyegetést. Ha túl sokat, fegyveres rendőröket küldhetnek olyanokhoz, akik egy dühös viccet írtak egy csevegőrobotnak, és ez arra is emlékezteti a felhasználókat, hogy a fenyegetést tartalmazó beszélgetéseik nem maradnak magánügyek.
 
-Erről írt még a [The Decoder](https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/).
-
 Forrás: [The Decoder](https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/), 2026. december 2.

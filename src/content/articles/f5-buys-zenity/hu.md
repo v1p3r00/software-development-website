@@ -27,6 +27,4 @@ Az F5 egy 500 millió dolláros hitelkeretből és meglévő készpénzéből fi
 
 A vásárlás más nagy biztonsági ügyleteket követ. Novemberben a CrowdStrike 43,9 milliárd dollárért állapodott meg a Zscaler megvételéről, az F5 bejelentése előtti héten pedig a Palo Alto Networks közölte, hogy 4,5 milliárd dollárért megveszi az Applied Compute-ot. Az MI-ügynökök védelme az iparág egyik leggyorsabban növő területe lett.
 
-Erről írt még a [SiliconANGLE](https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/).
-
 Forrás: [SiliconANGLE](https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/), 2026. december 4.

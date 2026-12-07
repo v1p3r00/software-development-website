@@ -27,6 +27,4 @@ F5 will pay with a 500 million dollar loan facility and cash on hand. The deal i
 
 The purchase follows other large security deals. In November CrowdStrike agreed to buy Zscaler for 43.9 billion dollars, and the week before F5's announcement Palo Alto Networks said it would buy Applied Compute for 4.5 billion dollars. Securing AI agents has become one of the fastest-growing areas in the industry.
 
-Also reported by [SiliconANGLE](https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/).
-
 Source: [SiliconANGLE](https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/), 4 December 2026
