@@ -5,7 +5,7 @@ tags: [it-hírek, játékok, modding]
 date: 2026-09-30 00:15
 ---
 
-Egy új Fallout 4 mod lehetővé teszi, hogy a játékosok belső nézetben is lássák karakterük teljes testét, a lábakkal együtt, amelyek követik a mozgást. A Full Body First Person nevű mod Zzyxzz modder munkája, és a játék szinte minden változatával működik. A DSOGaming 2026. szeptember 30-án írt róla.
+Egy új Fallout 4 mod lehetővé teszi, hogy a játékosok belső nézetben is lássák karakterük teljes testét, a lábakkal együtt, amelyek követik a mozgást. A Full Body First Person nevű mod Zzyxzz modder munkája, és a játék szinte minden változatával működik. A DSOGaming 2026. szeptember 29-én írt róla.
 
 ## Mit csinál a mod
 

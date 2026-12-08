@@ -5,7 +5,7 @@ tags: [it-správy, kreatívne nástroje, film]
 date: 2026-09-29 12:45
 ---
 
-Vimeo otvorilo druhý ročník svojho grantu na krátke filmy a celkový fond zdvojnásobilo na 300 000 dolárov. Päť filmárov dostane po 60 000 dolárov na výrobu krátkeho filmu a ako partner pre kamery sa pridal Panavision. CineD o programe informoval 30. septembra 2026.
+Vimeo otvorilo druhý ročník svojho grantu na krátke filmy a celkový fond zdvojnásobilo na 300 000 dolárov. Päť filmárov dostane po 60 000 dolárov na výrobu krátkeho filmu a ako partner pre kamery sa pridal Panavision. CineD o programe informoval 29. septembra 2026.
 
 ## Čo víťazi dostanú
 

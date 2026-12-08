@@ -5,7 +5,7 @@ tags: [it-správy, hry, modding]
 date: 2026-09-30 00:15
 ---
 
-Nový mód pre Fallout 4 umožňuje hráčom vidieť celé telo postavy aj v pohľade z prvej osoby vrátane nôh, ktoré sa hýbu spolu s hráčom. Mód s názvom Full Body First Person pochádza od moddera s prezývkou Zzyxzz a funguje takmer so všetkými verziami hry. DSOGaming o ňom informoval 30. septembra 2026.
+Nový mód pre Fallout 4 umožňuje hráčom vidieť celé telo postavy aj v pohľade z prvej osoby vrátane nôh, ktoré sa hýbu spolu s hráčom. Mód s názvom Full Body First Person vznikol pod prezývkou Zzyxzz a funguje takmer so všetkými verziami hry. DSOGaming o ňom informoval 29. septembra 2026.
 
 ## Čo mód robí
 

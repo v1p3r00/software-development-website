@@ -5,7 +5,7 @@ tags: [it-news, gaming, modding]
 date: 2026-09-30 00:15
 ---
 
-A new mod for Fallout 4 lets players see their character's full body in first-person view, with legs and feet that move along with the player. The mod, called Full Body First Person, comes from the modder Zzyxzz and works with nearly all versions of the game. DSOGaming reported on it on 30 September 2026.
+A new mod for Fallout 4 lets players see their character's full body in first-person view, with legs and feet that move along with the player. The mod, called Full Body First Person, comes from the modder Zzyxzz and works with nearly all versions of the game. DSOGaming reported on it on 29 September 2026.
 
 ## What the mod does
 

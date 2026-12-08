@@ -5,7 +5,7 @@ tags: [it-hírek, kreatív eszközök, film]
 date: 2026-09-29 12:45
 ---
 
-A Vimeo elindította rövidfilmes ösztöndíjprogramja második kiírását, és 300 ezer dollárra duplázta a teljes díjalapot. Öt filmes egyenként 60 ezer dollárt kap egy rövidfilm elkészítésére, kamerapartnerként pedig a Panavision csatlakozott. A CineD 2026. szeptember 30-án számolt be a programról.
+A Vimeo elindította rövidfilmes ösztöndíjprogramja második kiírását, és 300 ezer dollárra duplázta a teljes díjalapot. Öt filmes egyenként 60 ezer dollárt kap egy rövidfilm elkészítésére, kamerapartnerként pedig a Panavision csatlakozott. A CineD 2026. szeptember 29-én számolt be a programról.
 
 ## Mit kapnak a nyertesek
 

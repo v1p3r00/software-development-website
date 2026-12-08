@@ -5,7 +5,7 @@ tags: [it-news, creative-tools, film]
 date: 2026-09-29 12:45
 ---
 
-Vimeo has opened the second edition of its Short Film Grant and doubled the total prize fund to $300,000. Five filmmakers will each receive $60,000 to produce a short film, and Panavision joins as the camera partner. CineD reported on the programme on 30 September 2026.
+Vimeo has opened the second edition of its Short Film Grant and doubled the total prize fund to $300,000. Five filmmakers will each receive $60,000 to produce a short film, and Panavision joins as the camera partner. CineD reported on the programme on 29 September 2026.
 
 ## What winners get
 
