@@ -1,10 +1,10 @@
 ---
 title: "Konami zverejnil požiadavky Silent Hill: Townfall na PC"
 description: "Nové 15-minútové video ukazuje Škótsko v roku 1996, kde sa hra odohráva."
-cover: "/images/library/lib-gaming-convention-2/cover.webp"
-coverAlt: "Výstavná hala na veľtrhu Gamescom"
-coverCredit: "Foto: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
-coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
+cover: "/images/library/game-silent-hill-townfall/cover.webp"
+coverAlt: "Plagát hry Silent Hill: Townfall: hlavná postava v zahmlenej ulici"
+coverCredit: "Obrázok: Konami, tlačový materiál"
+coverSource: "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/silent-hill-townfall-releases-today-3468772"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-07-30 01:45
 ---

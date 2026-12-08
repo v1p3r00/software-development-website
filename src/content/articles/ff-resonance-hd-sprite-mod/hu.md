@@ -1,10 +1,10 @@
 ---
 title: "HD-sprite felújító modot kapott a Final Fantasy Resonance"
 description: "PompokoTH újrarajzolta a hősök, szörnyek, NPC-k és ikonok pixelgrafikáját."
-cover: "/images/library/lib-gaming-setup/cover.webp"
-coverAlt: "Két monitor, billentyűzet és egér egy gamer szoba asztalán"
-coverCredit: "Fotó: Shixart1985 / Wikimedia Commons, CC BY 2.0"
-coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
+cover: "/images/library/game-final-fantasy-resonance/cover.webp"
+coverAlt: "Csata egy erdőben a Final Fantasy Resonance HD-2D stílusában"
+coverCredit: "Kép: Square Enix, sajtóanyag"
+coverSource: "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/free-demo-for-square-enixs-final-fantasy-resonance-now-available-3464577"
 tags: [it-hírek, játékok, modding]
 date: 2026-10-29 20:45
 ---

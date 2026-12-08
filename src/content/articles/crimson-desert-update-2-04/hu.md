@@ -1,10 +1,10 @@
 ---
 title: "Búvárkodást és házépítést hoz a Crimson Desert 2.04-es frissítése"
 description: "A Pearl Abyss tengeri felfedezést és bolt-üzemeltetést is hozzáadott."
-cover: "/images/library/lib-gaming-pc-2/cover.webp"
-coverAlt: "Gamer PC világító alkatrészekkel, üveg oldallap mögött"
-coverCredit: "Fotó: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
-coverSource: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2496-HDR_RAW-Export.png"
+cover: "/images/library/game-crimson-desert/cover.webp"
+coverAlt: "Lovas egy erdei ösvényen a Crimson Desertben"
+coverCredit: "Kép: Pearl Abyss, sajtóanyag"
+coverSource: "https://pressreleases.triplepointpr.com/2026/01/21/pearl-abyss-announces-crimson-desert-has-gone-gold/"
 tags: [it-hírek, játékok]
 date: 2026-10-30 11:45
 ---

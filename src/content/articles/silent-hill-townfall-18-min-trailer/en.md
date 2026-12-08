@@ -1,10 +1,10 @@
 ---
 title: "Konami shows 18 minutes of Silent Hill: Townfall"
 description: "The self-contained psychological horror game got a long gameplay trailer."
-cover: "/images/library/lib-gaming-convention/cover.webp"
-coverAlt: "Visitors playing a fighting game at Gamescom"
-coverCredit: "Photo: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC BY-SA 2.0"
-coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
+cover: "/images/library/game-silent-hill-townfall/cover.webp"
+coverAlt: "Silent Hill: Townfall key art: the main character in a foggy street"
+coverCredit: "Image: Konami, press material"
+coverSource: "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/silent-hill-townfall-releases-today-3468772"
 tags: [it-news, gaming, game-industry]
 date: 2026-08-20 13:15
 ---

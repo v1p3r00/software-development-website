@@ -1,10 +1,10 @@
 ---
 title: "Crimson Desert gets a camera overhaul mod"
 description: "Maszradine's CDCamera reworks the third-person view and can lock the camera."
-cover: "/images/library/lib-modding-case/cover.webp"
-coverAlt: "Two case modders building a custom PC at a show"
-coverCredit: "Photo: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
-coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
+cover: "/images/library/game-crimson-desert/cover.webp"
+coverAlt: "A rider on horseback on a forest path in Crimson Desert"
+coverCredit: "Image: Pearl Abyss, press material"
+coverSource: "https://pressreleases.triplepointpr.com/2026/01/21/pearl-abyss-announces-crimson-desert-has-gone-gold/"
 tags: [it-news, gaming, modding]
 date: 2026-03-26 18:15
 ---

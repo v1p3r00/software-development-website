@@ -1,10 +1,10 @@
 ---
 title: "A Final Fantasy Resonance az első HD-2D stílusú Final Fantasy"
 description: "A Brave Exviusra épülő játék október 22-én jelenik meg, PC-re is."
-cover: "/images/library/lib-gaming-controller/cover.webp"
-coverAlt: "Fekete vezeték nélküli játékvezérlő"
-coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
-coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
+cover: "/images/library/game-final-fantasy-resonance/cover.webp"
+coverAlt: "Csata egy erdőben a Final Fantasy Resonance HD-2D stílusában"
+coverCredit: "Kép: Square Enix, sajtóanyag"
+coverSource: "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/free-demo-for-square-enixs-final-fantasy-resonance-now-available-3464577"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-06-09 23:45
 ---
