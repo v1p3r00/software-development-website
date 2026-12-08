@@ -15,7 +15,7 @@ Mozilla has released Firefox 150. The update extends the new split view, adds a 
 
 Split view, which shows two tabs side by side, gets more ways in. A new "Open Link in Split View" entry in the right-click menu opens a link directly next to the current page. A "Reverse Tabs" option swaps the two sides, and users can search their open tabs when starting a new split.
 
-Several tabs can now be shared at once: select them with Shift+click and use Share, then Copy links to copy all their addresses. A new option under Settings, Tabs turns off the creation of tab groups by dragging one tab onto another, a feature some users triggered by accident.
+Several tabs can now be shared at once: select them with Shift+click and use Share, then Copy links to copy all their addresses. A new option under Settings, Tabs turns off the creation of tab groups by dragging one tab onto another.
 
 ## PDF editing and translation
 

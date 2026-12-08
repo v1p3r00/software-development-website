@@ -15,7 +15,7 @@ A Mozilla kiadta a Firefox 150-et. A frissítés bővíti az új osztott nézete
 
 Az osztott nézet, amely két lapot mutat egymás mellett, több módon is elérhető lett. A jobb gombos menü új „Open Link in Split View” pontja közvetlenül az aktuális oldal mellett nyit meg egy hivatkozást. A „Reverse Tabs” opció megcseréli a két oldalt, új osztás indításakor pedig a nyitott lapok között is lehet keresni.
 
-Több lap egyszerre is megosztható: Shift+kattintással kijelölve, a Megosztás, majd a Hivatkozások másolása paranccsal az összes címük vágólapra kerül. A Beállítások, Lapok alatt egy új opció kikapcsolja a lapcsoportok létrehozását, amikor egy lapot egy másikra húzunk, amit egyes felhasználók véletlenül váltottak ki.
+Több lap egyszerre is megosztható: Shift+kattintással kijelölve, a Megosztás, majd a Hivatkozások másolása paranccsal az összes címük vágólapra kerül. A Beállítások, Lapok alatt egy új opció kikapcsolja a lapcsoportok létrehozását, amikor egy lapot egy másikra húzunk.
 
 ## PDF-szerkesztés és fordítás
 

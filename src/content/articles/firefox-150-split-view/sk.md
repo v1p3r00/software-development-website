@@ -15,7 +15,7 @@ Mozilla vydala Firefox 150. Aktualizácia rozširuje nové rozdelené zobrazenie
 
 Rozdelené zobrazenie, ktoré ukazuje dve karty vedľa seba, má viac spôsobov otvorenia. Nová položka „Open Link in Split View“ v kontextovej ponuke otvorí odkaz priamo vedľa aktuálnej stránky. Možnosť „Reverse Tabs“ vymení strany a pri novom rozdelení sa dá vyhľadávať v otvorených kartách.
 
-Viac kariet naraz sa dá teraz zdieľať: označia sa pomocou Shift+klik a cez Zdieľať a Kopírovať odkazy sa skopírujú všetky ich adresy. Nová možnosť v Nastaveniach, Karty vypína vytváranie skupín kariet pretiahnutím jednej karty na druhú, čo niektorí používatelia spúšťali omylom.
+Viac kariet naraz sa dá teraz zdieľať: označia sa pomocou Shift+klik a cez Zdieľať a Kopírovať odkazy sa skopírujú všetky ich adresy. Nová možnosť v Nastaveniach, Karty vypína vytváranie skupín kariet pretiahnutím jednej karty na druhú.
 
 ## Úprava PDF a preklad
 
