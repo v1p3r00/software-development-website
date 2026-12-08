@@ -5,7 +5,7 @@ tags: [it-správy, linux, hry]
 date: 2026-12-05 11:45
 ---
 
-Epic Games aktualizoval linuxovú ukážkovú verziu nového Epic Games Launchera, ktorá teraz používa GE-Proton 11-14, oveľa novšiu verziu komunitného nástroja na spúšťanie hier pre Windows na Linuxe. Majiteľ GamingOnLinux Liam Squires-Hand o zmene písal 5. decembra 2026.
+Epic Games aktualizoval linuxovú ukážkovú verziu nového Epic Games Launchera, ktorá teraz používa GE-Proton 11-14, oveľa novšiu verziu komunitného nástroja na spúšťanie hier pre Windows na Linuxe. GamingOnLinux o zmene informoval 5. decembra 2026 v článku s podpisom Liam Squires-Hand (majiteľ webu).
 
 ## Z GE-Proton 10 na 11
 
@@ -23,7 +23,7 @@ Verzia 0.128.0 opravila dve linuxové chyby: kliknutie na upozornenie neobnovilo
 
 ## Reakcia komunity
 
-Čitatelia GamingOnLinux o kroku diskutovali. Niektorí sa pýtali, prečo môže Epic dodávať GE-Proton, kým Valve drží vlastný Proton oddelene. Jeden komentujúci uviedol, že spúšťač sťahuje GE-Proton z GitHubu po súhlase používateľa a Epic ho sám nedistribuuje.
+Čitatelia GamingOnLinux o kroku diskutovali. Niektorí sa pýtali, prečo môže Epic dodávať GE-Proton, kým Valve drží vlastný Proton oddelene. Podľa jedného z komentárov spúšťač sťahuje GE-Proton z GitHubu po súhlase používateľa a Epic ho sám nedistribuuje.
 
 Pre hráčov na Linuxe je oficiálny spúšťač, ktorý si kompatibilitu rieši sám, veľkou zmenou oproti minulým rokom, keď hry z Epicu potrebovali nástroje tretích strán ako Heroic alebo Lutris. Novší základ Protonu by mal pomôcť, aby viac hier fungovalo hneď, tituly s ochranou proti podvádzaniu však stále závisia od toho, čo povolí ich vývojár.
 

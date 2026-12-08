@@ -5,7 +5,7 @@ tags: [it-správy, linux, open source]
 date: 2026-12-05 06:15
 ---
 
-Druhý kandidát na vydanie systemd 263, zverejnený 4. decembra 2026, prináša zmenu, vďaka ktorej zariadenia Thunderbolt a USB4 fungujú už skôr počas štartu systému. Michael Larabel z Phoronixu o vydaní písal v ten istý deň. Prvý kandidát vyšiel koncom novembra.
+Druhý kandidát na vydanie systemd 263, zverejnený 4. decembra 2026, prináša zmenu, vďaka ktorej zariadenia Thunderbolt a USB4 fungujú už skôr počas štartu systému. Phoronix o vydaní informoval v ten istý deň v článku s podpisom Michael Larabel. Prvý kandidát vyšiel koncom novembra.
 
 ## Zariadenia Thunderbolt v initrd
 

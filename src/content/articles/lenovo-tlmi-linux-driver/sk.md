@@ -5,7 +5,7 @@ tags: [it-správy, linux, jadro, hardvér]
 date: 2026-12-05 05:45
 ---
 
-Lenovo pripravuje nový ovládač jadra Linuxu s názvom TLMI, ktorý umožní čítať a meniť nastavenia BIOS na jeho firemných počítačoch od roku 2027. Inžinier Lenova Mark Pearson poslal záplaty do mailing listu jadra Linuxu a Michael Larabel z Phoronixu o nich písal 4. decembra 2026.
+Lenovo pripravuje nový ovládač jadra Linuxu s názvom TLMI, ktorý umožní čítať a meniť nastavenia BIOS na jeho firemných počítačoch od roku 2027. Záplaty do mailing listu jadra Linuxu prišli od Marka Pearsona (Lenovo) a Phoronix o nich informoval 4. decembra 2026 v článku s podpisom Michael Larabel.
 
 ## Nové spoločné rozhranie
 

@@ -5,7 +5,7 @@ tags: [it-správy, inovácie, energetika]
 date: 2026-12-05 05:15
 ---
 
-Americko-izraelský startup Terrawave tvrdí, že samotným laserom vŕtal meter hlboko do pevného čadiča, čo je krok k lacnejším hlbokým geotermálnym vrtom. Firma vystúpila z utajenia s týmto oznámením 3. decembra 2026 a Omar Kardoudi z New Atlas o ňom písal na druhý deň.
+Americko-izraelský startup Terrawave tvrdí, že samotným laserom vŕtal meter hlboko do pevného čadiča, čo je krok k lacnejším hlbokým geotermálnym vrtom. Firma vystúpila z utajenia s týmto oznámením 3. decembra 2026 a New Atlas o ňom informoval na druhý deň v článku s podpisom Omar Kardoudi.
 
 ## Test
 

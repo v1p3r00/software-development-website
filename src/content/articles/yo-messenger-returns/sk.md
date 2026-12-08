@@ -5,7 +5,7 @@ tags: [it-správy, aplikácie]
 date: 2026-12-05 07:45
 ---
 
-Yo, aplikácia z roku 2014, cez ktorú ste mohli priateľom poslať jediné slovo, je späť. Vývojár Christopher Eller vydal novú verziu pod značkou YoAgain a podľa webu s požehnaním pôvodného autora. Sarah Perez z TechCrunchu o návrate písala 4. decembra 2026.
+Yo, aplikácia z roku 2014, cez ktorú ste mohli priateľom poslať jediné slovo, je späť. Nová verzia vyšla pod značkou YoAgain od Christophera Ellera (vývojár) a podľa webu s požehnaním pôvodného autora. TechCrunch o návrate informoval 4. decembra 2026 v článku s podpisom Sarah Perez.
 
 https://x.com/chriopter/status/2126563576672383127
 

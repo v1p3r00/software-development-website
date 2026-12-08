@@ -9,7 +9,7 @@ Vyšiel FEX 2612, posledné tohtoročné vydanie otvoreného emulátora, ktorý 
 
 ## Nové inštrukcie a rýchlejší kód
 
-Vydanie učí JIT FEX-u, teda časť, ktorá počas behu prekladá kód x86 do ARM64, niekoľko nových sád inštrukcií. Pribudli AVX-IFMA, AVX-VNNI-INT8 a AVX-VNNI-INT16. AVX-IFMA funguje len na procesoroch s SVE, škálovateľným vektorovým rozšírením ARM. Túto prácu napísal nový prispievateľ uvedený na GitHube ako pthariensflame.
+Vydanie učí JIT FEX-u, teda časť, ktorá počas behu prekladá kód x86 do ARM64, niekoľko nových sád inštrukcií. Pribudli AVX-IFMA, AVX-VNNI-INT8 a AVX-VNNI-INT16. AVX-IFMA funguje len na procesoroch s SVE, škálovateľným vektorovým rozšírením ARM. Táto práca pochádza od nového prispievateľa, ktorý je na GitHube uvedený ako pthariensflame.
 
 Poznámky k vydaniu uvádzajú jedno veľké zrýchlenie: peephole optimalizácia pre kód hašovania SHA1 prináša pri tejto záťaži takmer dvojnásobný výkon. Optimalizovaná bola aj inštrukcia PSHUFD a delenie SVE. Opravených bolo niekoľko chýb dekódovania a chyba, pri ktorej zásobník rástol bez obmedzenia.
 

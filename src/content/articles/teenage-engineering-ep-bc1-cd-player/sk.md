@@ -5,7 +5,7 @@ tags: [it-správy, hardvér, gadgety, zvuk]
 date: 2026-12-05 08:45
 ---
 
-Švédska firma Teenage Engineering, známa kompaktnými hudobnými zariadeniami, vydala svoj prvý CD prehrávač. EP/BC-1 stojí 329 dolárov a je prvým produktom novej série Broadcast. Monica J. White o ňom písala v New Atlas 4. decembra 2026 a poznamenala, že BC-1 dokáže oveľa zaujímavejšie veci než len prehrávať disky.
+Švédska firma Teenage Engineering, známa kompaktnými hudobnými zariadeniami, vydala svoj prvý CD prehrávač. EP/BC-1 stojí 329 dolárov a je prvým produktom novej série Broadcast. New Atlas o ňom informoval 4. decembra 2026 v článku s podpisom Monica J. White a podľa článku BC-1 dokáže oveľa zaujímavejšie veci než len prehrávať disky.
 
 ## CD deck pre hudobné zostavy
 
