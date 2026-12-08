@@ -19,7 +19,7 @@ Dok by zobrazoval rozšírenia z Command Palette, spúšťača v PowerToys ovlá
 
 ## Zatiaľ len nápad
 
-Funkcia zatiaľ neexistuje. Ide o návrh na diskusiu a o tom, či sa stane súčasťou PowerToys, rozhodne Microsoft. Ako prvý o ňom informoval Neowin, ktorý ho opísal ako možný ďalší panel úloh pre Windows 11 s bohatým prispôsobením a rozšíreniami. Jeden z diskutujúcich na GitHube sa pýtal, či by Microsoft radšej nemohol urobiť prispôsobiteľnejším existujúci panel úloh.
+Funkcia zatiaľ neexistuje. Ide o návrh na diskusiu a o tom, či sa stane súčasťou PowerToys, rozhodne Microsoft. Ako prvý o ňom informoval Neowin, ktorý ho opísal ako možný ďalší panel úloh pre Windows 11 s bohatým prispôsobením a rozšíreniami. V diskusii na GitHube zaznela otázka, či by Microsoft radšej nemohol urobiť prispôsobiteľnejším existujúci panel úloh.
 
 ## Prečo si to všimli používatelia Linuxu
 
