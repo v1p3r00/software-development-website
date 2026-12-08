@@ -9,7 +9,7 @@ tags: [it-správy, hry, modding]
 date: 2025-12-22 08:45
 ---
 
-Nový mód umožňuje prejsť celý remake Resident Evil 4 v taktickom pohľade z prvej osoby. DSOGaming o móde informoval 22. decembra 2025. Mód vznikol z dielne moddera pod prezývkou ErwinGunsmith.
+Nový mód umožňuje prejsť celý remake Resident Evil 4 v taktickom pohľade z prvej osoby. DSOGaming o móde informoval 22. decembra 2025. Mód zverejnili pod prezývkou ErwinGunsmith.
 
 ## Čo mód pridáva
 

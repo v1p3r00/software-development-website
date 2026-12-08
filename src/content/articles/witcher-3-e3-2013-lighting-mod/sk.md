@@ -9,7 +9,7 @@ tags: [it-správy, hry, modding]
 date: 2025-12-30 18:15
 ---
 
-Nový mód pre The Witcher 3 Next-Gen sa snaží vrátiť osvetlenie z prvých trailerov hry z roku 2013. DSOGaming o móde VGX Lighting Mod Next Gen písal 30. decembra 2025. Mód vznikol z dielne moddera pod prezývkou -Crasher- v nástrojoch REDkit od CD Projekt RED.
+Nový mód pre The Witcher 3 Next-Gen sa snaží vrátiť osvetlenie z prvých trailerov hry z roku 2013. DSOGaming o móde VGX Lighting Mod Next Gen písal 30. decembra 2025. Mód vznikol v nástrojoch REDkit od CD Projekt RED a zverejnili ho pod prezývkou -Crasher-.
 
 ## Návrat k pôvodnému vzhľadu
 
