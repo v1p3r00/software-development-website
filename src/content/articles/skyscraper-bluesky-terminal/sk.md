@@ -9,7 +9,7 @@ tags: [it-správy, linux, open source]
 date: 2026-04-04 02:15
 ---
 
-Skyscraper je nový open-source klient, ktorý prináša Bluesky do terminálu. Program je napísaný v jazyku Rust, pochádza z dielne vývojára s menom Cameron Banga a je zverejnený na GitHube. Web OMG! Ubuntu ho predstavil 4. apríla 2026 a vyskúšal ho na Ubuntu 24.04 LTS.
+Skyscraper je nový open-source klient, ktorý prináša Bluesky do terminálu. Program je napísaný v jazyku Rust, pochádza z dielne Cameron Banga a je zverejnený na GitHube. Web OMG! Ubuntu ho predstavil 4. apríla 2026 a vyskúšal ho na Ubuntu 24.04 LTS.
 
 ## Čo dokáže
 
