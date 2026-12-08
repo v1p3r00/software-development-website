@@ -6,7 +6,7 @@ import data from './jobs/jobs.json';
  * the title, company, place and the link to the original job page.
  */
 export type JobCountry = 'HU' | 'SK' | 'REMOTE';
-export type JobCat = 'frontend' | 'backend' | 'fullstack' | 'mobile' | 'devops' | 'data' | 'qa' | 'security' | 'design' | 'lead' | 'other';
+export type JobCat = 'frontend' | 'backend' | 'fullstack' | 'mobile' | 'devops' | 'data' | 'qa' | 'security' | 'design' | 'lead' | 'dev' | 'other';
 
 export interface Job {
   id: string;
@@ -31,7 +31,7 @@ export interface Job {
 export const jobsUpdated: string = data.updated;
 export const jobs = data.jobs as Job[];
 
-export const JOB_CATS: JobCat[] = ['frontend', 'backend', 'fullstack', 'mobile', 'devops', 'data', 'qa', 'security', 'design', 'lead', 'other'];
+export const JOB_CATS: JobCat[] = ['frontend', 'backend', 'fullstack', 'mobile', 'devops', 'data', 'qa', 'security', 'design', 'lead', 'dev', 'other'];
 export const JOB_COUNTRIES: JobCountry[] = ['HU', 'SK', 'REMOTE'];
 
 /** where a credited board lives, for the "via" link */
