@@ -25,7 +25,7 @@ VoxelMatters spomenul dva projekty z portfólia TOM. Prvým je lacná pomôcka n
 
 ## Hlasy
 
-Vedenie TOM (Gidi Grinstein) uvádza, že cieľom organizácie pomôcť miliónom ľudí na celom svete naprieč politickými, národnými a náboženskými hranicami.
+Vedenie TOM (Gidi Grinstein) uvádza, že cieľom organizácie je pomôcť miliónom ľudí na celom svete naprieč politickými, národnými a náboženskými hranicami.
 
 Podľa Weinberg Family Cerebral Palsy Center na Kolumbijskej univerzite, ktoré s TOM spolupracuje (Lisa Yoon), sa vďaka spolupráci pacienti dostanú k úpravám na mieru, ktoré by inak jednoducho nezískali.
 
