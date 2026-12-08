@@ -15,7 +15,7 @@ The setup uses a Raspberry Pi 5 with 8 GB of RAM and the official Raspberry Pi A
 
 The model is qwen2.5-coder in its 1.5 billion parameter version. Hailo's runtime runs the model through hailo-ollama, which offers an Ollama-compatible interface. LiteLLM then translates that into an OpenAI-compatible API, and the GitHub Copilot CLI is pointed at it through environment variables. Both servers can run as systemd services so they start at boot. There is no editor integration: the user connects to the headless Pi over SSH and runs `copilot`.
 
-Hackaday sums up the privacy benefit: "This setup involves no remote API calls; everything runs locally and completely offline."
+Hackaday sums up the privacy benefit: the setup makes no remote API calls, and everything runs locally and completely offline.
 
 ## How well it works
 
