@@ -5,7 +5,7 @@ tags: [it-správy, bezpečnosť, reverzné inžinierstvo]
 date: 2026-11-19 17:15
 ---
 
-Hacker známy ako Kusha zabránil tomu, aby sa most LiftMaster myQ na ovládanie garážovej brány reštartoval zakaždým, keď nedosiahne cloud výrobcu: získal šifrovací kľúč zariadenia a nasmeroval ho na lokálny server. O projekte informoval Hackaday 19. novembra 2026 v článku s podpisom Maya Posch.
+Projekt s prezývkou autora Kusha rieši, aby sa most LiftMaster myQ na ovládanie garážovej brány nereštartoval zakaždým, keď nedosiahne cloud výrobcu: zo zariadenia vytiahne šifrovací kľúč a nasmeruje ho na lokálny server. O projekte informoval Hackaday 19. novembra 2026 v článku s podpisom Maya Posch.
 
 ## Problém
 

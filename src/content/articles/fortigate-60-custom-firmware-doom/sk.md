@@ -5,7 +5,7 @@ tags: [it-správy, bezpečnosť, reverzné inžinierstvo]
 date: 2026-11-17 17:15
 ---
 
-Matt Williams našiel v odpadkoch starý firewall Fortinet FortiGate 60 a urobil z neho malý linuxový počítač, na ktorom beží Doom. O projekte informoval Hackaday 17. novembra 2026 v článku s podpisom Maya Posch.
+Starý firewall Fortinet FortiGate 60 z odpadkov sa v rukách Matta Williamsa zmenil na malý linuxový počítač, na ktorom beží Doom. O projekte informoval Hackaday 17. novembra 2026 v článku s podpisom Maya Posch.
 
 ## Hardvér
 

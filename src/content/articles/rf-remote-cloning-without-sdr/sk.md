@@ -5,7 +5,7 @@ tags: [it-správy, bezpečnosť, reverzné inžinierstvo]
 date: 2026-11-24 17:15
 ---
 
-Tvorca známy ako HenrikBiscuit spätne analyzoval 2,4 GHz diaľkový ovládač stropného svietidla a pripojil lampu k Home Assistantu pomocou lacných rádiových modulov namiesto softvérového rádia (SDR). O projekte informoval Hackaday 24. novembra 2026 v článku s podpisom Tom Nardi.
+Projekt s prezývkou autora HenrikBiscuit spätne analyzuje 2,4 GHz diaľkový ovládač stropného svietidla a pripája lampu k Home Assistantu pomocou lacných rádiových modulov namiesto softvérového rádia (SDR). O projekte informoval Hackaday 24. novembra 2026 v článku s podpisom Tom Nardi.
 
 ## Cieľ
 
