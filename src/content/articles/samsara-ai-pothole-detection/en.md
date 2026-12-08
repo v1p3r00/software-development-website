@@ -19,7 +19,7 @@ Cities see the results on a dashboard with a map of developing potholes and othe
 
 ## Who uses it
 
-Samsara told TechCrunch it has several cities under contract and that Chicago is joining as a new customer. Johan Land, Samsara's senior vice president of product, described the idea: "That's the magic here; it takes a process that was reactive and makes it proactive." Rusty McClain of the Road Commission for Kalamazoo County, which handles about 6,000 pothole requests a year, said in the press release that the tool gives crews "more eyes, arms, and legs on the road."
+Samsara told TechCrunch it has several cities under contract and that Chicago is joining as a new customer. Johan Land, Samsara's senior vice president of product, said the system "takes a process that was reactive and makes it proactive." Rusty McClain of the Road Commission for Kalamazoo County, which handles about 6,000 pothole requests a year, said in the press release that the tool gives crews "more eyes, arms, and legs on the road."
 
 ## The cost of bad roads
 
