@@ -21,7 +21,7 @@ The lithium is recovered as lithium fluoride and then processed into battery-gra
 
 The method extracted more than 95 percent of the lithium from 17 different spodumene samples. For a plant making 30,000 tonnes of lithium carbonate equivalent a year, the team projects energy use of 57 gigajoules per tonne, compared with 254 for conventional hard-rock refining, about 78 percent less. Projected costs fall from 8,890 to 5,160 dollars per tonne, close to the roughly 5,000 dollars of lithium from brine. With sales of alumina and silica, the figure drops to about 3,900 dollars.
 
-"Hard rock is abundant; you can find it everywhere," said co-author Camden Hunt. That matters because brine deposits are concentrated in a few countries.
+Co-author Camden Hunt pointed out that hard rock is abundant and can be found everywhere. That matters because brine deposits are concentrated in a few countries.
 
 ## Caveats
 
