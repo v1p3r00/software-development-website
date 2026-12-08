@@ -9,7 +9,7 @@ tags: [it-správy, bezpečnosť, open source, Windows]
 date: 2026-04-09 01:15
 ---
 
-Tvorca open source VPN WireGuard Jason Donenfeld nemôže vydávať aktualizácie WireGuardu pre Windows, pretože Microsoft zablokoval vývojársky účet používaný na podpisovanie jeho ovládačov. TechCrunch o probléme informoval 8. apríla 2026.
+Projekt open source VPN WireGuard (Jason Donenfeld) nemôže vydávať aktualizácie pre Windows, pretože Microsoft zablokoval vývojársky účet používaný na podpisovanie jeho ovládačov. TechCrunch o probléme informoval 8. apríla 2026.
 
 ## Zablokovaná aktualizácia
 

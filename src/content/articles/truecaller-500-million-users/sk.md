@@ -15,7 +15,7 @@ date: 2026-04-01 01:15
 
 Truecaller v roku 2025 pribral 50 miliónov používateľov a za posledných päť rokov sa jeho používateľská základňa zdvojnásobila. O rok skôr, v apríli 2025, firma hlásila viac ako 450 miliónov používateľov mesačne. Viac ako 4 milióny ľudí si platí niektorý z jej plánov predplatného.
 
-Generálny riaditeľ Rishit Jhunjhunwala spojil rast s dopytom po ochrane pred podvodnými hovormi. Podľa neho 500 miliónov používateľov ukazuje rozsah tejto potreby aj dôveru, ktorú ľudia vkladajú do Truecalleru pri bezpečnejšej komunikácii. Firma sa podľa jeho slov už zameriava na ďalší míľnik, miliardu používateľov.
+Vedenie firmy (Rishit Jhunjhunwala) spojilo rast s dopytom po ochrane pred podvodnými hovormi. Podľa tohto vyjadrenia 500 miliónov používateľov ukazuje rozsah tejto potreby aj dôveru, ktorú ľudia vkladajú do Truecalleru pri bezpečnejšej komunikácii. Firma sa podľa vyjadrenia už zameriava na ďalší míľnik, miliardu používateľov.
 
 ## Nové funkcie proti podvodom
 

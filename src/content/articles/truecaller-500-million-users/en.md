@@ -15,7 +15,7 @@ Truecaller, the Swedish caller ID and spam-blocking app, now has 500 million mon
 
 Truecaller added 50 million users in 2025, and its user base has doubled over the past five years. A year earlier, in April 2025, the company reported more than 450 million monthly users. More than 4 million people pay for one of its subscription plans.
 
-Chief executive Rishit Jhunjhunwala tied the growth to the demand for protection against scam calls. "Reaching 500 million users shows the scale of that need," he said, adding that the figure also reflects the trust people place in Truecaller to make communication safer. The company has "our sights set on the next milestone: 1 billion users," Jhunjhunwala said.
+Chief executive Rishit Jhunjhunwala tied the growth to the demand for protection against scam calls. "Reaching 500 million users shows the scale of that need," Jhunjhunwala said, adding that the figure also reflects the trust people place in Truecaller to make communication safer. The company has "our sights set on the next milestone: 1 billion users," Jhunjhunwala said.
 
 ## New features against scams
 

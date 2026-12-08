@@ -1,6 +1,6 @@
 ---
 title: "Inžinier vytlačil 3DBenchy za 74 sekúnd"
-description: "Jan Roetz vytvoril rýchlostný rekord na vlastnoručne postavenej tlačiarni."
+description: "Nový rýchlostný rekord padol na vlastnoručne postavenej tlačiarni (Jan Roetz)."
 cover: "/images/library/lib-3dp-metal/cover.webp"
 coverAlt: "Priemyselná 3D tlačiareň vyrába veľký diel"
 coverCredit: "Foto: U.S. Air Force photo by Staff Sgt. Heather Ley / Wikimedia Commons, Public domain"

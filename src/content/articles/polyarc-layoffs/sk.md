@@ -1,5 +1,5 @@
 ---
-title: "Polyarc, autor Moss, prepustil 30 ľudí"
+title: "Polyarc, štúdio za hrou Moss, prepúšťa zamestnancov"
 description: "Štúdio nezískalo financovanie na ďalší projekt."
 cover: "/images/library/lib-gaming-setup/cover.webp"
 coverAlt: "Dva monitory, klávesnica a myš na stole v hernej izbe"

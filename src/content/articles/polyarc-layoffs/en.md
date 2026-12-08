@@ -1,5 +1,5 @@
 ---
-title: "Moss developer Polyarc lays off 30 staff"
+title: "Moss developer Polyarc lays off staff"
 description: "The studio could not secure funding for its next project."
 cover: "/images/library/lib-gaming-setup/cover.webp"
 coverAlt: "Two monitors, keyboard and mouse on a desk in a gaming room"

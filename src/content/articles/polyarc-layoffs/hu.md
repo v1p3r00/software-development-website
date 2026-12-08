@@ -1,5 +1,5 @@
 ---
-title: "Harminc embert bocsátott el a Moss fejlesztője, a Polyarc"
+title: "Elbocsátásokat jelentett be a Moss fejlesztője, a Polyarc"
 description: "A stúdió nem kapott finanszírozást a következő projektjére."
 cover: "/images/library/lib-gaming-setup/cover.webp"
 coverAlt: "Két monitor, billentyűzet és egér egy gamer szoba asztalán"

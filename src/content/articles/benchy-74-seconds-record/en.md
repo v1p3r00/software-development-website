@@ -1,6 +1,6 @@
 ---
 title: "Engineer prints a 3DBenchy in 74 seconds"
-description: "Jan Roetz set a new speed record on a printer he built himself."
+description: "Jan Roetz set a new speed record on a self-built printer."
 cover: "/images/library/lib-3dp-metal/cover.webp"
 coverAlt: "Industrial 3D printer producing a large part"
 coverCredit: "Photo: U.S. Air Force photo by Staff Sgt. Heather Ley / Wikimedia Commons, Public domain"

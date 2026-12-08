@@ -1,5 +1,5 @@
 ---
-title: "WireGuard developer can't ship Windows updates after Microsoft locks his account"
+title: "WireGuard developer can't ship Windows updates after Microsoft locks the account"
 description: "He says the lock came without notice."
 cover: "/images/library/lib-security-locks/cover.webp"
 coverAlt: "Set of rake lock picks"
