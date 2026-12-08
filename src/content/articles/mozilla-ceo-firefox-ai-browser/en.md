@@ -27,7 +27,7 @@ OMG! Ubuntu pointed out that the post does not explain how this will work. It is
 
 A key upcoming feature is the Firefox AI Window, a prompt-driven interface powered by a cloud AI provider that the user chooses. Mozilla relies on third-party AI services for heavy tasks and uses smaller models that run on the device for specific features. According to OMG! Ubuntu, most of these on-device models are derived from Meta's Llama.
 
-Mozilla describes its AI strategy as part of a "double bottom line", in which revenue from AI features counts towards its mission goals as well as its finances.
+Mozilla describes its AI strategy as part of a "double bottom line", in which revenue from AI features counts towards its goals.
 
 ## A critical reception
 
