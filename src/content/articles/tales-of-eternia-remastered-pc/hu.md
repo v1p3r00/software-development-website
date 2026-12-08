@@ -1,6 +1,6 @@
 ---
 title: "Október 16-án PC-re jön a Tales of Eternia Remastered"
-description: "A Bandai Namco a PSP-s játékot dolgozza fel."
+description: "A Bandai Namco a 2000-es PlayStation-szerepjátékot dolgozza fel."
 cover: "/images/library/lib-gaming-retro/cover.webp"
 coverAlt: "Klasszikus 16 bites játékkonzol vezérlővel"
 coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"

@@ -1,6 +1,6 @@
 ---
 title: "Final Fantasy Resonance is the first HD-2D Final Fantasy"
-description: "The game, based on Brave Exvius, comes to PC on 26 October."
+description: "The game, based on Brave Exvius, launches on 22 October, PC included."
 cover: "/images/library/lib-gaming-controller/cover.webp"
 coverAlt: "Black wireless game controller"
 coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"

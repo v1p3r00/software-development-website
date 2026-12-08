@@ -1,6 +1,6 @@
 ---
 title: "Tales of Eternia Remastered comes to PC on 16 October"
-description: "Bandai Namco is remastering the PSP game."
+description: "Bandai Namco is remastering the 2000 PlayStation RPG."
 cover: "/images/library/lib-gaming-retro/cover.webp"
 coverAlt: "Classic 16-bit video game console with controller"
 coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"

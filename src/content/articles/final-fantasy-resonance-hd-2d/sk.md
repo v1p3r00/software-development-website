@@ -1,6 +1,6 @@
 ---
 title: "Final Fantasy Resonance je prvý Final Fantasy v štýle HD-2D"
-description: "Hra založená na Brave Exvius vyjde na PC 26. októbra."
+description: "Hra založená na Brave Exvius vyjde 22. októbra, aj na PC."
 cover: "/images/library/lib-gaming-controller/cover.webp"
 coverAlt: "Čierny bezdrôtový herný ovládač"
 coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"

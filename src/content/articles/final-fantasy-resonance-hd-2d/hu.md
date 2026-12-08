@@ -1,6 +1,6 @@
 ---
 title: "A Final Fantasy Resonance az első HD-2D stílusú Final Fantasy"
-description: "A Brave Exviusra épülő játék október 26-án jön PC-re."
+description: "A Brave Exviusra épülő játék október 22-én jelenik meg, PC-re is."
 cover: "/images/library/lib-gaming-controller/cover.webp"
 coverAlt: "Fekete vezeték nélküli játékvezérlő"
 coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
