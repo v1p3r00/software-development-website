@@ -43,8 +43,8 @@ function YouTubeIcon({ className = '' }: { className?: string }) {
 }
 
 /**
- * A recommended YouTube channel (shown as recommended content, not as the site's own): the channel's newest video, its name and a
- * subscribe button, without a description. The video is a preview picture until it is clicked, then YouTube's
+ * A recommended YouTube channel (shown as recommended content, not as the site's own): the channel's newest video and a
+ * subscribe button, without any description or channel name. The video is a preview picture until it is clicked, then YouTube's
  * player (youtube-nocookie.com) loads in its place, as with the embeds in articles.
  * The video list is src/data/youtube.json, refreshed by every build (scripts/youtube/latest.mjs).
  * `side`: stacked, for side columns. `wide`: picture beside the text from small screens up.
@@ -109,8 +109,7 @@ export default function YouTubeBox({ place, variant = 'side', className = '' }: 
       <div className={cx('mt-4 grid gap-4', wide && 'sm:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] sm:items-center sm:gap-6')}>
         {player}
         <div>
-          <div className="font-serif text-lg font-semibold leading-tight text-text">{youtube.channel}</div>
-          <div className="mt-3 grid gap-2">
+          <div className="grid gap-2">
             <a href={`${CHANNEL}?sub_confirmation=1`} target="_blank" rel="noopener noreferrer" onClick={click('subscribe')} className="nw-btn">
               {tx.subscribe}
             </a>
