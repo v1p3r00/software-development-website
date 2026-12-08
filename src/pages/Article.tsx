@@ -145,8 +145,8 @@ function ArticleView({ data }: { data: ArticleData }) {
 
   return (
     <article className="news-page relative mx-auto w-full max-w-[1320px] px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pt-36">
-      <div className="grid grid-cols-1 gap-x-12 xl:grid-cols-[minmax(0,1fr)_300px]">
-        <div className="mx-auto w-full min-w-0 max-w-[740px] xl:mx-0 xl:ml-auto">
+      <div className="grid grid-cols-1 gap-x-12 xl:grid-cols-[minmax(0,1fr)_300px] 2xl:gap-x-16">
+        <div className="mx-auto w-full min-w-0 max-w-[740px] xl:mx-0 xl:max-w-[820px]">
           <Breadcrumbs
             items={[
               { label: g.front.frontPage, to: lp('/') },
