@@ -15,7 +15,7 @@ Ovládač AMDGPU na týchto Macoch preto druhú dlaždicu nerozpozná a nenastav
 
 ## Záplaty
 
-Richard Lane poslal do ovládača AMDGPU sériu s názvom "Enable 2x1 tiled display support on Apple Retina iMacs". Alex Deucher (správca ovládača) posúdil dve z troch záplat a k tretej má otázky. Práca zatiaľ nie je zlúčená a článok neuvádza, ktoré vydanie jadra ju môže obsahovať. Pokus zostaviť staršiu verziu z GitHubu pre mainline jadrá Ubuntu podľa článku neuspel.
+Do ovládača AMDGPU prišla od Richarda Lanea séria s názvom "Enable 2x1 tiled display support on Apple Retina iMacs". Alex Deucher (správca ovládača) posúdil dve z troch záplat a k tretej má otázky. Práca zatiaľ nie je zlúčená a článok neuvádza, ktoré vydanie jadra ju môže obsahovať. Pokus zostaviť staršiu verziu z GitHubu pre mainline jadrá Ubuntu podľa článku neuspel.
 
 ## Viac pomoci pre rozdelené displeje
 

@@ -9,7 +9,7 @@ Nový open-source projekt XNULinux načítava jadro XNU od Apple ako modul v jad
 
 ## Ako to funguje
 
-Projekt zverejnil na GitHube Heyang Zhou. Otvorený zdrojový kód jadra XNU od Apple zostaví ako modul jadra Linuxu (xnu.ko) a načíta ho do neupraveného jadra Linuxu pre ARM64. Druhý modul fki.ko oba systémy prepája a dáva strane macOS pamäť, čas procesora a prístup k sieti. Podľa článku nejde o vrstvu kompatibility ako Wine a nepoužíva virtualizáciu ani hypervízor. Procesy macOS bežia vedľa linuxových na tom istom procesore.
+Projekt je na GitHube pod menom Heyang Zhou. Otvorený zdrojový kód jadra XNU od Apple zostaví ako modul jadra Linuxu (xnu.ko) a načíta ho do neupraveného jadra Linuxu pre ARM64. Druhý modul fki.ko oba systémy prepája a dáva strane macOS pamäť, čas procesora a prístup k sieti. Podľa článku nejde o vrstvu kompatibility ako Wine a nepoužíva virtualizáciu ani hypervízor. Procesy macOS bežia vedľa linuxových na tom istom procesore.
 
 ## Čo funguje
 
