@@ -1,6 +1,10 @@
 ---
 title: "Atari and Nightdive announce Alien Trilogy: Definitive Edition"
 description: "The 1996 shooter returns in a new version from the remaster studio Nightdive."
+cover: "/images/library/lib-gaming-handheld/cover.webp"
+coverAlt: "Handheld game console with a large screen"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-04 13:15
 ---

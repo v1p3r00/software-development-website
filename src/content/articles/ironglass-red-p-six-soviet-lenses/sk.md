@@ -1,6 +1,10 @@
 ---
 title: "Séria IronGlass RED P sa rozrástla na šesť sovietskych objektívov"
 description: "Pribudli Jupiter-3 50 mm, Helios-40 85 mm a Tair-11 135 mm, každý v 50 kusoch za 5500 dolárov."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitálna filmová kamera s objektívom"
+coverCredit: "Foto: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-správy, kreatívne nástroje, video, kamery]
 date: 2026-12-07 05:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Eddie AI editing tool drops subscriptions for credits"
 description: "Packs start at $10 for 1,000 credits, and about 100 MCP tools allow editing from chat assistants."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Video editing room at a radio station"
+coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, creative-tools, video-production, ai]
 date: 2026-08-28 12:15
 ---

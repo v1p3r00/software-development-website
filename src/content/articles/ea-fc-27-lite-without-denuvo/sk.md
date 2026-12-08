@@ -1,6 +1,10 @@
 ---
 title: "EA FC 27 Lite vyšiel bez Denuva"
 description: "Zrejme ide o omyl, plná verzia FC 27 Denuvo stále má. Je to prvá hra EA FC alebo FIFA bez neho."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Čierny bezdrôtový herný ovládač"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-správy, hry]
 date: 2026-11-12 11:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Honor Magic9 Pro Max records ARRI LogC3 video"
 description: "The phone has two 200 MP rear cameras and starts at RMB 6,499 in China."
+cover: "/images/library/lib-creative-photographer-2/cover.webp"
+coverAlt: "Photographer holding a camera"
+coverCredit: "Photo: CCØ BAY / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer-camera.jpg"
 tags: [it-news, creative-tools, mobile, cameras]
 date: 2026-09-28 17:15
 ---

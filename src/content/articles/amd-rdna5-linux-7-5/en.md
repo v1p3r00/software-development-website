@@ -1,6 +1,10 @@
 ---
 title: "AMD readies more RDNA5 support for Linux 7.5"
 description: "The last AMDGPU feature batch before the merge window focuses on GFX13 and display updates."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, kernel, hardware]
 date: 2026-12-05 15:15
 ---

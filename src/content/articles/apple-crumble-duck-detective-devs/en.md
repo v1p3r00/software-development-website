@@ -1,6 +1,10 @@
 ---
 title: "Duck Detective studio releases mystery game Apple Crumble"
 description: "The game is set at a grandmother's 84th birthday party, where one guest plans to attack her."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Pro game controller seen from the front"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-03 11:15
 ---

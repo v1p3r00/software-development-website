@@ -1,6 +1,10 @@
 ---
 title: "Waydroid sa od Ubuntu 26.10 inštaluje cez apt"
 description: "Na spúšťanie Android aplikácií v Ubuntu stačí jeden balík. Waydroid vie bežať aj v okne."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, aplikácie]
 date: 2026-11-13 00:45
 ---

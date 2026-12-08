@@ -1,6 +1,10 @@
 ---
 title: "Miért nem hoz ügyfeleket a weboldalam? – 10 gyakori hiba"
 description: "10 gyakori weboldalhiba, ami miatt kevés ügyfél érkezik hozzád – SEO, UX, sebesség, tartalom, mobilnézet és mérés."
+cover: "/articles/why-my-website-brings-no-customers/cover.webp"
+coverAlt: "Üres üzlethelyiség vásárlók nélkül"
+coverCredit: "Fotó: Quam LAiwoldz / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:HK_SYP_%E8%A5%BF%E7%92%B0_Sai_Ying_Pun_%E7%9A%87%E5%90%8E%E5%A4%A7%E9%81%93%E8%A5%BF_Queen%27s_Road_West_May_2019_SSG_03_empty_shop_interior_Kai_Bo.jpg"
 tags: [weboldal, seo, ux, konverzió, marketing]
 date: 2026-10-02 08:00
 image: /articles/why-my-website-brings-no-customers/share-hu.jpg

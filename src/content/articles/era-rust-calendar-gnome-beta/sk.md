@@ -1,6 +1,10 @@
 ---
 title: "Era, kalendár pre GNOME v Ruste, je v bete"
 description: "Aplikácia sa dá nainštalovať z Flathubu."
+cover: "/images/library/lib-linux-stickers/cover.webp"
+coverAlt: "Nálepky a odznaky o Linuxe a slobodnom softvéri na stole"
+coverCredit: "Foto: User:Kowalski7cc / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-správy, linux, open source, desktop]
 date: 2026-09-26 06:15
 ---

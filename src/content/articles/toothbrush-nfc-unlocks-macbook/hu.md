@@ -1,6 +1,10 @@
 ---
 title: "Fogkefefej NFC-chipjével oldottak fel egy MacBookot"
 description: "A Circuit Helper PN532 olvasóval és ESP32-S3-mal olvasta és írta át egy Philips Sonicare fej chipjét."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Elektronikus áramköri lap közelről"
+coverCredit: "Fotó: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-hírek, biztonság, visszafejtés]
 date: 2026-11-13 20:15
 ---

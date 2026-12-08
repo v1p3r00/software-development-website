@@ -1,6 +1,10 @@
 ---
 title: "A YouTube kizárná a teljesen AI-val készült dalokat az előfizetési jogdíjakból"
 description: "A teljesen AI-s számok kikerülnének a Premium jogdíjalapból, és hangklón-felismerés is jön."
+cover: "/images/library/lib-mobile-smartphones-2/cover.webp"
+coverAlt: "Különböző operációs rendszereket futtató okostelefonok"
+coverCredit: "Fotó: Carlos Varela / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg"
 tags: [ai-hírek, média]
 date: 2026-12-10 02:00
 ---

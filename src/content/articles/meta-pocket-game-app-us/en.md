@@ -1,6 +1,10 @@
 ---
 title: "Meta brings its game-making app Pocket to the US"
 description: "The AI app for building and sharing small games was first tested in Brazil."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Five smartphones side by side"
+coverCredit: "Photo: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [it-news, apps, game-dev]
 date: 2026-08-20 19:15
 ---

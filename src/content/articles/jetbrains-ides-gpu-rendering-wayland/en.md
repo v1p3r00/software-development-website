@@ -1,6 +1,10 @@
 ---
 title: "JetBrains IDEs use GPU rendering by default on Wayland"
 description: "Version 2026.3 turns on Vulkan rendering for IntelliJ IDEA, PyCharm and the other IDEs when they run natively on Wayland."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, dev, desktop]
 date: 2026-11-30 06:45
 ---

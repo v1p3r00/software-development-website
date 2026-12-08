@@ -1,6 +1,10 @@
 ---
 title: "EA FC 27 Lite ships without Denuvo"
 description: "It looks like a mistake, since the full FC 27 still uses Denuvo. It is the first EA FC or FIFA game without it."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Black wireless game controller"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-news, gaming, games]
 date: 2026-11-12 11:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Trilógia Prince of Persia dostala balíky 4K textúr"
 description: "Modder Evgeshajk pokryl The Sands of Time, Warrior Within aj The Two Thrones."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasická 16-bitová herná konzola s ovládačom"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-správy, hry, modding, retro]
 date: 2026-08-18 23:45
 ---

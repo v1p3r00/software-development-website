@@ -1,6 +1,10 @@
 ---
 title: "Xiaomi Watch 6 launches in China on 10 December"
 description: "It has a 46 mm titanium case, sapphire glass and a tennis mode."
+cover: "/images/library/lib-hw-laptop-2/cover.webp"
+coverAlt: "Laptop opened up for servicing"
+coverCredit: "Photo: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-news, hardware, gadgets]
 date: 2026-12-07 11:15
 ---

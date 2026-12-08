@@ -1,6 +1,10 @@
 ---
 title: "DIY Wi-Fi analyser finds congestion and suggests fixes"
 description: "Roni Bandini's tool uses a Linux board, a USB Wi-Fi adapter and scapy."
+cover: "/images/library/lib-maker-solder-2/cover.webp"
+coverAlt: "Home electronics workbench with tools and parts"
+coverCredit: "Photo: James Bastow / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg"
 tags: [it-news, maker, electronics]
 date: 2026-10-31 19:15
 ---

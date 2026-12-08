@@ -1,6 +1,10 @@
 ---
 title: "Útočníci inštalujú nástroje na vzdialený prístup na servery PaperCut"
 description: "PaperCut vyzval zákazníkov, aby webový prístup k serverom NG a MF obmedzili na dôveryhodné adresy."
+cover: "/images/library/lib-security-hacker-conf/cover.webp"
+coverAlt: "Tímy na hackerskej súťaži capture-the-flag na DEF CON"
+coverCredit: "Foto: Tony Webster / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [it-správy, bezpečnosť, zraniteľnosti]
 date: 2026-08-31 18:45
 ---

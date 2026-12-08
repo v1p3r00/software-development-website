@@ -1,6 +1,10 @@
 ---
 title: "Path tracinggel jelent meg PC-n a Phantom Blade Zero"
 description: "Unreal Engine 5.7.4-en fut. DLSS 5 nincs benne, de egy mod pótolja."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profi játékvezérlő elölről"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-hírek, játékok, hardver]
 date: 2026-10-29 15:45
 ---

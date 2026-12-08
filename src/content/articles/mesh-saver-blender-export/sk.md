@@ -1,6 +1,10 @@
 ---
 title: "Mesh Saver uloží každý model z Blenderu jedným klikom do vlastného súboru"
 description: "Bezplatný doplnok zodpovedá štruktúre jeden súbor na asset, ktorú čakajú herné enginy."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Inžinier pracuje na 3D modeli pri počítači"
+coverCredit: "Foto: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-správy, kreatívne nástroje, 3D grafika, vývoj hier]
 date: 2026-12-05 14:45
 ---

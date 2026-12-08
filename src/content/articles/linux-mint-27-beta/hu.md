@@ -1,6 +1,10 @@
 ---
 title: "Kipróbálható a Linux Mint 27 bétája, jobb Wayland-támogatással"
 description: "Az Ubuntu 26.04 LTS-re és a Linux 7.0-ra épül. A stabil kiadás karácsony körül jön."
+cover: "/images/library/lib-linux-stickers/cover.webp"
+coverAlt: "Linuxos és szabad szoftveres matricák és kitűzők egy asztalon"
+coverCredit: "Fotó: User:Kowalski7cc / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-hírek, linux, disztribúciók]
 date: 2026-11-27 00:45
 ---

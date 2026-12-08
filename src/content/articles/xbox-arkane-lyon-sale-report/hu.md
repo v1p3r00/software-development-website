@@ -1,6 +1,10 @@
 ---
 title: "A hírek szerint az Xbox közel jár az Arkane Lyon eladásához"
 description: "Az üzlet után a stúdió befejezheti a Marvel's Blade-et, amely az első naptól a Game Passban lesz."
+cover: "/images/library/lib-gaming-convention/cover.webp"
+coverAlt: "Látogatók verekedős játékot próbálnak a Gamescomon"
+coverCredit: "Fotó: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-12-01 23:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "FBI warns hackers are using AI agents to automate cyberattacks"
 description: "The alert names ARTEX, an open-source AI penetration-testing tool, used in intrusions since October."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Work tables in the contest area of a hacker conference"
+coverCredit: "Photo: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-11 16:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Nový driver COBRA Golf má 3D tlačenú titánovú plochu"
 description: "Driver SVT je na zozname USGA a predávať sa začne v januári. COBRA má už 26 tlačených modelov palíc."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Viacero 3D tlačiarní pracujúcich vedľa seba"
+coverCredit: "Foto: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-správy, maker, 3D tlač]
 date: 2026-12-06 18:15
 ---

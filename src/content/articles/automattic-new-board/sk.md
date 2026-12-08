@@ -1,6 +1,10 @@
 ---
 title: "Automattic má novú radu po neúspešnom pokuse odstaviť Matta Mullenwega"
 description: "Majiteľ WordPress.com zmenil zloženie rady po dňoch sporov o generálneho riaditeľa."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Pracovník pri stole v tichej kancelárii"
+coverCredit: "Foto: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [it-správy, biznis, web]
 date: 2026-09-26 02:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "TypixDeck Pro is a palm-sized Linux computer with a keyboard"
 description: "The pocket device runs on Raspberry Pi hardware and has a touchscreen and a physical keyboard."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Backlit laptop keyboard"
+coverCredit: "Photo: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-news, hardware, gadgets, linux]
 date: 2026-12-04 17:15
 ---

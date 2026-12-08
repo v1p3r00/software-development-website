@@ -1,6 +1,10 @@
 ---
 title: "USC prints flexible MRI coils for babies"
 description: "Each coil takes under 10 minutes and about $30 to make and gives around four times the contrast of standard coils."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Inside a bioprinting lab that prints models of human tissue"
+coverCredit: "Photo: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-news, maker, 3d-printing, medicine]
 date: 2026-08-31 12:45
 ---

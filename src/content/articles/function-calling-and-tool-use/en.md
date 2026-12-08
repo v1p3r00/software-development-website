@@ -1,6 +1,10 @@
 ---
 title: "Function calling and tool use: how can an AI use APIs and databases?"
 description: "How can AI systems use APIs, databases and external tools? Function calling and tool use explained with a practical example and security principles."
+cover: "/articles/function-calling-and-tool-use/cover.webp"
+coverAlt: "Hand tools hanging in order on a workshop wall"
+coverCredit: "Photo: Tom.koehler / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Werkzeugwand.jpg"
 tags: [function-calling, tool-use, ai-agent, api, mcp]
 date: 2026-11-02 08:00
 image: /articles/function-calling-and-tool-use/share.jpg

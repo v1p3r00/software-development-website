@@ -1,6 +1,10 @@
 ---
 title: "The Age of Night mod brings Nightreign bosses into Elden Ring"
 description: "Modder lhydrosa's overhaul puts the Nightlords and other Nightreign bosses into the Lands Between in place of some regular bosses."
+cover: "/images/library/lib-modding-case/cover.webp"
+coverAlt: "Two case modders building a custom PC at a show"
+coverCredit: "Photo: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
+coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-news, gaming, modding]
 date: 2026-12-06 16:15
 ---

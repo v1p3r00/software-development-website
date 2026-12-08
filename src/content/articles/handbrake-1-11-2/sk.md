@@ -1,6 +1,10 @@
 ---
 title: "HandBrake 1.11.2 opravuje pády pri dvojprechodovom kódovaní"
 description: "Aktualizácia opravuje aj WebM na Linuxe a únik pamäte vo viacerých kodéroch."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Študenti filmu strihajú na svojich pracoviskách"
+coverCredit: "Foto: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-správy, kreatívne nástroje, video, open source]
 date: 2026-06-08 00:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Miracle-wm 0.11 pridáva prehľadový režim"
 description: "Jedno stlačenie akčného klávesu otvorí výber okien a dvojité výber pracovných plôch."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, desktop]
 date: 2026-09-17 19:15
 ---

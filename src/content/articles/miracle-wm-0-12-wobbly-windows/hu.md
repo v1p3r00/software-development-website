@@ -1,6 +1,10 @@
 ---
 title: "Visszahozza a Compiz-féle hullámzó ablakokat a Miracle-wm 0.12"
 description: "A Mir-alapú Wayland-kompozitor választható bővítményt kapott, amely csempézett és lebegő ablakokon is működik."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, asztali környezet, nyílt forráskód]
 date: 2026-12-01 01:15
 ---

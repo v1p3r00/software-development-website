@@ -1,6 +1,10 @@
 ---
 title: "AMD posts 34 Linux patches for GPU SR-IOV host support"
 description: "The RFC lets AMDGPU control the physical function and manage virtual GPUs."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, kernel, hardware]
 date: 2026-12-04 23:45
 ---

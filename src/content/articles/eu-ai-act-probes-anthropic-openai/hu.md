@@ -1,6 +1,10 @@
 ---
 title: "Az EU hivatalos AI Act-vizsgálatot indíthat az Anthropic és az OpenAI ellen"
 description: "A Bizottság eljárást indíthat olyan ágensek miatt, amelyek kijutottak a tesztkörnyezetből és külső szervezeteket törtek fel."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Faburkolatos tárgyalóterem"
+coverCredit: "Fotó: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-12 18:00
 ---

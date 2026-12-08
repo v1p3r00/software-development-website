@@ -1,6 +1,10 @@
 ---
 title: "Italian spyware sat in Apple's App Store for six months"
 description: "404 Media reports that surveillance company UltraMob had spyware in the store for half a year."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, mobile]
 date: 2026-12-01 20:45
 ---

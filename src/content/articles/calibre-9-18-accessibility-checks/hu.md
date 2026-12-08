@@ -1,6 +1,10 @@
 ---
 title: "A Calibre 9.18 jelzi a képleírás nélküli e-könyv-képeket"
 description: "A szerkesztő kiemeli a leírás nélküli képeket és a kihagyott címsorszinteket. Új források is jöttek ingyenes könyvekhez."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, nyílt forráskód, alkalmazások]
 date: 2026-11-08 03:15
 ---

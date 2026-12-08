@@ -1,6 +1,10 @@
 ---
 title: "Meta puts its 299-dollar Muse Charm AI gadget on sale"
 description: "The small-screen device is for talking to Meta's Muse AI agent."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Supercomputer cabinets in a computing centre"
+coverCredit: "Photo: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-news, ai-models]
 date: 2026-12-23 18:00
 ---

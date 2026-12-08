@@ -1,6 +1,10 @@
 ---
 title: "Otrávené rozšírenie Claude Code pre Cursor inštalovalo SSH backdoor"
 description: "Upravené verzie 2.1.312 a 2.1.313 boli 29. októbra asi 11 hodín v obchode s rozšíreniami editora Cursor."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, malvér, vývoj]
 date: 2026-10-30 13:45
 ---

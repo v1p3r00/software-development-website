@@ -1,6 +1,10 @@
 ---
 title: "Nvidia and LG sign three deals including one on humanoid robots"
 description: "Jensen Huang and LG's CEO signed a memorandum on next-generation humanoids in Santa Clara."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, hardware, ai, electronics]
 date: 2026-08-14 16:45
 ---

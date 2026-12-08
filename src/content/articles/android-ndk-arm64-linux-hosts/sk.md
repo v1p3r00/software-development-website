@@ -1,6 +1,10 @@
 ---
 title: "Android NDK r31 pobeží aj na ARM64 Linuxe"
 description: "Na preklad natívneho kódu pre Android už nebude treba x86_64 počítač."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, vývoj, mobil]
 date: 2026-12-06 15:45
 ---

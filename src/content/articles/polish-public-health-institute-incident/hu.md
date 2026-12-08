@@ -1,6 +1,10 @@
 ---
 title: "Informatikai kapcsolatokat korlátozott a lengyel népegészségügyi intézet"
 description: "A lengyel Nemzeti Népegészségügyi Intézet egy november 30-i incidens után lekapcsolt egyes külső szolgáltatásokat."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-hírek, biztonság, közszféra]
 date: 2026-12-04 21:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "DeaDBeeF 1.10.4 adds cover art editing and layout undo"
 description: "The open-source music player also plays HLS streams through ffmpeg and fetches covers from MusicBrainz again."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, open-source, audio]
 date: 2026-12-07 05:45
 ---

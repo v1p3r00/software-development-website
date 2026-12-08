@@ -1,6 +1,10 @@
 ---
 title: "Rootnutý Echo Dot sa stal lokálnym hlasovým satelitom Home Assistant"
 description: "Andy prispájkoval USB k testovacím bodom Echo Dot 3 z roku 2018 a spustil na ňom hassmic."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, reverzné inžinierstvo]
 date: 2026-11-01 01:15
 ---

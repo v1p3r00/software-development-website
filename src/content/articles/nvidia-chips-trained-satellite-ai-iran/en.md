@@ -1,6 +1,10 @@
 ---
 title: "Nvidia chips trained a Chinese satellite's AI later used by Iran"
 description: "According to CNBC, A800 chips helped train target-spotting AI on a satellite later sold to Iran's Revolutionary Guard."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-19 18:00
 ---

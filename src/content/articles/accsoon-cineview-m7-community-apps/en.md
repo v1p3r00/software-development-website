@@ -1,6 +1,10 @@
 ---
 title: "Community apps add camera control to Accsoon CineView M7 monitors"
 description: "Parallax Monitor adds Nikon and RED control for $19.99, and RigCtrl targets Panasonic Lumix S cameras."
+cover: "/images/library/lib-creative-camera-2/cover.webp"
+coverAlt: "Compact mirrorless camera with a zoom lens"
+coverCredit: "Photo: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-G80.jpg"
 tags: [it-news, creative-tools, cameras, apps]
 date: 2026-10-14 14:15
 ---

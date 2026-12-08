@@ -1,6 +1,10 @@
 ---
 title: "16 év után megújult az Ubuntu Wiki"
 description: "A Python 2-es rendszerről MediaWikire költözött, keresési javaslatokkal, sötét móddal és vizuális szerkesztővel."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, disztribúciók, web]
 date: 2026-09-22 21:15
 ---

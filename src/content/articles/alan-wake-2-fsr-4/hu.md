@@ -1,6 +1,10 @@
 ---
 title: "Hivatalos FSR 4-támogatást kapott az Alan Wake 2"
 description: "Az 1.2.10-es frissítés a támogatott kártyákon automatikusan bekapcsolja."
+cover: "/images/library/lib-gaming-pc/cover.webp"
+coverAlt: "Gamer PC monitorral, billentyűzettel és hangszórókkal"
+coverCredit: "Fotó: Brian Wong / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg"
 tags: [it-hírek, játékok, grafika]
 date: 2026-08-18 20:45
 ---

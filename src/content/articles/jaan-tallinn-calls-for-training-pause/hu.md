@@ -1,6 +1,10 @@
 ---
 title: "Jaan Tallinn szünetet kér az új AI-modellek tanításában"
 description: "Az Anthropic befektetője moratóriumot kér az erősebb modellek tanítására, és kihalási kockázatra figyelmeztet."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Szuperszámítógép-sorok egy NASA-létesítményben"
+coverCredit: "Fotó: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-hírek, ai-biztonság]
 date: 2026-12-09 22:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Új Vulkan-funkciókhoz adott ki 621.73.03-as béta Linux-drivert az Nvidia"
 description: "A Vulkan bétacsatornában érhető el, a stabil ág a 620-as."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, linux, grafika, hardver]
 date: 2026-12-05 08:15
 ---

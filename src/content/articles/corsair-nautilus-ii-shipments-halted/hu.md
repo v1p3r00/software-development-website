@@ -1,6 +1,10 @@
 ---
 title: "Hűtőfolyadék-szivárgás miatt leállította a NAUTILUS II szállítását a Corsair"
 description: "A darabok kb. 0,05 százaléka szivárgott a túl nagy rögzítőnyomás miatt. A Corsair ingyen küld új rögzítőt."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Régi processzorok gyűjteménye"
+coverCredit: "Fotó: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-hírek, hardver, PC-alkatrészek]
 date: 2026-12-06 23:45
 ---

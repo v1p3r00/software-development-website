@@ -1,6 +1,10 @@
 ---
 title: "Az Amerikai Ügyvédi Kamara honlapja AI-alapú támadások után sem működik"
 description: "Az oldal november 24. óta elérhetetlen. Egy zsarolási követelésről szóló hír nincs megerősítve."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-hírek, kiberbiztonság]
 date: 2026-12-10 16:00
 ---

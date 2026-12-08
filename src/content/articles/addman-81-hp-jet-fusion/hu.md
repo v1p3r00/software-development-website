@@ -1,6 +1,10 @@
 ---
 title: "81 HP Jet Fusion 5620 Pro nyomtatót vásárolna az ADDMAN"
 description: "A rendeléssel HP Multi Jet Fusion flottája 125 gép fölé nőne."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D nyomtató nejlon alkatrészt nyomtat"
+coverCredit: "Fotó: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-09-30 16:45
 ---

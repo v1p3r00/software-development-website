@@ -1,6 +1,10 @@
 ---
 title: "A Sony mérnöke elmagyarázta, miért kell két konverter a valódi 32 bites lebegőpontos hanghoz"
 description: "Markus Warlich szerint nincs 32 bites A/D átalakító, a vezeték nélküli mikrofonok UHF-sávja pedig 2012 óta majdnem felére szűkült."
+cover: "/images/library/lib-creative-audio/cover.webp"
+coverAlt: "Hangkeverőpult tolószabályzói"
+coverCredit: "Fotó: Lchader / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg"
 tags: [it-hírek, kreatív eszközök, hang]
 date: 2026-10-29 17:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Čipy Nvidia trénovali AI čínskeho satelitu, ktorý neskôr používal Irán"
 description: "Podľa CNBC čipy A800 pomohli natrénovať AI na rozpoznávanie cieľov na satelite predanom iránskym Revolučným gardám."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-19 18:00
 ---

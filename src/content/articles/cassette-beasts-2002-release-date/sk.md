@@ -1,6 +1,10 @@
 ---
 title: "Cassette Beasts 2002 vyjde 4. marca 2027"
 description: "Raw Fury a Bytten Studio oznámili dátum novej zberateľskej hry s príšerami."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Čierny bezdrôtový herný ovládač"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-správy, hry]
 date: 2026-12-04 12:15
 ---

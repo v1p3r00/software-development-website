@@ -1,6 +1,10 @@
 ---
 title: "Bezár az Anything nevű vibe-coding alkalmazásépítő"
 description: "A szerkesztő december 11-én zár be, a projektek március 4-ig exportálhatók."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programkód egy számítógép-monitoron"
+coverCredit: "Fotó: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-13 10:00
 ---

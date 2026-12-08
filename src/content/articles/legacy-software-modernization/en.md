@@ -1,6 +1,10 @@
 ---
 title: Legacy software or a modernised system? When is it worth developing old software further?
 description: Rehost, replatform, refactor, rearchitect or replace step by step? When a legacy system is worth modernising, and how to do it without a big-bang rewrite.
+cover: "/articles/legacy-software-modernization/cover.webp"
+coverAlt: "Operator at an old computer terminal in a machine room"
+coverCredit: "Photo: Department of Defense. American Forces Information Service. Defense Visual Infor / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A_computer_operator_works_at_an_IBM_4381_four-window_work_station_in_a_computer_room_at_the_Arnold_Engineering_Development_Center,_where_numerous_mainframe_and_super_computers_are_u_-_DPLA_-_b8ef28c4e9b101b7ccc7f2e5ee1a68ed.jpeg"
 date: 2026-09-30 14:40
 tags: [legacy, modernisation, architecture, refactoring, enterprise software]
 image: /articles/legacy-software-modernization/share.jpg

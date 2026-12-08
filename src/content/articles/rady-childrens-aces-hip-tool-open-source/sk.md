@@ -1,6 +1,10 @@
 ---
 title: "Detská nemocnica zverejnila open-source nástroj na analýzu bedier zo súborov STL"
 description: "Rady Children's Health uvoľnila 30. novembra softvér ACES pre iné nemocnice a výskumníkov."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Viacero 3D tlačiarní pracujúcich vedľa seba"
+coverCredit: "Foto: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-správy, maker, 3D tlač, open source]
 date: 2026-12-06 08:45
 ---

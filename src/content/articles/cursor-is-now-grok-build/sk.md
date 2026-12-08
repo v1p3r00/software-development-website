@@ -1,6 +1,10 @@
 ---
 title: "Z Cursoru je Grok Build"
 description: "Cursor sa stáva desktopovou aplikáciou Grok Build. Od 7. decembra je zmienka @Cursor v Slacku, GitHube a Jire @Build."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Delená ergonomická klávesnica na programovanie"
+coverCredit: "Foto: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-23 12:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "OECD varuje, že krach trhu spôsobený AI môže zasiahnuť svetový rast"
 description: "OECD zvýšila prognózu rastu na rok 2026, ale upozorňuje na riziká spojené s AI."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "Budova newyorskej burzy na Wall Street"
+coverCredit: "Foto: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-13 20:00
 ---

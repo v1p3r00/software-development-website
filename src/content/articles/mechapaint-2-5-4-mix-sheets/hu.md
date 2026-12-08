@@ -1,6 +1,10 @@
 ---
 title: "Eszköztárrá alakítja a festékpalettát a MechaPaint 2.5.4"
 description: "A 3D-textúrafestő tollnyomásmérőt kapott, Windowsra és macOS-re 100 dolláros örökös licenccel kapható."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Mérnök 3D modellen dolgozik a számítógépnél"
+coverCredit: "Fotó: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-hírek, kreatív eszközök, 3D-grafika, alkalmazások]
 date: 2026-12-07 12:15
 ---

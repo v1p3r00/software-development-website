@@ -1,6 +1,10 @@
 ---
 title: "Visszatért a Yo, a 2014-es egyszavas üzenetküldő"
 description: "Az új változat végpontok közötti titkosítást és widgeteket kapott."
+cover: "/images/library/lib-mobile-android/cover.webp"
+coverAlt: "Három androidos okostelefon"
+coverCredit: "Fotó: Samsung Galaxy Note 10 & Google / Wikimedia Commons, CC BY 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Android_phones.jpg"
 tags: [it-hírek, alkalmazások]
 date: 2026-12-05 07:45
 ---

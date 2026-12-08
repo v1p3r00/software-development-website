@@ -1,6 +1,10 @@
 ---
 title: "Játszható harci oktatórészt hoz a Samson 8-as frissítése"
 description: "Az oktatórész a főszereplő múltjából is megmutat egy darabot."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Fekete vezeték nélküli játékvezérlő"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-09-21 21:45
 ---

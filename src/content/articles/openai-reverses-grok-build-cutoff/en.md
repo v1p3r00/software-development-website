@@ -1,6 +1,10 @@
 ---
 title: "OpenAI reverses its Grok Build cutoff after a new deal with SpaceX"
 description: "The agreement keeps OpenAI models available in Grok Build, the former Cursor."
+cover: "/images/library/lib-co-spacex/cover.webp"
+coverAlt: "Falcon 9 rocket lifting off"
+coverCredit: "Photo: SpaceX / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_(33361035200).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-17 14:00
 ---

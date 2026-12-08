@@ -1,6 +1,10 @@
 ---
 title: "Teljes Kitty grafikus protokollt kapott a Ghostty 1.4 terminál"
 description: "Hét hónap fejlesztés után jelent meg, és animált képeket is megjelenít."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Fejlesztők laptopokon dolgoznak egy hackathonon"
+coverCredit: "Fotó: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-hírek, linux, nyílt forráskód, fejlesztés]
 date: 2026-10-29 06:15
 ---

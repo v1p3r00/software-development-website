@@ -1,6 +1,10 @@
 ---
 title: "Hudba od AI sa na veľkých platformách streamuje bez označenia"
 description: "Skladby od AI s miliónmi prehratí sa objavili bez označenia a značenie bolo nejednotné."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Päť smartfónov vedľa seba"
+coverCredit: "Foto: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-news, media]
 date: 2026-12-09 02:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Rámec Freehand od Microsoftu v testoch prekonal Codex aj Claude Code"
 description: "Preprint uvádza lepšie výsledky než vlastné prostredie modelov pri o 49 % nižších nákladoch. Nie je recenzovaný."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programový kód na monitore počítača"
+coverCredit: "Foto: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-19 04:00
 ---

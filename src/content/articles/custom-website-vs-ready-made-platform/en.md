@@ -1,6 +1,10 @@
 ---
 title: Custom website or ready-made platform? Which is right for your business?
 description: Wix, WordPress, Shopify, Webflow or custom development? When a ready-made platform is enough, when a custom website pays off, and when to go hybrid.
+cover: "/articles/custom-website-vs-ready-made-platform/cover.webp"
+coverAlt: "Hands typing code on a laptop keyboard"
+coverCredit: "Photo: @matylda / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Website_Coding.jpg"
 date: 2026-09-30 14:20
 tags: [websites, e-commerce, wordpress, shopify, custom development]
 image: /articles/custom-website-vs-ready-made-platform/share.jpg

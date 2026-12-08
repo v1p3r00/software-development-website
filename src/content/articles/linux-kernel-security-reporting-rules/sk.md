@@ -1,6 +1,10 @@
 ---
 title: "Jadro Linuxu prepísalo pravidlá hlásenia bezpečnostných chýb"
 description: "Linus Torvalds zlúčil úpravu Willyho Tarreaua, ktorá rieši aj verejné spracovanie opráv chýb nájdených AI."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, bezpečnosť, jadro]
 date: 2026-11-30 13:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Amazon lays off some Goodreads engineers"
 description: "Only part of the team was cut, but the move revived fears that Amazon may drop the book app."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [it-news, business]
 date: 2026-12-04 23:15
 ---

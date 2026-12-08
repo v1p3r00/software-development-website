@@ -1,6 +1,10 @@
 ---
 title: "Najmenej 108 miliónov dolárov v súčiastkach Nvidia sa napriek sankciám dostalo do Ruska"
 description: "Súčiastky dodalo asi 300 firiem z piatich krajín, uvádza vyšetrovanie podporené fínskou Yle."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-11 12:00
 ---

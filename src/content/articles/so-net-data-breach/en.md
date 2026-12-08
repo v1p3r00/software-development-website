@@ -1,6 +1,10 @@
 ---
 title: "Breach at Sony-owned ISP So-net exposes 2.6 million customer records"
 description: "Attackers also took email passwords of 54,401 users from the member database."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Padlock and chain on an old door"
+coverCredit: "Photo: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-news, security, data-breach]
 date: 2026-10-28 12:45
 ---

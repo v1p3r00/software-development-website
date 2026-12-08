@@ -1,6 +1,10 @@
 ---
 title: "Az XCF utódján dolgoznak a GIMP fejlesztői"
 description: "Az 1997 óta használt bináris formátum egyre több korlátba ütközik."
+cover: "/images/library/lib-creative-drawing-tablet-2/cover.webp"
+coverAlt: "Rajztábla a tollával"
+coverCredit: "Fotó: Joe Ravi / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Wacom_Intuos4_Pen_Tablet.jpg"
 tags: [it-hírek, kreatív eszközök, nyílt forráskód, grafika]
 date: 2026-08-21 00:15
 ---

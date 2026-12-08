@@ -1,6 +1,10 @@
 ---
 title: "Ai2's Molmo 3 gives an open vision model a sense of 3D space"
 description: "The open vision-language models estimate distance, surface orientation and matches between views."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Cluster of GPU computing nodes linked by cables"
+coverCredit: "Photo: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-18 08:00
 ---

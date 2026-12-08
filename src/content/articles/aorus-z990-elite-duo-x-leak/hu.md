@@ -1,6 +1,10 @@
 ---
 title: "Hét M.2 és két memóriafoglalat a kiszivárgott Gigabyte Z990 alaplapon"
 description: "Az AORUS Z990 ELITE DUO X az Intel Nova Lake-S processzoraihoz készül."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Régi processzorok gyűjteménye"
+coverCredit: "Fotó: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-hírek, hardver, PC-alkatrészek]
 date: 2026-12-06 21:45
 ---

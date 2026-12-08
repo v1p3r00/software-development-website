@@ -1,6 +1,10 @@
 ---
 title: "A tizenkét Golden Globe-jelölt filmből négyet filmre forgattak"
 description: "Hatot ARRI digitális kamerával, egyet RED-del vettek fel. Az Odüsszeia kilenc jelöléssel vezet."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitális filmkamera objektívvel"
+coverCredit: "Fotó: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-hírek, kreatív eszközök, videókészítés, kamerák]
 date: 2026-12-06 03:15
 ---

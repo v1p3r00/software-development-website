@@ -1,6 +1,10 @@
 ---
 title: "A MindsEye fejlesztője a hírek szerint beperelt egy youtubert"
 description: "A Build a Rocket Boy szabotázzsal vádolja a youtubert, és csendben eltávolította a róla szóló MindsEye-tartalmat."
+cover: "/images/library/lib-gaming-convention/cover.webp"
+coverAlt: "Látogatók verekedős játékot próbálnak a Gamescomon"
+coverCredit: "Fotó: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-12-02 19:45
 ---

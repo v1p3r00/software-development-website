@@ -1,6 +1,10 @@
 ---
 title: "More than 100 removed low-quality apps return to the Snap Store"
 description: "The apps came back under eight new publisher names with the same template and donation link."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, security, distros]
 date: 2026-12-03 19:45
 ---

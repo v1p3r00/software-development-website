@@ -1,6 +1,10 @@
 ---
 title: "Elden Ring dostal aktualizáciu 1.17.2"
 description: "Záplata od FromSoftware opravuje vizuálnu chybu brnenia Gold Tattoo Chest pri skrytej prilbe."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-10-20 16:15
 ---

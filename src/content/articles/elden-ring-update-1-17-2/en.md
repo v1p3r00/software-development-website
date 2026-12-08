@@ -1,6 +1,10 @@
 ---
 title: "Elden Ring gets Title Update 1.17.2"
 description: "FromSoftware's patch fixes a visual bug with the Gold Tattoo Chest armor when helmets are hidden."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Pro game controller seen from the front"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-news, gaming, game-industry]
 date: 2026-10-20 16:15
 ---

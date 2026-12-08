@@ -1,6 +1,10 @@
 ---
 title: "Az MI6 vezetője AI-válságvonalakat sürget Kínával"
 description: "Az MI6 vezetője közvetlen válságkezelő vonalat szeretne Kínával az AI-kockázatok miatt."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-hírek, kiberbiztonság]
 date: 2026-12-09 16:00
 ---

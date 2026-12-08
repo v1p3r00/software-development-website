@@ -1,6 +1,10 @@
 ---
 title: "Megjelent a Pop!_OS 26.04 LTS COSMIC-témacsomagokkal"
 description: "A System76 bevezette a Constellations csomagokat, amelyek egyszerre állítják be a hátteret, az ikonokat és a betűtípusokat."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, disztribúciók]
 date: 2026-11-25 00:45
 ---

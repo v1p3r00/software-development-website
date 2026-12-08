@@ -1,6 +1,10 @@
 ---
 title: "EU says Meta did not assess the risk of scam ads properly"
 description: "The European Commission's preliminary view on Facebook and Instagram ads could lead to another fine."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Wood-panelled courtroom"
+coverCredit: "Photo: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [it-news, regulation]
 date: 2026-12-04 13:45
 ---

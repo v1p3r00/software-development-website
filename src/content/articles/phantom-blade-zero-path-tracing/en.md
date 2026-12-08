@@ -1,6 +1,10 @@
 ---
 title: "Phantom Blade Zero launches on PC with path tracing"
 description: "It runs on Unreal Engine 5.7.4. DLSS 5 is missing, but a mod adds it."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Pro game controller seen from the front"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-news, gaming, games, hardware]
 date: 2026-10-29 15:45
 ---

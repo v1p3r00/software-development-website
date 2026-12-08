@@ -1,6 +1,10 @@
 ---
 title: "Flatpak-csomagok készítésére alkalmas kapcsolót kapott a Chromium"
 description: "A Google-nél dolgozó Tom Anderson vezette be az alapból kikapcsolt enable_flatpak opciót."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Fejlesztők laptopokon dolgoznak egy hackathonon"
+coverCredit: "Fotó: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-hírek, linux, nyílt forráskód, web]
 date: 2026-08-28 02:15
 ---

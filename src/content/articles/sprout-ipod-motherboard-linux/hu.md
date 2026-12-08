@@ -1,6 +1,10 @@
 ---
 title: "A Sprout alaplappal Linux-alkalmazásokat futtatnak a régi iPodok"
 description: "A nyílt forrású alaplap megtartja a kijelzőt és a tárcsát, és Wi-Fit, Bluetootht és Spotify-streamelést ad."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, maker, nyílt forráskód]
 date: 2026-11-12 01:15
 ---

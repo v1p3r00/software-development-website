@@ -1,6 +1,10 @@
 ---
 title: "A Gemini 4 Neon bekerült a Google Keresés AI módjába"
 description: "Az AI Pro és Ultra előfizetők a Gemini 4 Neon és a Carbon modell közül választhatnak."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Kábelekkel összekötött GPU-s számítási csomópontok"
+coverCredit: "Fotó: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-11 14:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Acer Veriton RA110 mini PC with up to 128 GB RAM shows up at retailers"
 description: "Shops list several configurations, and prices vary widely."
+cover: "/images/library/lib-hw-minipc/cover.webp"
+coverAlt: "Mini PC small enough to hold in one hand"
+coverCredit: "Photo: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:ZOTC_ZBOX_mini-PC_-_In_Hand_(5763974959).jpg"
 tags: [it-news, hardware, mini-pc]
 date: 2026-12-07 09:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Fans bring the N-Gage Elder Scrolls game Shadowkey to PC"
 description: "Shadowkey Reforged runs the 2004 Nokia N-Gage game on a new engine."
+cover: "/images/library/lib-gaming-arcade/cover.webp"
+coverAlt: "A row of arcade machines in a games hall"
+coverCredit: "Photo: Arcade Perfect / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Retrovolt_Arcade_2017_-_Arcade_Machines_1.jpg"
 tags: [it-news, gaming, modding, retro]
 date: 2026-11-11 21:45
 ---

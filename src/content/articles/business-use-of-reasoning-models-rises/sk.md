@@ -1,6 +1,10 @@
 ---
 title: "OpenAI: firemné používanie najlepších modelov vzrástlo 3,5-násobne"
 description: "Týždenný počet požiadaviek na aktívneho firemného používateľa medzi aprílom a novembrom prudko vzrástol."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "Budova newyorskej burzy na Wall Street"
+coverCredit: "Foto: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-19 02:00
 ---

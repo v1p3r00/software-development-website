@@ -1,6 +1,10 @@
 ---
 title: "Firefox 157 má predvolenú tému Nova"
 description: "Nový vzhľad prináša oblejšie ovládacie prvky a pastelové prechody, na Linuxe sa dajú zapnúť."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Obrazovka notebooku s terminálom, v ktorom beží aktualizácia Linuxu"
+coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux, open source, web]
 date: 2026-09-28 14:15
 ---

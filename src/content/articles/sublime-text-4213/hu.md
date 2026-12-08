@@ -1,6 +1,10 @@
 ---
 title: "Python 3.14-re vált a Sublime Text 4213"
 description: "A kiadás újraírt C#-kiemelést és fájlikon-témákat is hoz."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, fejlesztés, alkalmazások]
 date: 2026-09-21 20:15
 ---

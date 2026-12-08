@@ -1,6 +1,10 @@
 ---
 title: "Fine-tuning: kedy potrebujete trénovať vlastný model a kedy stačí RAG?"
 description: "Fine-tuning, prompting alebo RAG? Kedy ktorý prístup dáva zmysel, aké dáta potrebujete a kde vznikajú skutočné náklady na prispôsobenie AI systému."
+cover: "/articles/fine-tuning-or-rag/cover.webp"
+coverAlt: "Archívne regály plné škatúľ s dokumentmi"
+coverCredit: "Foto: Samuel Zeller samuelzeller / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Archive_storage_(Unsplash).jpg"
 tags: [fine-tuning, rag, prompting, ai, llm]
 date: 2026-11-03 08:00
 image: /articles/fine-tuning-or-rag/share-sk.jpg

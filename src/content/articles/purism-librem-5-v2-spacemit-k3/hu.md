@@ -1,6 +1,10 @@
 ---
 title: "SpacemiT K3 chipre vált a Purism következő linuxos telefonja"
 description: "A Librem 5 V2 a novemberben bejelentett K1 helyett a K3-at kapja, amely támogatja az RVA23 RISC-V profilt."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, hardver, mobil]
 date: 2026-12-06 23:15
 ---

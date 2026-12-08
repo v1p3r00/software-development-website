@@ -1,6 +1,10 @@
 ---
 title: "Fallout 4 update raises the archive limit for mods"
 description: "The BA2 limit goes from 256 to 1,024 to support larger mod collections."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Two monitors, keyboard and mouse on a desk in a gaming room"
+coverCredit: "Photo: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-news, gaming, modding]
 date: 2026-08-19 00:45
 ---

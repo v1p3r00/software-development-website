@@ -1,6 +1,10 @@
 ---
 title: "Čína zakročí proti záplave „vulgárnych“ mikrodrám od AI"
 description: "Regulátor konal po tom, čo za osem mesiacov vyšlo asi 430 000 mikrodrám."
+cover: "/images/library/lib-regulation-parliament/cover.webp"
+coverAlt: "Rokovacia sála Európskeho parlamentu v Štrasburgu"
+coverCredit: "Foto: Diliff / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-16 12:00
 ---

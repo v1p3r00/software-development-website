@@ -1,6 +1,10 @@
 ---
 title: "Huang Kongresu: nemyslel som si, že Alice Huang je špiónka"
 description: "Po takmer 12 hodinách výsluchu údajne priznal, že časť čipov Nvidia skončila v Číne."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Kremíkový wafer s dúhovými odleskami"
+coverCredit: "Foto: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [ai-news, chips]
 date: 2026-12-22 12:00
 ---

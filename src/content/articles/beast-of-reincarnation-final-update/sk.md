@@ -1,6 +1,10 @@
 ---
 title: "Beast of Reincarnation dostal poslednú plánovanú aktualizáciu"
 description: "Deviata záplata od Game Freak po vydaní umožňuje meniť Emmin odev v táboroch."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-10-26 23:45
 ---

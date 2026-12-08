@@ -1,6 +1,10 @@
 ---
 title: "Z Excelu do podnikového systému: kedy firma prerástla svoje tabuľky?"
 description: "Kedy sa Excel stáva obchodným rizikom? Varovné signály a cesta od tabuliek k SaaS, low-code riešeniu alebo softvéru na mieru."
+cover: "/articles/from-excel-to-a-business-system/cover.webp"
+coverAlt: "Notebook s otvorenou tabuľkou a grafom na stole"
+coverCredit: "Foto: MikeRun / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lab-notebook-spreadsheet-simulation.jpg"
 tags: [excel, digitalisation, automation, saas, business-system]
 date: 2026-10-12 08:00
 image: /articles/from-excel-to-a-business-system/share-sk.jpg

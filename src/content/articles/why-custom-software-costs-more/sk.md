@@ -1,6 +1,10 @@
 ---
 title: "Prečo stojí softvér na mieru viac než hotová aplikácia?"
 description: "Hotový softvér často pôsobí lacnejšie, no platí to aj z dlhodobého hľadiska? Porovnajte vývoj, predplatné, integrácie, údržbu a celkové náklady (TCO)."
+cover: "/articles/why-custom-software-costs-more/cover.webp"
+coverAlt: "Stará stolárska dielňa s ručným náradím a pracovným stolom"
+coverCredit: "Foto: Silar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:020210815_122954_Vintage_Carpenter_Workshop,_Sanok.jpg"
 tags: [custom-software, off-the-shelf, tco, software-development, digitalisation]
 date: 2026-10-16 08:00
 image: /articles/why-custom-software-costs-more/share-sk.jpg

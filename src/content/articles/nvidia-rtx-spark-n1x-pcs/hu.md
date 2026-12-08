@@ -1,6 +1,10 @@
 ---
 title: "Októberben érkeznek az N1X chipes Nvidia RTX Spark gépek"
 description: "A csúcsváltozatban 20 magos CPU, 6144 magos GPU és legfeljebb 128 GB memória van."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, hardver, chipek, laptopok]
 date: 2026-09-03 19:15
 ---

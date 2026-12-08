@@ -1,6 +1,10 @@
 ---
 title: "Jio a Accenture zakladajú podnikový AI podnik za 480 miliónov dolárov"
 description: "Každý partner investuje 240 miliónov dolárov do AI nástrojov pre firemné procesy."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Rokovacia kabína v biznis parku"
+coverCredit: "Foto: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-news, business]
 date: 2026-12-18 14:00
 ---

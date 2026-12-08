@@ -1,6 +1,10 @@
 ---
 title: "Az OpenAI szerint 3,5-szeresére nőtt a csúcsmodellek üzleti használata"
 description: "Az aktív üzleti felhasználónkénti heti kérések száma áprilistól novemberig ennyit nőtt."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "A New York-i tőzsde épülete a Wall Streeten"
+coverCredit: "Fotó: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-19 02:00
 ---

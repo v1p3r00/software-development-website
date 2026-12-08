@@ -1,6 +1,10 @@
 ---
 title: "Bill Gates vyzýva Kongres, aby AI bola prioritou číslo jeden"
 description: "Gates navrhol 100-dňový plán v siedmich krokoch o bezpečnosti, deťoch a pracovných miestach."
+cover: "/images/library/lib-regulation-court/cover.webp"
+coverAlt: "Pojednávacia sieň Európskeho súdu pre ľudské práva"
+coverCredit: "Foto: Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
+coverSource: "https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG"
 tags: [ai-news, regulation]
 date: 2026-12-14 16:00
 ---

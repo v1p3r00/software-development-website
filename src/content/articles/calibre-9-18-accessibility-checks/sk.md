@@ -1,6 +1,10 @@
 ---
 title: "Calibre 9.18 kontroluje chýbajúce popisy obrázkov v e-knihách"
 description: "Editor upozorní na obrázky bez popisu a preskočené úrovne nadpisov. Pribudli aj zdroje voľných kníh."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, open source, aplikácie]
 date: 2026-11-08 03:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Anglická NHS zavedie AI test, ktorý predpovie infarkt desať rokov dopredu"
 description: "NICE odporúča CaRi-Heart pacientom, ktorí po bolesti na hrudi podstúpia CT srdca."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Moderné biochemické laboratórium"
+coverCredit: "Foto: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-news, science]
 date: 2026-12-16 18:00
 ---

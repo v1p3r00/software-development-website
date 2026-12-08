@@ -1,6 +1,10 @@
 ---
 title: "Nyílt forrású felskálázó szállna versenybe az Nvidia DLSS-ével"
 description: "A projekt az AI-alapú felskálázást és képkocka-generálást célozza, ahol a DLSS számít az élvonalnak."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, játékok, hardver, nyílt forráskód]
 date: 2026-12-07 06:45
 ---

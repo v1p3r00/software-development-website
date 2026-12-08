@@ -1,6 +1,10 @@
 ---
 title: "1,28 milliárd dollárért vásárolja meg az Airtable-t a Bending Spoons"
 description: "Az Airtable-t 2021-ben még 11 milliárd dollár fölött értékelték."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "A New York-i tőzsde épülete a Wall Streeten"
+coverCredit: "Fotó: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [it-hírek, üzlet, alkalmazások]
 date: 2026-08-04 14:45
 ---

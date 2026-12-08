@@ -1,6 +1,10 @@
 ---
 title: "Gyorsítja az x86_64 játékokat ARM64-es Linuxon a FEX 2612"
 description: "A Steam Frame által is használt emulátor újabb JIT-fejlesztéseket kapott."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Fejlesztők laptopokon dolgoznak egy hackathonon"
+coverCredit: "Fotó: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-hírek, linux, játékok, nyílt forráskód]
 date: 2026-12-05 13:45
 ---

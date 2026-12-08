@@ -1,6 +1,10 @@
 ---
 title: "Cloud vagy saját szerver? – Melyik éri meg egy vállalkozásnak?"
 description: "Shared hosting, VPS, cloud vagy saját szerver? Megmutatjuk, melyik megoldás mikor éri meg egy vállalkozásnak."
+cover: "/articles/cloud-or-own-server/cover.webp"
+coverAlt: "Folyosó szerverszekrények között, jelzőfények világításában"
+coverCredit: "Fotó: The National Archives (UK) / Wikimedia Commons, CC BY 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg"
 tags: [cloud, szerver, hosting, vps, digitalizáció]
 date: 2026-10-14 08:00
 image: /articles/cloud-or-own-server/share-hu.jpg

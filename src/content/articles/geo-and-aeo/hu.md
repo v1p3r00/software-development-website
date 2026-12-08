@@ -1,6 +1,10 @@
 ---
 title: "GEO és AEO: hogyan kerülhet be a weboldalad az AI válaszaiba?"
 description: "GEO, AEO és AI Search érthetően: mi segítheti, hogy a weboldalad megjelenjen az AI válaszaiban, és mely állítások csak marketingmítoszok."
+cover: "/articles/geo-and-aeo/cover.webp"
+coverAlt: "Okostelefont feltartó kezek a tömegben"
+coverCredit: "Fotó: Cpl. Clayton Filipowicz / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Toys_for_Tots,_President_Obama_visits_Joint_Base_Anacostia-Bolling_141210-M-LX723-009.jpg"
 tags: [geo, aeo, ai-search, seo, ai]
 date: 2026-11-05 08:00
 image: /articles/geo-and-aeo/share-hu.jpg

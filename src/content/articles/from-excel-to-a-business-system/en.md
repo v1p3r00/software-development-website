@@ -1,6 +1,10 @@
 ---
 title: "From Excel to a business system: when has a company outgrown its spreadsheets?"
 description: "When does Excel become a business risk? Learn the warning signs and how to move from spreadsheets to SaaS, low-code or custom software."
+cover: "/articles/from-excel-to-a-business-system/cover.webp"
+coverAlt: "Laptop with an open spreadsheet and chart on a desk"
+coverCredit: "Photo: MikeRun / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lab-notebook-spreadsheet-simulation.jpg"
 tags: [excel, digitalisation, automation, saas, business-system]
 date: 2026-10-12 08:00
 image: /articles/from-excel-to-a-business-system/share.jpg

@@ -1,6 +1,10 @@
 ---
 title: "Közel hat év börtönt kapott egy ukrán zsarolóvírusos támadó az USA-ban"
 description: "Artem Stryzhak kórházakat, hivatalokat és ügyvédi irodákat támadott, egy tettestársáért 11 millió dolláros jutalmat ajánlanak."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-hírek, biztonság, zsarolóvírus]
 date: 2026-10-28 14:45
 ---

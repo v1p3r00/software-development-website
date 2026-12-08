@@ -1,6 +1,10 @@
 ---
 title: "University of Maine launches the 30-foot printed boat 3Dirigo X"
 description: "It was designed and built at the university's Advanced Structures and Composites Center."
+cover: "/images/library/lib-3dp-printer-3/cover.webp"
+coverAlt: "3D printer in a fab lab"
+coverCredit: "Photo: Adoscam / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Imprimante_3D.jpg"
 tags: [it-news, maker, 3d-printing]
 date: 2026-08-29 16:15
 ---

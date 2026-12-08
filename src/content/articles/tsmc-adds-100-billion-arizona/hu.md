@@ -1,6 +1,10 @@
 ---
 title: "A TSMC újabb 100 milliárd dollárt költ arizonai gyáraira"
 description: "A TSMC arizonai vállalása így összesen 265 milliárd dollár."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Szilíciumszelet szivárványos tükröződéssel"
+coverCredit: "Fotó: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-18 18:00
 ---

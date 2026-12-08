@@ -1,6 +1,10 @@
 ---
 title: "MIT dissolves spodumene at room temperature to get lithium"
 description: "The method skips baking the mineral above 1000 °C and could nearly halve the cost of lithium."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Meeting pod in a business park"
+coverCredit: "Photo: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-news, innovation, energy]
 date: 2026-12-02 21:45
 ---

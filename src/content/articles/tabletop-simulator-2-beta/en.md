@@ -1,6 +1,10 @@
 ---
 title: "Tabletop Simulator 2.0 beta adds Steam Deck, Steam Machine and Steam Frame support"
 description: "The beta reworks the game's systems and brings it to more platforms."
+cover: "/images/library/lib-gaming-pc/cover.webp"
+coverAlt: "Gaming PC setup with monitor, keyboard and speakers"
+coverCredit: "Photo: Brian Wong / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-03 14:45
 ---

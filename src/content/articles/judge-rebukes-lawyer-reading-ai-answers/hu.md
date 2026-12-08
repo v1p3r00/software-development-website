@@ -1,6 +1,10 @@
 ---
 title: "Amerikai bíró megrótta az AI válaszait felolvasó ügyvédet"
 description: "Az ügyvéd a tárgyaláson a telefonjába gépelte a bíró kérdéseit, és felolvasta az AI válaszait."
+cover: "/images/library/lib-regulation-court/cover.webp"
+coverAlt: "Az Emberi Jogok Európai Bíróságának tárgyalóterme"
+coverCredit: "Fotó: Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
+coverSource: "https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-21 20:00
 ---

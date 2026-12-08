@@ -1,6 +1,10 @@
 ---
 title: "F5 agrees to buy AI agent security startup Zenity for 700 million dollars"
 description: "Zenity maps the AI agents a company runs and flags risky permissions."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-15 12:00
 ---

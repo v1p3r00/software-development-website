@@ -1,6 +1,10 @@
 ---
 title: "MechaPaint 2.5.4 turns a paint palette into a toolbar"
 description: "The 3D texture painter adds pen pressure metering and sells for a 100-dollar perpetual licence on Windows and macOS."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Engineer working on a 3D model at a computer"
+coverCredit: "Photo: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-news, creative-tools, 3d-graphics, apps]
 date: 2026-12-07 12:15
 ---

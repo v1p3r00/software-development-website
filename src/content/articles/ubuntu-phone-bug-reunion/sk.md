@@ -1,6 +1,10 @@
 ---
 title: "Uzavretie chyby z roku 2016 opäť spojilo inžinierov Ubuntu Phone"
 description: "Chybu 1589796 na Launchpade označili za neplatnú a bývalí členovia tímu sa stretli v komentároch."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Obrazovka notebooku s terminálom, v ktorom beží aktualizácia Linuxu"
+coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux, história techniky]
 date: 2026-08-24 00:45
 ---

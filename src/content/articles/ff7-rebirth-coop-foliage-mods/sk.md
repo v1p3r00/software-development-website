@@ -1,6 +1,10 @@
 ---
 title: "Módy pre Final Fantasy 7 Rebirth pridávajú lokálny co-op a interakciu s vegetáciou"
 description: "Tretí mód prináša parallax textúry s výškovými mapami."
+cover: "/images/library/lib-gaming-pc-2/cover.webp"
+coverAlt: "Herné PC so svietiacimi komponentmi za skleneným bokom"
+coverCredit: "Foto: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2496-HDR_RAW-Export.png"
 tags: [it-správy, hry, modding]
 date: 2026-11-23 13:45
 ---

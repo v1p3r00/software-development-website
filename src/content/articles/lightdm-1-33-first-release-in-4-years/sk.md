@@ -1,6 +1,10 @@
 ---
 title: "LightDM má prvé vydanie po štyroch rokoch"
 description: "Verzia 1.33.0 od nových správcov pridáva podporu Qt 6 a Qt 5 naďalej funguje."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, desktop, open source]
 date: 2026-08-12 19:45
 ---

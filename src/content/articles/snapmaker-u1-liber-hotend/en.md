@@ -1,6 +1,10 @@
 ---
 title: "Snapmaker and Phaetus launch a high-flow hotend for the U1"
 description: "The $34.99 Liber hotend gave up to 87 percent more volumetric flow than the stock part in tests."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Several 3D printers running side by side"
+coverCredit: "Photo: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-news, maker, 3d-printing]
 date: 2026-09-23 13:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Protesters march through London to demand AI regulation"
 description: "They called for people-led AI laws and a moratorium on new data centres."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-09 04:00
 ---

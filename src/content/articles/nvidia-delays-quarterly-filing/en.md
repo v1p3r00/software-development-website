@@ -1,6 +1,10 @@
 ---
 title: "Nvidia delays its quarterly filing and admits weak internal controls"
 description: "Nvidia will miss the 10-Q deadline while its board looks into Huang's relationships and possible export violations."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-15 08:00
 ---

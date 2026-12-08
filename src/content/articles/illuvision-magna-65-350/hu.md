@@ -1,6 +1,10 @@
 ---
 title: "Teljes képkockás 65-350 mm-es zoommá alakítja az Alura objektívet az ILLUVISION"
 description: "Az átépített objektív nagyjából 8,7 kg, ára 12 400 dollár."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Forgatásra felszerelt zsebméretű filmkamera"
+coverCredit: "Fotó: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-hírek, kreatív eszközök, kamerák, film]
 date: 2026-08-31 10:15
 ---

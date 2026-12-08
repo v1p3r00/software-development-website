@@ -1,6 +1,10 @@
 ---
 title: "AI chatbot vagy valódi AI-asszisztens? – Mi a különbség?"
 description: "Mi a különbség egy egyszerű FAQ chatbot és egy üzleti rendszerekhez kapcsolódó AI-asszisztens között?"
+cover: "/articles/ai-chatbot-or-ai-assistant/cover.webp"
+coverAlt: "Nagy ügyfélszolgálati terem munkaállomás-sorokkal"
+coverCredit: "Fotó: Petiatil (talk) on Wikipedia-en. / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Callcentre.jpg"
 tags: [ai, chatbot, ai-asszisztens, automatizálás, adatvédelem]
 date: 2026-10-08 08:00
 image: /articles/ai-chatbot-or-ai-assistant/share-hu.jpg

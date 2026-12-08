@@ -1,6 +1,10 @@
 ---
 title: "Instagram prestane odporúčať neoznačený realistický obsah od AI"
 description: "Realistické AI príspevky musia mať označenie, inak sa nebudú odporúčať novým ľuďom."
+cover: "/images/library/lib-regulation-court/cover.webp"
+coverAlt: "Pojednávacia sieň Európskeho súdu pre ľudské práva"
+coverCredit: "Foto: Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
+coverSource: "https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG"
 tags: [ai-news, regulation]
 date: 2026-12-19 12:00
 ---

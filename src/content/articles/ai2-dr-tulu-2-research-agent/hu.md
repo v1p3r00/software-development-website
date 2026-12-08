@@ -1,6 +1,10 @@
 ---
 title: "Megjelent a DR Tulu 2, egy kis nyílt kutatóágens"
 description: "A 4 milliárd paraméteres ágens mellé a DR-Anything is jár, amellyel fizetős kereső API nélkül lehet ilyen ágenst tanítani."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Programozáshoz használt osztott, ergonomikus billentyűzet"
+coverCredit: "Fotó: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-21 14:00
 ---

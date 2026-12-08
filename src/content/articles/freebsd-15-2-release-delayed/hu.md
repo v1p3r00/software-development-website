@@ -1,6 +1,10 @@
 ---
 title: "Késik a FreeBSD 15.2 a kései biztonsági figyelmeztetések miatt"
 description: "A FreeBSD 15.2-RC2 egy újabb tesztelési hetet hoz, így a december 8-i megjelenés csúszik."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, nyílt forráskód, BSD]
 date: 2026-12-06 04:15
 ---

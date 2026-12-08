@@ -1,6 +1,10 @@
 ---
 title: "Mi az API, és miért fontos a vállalkozásod számára?"
 description: "Az API köti össze a weboldaladat a fizetéssel, számlázással, CRM-mel és szállítással. Megmutatjuk, miért számít ez üzleti szempontból."
+cover: "/articles/what-is-an-api/cover.webp"
+coverAlt: "Pincér italokat visz egy tálcán"
+coverCredit: "Fotó: Florian Plag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Waiter_in_a_restaurant,_Paris_2011.jpg"
 tags: [api, integráció, automatizálás, digitalizáció, webfejlesztés]
 date: 2026-10-10 08:00
 image: /articles/what-is-an-api/share-hu.jpg

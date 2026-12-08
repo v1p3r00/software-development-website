@@ -1,6 +1,10 @@
 ---
 title: "Aikido je najhodnotnejší európsky startup v kybernetickej bezpečnosti"
 description: "Firma získala 370 miliónov dolárov pri ocenení 4 miliardy dolárov."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-17 04:00
 ---

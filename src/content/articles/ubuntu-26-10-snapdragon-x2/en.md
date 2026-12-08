@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu 26.10 gets early support for Snapdragon X2 laptops"
 description: "Canonical released a preview ISO for devices such as the Lenovo Yoga Slim 7 (gen 11)."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, distros, laptops]
 date: 2026-09-30 23:45
 ---

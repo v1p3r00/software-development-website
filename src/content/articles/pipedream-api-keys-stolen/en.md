@@ -1,6 +1,10 @@
 ---
 title: "Pipedream takes its service offline after API keys are stolen"
 description: "An attacker used a workspace invitation flaw to steal some static API keys. Perplexity disabled its Pipedream connectors."
+cover: "/images/library/lib-security-hacker-conf/cover.webp"
+coverAlt: "Teams at a capture-the-flag hacking contest at DEF CON"
+coverCredit: "Photo: Tony Webster / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-08 16:00
 ---

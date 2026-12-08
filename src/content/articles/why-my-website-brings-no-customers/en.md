@@ -1,6 +1,10 @@
 ---
 title: "Why isn't my website bringing in customers? 10 common mistakes"
 description: "10 common website mistakes that can cost you customers, from poor SEO and slow pages to weak content, mobile UX and missing analytics."
+cover: "/articles/why-my-website-brings-no-customers/cover.webp"
+coverAlt: "Empty commercial space without customers"
+coverCredit: "Photo: Quam LAiwoldz / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:HK_SYP_%E8%A5%BF%E7%92%B0_Sai_Ying_Pun_%E7%9A%87%E5%90%8E%E5%A4%A7%E9%81%93%E8%A5%BF_Queen%27s_Road_West_May_2019_SSG_03_empty_shop_interior_Kai_Bo.jpg"
 tags: [website, seo, ux, conversion, marketing]
 date: 2026-10-02 08:00
 image: /articles/why-my-website-brings-no-customers/share.jpg

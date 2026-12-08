@@ -1,6 +1,10 @@
 ---
 title: "Volfrám-karbid nyomtatására szövetkezett a HP és a Hyperion"
 description: "A megállapodás keretében a Hyperion egy HP Metal Jet S100 gépet állít üzembe Barcelonában."
+cover: "/images/library/lib-3dp-printer/cover.webp"
+coverAlt: "Működő 3D nyomtató egy hackerkongresszuson"
+coverCredit: "Fotó: Leonhard Lenz / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printer_at_35c3_01.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-10-30 16:15
 ---

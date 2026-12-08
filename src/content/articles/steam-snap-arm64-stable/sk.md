@@ -1,6 +1,10 @@
 ---
 title: "Steam Snap pre Arm64 je v stabilnom kanáli"
 description: "Klienta Steam pre x86 spúšťa cez emulátor FEX."
+cover: "/images/library/lib-linux-stickers/cover.webp"
+coverAlt: "Nálepky a odznaky o Linuxe a slobodnom softvéri na stole"
+coverCredit: "Foto: User:Kowalski7cc / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-správy, linux, hry, distribúcie]
 date: 2026-06-02 23:15
 ---

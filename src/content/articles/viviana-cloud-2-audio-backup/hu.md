@@ -1,6 +1,10 @@
 ---
 title: "Automatikusan menti és tölti fel a forgatási hangot a Viviana Cloud 2"
 description: "Rögzíti, menti, konvertálja és feltölti a hangfájlokat, a legtöbb profi felvevővel és adóval működik."
+cover: "/images/library/lib-creative-audio/cover.webp"
+coverAlt: "Hangkeverőpult tolószabályzói"
+coverCredit: "Fotó: Lchader / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg"
 tags: [it-hírek, kreatív eszközök, hang, videókészítés]
 date: 2026-12-04 02:45
 ---

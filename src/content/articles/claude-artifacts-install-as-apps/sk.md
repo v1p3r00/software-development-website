@@ -1,6 +1,10 @@
 ---
 title: "Artefakty Claude sa dajú nainštalovať ako aplikácie na Mac a Windows"
 description: "Nainštalovaný artefakt má vlastné okno a ikonu, oprávnenia siahajú až po plný prístup k súborom."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Delená ergonomická klávesnica na programovanie"
+coverCredit: "Foto: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-24 00:00
 ---

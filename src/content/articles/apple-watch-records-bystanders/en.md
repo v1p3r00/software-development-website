@@ -1,6 +1,10 @@
 ---
 title: "Apple Watch AI features recorded strangers' conversations in a test"
 description: "404 Media found that Siri Recap and Live Rewind captured and summarised bystanders' speech in a cafe."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Surveillance camera on a pole"
+coverCredit: "Photo: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-news, security, privacy, gadgets]
 date: 2026-12-02 16:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Carbon reports tenfold growth in 3D printed helmet parts"
 description: "At Formnext 2026, CTO Jason Rolland also mentioned a one-million-saddle milestone and co-developing products with brands."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D printer printing a nylon part"
+coverCredit: "Photo: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-news, maker, 3d-printing]
 date: 2026-12-05 23:45
 ---

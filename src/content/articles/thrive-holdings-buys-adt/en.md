@@ -1,6 +1,10 @@
 ---
 title: "Thrive Holdings buys ADT for $15.3 billion"
 description: "The OpenAI-backed company plans to bring AI to ADT's home security business."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Meeting pod in a business park"
+coverCredit: "Photo: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-news, business, security]
 date: 2026-10-29 22:15
 ---

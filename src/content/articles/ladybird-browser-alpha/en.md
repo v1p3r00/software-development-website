@@ -1,6 +1,10 @@
 ---
 title: "Ladybird browser reaches alpha after four years"
 description: "Linux and macOS test builds are out. Some sites do not work yet and the team makes no security promises."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, open-source, web]
 date: 2026-11-24 02:15
 ---

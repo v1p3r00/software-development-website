@@ -1,6 +1,10 @@
 ---
 title: "A Google és a Molecule.one AI-val tervezett kémiai reakciót tesztelt"
 description: "Egy hónapos kísérletben az AI segített kidolgozni egy szén-szén kötést létrehozó reakciót."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Archív fotó egy laboratóriumról a Fortepan gyűjteményéből"
+coverCredit: "Fotó: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-hírek, tudomány]
 date: 2026-12-10 00:00
 ---

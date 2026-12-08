@@ -1,6 +1,10 @@
 ---
 title: "XNULinux runs the macOS desktop on Linux without a virtual machine"
 description: "The experimental project loads Apple's XNU kernel as a module inside the Linux kernel. It is not easy to try yet."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, reverse-engineering, linux]
 date: 2026-11-26 05:15
 ---

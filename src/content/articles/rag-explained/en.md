@@ -1,6 +1,10 @@
 ---
 title: "RAG explained: how can you give an AI your own knowledge?"
 description: "RAG lets an AI answer questions using your own documents and data. Here is how chunking, embeddings, vector search and grounding work."
+cover: "/articles/rag-explained/cover.webp"
+coverAlt: "Long aisle between library bookshelves"
+coverCredit: "Photo: Asturio Cantabrio / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Kanazawa_Umimirai_Library_2F_bookshelves_ac_(2).jpg"
 tags: [ai, rag, embeddings, vectordatabase, llm]
 date: 2026-10-22 08:00
 image: /articles/rag-explained/share.jpg

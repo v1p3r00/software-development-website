@@ -1,6 +1,10 @@
 ---
 title: "MI6 chief warns AI is being used to speed up conflict and mistrust"
 description: "Blaise Metreweli pointed to AI-enabled cyberattacks and expects more cognitive warfare."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Work tables in the contest area of a hacker conference"
+coverCredit: "Photo: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-13 16:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "80 darab 3D-nyomtatót állított üzembe drónok gyártására a Quantum Cyber"
 description: "A gépek a cég connecticuti, bridgeporti üzemében dolgoznak."
+cover: "/images/library/lib-3dp-printer-3/cover.webp"
+coverAlt: "3D nyomtató egy fablabban"
+coverCredit: "Fotó: Adoscam / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Imprimante_3D.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, drónok]
 date: 2026-08-31 19:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Krajiny EÚ chcú zručnosti v AI vo vzdelávaní a práci"
 description: "Rada vyzvala štáty, aby zaradili AI do osnov, vyškolili učiteľov a pomohli ľuďom s obmedzeným prístupom doma."
+cover: "/images/library/lib-regulation-eu-2/cover.webp"
+coverAlt: "Sídlo Európskej komisie v Bruseli"
+coverCredit: "Foto: EmDee / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-22 16:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Discovery Loop Jeffa Deana získal 1,2 miliardy dolárov v seed kole"
 description: "Startup chce automatizovať vedecký a inžiniersky výskum, začne strojovým učením."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "Budova newyorskej burzy na Wall Street"
+coverCredit: "Foto: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-17 08:00
 ---

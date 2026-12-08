@@ -1,6 +1,10 @@
 ---
 title: "Neveken és e-mail-címeken kívül alig kellett más a hamis IT-ügyfélszolgálatosoknak"
 description: "A Cisco Talos szerint a dolgozók távoli munkamenetet nyitottak a hívóknak, és egy eset zsarolóvírussal végződött."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-hírek, biztonság, zsarolóvírus]
 date: 2026-10-30 08:45
 ---

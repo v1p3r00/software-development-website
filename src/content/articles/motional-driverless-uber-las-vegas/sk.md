@@ -1,6 +1,10 @@
 ---
 title: "Motional spúšťa jazdy bez vodiča cez Uber v Las Vegas"
 description: "Jazdy bez vodiča sa dajú objednať v bežnej aplikácii Uber."
+cover: "/images/library/lib-ai-gpu/cover.webp"
+coverAlt: "Grafický procesor na grafickej karte"
+coverCredit: "Foto: Marco123456789~enwiki / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_G94_GPU_9600_GT.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-22 14:00
 ---

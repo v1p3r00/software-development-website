@@ -1,6 +1,10 @@
 ---
 title: "Az MI6 vezetője szerint az AI felgyorsítja a konfliktusokat"
 description: "Blaise Metreweli az AI-alapú kibertámadásokra hívta fel a figyelmet, és a kognitív hadviselés terjedésére számít."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Munkaasztalok egy hackerkonferencia versenyterében"
+coverCredit: "Fotó: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-hírek, kiberbiztonság]
 date: 2026-12-13 16:00
 ---

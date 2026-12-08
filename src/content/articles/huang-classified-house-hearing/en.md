@@ -1,6 +1,10 @@
 ---
 title: "Jensen Huang to testify at a classified House Intelligence hearing"
 description: "Huang agreed to appear before the House Intelligence Committee on 10 December."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Close-up of a patterned silicon wafer"
+coverCredit: "Photo: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [ai-news, chips]
 date: 2026-12-17 00:00
 ---

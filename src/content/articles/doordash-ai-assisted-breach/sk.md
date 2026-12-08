@@ -1,6 +1,10 @@
 ---
 title: "DoorDash: hackeri sa k údajom zákazníkov dostali pomocou AI nástrojov"
 description: "Unikli kontaktné údaje z USA, Kanady, Austrálie a Nového Zélandu. Heslá a platobné údaje nie."
+cover: "/images/library/lib-security-hacker-conf/cover.webp"
+coverAlt: "Tímy na hackerskej súťaži capture-the-flag na DEF CON"
+coverCredit: "Foto: Tony Webster / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-14 14:00
 ---

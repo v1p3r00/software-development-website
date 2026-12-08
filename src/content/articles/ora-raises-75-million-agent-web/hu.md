@@ -1,6 +1,10 @@
 ---
 title: "Az néhány hónapos izraeli Ora 75 millió dollárt gyűjtött"
 description: "Az Ora olyan infrastruktúrát épít, amellyel az AI-ágensek weboldalakon navigálnak és tranzakciókat végeznek."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Tárgyalófülke egy irodaparkban"
+coverCredit: "Fotó: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-18 00:00
 ---

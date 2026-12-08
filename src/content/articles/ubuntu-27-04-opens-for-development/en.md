@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu 27.04 \"Tenacious T-Rex\" opens for development"
 description: "The archive opened on 30 October. The beta is due on 1 April and the final release on 22 April 2027."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop screen with a terminal window running a Linux system update"
+coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux, distros]
 date: 2026-10-30 23:15
 ---

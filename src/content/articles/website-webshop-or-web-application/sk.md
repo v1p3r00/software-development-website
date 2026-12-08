@@ -1,6 +1,10 @@
 ---
 title: "Web, e-shop alebo webová aplikácia? Aký je rozdiel a čo potrebujete?"
 description: "Web, e-shop alebo webová aplikácia? Spoznajte praktické rozdiely, náklady a zložitosť, aby ste pre svoju firmu vybrali správne riešenie."
+cover: "/articles/website-webshop-or-web-application/cover.webp"
+coverAlt: "Platba kartou online na notebooku"
+coverCredit: "Foto: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Child_hands_credit_card_to_adult_while_sitting_at_table_with_laptop.jpg"
 tags: [website, ecommerce, webapp, development, business]
 date: 2026-10-01 08:00
 image: /articles/website-webshop-or-web-application/share-sk.jpg

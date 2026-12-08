@@ -1,6 +1,10 @@
 ---
 title: "Nyomtatott áramköri lapokból is hiány van az AI-adatközpontok miatt"
 description: "A Nikkei Asia szerint a NYÁK-gyártók 2030-ig tele vannak rendelésekkel, ami a fogyasztói hardvert is drágíthatja."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Mintázott szilíciumszelet közelről"
+coverCredit: "Fotó: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [it-hírek, hardver, chipek, adatközpontok]
 date: 2026-10-30 15:45
 ---

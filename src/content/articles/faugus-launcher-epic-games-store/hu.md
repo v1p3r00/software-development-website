@@ -1,6 +1,10 @@
 ---
 title: "Epic Games Store-támogatást kapott a Faugus Launcher Linuxon"
 description: "A nyílt forrású játékindító gyorsan fejleszti az Epic-támogatást."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, játékok, nyílt forráskód]
 date: 2026-12-07 14:15
 ---

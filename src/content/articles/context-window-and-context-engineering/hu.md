@@ -1,6 +1,10 @@
 ---
 title: "Context Window és Context Engineering: mit tud valójában „látni” az AI?"
 description: "Mi fér bele egy AI kontextusába, és mi történik, ha túl sok információt adunk neki? Context window, memory és context engineering."
+cover: "/articles/context-window-and-context-engineering/cover.webp"
+coverAlt: "Könyvtári olvasóterem asztalai zöld lámpákkal"
+coverCredit: "Fotó: Stephen Bain / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:SLV_Latrobe_Reading_Room_desks.jpg"
 tags: [ai, context-window, context-engineering, llm, agents]
 date: 2026-10-25 08:00
 image: /articles/context-window-and-context-engineering/share-hu.jpg

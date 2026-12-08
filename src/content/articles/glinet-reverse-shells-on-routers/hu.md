@@ -1,6 +1,10 @@
 ---
 title: "A GL.iNet elismerte, hogy reverse shellt nyitott az ügyfelek routerein"
 description: "A cég egy novemberi incidens kezelése közben tette ezt, olyan IP-címről, amelyet kutatók gyanúsnak jelöltek."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-hírek, biztonság, hálózat]
 date: 2026-12-05 17:15
 ---

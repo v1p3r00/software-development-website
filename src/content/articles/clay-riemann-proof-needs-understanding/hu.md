@@ -1,6 +1,10 @@
 ---
 title: "Clay Intézet: az AI-val talált Riemann-bizonyítást embereknek is meg kell érteniük"
 description: "Levent Alpöge azt állítja, hogy a Claude segítségével formálisan ellenőrzött bizonyítást talált a Riemann-sejtésre."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Archív fotó egy laboratóriumról a Fortepan gyűjteményéből"
+coverCredit: "Fotó: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-hírek, tudomány]
 date: 2026-12-09 00:00
 ---

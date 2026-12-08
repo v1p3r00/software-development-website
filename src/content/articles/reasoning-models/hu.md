@@ -1,6 +1,10 @@
 ---
 title: "Reasoning modellek: mit jelent, hogy egy AI „gondolkodik”?"
 description: "Mi történik, amikor egy AI nem csak válaszol, hanem több számítást használ a probléma megoldásához? És mikor éri meg ezt választani?"
+cover: "/articles/reasoning-models/cover.webp"
+coverAlt: "Idős férfi egy sakklépésen gondolkodik"
+coverCredit: "Fotó: Jorge Royan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Paris_-_Playing_chess_at_the_Jardins_du_Luxembourg_-_2966.jpg"
 tags: [ai, reasoning, llm, inference, automatizalas]
 date: 2026-10-21 08:00
 image: /articles/reasoning-models/share-hu.jpg

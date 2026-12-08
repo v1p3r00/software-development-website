@@ -1,6 +1,10 @@
 ---
 title: "Generative AI: hogyan lesz egy egyszerű kérdésből szöveg, kép, hang vagy kód?"
 description: "Hogyan lesz egy promptból szöveg, kép, hang vagy kód? Megmutatjuk a generatív AI alapjait, a Transformer és diffusion modellek működését."
+cover: "/articles/generative-ai-explained/cover.webp"
+coverAlt: "Régi nyomda betűszekrényekkel és kézisajtóval"
+coverCredit: "Fotó: Rodw / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Printing_press_(Albion).JPG"
 tags: [ai, generative-ai, transformers, diffusion, automatizáció]
 date: 2026-10-20 08:00
 image: /articles/generative-ai-explained/share-hu.jpg

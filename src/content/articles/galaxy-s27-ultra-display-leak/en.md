@@ -1,6 +1,10 @@
 ---
 title: "Galaxy S27 Ultra leak points to a 3,000-nit display"
 description: "The phone may drop its 3x telephoto lens and take 3x shots as a crop from a new 200 MP main sensor."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Backlit laptop keyboard"
+coverCredit: "Photo: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-news, hardware, gadgets, mobile]
 date: 2026-12-06 21:15
 ---

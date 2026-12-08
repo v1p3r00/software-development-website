@@ -1,6 +1,10 @@
 ---
 title: "Epic confirms Fortnite is coming to Linux"
 description: "Its rebuilt Easy Anti-Cheat v2 needs a signed kernel and TPM 2.0."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Black wireless game controller"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-news, gaming, linux]
 date: 2026-10-23 02:15
 ---

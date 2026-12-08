@@ -1,6 +1,10 @@
 ---
 title: "Firmware hack gives the Sigma fp open-gate 3K raw recording"
 description: "The free experimental mod records 3000 x 2000 CinemaDNG at 24 fps in 12-bit to an external SSD."
+cover: "/images/library/lib-creative-camera/cover.webp"
+coverAlt: "Full-frame mirrorless camera body"
+coverCredit: "Photo: Franz van Duns / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sony_Alpha_7R_IV_elevated_front_view_of_camera_body_with_exposed_sensor.jpg"
 tags: [it-news, creative-tools, cameras, reverse-engineering]
 date: 2026-09-30 13:45
 ---

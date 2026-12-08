@@ -1,6 +1,10 @@
 ---
 title: "Bétában játszható a Fortnite Linuxon"
 description: "A Windows-verzió a Protonon keresztül fut, ezt az Easy Anti-Cheat for Linux v2 tette lehetővé. SteamOS-en még nem működik."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasszikus 16 bites játékkonzol vezérlővel"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-hírek, játékok, linux]
 date: 2026-12-02 18:45
 ---

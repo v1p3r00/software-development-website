@@ -1,6 +1,10 @@
 ---
 title: "Riverlane raises 140 million dollars for quantum error correction"
 description: "The quantum error-correction company closed a Series D round."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, business]
 date: 2026-12-09 20:00
 ---

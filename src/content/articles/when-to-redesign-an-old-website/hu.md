@@ -1,6 +1,10 @@
 ---
 title: "Mikor érdemes újratervezni egy régi weboldalt?"
 description: "Honnan tudod, hogy elég egy dizájnfrissítés, vagy teljes újraépítés kell? SEO, technológia, sebesség és költségek egy helyen."
+cover: "/articles/when-to-redesign-an-old-website/cover.webp"
+coverAlt: "Felújítás alatt álló régi épülethomlokzat állványzattal"
+coverCredit: "Fotó: Sam Wilson  (taken with LG G6) / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Scaffolding_on_Market_Street_for_the_Manning_Building_renovations.jpg"
 tags: [weboldal, redesign, seo, fejlesztés, ux]
 date: 2026-10-03 08:00
 image: /articles/when-to-redesign-an-old-website/share-hu.jpg

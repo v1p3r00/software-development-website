@@ -1,6 +1,10 @@
 ---
 title: "DJI shipped more handheld cameras in 2025 than all CIPA members combined"
 description: "IDC counts over 10 million DJI handhelds, against about 9.4 million cameras from CIPA members."
+cover: "/images/library/lib-creative-camera-2/cover.webp"
+coverAlt: "Compact mirrorless camera with a zoom lens"
+coverCredit: "Photo: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-G80.jpg"
 tags: [it-news, creative-tools, cameras, business]
 date: 2026-09-30 10:15
 ---

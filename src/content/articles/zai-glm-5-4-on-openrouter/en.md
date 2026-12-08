@@ -1,6 +1,10 @@
 ---
 title: "Z.ai's GLM 5.4 arrives on OpenRouter with vision and a 1M token context"
 description: "The flagship model is listed at 1.40 dollars per million input tokens."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Supercomputer cabinets in a computing centre"
+coverCredit: "Photo: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-news, ai-models]
 date: 2026-12-21 08:00
 ---

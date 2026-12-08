@@ -1,6 +1,10 @@
 ---
 title: "Archive of Our Own môže byť po bezpečnostnom incidente mimo prevádzky až štyri týždne"
 description: "Oznamy fanfikčnej stránky o stave si za dve hodiny pozreli milióny ľudí."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-správy, bezpečnosť, web]
 date: 2026-10-29 23:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Firefox 157 makes the Nova theme the default"
 description: "The redesign brings rounder controls and pastel gradient tints, which Linux users can turn on."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop screen with a terminal window running a Linux system update"
+coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux, open-source, web]
 date: 2026-09-28 14:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "3,36 milliárd dollárt vont be az amerikai tőzsdére készülő brit Nscale"
 description: "A Third Point és az Nvidia is a befektetők között van, a pénz AI-adatközpontokra megy."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Folyosó szerverszekrények között egy adatközpontban"
+coverCredit: "Fotó: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [it-hírek, adatközpontok, üzlet]
 date: 2026-09-25 21:45
 ---

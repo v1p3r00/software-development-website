@@ -1,6 +1,10 @@
 ---
 title: "US Army funds encrypted file streaming to distributed 3D printers"
 description: "NCDMM got a 7.5 million dollar order to show secure delivery of protected build files to printers at several sites."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D printer printing a nylon part"
+coverCredit: "Photo: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-news, maker, 3d-printing, security]
 date: 2026-12-06 09:45
 ---

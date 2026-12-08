@@ -1,6 +1,10 @@
 ---
 title: "Megvédi az asztali munkamenetet memóriahiánykor az Ubuntu 26.10"
 description: "Egy elszabadult böngészőfül így kisebb eséllyel viszi magával a teljes munkamenetet."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, disztribúciók, kernel]
 date: 2026-09-20 21:15
 ---

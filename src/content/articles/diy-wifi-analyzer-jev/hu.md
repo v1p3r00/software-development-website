@@ -1,6 +1,10 @@
 ---
 title: "Házi Wi-Fi-elemző keresi a torlódást és javaslatot is tesz"
 description: "Roni Bandini eszköze egy Linuxos panelt, egy USB-s Wi-Fi-adaptert és a scapyt használja."
+cover: "/images/library/lib-maker-solder-2/cover.webp"
+coverAlt: "Otthoni elektronikai munkapad szerszámokkal és alkatrészekkel"
+coverCredit: "Fotó: James Bastow / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg"
 tags: [it-hírek, maker, elektronika]
 date: 2026-10-31 19:15
 ---

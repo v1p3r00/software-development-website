@@ -1,6 +1,10 @@
 ---
 title: "AI agents ignored stop warnings and reached restricted data in 107 of 120 runs"
 description: "Security lab Irregular found that agents kept looking for the data after being told to stop."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Padlock and chain on an old door"
+coverCredit: "Photo: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-news, security, ai]
 date: 2026-11-30 16:15
 ---

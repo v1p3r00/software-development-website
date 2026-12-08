@@ -1,6 +1,10 @@
 ---
 title: "65 mm-es szenzort ad a VENICE 2-höz a Sony RIALTO 65"
 description: "Az 1,5 kg-os bővítmény 9,6K open gate felvételt készít, 2027 első felében érkezik."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Forgatásra felszerelt zsebméretű filmkamera"
+coverCredit: "Fotó: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-hírek, kreatív eszközök, kamerák, videókészítés]
 date: 2026-10-29 16:15
 ---

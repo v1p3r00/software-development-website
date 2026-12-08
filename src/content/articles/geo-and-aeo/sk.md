@@ -1,6 +1,10 @@
 ---
 title: "GEO a AEO: ako sa môže váš web objaviť v odpovediach AI?"
 description: "GEO, AEO a AI Search zrozumiteľne: čo pomáha webu objaviť sa v odpovediach AI, čo zostáva neisté a ktorým mýtom o SEO neveriť."
+cover: "/articles/geo-and-aeo/cover.webp"
+coverAlt: "Ruky držiace smartfón v dave"
+coverCredit: "Foto: Cpl. Clayton Filipowicz / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Toys_for_Tots,_President_Obama_visits_Joint_Base_Anacostia-Bolling_141210-M-LX723-009.jpg"
 tags: [geo, aeo, ai-search, seo, ai]
 date: 2026-11-05 08:00
 image: /articles/geo-and-aeo/share-sk.jpg

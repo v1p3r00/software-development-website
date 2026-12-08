@@ -1,6 +1,10 @@
 ---
 title: "Két éves mélypontra esett a bitcoin a titkosítást feltörő AI-tól való félelem miatt"
 description: "A bitcoin több mint 14 százalékot esett, és 50 700 dollár körül forgott."
+cover: "/images/library/lib-crypto/cover.webp"
+coverAlt: "Bitcoin érme egy laptop billentyűzetén"
+coverCredit: "Fotó: Satheesh Sankaran / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg"
 tags: [ai-hírek, titkosítás]
 date: 2026-12-12 08:00
 ---

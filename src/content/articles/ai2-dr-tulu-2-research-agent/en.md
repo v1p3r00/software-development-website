@@ -1,6 +1,10 @@
 ---
 title: "Ai2 releases DR Tulu 2, a small open deep research agent"
 description: "The 4-billion-parameter agent comes with DR-Anything, a way to train such agents without paid search APIs."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Split ergonomic keyboard used for programming"
+coverCredit: "Photo: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-21 14:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Mit tud egy modern weboldal 2026-ban?"
 description: "AI, chatbot, automatizálás, online foglalás, fizetés, CRM, 3D és személyre szabás: mi hasznos egy kisvállalkozásnak, és mi csak hype?"
+cover: "/articles/what-a-modern-website-can-do-2026/cover.webp"
+coverAlt: "Okostelefon kijelzője közelről"
+coverCredit: "Fotó: Skitterphoto / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg"
 tags: [ai, automatizálás, chatbot, crm, webfejlesztés]
 date: 2026-10-07 08:00
 image: /articles/what-a-modern-website-can-do-2026/share-hu.jpg

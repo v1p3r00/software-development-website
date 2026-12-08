@@ -1,6 +1,10 @@
 ---
 title: "NFC čip z hlavice zubnej kefky odomkol MacBook"
 description: "Circuit Helper prečítal a prepísal čip v hlavici Philips Sonicare čítačkou PN532 a ESP32-S3."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, reverzné inžinierstvo]
 date: 2026-11-13 20:15
 ---

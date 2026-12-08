@@ -1,6 +1,10 @@
 ---
 title: "Kerülőmegoldást kapnak a Micron 2100 és UMIS SSD-k a Linux 7.4-rc6-ban"
 description: "A kiadásjelöltben sok NVMe-javítás van, köztük a Micron 2100 és az UMIS AM6B0 meghajtókhoz."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, kernel, hardver]
 date: 2026-12-06 14:45
 ---

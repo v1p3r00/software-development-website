@@ -1,6 +1,10 @@
 ---
 title: "Árukereső owner Heureka Group wins its case against Google"
 description: "It is the first price comparison site to win a lawsuit against Google over abuse of dominance."
+cover: "/images/library/lib-regulation-gavel/cover.webp"
+coverAlt: "Judge's gavel on a desk"
+coverCredit: "Photo: Blogtrepreneur / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg"
 tags: [it-news, regulation, business]
 date: 2026-12-04 15:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Adathalászat-álló telefonszám-ellenőrzésen dolgozik a FIDO Alliance"
 description: "A PNPV az SMS-ben küldött egyszeri jelszavakat váltaná le egy egységes módszerrel."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Munkaasztalok egy hackerkonferencia versenyterében"
+coverCredit: "Fotó: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-hírek, biztonság, mobil]
 date: 2026-12-05 20:45
 ---

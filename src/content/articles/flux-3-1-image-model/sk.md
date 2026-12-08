@@ -1,6 +1,10 @@
 ---
 title: "Black Forest Labs vydal FLUX 3.1 s úpravou obrázka za tri sekundy"
 description: "Model má rýchly a kvalitný režim za 1,5 a 3 centy za megapixel."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rady serverov v univerzitnom dátovom centre"
+coverCredit: "Foto: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-12 14:00
 ---

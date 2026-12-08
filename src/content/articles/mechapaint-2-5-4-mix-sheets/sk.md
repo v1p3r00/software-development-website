@@ -1,6 +1,10 @@
 ---
 title: "MechaPaint 2.5.4 mení paletu farieb na panel nástrojov"
 description: "Program na maľovanie 3D textúr pridáva meranie prítlaku pera a stojí 100 dolárov ako trvalá licencia pre Windows a macOS."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Inžinier pracuje na 3D modeli pri počítači"
+coverCredit: "Foto: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-správy, kreatívne nástroje, 3D grafika, aplikácie]
 date: 2026-12-07 12:15
 ---

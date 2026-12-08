@@ -1,6 +1,10 @@
 ---
 title: "Insta360 Ace Pro 3 is an 8K action camera with autofocus"
 description: "Insta360 unveiled the flagship in China and calls it the first action camera with autofocus."
+cover: "/images/library/lib-hw-laptop-2/cover.webp"
+coverAlt: "Laptop opened up for servicing"
+coverCredit: "Photo: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-news, hardware, gadgets, cameras]
 date: 2026-12-06 06:15
 ---

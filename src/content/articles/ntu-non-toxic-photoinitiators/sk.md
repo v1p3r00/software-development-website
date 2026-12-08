@@ -1,6 +1,10 @@
 ---
 title: "NTU vyvinula netoxické fotoiniciátory, zatiaľ čo sa šíri zákaz TPO"
 description: "Dve vo vode rozpustné verzie aryl diazirínu v laboratóriu nepoškodili ľudské kožné bunky."
+cover: "/images/library/lib-3dp-metal/cover.webp"
+coverAlt: "Priemyselná 3D tlačiareň vyrába veľký diel"
+coverCredit: "Foto: U.S. Air Force photo by Staff Sgt. Heather Ley / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:31st_MXS_metals_shop_new_3D_printing_capability_will_save_man_hours,_money_(8529135).jpg"
 tags: [it-správy, maker, 3D tlač, veda]
 date: 2026-12-06 09:15
 ---

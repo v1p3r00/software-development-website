@@ -1,6 +1,10 @@
 ---
 title: "Bétában már a Nikon ZR-t is kezeli a RED Control 4.0.2"
 description: "A kamera USB-n vagy Wi-Fin csatlakozik. A V-RAPTOR és a KOMODO-X béta EL Zone-támogatást kap."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Forgatásra felszerelt zsebméretű filmkamera"
+coverCredit: "Fotó: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, kamerák]
 date: 2026-12-05 12:15
 ---

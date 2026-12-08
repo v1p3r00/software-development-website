@@ -1,6 +1,10 @@
 ---
 title: "Színkorrekciót és felvételi panelt hoz az OpenShot 4.0"
 description: "A nyílt forrású videószerkesztő Qt 6-ra váltott, és hangot meg képernyőt is tud rögzíteni."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Vágószoba egy rádióállomáson"
+coverCredit: "Fotó: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, nyílt forráskód]
 date: 2026-08-31 01:45
 ---

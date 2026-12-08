@@ -1,6 +1,10 @@
 ---
 title: "Minden konzolon 30 fps-re lő a GTA 6"
 description: "A Rockstar nem ígér 60 fps-es módot konzolon, PC-s változatot pedig még nem jelentett be."
+cover: "/images/library/lib-gaming-pc/cover.webp"
+coverAlt: "Gamer PC monitorral, billentyűzettel és hangszórókkal"
+coverCredit: "Fotó: Brian Wong / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg"
 tags: [it-hírek, játékok]
 date: 2026-11-11 12:45
 ---

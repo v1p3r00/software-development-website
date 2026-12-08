@@ -1,6 +1,10 @@
 ---
 title: "Közel 9 százalékot esett az Nvidia részvénye"
 description: "A befektetők többek között arra a hírre reagáltak, hogy az OpenAI elmaradt a bevételi céljaitól."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-16 06:00
 ---

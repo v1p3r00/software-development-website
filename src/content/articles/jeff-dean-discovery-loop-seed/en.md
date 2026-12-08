@@ -1,6 +1,10 @@
 ---
 title: "Jeff Dean's Discovery Loop raises a 1.2 billion dollar seed round"
 description: "The startup wants to automate science and engineering research, starting with machine learning."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "New York Stock Exchange building on Wall Street"
+coverCredit: "Photo: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-17 08:00
 ---

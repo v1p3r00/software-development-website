@@ -1,6 +1,10 @@
 ---
 title: "Bezplatný Canon Camera Control Centre ovláda až 200 kamier"
 description: "Spája štyri nástroje Canonu. Verzia pre Windows 11 príde začiatkom januára 2027."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Študenti filmu strihajú na svojich pracoviskách"
+coverCredit: "Foto: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-správy, kreatívne nástroje, video, aplikácie]
 date: 2026-11-09 17:15
 ---

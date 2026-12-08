@@ -1,6 +1,10 @@
 ---
 title: "Principal Financial Group po kybernetickom útoku vypol všetky systémy"
 description: "Web, aplikácia a zákaznícke centrá niekoľko dní nefungovali. Principal zatiaľ nezistil dopad na údaje klientov."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-správy, bezpečnosť, ransomvér]
 date: 2026-12-07 00:45
 ---

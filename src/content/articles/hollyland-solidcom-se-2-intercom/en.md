@@ -1,6 +1,10 @@
 ---
 title: "Hollyland Solidcom SE 2 is a wireless intercom for film sets"
 description: "It comes in sets of two to eight, reaches up to 920 feet and cuts noise by up to 20 dB."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Video editing room at a radio station"
+coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, creative-tools, video-production]
 date: 2026-12-05 03:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Inštalátor Linux Mint 22.3 HWE prichádza s Linuxom 7.0"
 description: "Obnovený obraz kvôli novšiemu hardvéru štartuje predvolene jadro 7.0."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, distribúcie, jadro]
 date: 2026-08-10 17:45
 ---

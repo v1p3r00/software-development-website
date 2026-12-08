@@ -1,6 +1,10 @@
 ---
 title: "David Fincher defends using AI in his new Brad Pitt film"
 description: "Fincher says generative AI is not hurting cinema. He used it for Pitt's wig and to add actors to a beach scene."
+cover: "/images/library/lib-mobile-smartphones-2/cover.webp"
+coverAlt: "Smartphones running different operating systems"
+coverCredit: "Photo: Carlos Varela / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg"
 tags: [ai-news, media]
 date: 2026-12-15 00:00
 ---

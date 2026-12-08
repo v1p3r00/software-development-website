@@ -1,6 +1,10 @@
 ---
 title: "Attackers target Check Point management servers and F5 BIG-IP APM"
 description: "Check Point issued emergency fixes for CVE-2026-93616, which was exploited from 23 July."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Work tables in the contest area of a hacker conference"
+coverCredit: "Photo: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-news, security, vulnerabilities]
 date: 2026-09-23 13:45
 ---

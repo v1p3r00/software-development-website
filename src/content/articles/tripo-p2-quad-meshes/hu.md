@@ -1,6 +1,10 @@
 ---
 title: "Négyszöghálós 3D-modelleket generál a Tripo P2.0"
 description: "A Tripo szerint a szeptember 21-én kiadott modell az első AI-alapú 3D-generátor, amely eleve négyszögekből épít."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Mérnök 3D modellen dolgozik a számítógépnél"
+coverCredit: "Fotó: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-hírek, kreatív eszközök, 3D-grafika, AI]
 date: 2026-09-23 10:45
 ---

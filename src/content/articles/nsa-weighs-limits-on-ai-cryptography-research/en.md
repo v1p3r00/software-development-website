@@ -1,6 +1,10 @@
 ---
 title: "NSA considers clearance rules for AI cryptography research"
 description: "The US National Security Agency is weighing limits on code-breaking research done with AI models."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Padlock and chain on an old door"
+coverCredit: "Photo: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [ai-news, encryption]
 date: 2026-12-08 08:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Uniknutá doska Gigabyte Z990 má sedem slotov M.2 a dva DIMM"
 description: "AORUS Z990 ELITE DUO X je určená pre procesory Intel Nova Lake-S."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Zbierka historických procesorov"
+coverCredit: "Foto: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-správy, hardvér, PC komponenty]
 date: 2026-12-06 21:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "EU ban on AI 'nudify' apps takes effect, but most top sites still work"
 description: "An audit found most popular nudify sites still reachable from EU countries."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Wood-panelled courtroom"
+coverCredit: "Photo: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-17 22:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Prince of Persia trilogy gets 4K texture packs"
 description: "Modder Evgeshajk covers The Sands of Time, Warrior Within and The Two Thrones."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Classic 16-bit video game console with controller"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-news, gaming, modding, retro]
 date: 2026-08-18 23:45
 ---

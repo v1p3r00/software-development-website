@@ -1,6 +1,10 @@
 ---
 title: "Utasszállítón is engedélyezték az Embraer automatikus felszállórendszerét"
 description: "A brazil ANAC először tanúsította az Embraer Auto Takeoff Systemet kereskedelmi repülőgépen."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Modern biokémiai laboratórium"
+coverCredit: "Fotó: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [it-hírek, innováció, repülés]
 date: 2026-12-05 11:15
 ---

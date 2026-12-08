@@ -1,6 +1,10 @@
 ---
 title: "Natív felbontást kapnak a 4K-s és 5K-s iMacek Linuxon"
 description: "A javasolt kernelpatchek támogatják az iMacek csempézett kijelzőit."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, kernel, hardver]
 date: 2026-11-27 07:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu 26.10 protects the desktop session when memory runs out"
 description: "A runaway browser tab is now less likely to take down the whole session."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop screen with a terminal window running a Linux system update"
+coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux, distros, kernel]
 date: 2026-09-20 21:15
 ---

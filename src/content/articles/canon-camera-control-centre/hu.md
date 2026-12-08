@@ -1,6 +1,10 @@
 ---
 title: "Akár 200 kamerát kezel a Canon ingyenes Camera Control Centre programja"
 description: "Négy Canon-eszközt egyesít. A Windows 11-es változat 2027 január elején jön."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Filmes hallgatók vágnak a munkaállomásaikon"
+coverCredit: "Fotó: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, alkalmazások]
 date: 2026-11-09 17:15
 ---

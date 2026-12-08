@@ -1,6 +1,10 @@
 ---
 title: "Polish public health institute cuts some IT links after an incident"
 description: "Poland's National Public Health Institute restricted connections to external services after a 30 November incident."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-news, security, government]
 date: 2026-12-04 21:45
 ---

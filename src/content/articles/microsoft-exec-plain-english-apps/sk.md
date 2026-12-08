@@ -1,6 +1,10 @@
 ---
 title: "Manažér Microsoftu: písanie kódu čaká osud assembleru"
 description: "Charles Lamanna očakáva, že vývojári budú aplikácie opisovať bežnou rečou. Odporučil aj Claude Code."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programový kód na monitore počítača"
+coverCredit: "Foto: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-23 06:00
 ---

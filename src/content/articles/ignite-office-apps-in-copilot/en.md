@@ -1,6 +1,10 @@
 ---
 title: "Ignite 2026: Word, Excel and PowerPoint inside the Copilot app"
 description: "Users can create and edit Office files in the Copilot app. Microsoft also announced the Autopilot agent and Workspaces."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rows of servers in a university data center"
+coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-24 22:00
 ---

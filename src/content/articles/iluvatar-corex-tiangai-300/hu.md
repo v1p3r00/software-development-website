@@ -1,6 +1,10 @@
 ---
 title: "Az Iluvatar CoreX az Nvidia H200 ellen mutatta be Tiangai 300 gyorsítóját"
 description: "A sanghaji cég élő bemutatón győzelmet hirdetett, egy független mérés viszont csak nagyjából 5 százalékos előnyt mért."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, hardver, chipek, AI]
 date: 2026-10-31 17:45
 ---

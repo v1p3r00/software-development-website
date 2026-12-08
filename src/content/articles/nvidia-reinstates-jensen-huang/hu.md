@@ -1,6 +1,10 @@
 ---
 title: "Hetekkel távozása után visszahelyezte Jensen Huangot vezérigazgatónak az Nvidia"
 description: "Az igazgatótanács kevesebb mint két héttel a távozása után, amerikai kormányzati vezetőkkel egyeztetve hozta vissza."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, hardver, chipek, üzlet]
 date: 2026-11-23 23:15
 ---

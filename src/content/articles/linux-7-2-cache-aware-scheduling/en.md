@@ -1,6 +1,10 @@
 ---
 title: "Linux 7.2 adds cache-aware scheduling and faster ext4 and Btrfs"
 description: "More than 2,100 people contributed, and over 13,000 lines of i486 emulation code were removed."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, kernel]
 date: 2026-08-17 02:15
 ---

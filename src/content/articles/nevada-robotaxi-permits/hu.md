@@ -1,6 +1,10 @@
 ---
 title: "Több ezer robotaxit üzemeltethet Nevadában a Tesla, az Uber és a Waymo"
 description: "Az engedélyek együtt 12 hónapon belül legfeljebb 7000 járművet tesznek lehetővé."
+cover: "/images/library/lib-cars-ev-2/cover.webp"
+coverAlt: "Éjszaka töltődő elektromos autó"
+coverCredit: "Fotó: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electric_car_charging_(9213).jpg"
 tags: [it-hírek, autók, szabályozás]
 date: 2026-08-21 03:45
 ---

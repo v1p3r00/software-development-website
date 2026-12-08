@@ -1,6 +1,10 @@
 ---
 title: "DLSS 5-öt és kísérleti Minecraft Java-támogatást kapott az RTX Remix 1.6"
 description: "Az Nvidia moddereszköze legfeljebb hatszoros képkocka-generálást és Windows on Arm támogatást is kapott."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, játékok, modding, grafika]
 date: 2026-10-24 01:45
 ---

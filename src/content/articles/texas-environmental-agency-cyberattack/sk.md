@@ -1,6 +1,10 @@
 ---
 title: "Texas vyšetruje kybernetický útok na environmentálny úrad"
 description: "Útok na Texas Commission on Environmental Quality spôsobil výpadky v jej kanceláriách."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "Kamery CCTV na okraji strechy"
+coverCredit: "Foto: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-správy, bezpečnosť, verejný sektor]
 date: 2026-12-05 00:15
 ---

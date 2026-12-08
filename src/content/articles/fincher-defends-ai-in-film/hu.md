@@ -1,6 +1,10 @@
 ---
 title: "David Fincher megvédi az AI használatát új, Brad Pitt főszereplésével készült filmjében"
 description: "Fincher szerint a generatív AI nem árt a filmnek. Pitt parókájánál és egy tengerparti jelenet statisztáinál használta."
+cover: "/images/library/lib-mobile-smartphones-2/cover.webp"
+coverAlt: "Különböző operációs rendszereket futtató okostelefonok"
+coverCredit: "Fotó: Carlos Varela / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg"
 tags: [ai-hírek, média]
 date: 2026-12-15 00:00
 ---

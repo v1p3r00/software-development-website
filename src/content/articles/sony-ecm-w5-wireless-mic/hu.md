@@ -1,6 +1,10 @@
 ---
 title: "A Sony ECM-W5 vezeték nélküli mikrofon 32 bites lebegőpontos hangot küld a vakupapucson át"
 description: "A 399,99 dolláros készletben két adó van, mindegyik 64 GB-os tartalékfelvételt és időkódot kezel."
+cover: "/images/library/lib-creative-audio/cover.webp"
+coverAlt: "Hangkeverőpult tolószabályzói"
+coverCredit: "Fotó: Lchader / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg"
 tags: [it-hírek, kreatív eszközök, hang, videókészítés]
 date: 2026-10-15 14:45
 ---

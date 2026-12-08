@@ -1,6 +1,10 @@
 ---
 title: "SK hynix reportedly ends 24 GB phone memory production in 2027"
 description: "Flagship phones could lose their 24 GB RAM option as DRAM prices climb."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Close-up of a patterned silicon wafer"
+coverCredit: "Photo: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [it-news, hardware, chips, mobile]
 date: 2026-12-07 02:45
 ---

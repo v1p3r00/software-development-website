@@ -1,6 +1,10 @@
 ---
 title: "Black Forest Labs launches FLUX 3.1 with three-second image edits"
 description: "The image model has a fast mode and a quality mode at 1.5 and 3 cents per megapixel."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rows of servers in a university data center"
+coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-12 14:00
 ---

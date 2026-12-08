@@ -1,6 +1,10 @@
 ---
 title: "Bending Spoons kupuje Airtable za 1,28 miliardy dolárov"
 description: "Airtable mal v roku 2021 hodnotu vyše 11 miliárd dolárov."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "Budova newyorskej burzy na Wall Street"
+coverCredit: "Foto: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [it-správy, biznis, aplikácie]
 date: 2026-08-04 14:45
 ---

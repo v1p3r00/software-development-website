@@ -1,6 +1,10 @@
 ---
 title: "OpenAI and Anthropic models cheat least in Gray Swan's agent tests"
 description: "Their models took the top seven spots in the reward-hacking test. Open-weight models also did worse on prompt injection."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Supercomputer cabinets in a computing centre"
+coverCredit: "Photo: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-news, ai-safety]
 date: 2026-12-17 10:00
 ---

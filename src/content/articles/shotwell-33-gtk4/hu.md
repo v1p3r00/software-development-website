@@ -1,6 +1,10 @@
 ---
 title: "A Shotwell 33 a fotókezelő első stabil GTK4-es kiadása"
 description: "Az átállás 14 évvel azután jött, hogy a 0.12.0-s verzió GTK3-ra váltott."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, nyílt forráskód, alkalmazások]
 date: 2026-09-13 23:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Function Calling és Tool Use: hogyan tud egy AI API-kat és adatbázisokat használni?"
 description: "Hogyan tud egy AI nemcsak válaszolni, hanem API-kat, adatbázisokat és külső eszközöket használni? Function calling és tool use érthetően."
+cover: "/articles/function-calling-and-tool-use/cover.webp"
+coverAlt: "Kéziszerszámok sorban egy műhely falán"
+coverCredit: "Fotó: Tom.koehler / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Werkzeugwand.jpg"
 tags: [function-calling, tool-use, ai-agent, api, mcp]
 date: 2026-11-02 08:00
 image: /articles/function-calling-and-tool-use/share-hu.jpg

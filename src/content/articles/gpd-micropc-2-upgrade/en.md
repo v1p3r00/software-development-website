@@ -1,6 +1,10 @@
 ---
 title: "GPD adds a Core 3 N350 option to the MicroPC 2"
 description: "The 7-inch pocket PC keeps its design. The new chip version is listed but out of stock for now."
+cover: "/images/library/lib-hw-minipc/cover.webp"
+coverAlt: "Mini PC small enough to hold in one hand"
+coverCredit: "Photo: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:ZOTC_ZBOX_mini-PC_-_In_Hand_(5763974959).jpg"
 tags: [it-news, hardware, mini-pc]
 date: 2026-12-06 12:15
 ---

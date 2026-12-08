@@ -1,6 +1,10 @@
 ---
 title: "A 2.0-s verzió hibáit javítja a Crimson Desert Enhanced 2.02-es frissítése"
 description: "A PC-s folt mérete 196 MB."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Fekete vezeték nélküli játékvezérlő"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-09-11 14:15
 ---

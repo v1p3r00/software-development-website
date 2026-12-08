@@ -1,6 +1,10 @@
 ---
 title: "Mesterséges intelligencia cégeknek: Lehetőségek, veszélyek és tiltott felhasználások"
 description: Hol teremt valódi üzleti értéket az AI egy vállalkozásban, és hol nem szabad használni? Gyakorlati példák, az AI Act tiltásai és adatvédelmi kockázatok.
+cover: "/articles/ai-for-business/cover.webp"
+coverAlt: "Laptop, számológép és jegyzetek egy irodai asztalon"
+coverCredit: "Fotó: AnonymousUnknown author / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg"
 date: 2026-09-30 17:05
 tags: [mesterséges intelligencia, ai act, automatizáció, adatvédelem, digitalizáció]
 image: /articles/ai-for-business/share-hu.jpg

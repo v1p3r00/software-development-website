@@ -1,6 +1,10 @@
 ---
 title: "Calibre 9.18 checks e-books for missing image descriptions"
 description: "The editor now flags images without alt text and skipped heading levels. New sources for free books were added too."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, open-source, apps]
 date: 2026-11-08 03:15
 ---

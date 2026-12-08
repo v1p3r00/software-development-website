@@ -1,6 +1,10 @@
 ---
 title: "Mesterséges intelligenciás elemzőket megzavaró szöveget rejtettek orosz hackerek egy kártevőbe"
 description: "Az ESET szerint a UAC-0099 csoport egy VBS-szkriptbe rejtette a biztonsági szűrőket kiváltó szöveget."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-hírek, biztonság, kártevők, AI]
 date: 2026-08-31 13:15
 ---

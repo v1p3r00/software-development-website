@@ -1,6 +1,10 @@
 ---
 title: "Decembertől közös használati keret a ChatGPT-ben és a Codexben"
 description: "A Plus, Pro és Business csomagok egy közös, tokenalapú keretet kapnak, a GPT-6.2 nagyobb súllyal számít."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Klasszikus IBM Model M mechanikus billentyűzet"
+coverCredit: "Fotó: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-23 16:00
 ---

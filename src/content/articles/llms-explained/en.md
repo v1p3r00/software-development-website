@@ -1,6 +1,10 @@
 ---
 title: "LLMs explained: how does a large language model actually work?"
 description: "A practical explanation of tokens, training, inference, context windows, temperature and hallucinations without the usual AI jargon."
+cover: "/articles/llms-explained/cover.webp"
+coverAlt: "Rows of supercomputer cabinets"
+coverCredit: "Photo: Oak Ridge National Laboratory / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Jaguar_Supercomputer_(4101196244).jpg"
 tags: [ai, llm, machine-learning, chatbots, technology]
 date: 2026-10-18 08:00
 image: /articles/llms-explained/share.jpg

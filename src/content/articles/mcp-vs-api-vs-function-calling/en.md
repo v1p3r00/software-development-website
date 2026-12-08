@@ -1,6 +1,10 @@
 ---
 title: "MCP vs API vs Function Calling: What Is the Difference?"
 description: "API, function calling and MCP often appear together in AI systems. Learn what each does, how they differ and how they fit together."
+cover: "/articles/mcp-vs-api-vs-function-calling/cover.webp"
+coverAlt: "Two travel plug adapters"
+coverCredit: "Photo: Fructibus / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Two_AC_Converter_Adapters.jpg"
 tags: [mcp, api, function-calling, ai, development]
 date: 2026-10-29 08:00
 image: /articles/mcp-vs-api-vs-function-calling/share.jpg

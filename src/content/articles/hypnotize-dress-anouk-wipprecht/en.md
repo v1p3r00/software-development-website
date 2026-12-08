@@ -1,6 +1,10 @@
 ---
 title: "Anouk Wipprecht makes a brain-controlled dress"
 description: "The Dutch designer's Hypnotize Dress follows earlier pieces such as the 2017 SpeakerDress."
+cover: "/images/library/lib-maker-solder/cover.webp"
+coverAlt: "Electronics workbench with a soldering station"
+coverCredit: "Photo: Windell Oskay from Sunnyvale, CA, USA / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_workbench.jpg"
 tags: [it-news, maker, 3d-printing, electronics]
 date: 2026-09-29 18:15
 ---

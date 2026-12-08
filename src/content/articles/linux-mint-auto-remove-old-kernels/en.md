@@ -1,6 +1,10 @@
 ---
 title: "Linux Mint will remove old kernels automatically"
 description: "A weekly task tracks kernels by series and lets users choose how many to keep."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, distros, kernel]
 date: 2026-08-10 19:15
 ---

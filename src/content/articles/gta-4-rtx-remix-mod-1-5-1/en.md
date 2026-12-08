@@ -1,6 +1,10 @@
 ---
 title: "GTA 4 RTX Remix path tracing mod adds DLSS 5"
 description: "Modder xoxor4d's update 1.5.1 also supports DLSS 4.5 Ray Reconstruction."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, gaming, modding, graphics]
 date: 2026-08-31 01:15
 ---

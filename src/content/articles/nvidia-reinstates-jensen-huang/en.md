@@ -1,6 +1,10 @@
 ---
 title: "Nvidia reinstates Jensen Huang as CEO weeks after he left"
 description: "The board brought him back less than two weeks after his exit, after talks with senior US government officials."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, hardware, chips, business]
 date: 2026-11-23 23:15
 ---

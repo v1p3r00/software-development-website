@@ -1,6 +1,10 @@
 ---
 title: "GL.iNet priznal, že otváral reverse shell na routroch zákazníkov"
 description: "Firma to robila pri riešení novembrového útoku z IP adresy, ktorú výskumníci označili za podozrivú."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, siete]
 date: 2026-12-05 17:15
 ---

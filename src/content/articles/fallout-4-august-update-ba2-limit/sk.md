@@ -1,6 +1,10 @@
 ---
 title: "Aktualizácia Fallout 4 zvyšuje limit archívov pre módy"
 description: "Limit BA2 stúpa z 256 na 1 024, aby fungovali väčšie zbierky módov."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Dva monitory, klávesnica a myš na stole v hernej izbe"
+coverCredit: "Foto: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-správy, hry, modding]
 date: 2026-08-19 00:45
 ---

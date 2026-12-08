@@ -1,6 +1,10 @@
 ---
 title: "Félévi veszteségre figyelmeztet a Creality hongkongi tőzsdei bevezetése után"
 description: "53–63 millió jüan veszteséget vár az egy évvel korábbi 107 millió jüanos nyereség után."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Asztali 3D nyomtató egy könyvtári alkotóműhelyben"
+coverCredit: "Fotó: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, üzlet]
 date: 2026-08-21 21:15
 ---

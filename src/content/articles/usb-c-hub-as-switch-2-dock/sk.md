@@ -1,6 +1,10 @@
 ---
 title: "Preflashovaný USB-C hub funguje ako dok pre Nintendo Switch 2"
 description: "Nozomi prinútil hub dokončiť DisplayPort handshake pre TV režim. HDR bolo vyblednuté a VRR nefungovalo."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, reverzné inžinierstvo, hry]
 date: 2026-11-12 17:15
 ---

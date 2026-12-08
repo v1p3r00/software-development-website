@@ -1,6 +1,10 @@
 ---
 title: "Chromium adds a build flag for Flatpak packages"
 description: "Google's Tom Anderson added enable_flatpak, which is off by default."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Developers working on laptops at a hackathon"
+coverCredit: "Photo: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-news, linux, open-source, web]
 date: 2026-08-28 02:15
 ---

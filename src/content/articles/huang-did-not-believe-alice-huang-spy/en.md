@@ -1,6 +1,10 @@
 ---
 title: "Huang tells Congress he did not think Alice Huang was a spy"
 description: "After nearly 12 hours of questioning he reportedly admitted that some Nvidia chips were diverted to China."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Silicon wafer with rainbow reflections"
+coverCredit: "Photo: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [ai-news, chips]
 date: 2026-12-22 12:00
 ---

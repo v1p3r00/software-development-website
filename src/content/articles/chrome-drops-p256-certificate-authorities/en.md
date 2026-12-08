@@ -1,6 +1,10 @@
 ---
 title: "Chrome will stop trusting P-256 certificate authorities in March 2027"
 description: "Sites that rely on those authorities need replacement certificates before 15 March 2027."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Padlock and chain on an old door"
+coverCredit: "Photo: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [ai-news, encryption]
 date: 2026-12-15 04:00
 ---

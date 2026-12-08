@@ -1,6 +1,10 @@
 ---
 title: "NTT Data XAM will sell Additive Assurance's AMiRIS in Japan"
 description: "The system monitors metal powder bed fusion prints in real time."
+cover: "/images/library/lib-3dp-printer-3/cover.webp"
+coverAlt: "3D printer in a fab lab"
+coverCredit: "Photo: Adoscam / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Imprimante_3D.jpg"
 tags: [it-news, maker, 3d-printing]
 date: 2026-08-24 12:45
 ---

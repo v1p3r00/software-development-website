@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu plans a separate firmware package for newer kernels"
 description: "linux-firmware-hwe should stop new firmware from breaking machines on the older GA kernel."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, distros, kernel]
 date: 2026-10-28 01:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Bírálják a felhasználók a Canonicalt egy lassú kernelbiztonsági javítás miatt"
 description: "November 3-án a CVE-2026-98432 javítását tartalmazó kernelek még tesztelés alatt álltak az LTS-kiadásokhoz."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, biztonság, kernel]
 date: 2026-11-05 02:15
 ---

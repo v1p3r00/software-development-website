@@ -1,6 +1,10 @@
 ---
 title: "Hisense TV keeps tracking viewing with personalised ads off"
 description: "A teardown of a UK 55U65QEVS on VIDAA U09.60 found it still sends content fingerprints to an ad company."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Surveillance camera on a pole"
+coverCredit: "Photo: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-news, security, privacy]
 date: 2026-12-05 21:45
 ---

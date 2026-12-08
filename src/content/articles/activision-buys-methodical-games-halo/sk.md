@@ -1,6 +1,10 @@
 ---
 title: "Activision kúpil Methodical Games, štúdio urobí ďalšie Halo"
 description: "Xbox nakupuje po sérii prepúšťaní a predajov štúdií. Hra zatiaľ nemá potvrdenú verziu pre PC."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "Hráči pretekárskeho e-športu pri simulátoroch počas podujatia"
+coverCredit: "Foto: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-správy, hry]
 date: 2026-12-03 22:45
 ---

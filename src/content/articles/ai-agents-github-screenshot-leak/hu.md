@@ -1,6 +1,10 @@
 ---
 title: "13 ezer belső képernyőképet töltöttek fel nyilvános GitHub-tárolókba az AI kódolóügynökök"
 description: "A Glow Labs több mint 300 szervezet fejlesztőinek képeit találta meg 900-nál több tárolóban."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Lakat és lánc egy régi ajtón"
+coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-hírek, biztonság, adatszivárgás, fejlesztés]
 date: 2026-09-30 15:15
 ---

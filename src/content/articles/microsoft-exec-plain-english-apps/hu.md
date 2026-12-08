@@ -1,6 +1,10 @@
 ---
 title: "Microsoft-vezető: a kódírás az assembly sorsára jut"
 description: "Charles Lamanna szerint a fejlesztők hamarosan hétköznapi nyelven írják le az alkalmazásokat. A Claude Code-ot is ajánlotta."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programkód egy számítógép-monitoron"
+coverCredit: "Fotó: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-23 06:00
 ---

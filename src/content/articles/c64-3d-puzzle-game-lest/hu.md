@@ -1,6 +1,10 @@
 ---
 title: "A LEST belső nézetes 3D-s logikai játékot hoz a Commodore 64-re"
 description: "A képet optimalizált karaktercellákkal és gyorsítótárral rajzolja. A fejlesztésben a Claude Code is segített."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasszikus 16 bites játékkonzol vezérlővel"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-hírek, játékok, retró]
 date: 2026-12-06 20:15
 ---

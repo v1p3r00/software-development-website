@@ -1,6 +1,10 @@
 ---
 title: "Egy cambridge-i AI minden vesedaganatot megtalált egy szűrési kísérletben"
 description: "Hagyományos CT-felvételeken 3999 tünetmentes ember közül mind a 13 esetet kiszűrte."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Modern biokémiai laboratórium"
+coverCredit: "Fotó: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-hírek, tudomány]
 date: 2026-12-13 00:00
 ---

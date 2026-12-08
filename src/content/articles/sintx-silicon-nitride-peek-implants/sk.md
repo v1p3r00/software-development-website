@@ -1,6 +1,10 @@
 ---
 title: "SINTX otvoril závod na tlačené implantáty na mieru"
 description: "Na medicínskych tlačiarňach bude vyrábať ortopedické implantáty z nitridu kremíka a PEEK."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Laboratórium biotlače, kde tlačia modely ľudských tkanív"
+coverCredit: "Foto: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-správy, maker, 3D tlač, medicína]
 date: 2026-11-27 10:15
 ---

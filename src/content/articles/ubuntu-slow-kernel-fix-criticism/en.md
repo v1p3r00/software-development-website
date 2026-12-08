@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu users criticise Canonical over a slow kernel security fix"
 description: "As of 3 November, patched kernels for CVE-2026-98432 were still in testing for the LTS releases."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, security, kernel]
 date: 2026-11-05 02:15
 ---

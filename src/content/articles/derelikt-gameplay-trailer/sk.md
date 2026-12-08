@@ -1,6 +1,10 @@
 ---
 title: "DERELIKT dostal nový trailer z hrania"
 description: "Strieľačka v štýle PS1 od Visuwyg a Hyperstrange sa odohráva na obežnej dráhe Saturna."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasická 16-bitová herná konzola s ovládačom"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-správy, hry, herný priemysel, retro]
 date: 2026-08-07 00:15
 ---

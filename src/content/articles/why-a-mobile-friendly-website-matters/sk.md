@@ -1,6 +1,10 @@
 ---
 title: "Prečo je dôležitý web prispôsobený mobilom: problémy webov len pre desktop"
 description: "Prečo môže web, ktorý dobre funguje na počítači, strácať návštevníkov na mobile? UX, rýchlosť, konverzie a vyhľadávanie Google zrozumiteľne."
+cover: "/articles/why-a-mobile-friendly-website-matters/cover.webp"
+coverAlt: "Traja ľudia pozerajú do telefónov v čakárni"
+coverCredit: "Foto: Chris Olszewski / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Young_people_texting_on_smartphones.jpg"
 tags: [mobile-friendly, website, ux, seo, performance]
 date: 2026-10-06 08:00
 image: /articles/why-a-mobile-friendly-website-matters/share-sk.jpg

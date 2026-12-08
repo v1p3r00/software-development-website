@@ -1,6 +1,10 @@
 ---
 title: "COBRA Golf's new driver has a 3D printed titanium face"
 description: "The SVT driver is on the USGA conforming list and goes on sale in January. COBRA now has 26 printed club models."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Several 3D printers running side by side"
+coverCredit: "Photo: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-news, maker, 3d-printing]
 date: 2026-12-06 18:15
 ---

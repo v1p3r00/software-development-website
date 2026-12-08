@@ -1,6 +1,10 @@
 ---
 title: "Šéfka MI6 varuje, že AI zrýchľuje konflikty a nedôveru"
 description: "Blaise Metreweli upozornila na kybernetické útoky s AI a očakáva viac kognitívnej vojny."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Pracovné stoly v súťažnej zóne hackerskej konferencie"
+coverCredit: "Foto: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-13 16:00
 ---

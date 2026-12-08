@@ -1,6 +1,10 @@
 ---
 title: "Firmvérové hacky s pomocou AI pridávajú open gate RAW a uhol uzávierky"
 description: "Komunitné módy pre Sony, SIGMA, Nikon, Canon, Ricoh a Hasselblad sú neoficiálne a viazané na verziu firmvéru."
+cover: "/images/library/lib-creative-photographer-2/cover.webp"
+coverAlt: "Fotograf drží fotoaparát"
+coverCredit: "Foto: CCØ BAY / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer-camera.jpg"
 tags: [it-správy, kreatívne nástroje, kamery, reverzné inžinierstvo]
 date: 2026-11-09 22:15
 ---

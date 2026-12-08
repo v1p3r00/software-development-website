@@ -1,6 +1,10 @@
 ---
 title: "Az Aries Global 500 millió dollárt kapott szoftvercégek AI-alapú felvásárlására"
 description: "A brit cég a General Catalysttól kapta a nem hígító finanszírozást."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Egyterű iroda, emberek az asztaluknál"
+coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-21 12:00
 ---

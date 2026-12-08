@@ -1,6 +1,10 @@
 ---
 title: "Clayov inštitút: dôkaz Riemannovej hypotézy s pomocou AI musia pochopiť ľudia"
 description: "Levent Alpöge tvrdí, že s Claude našiel formálne overený dôkaz Riemannovej hypotézy."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Archívna fotografia laboratória zo zbierky Fortepan"
+coverCredit: "Foto: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-09 00:00
 ---

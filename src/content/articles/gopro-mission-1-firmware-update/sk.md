@@ -1,6 +1,10 @@
 ---
 title: "GoPro Mission 1 dostal spúšť bez oneskorenia a podporu anamorfných objektívov"
 description: "Bezplatný firmvér prináša série viac ako 20 RAW snímok s 50 MP a anamorfné pomery od 1,33x do 2,0x."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitálna filmová kamera s objektívom"
+coverCredit: "Foto: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-správy, kreatívne nástroje, kamery, video]
 date: 2026-10-13 18:15
 ---

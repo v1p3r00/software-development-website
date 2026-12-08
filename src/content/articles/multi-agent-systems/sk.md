@@ -1,6 +1,10 @@
 ---
 title: "Multiagentové systémy: prečo môže byť niekoľko AI agentov lepších než jeden superagent"
 description: "Jeden AI agent, alebo viacero? Zistite, ako fungujú špecializovaní agenti, orchestrácia a delegovanie, koľko stoja a kedy stačí jeden agent."
+cover: "/articles/multi-agent-systems/cover.webp"
+coverAlt: "Kuchári pracujú vedľa seba v reštauračnej kuchyni"
+coverCredit: "Foto: Alex Proimos from Sydney, Australia / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Chefs_in_the_Kitchen_(6948413018).jpg"
 tags: [multi-agent, ai-agent, orchestration, ai, mcp]
 date: 2026-10-31 08:00
 image: /articles/multi-agent-systems/share-sk.jpg

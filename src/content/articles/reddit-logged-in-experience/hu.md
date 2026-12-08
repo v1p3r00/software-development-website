@@ -1,6 +1,10 @@
 ---
 title: "Bejelentkezéshez köti a használatot a Reddit, ahogy fogy a keresőforgalom"
 description: "A cég szerint az AI átalakítja az információkeresést, ezért védeni akarja a közönségét."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programkód egy számítógép-monitoron"
+coverCredit: "Fotó: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [it-hírek, web, üzlet]
 date: 2026-10-29 22:45
 ---

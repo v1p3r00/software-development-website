@@ -1,6 +1,10 @@
 ---
 title: "OpenAI makes revenue its main metric ahead of a possible IPO"
 description: "A memo from Greg Brockman says revenue replaces weekly users as the key number."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "New York Stock Exchange building on Wall Street"
+coverCredit: "Photo: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-11 20:00
 ---

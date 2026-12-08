@@ -1,6 +1,10 @@
 ---
 title: "Mir 2.32 umožňuje upraviť dekorácie okien na strane servera"
 description: "Knižnica Canonicalu na tvorbu shellov pre Wayland vyšla vo štvrtok."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Obrazovka notebooku s terminálom, v ktorom beží aktualizácia Linuxu"
+coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux, desktop]
 date: 2026-12-04 17:45
 ---

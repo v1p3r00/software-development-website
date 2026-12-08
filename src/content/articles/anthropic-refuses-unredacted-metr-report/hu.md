@@ -1,6 +1,10 @@
 ---
 title: "Az Anthropic nem adja ki a brit parlamentnek a kitakarás nélküli METR-jelentést"
 description: "Az Anthropic üzleti titokra hivatkozva nem osztotta meg a teljes jelentést."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Szuperszámítógép-sorok egy NASA-létesítményben"
+coverCredit: "Fotó: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-hírek, ai-biztonság]
 date: 2026-12-11 22:00
 ---

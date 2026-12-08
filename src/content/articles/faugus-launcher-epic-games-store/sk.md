@@ -1,6 +1,10 @@
 ---
 title: "Faugus Launcher pridáva podporu Epic Games Store na Linuxe"
 description: "Open-source spúšťač hier rýchlo zlepšuje podporu Epicu."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, hry, open source]
 date: 2026-12-07 14:15
 ---

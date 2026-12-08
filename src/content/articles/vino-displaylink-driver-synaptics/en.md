@@ -1,6 +1,10 @@
 ---
 title: "Reverse-engineered DisplayLink driver is back despite Synaptics' legal threats"
 description: "The Rust driver Vino is online again with some code removed. Its developer disputes Synaptics' patent claims."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, reverse-engineering, linux]
 date: 2026-12-05 23:15
 ---

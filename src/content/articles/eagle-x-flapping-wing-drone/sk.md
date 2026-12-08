@@ -1,6 +1,10 @@
 ---
 title: "Eagle X je diaľkovo ovládaný ornitoptéra, ktorá máva krídlami aj plachtí"
 description: "Dron s mávajúcimi krídlami je na Kickstarteri."
+cover: "/images/library/lib-maker-solder-2/cover.webp"
+coverAlt: "Domáci elektronický pracovný stôl s nástrojmi a súčiastkami"
+coverCredit: "Foto: James Bastow / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg"
 tags: [it-správy, maker, drony]
 date: 2026-12-02 19:15
 ---

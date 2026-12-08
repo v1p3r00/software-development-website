@@ -1,6 +1,10 @@
 ---
 title: "Kedy je čas na redizajn starého webu?"
 description: "Ako zistiť, či váš starý web potrebuje redizajn, alebo úplne nové riešenie? Praktický sprievodca UX, SEO, technológiami a presmerovaniami."
+cover: "/articles/when-to-redesign-an-old-website/cover.webp"
+coverAlt: "Fasáda starej budovy pod lešením počas rekonštrukcie"
+coverCredit: "Foto: Sam Wilson  (taken with LG G6) / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Scaffolding_on_Market_Street_for_the_Manning_Building_renovations.jpg"
 tags: [website, redesign, seo, development, ux]
 date: 2026-10-03 08:00
 image: /articles/when-to-redesign-an-old-website/share-sk.jpg

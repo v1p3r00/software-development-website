@@ -1,6 +1,10 @@
 ---
 title: "Nyilvánosságra hozta a Fable PC-s gépigényét a Microsoft"
 description: "A Playground Games akció-szerepjátéka a mese, a britség és a döntések köré épül."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profi játékvezérlő elölről"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-08-29 11:15
 ---

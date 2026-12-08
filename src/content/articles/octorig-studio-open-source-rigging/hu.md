@@ -1,6 +1,10 @@
 ---
 title: "Ingyenes karakterriggelő eszközkészlet Blenderhez az OctoRig Studio"
 description: "Antonio J. Bergoños UniRig-alapú, helyben futó nyílt forrású eszközöket adott ki test- és arcanimációhoz."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Mérnök 3D modellen dolgozik a számítógépnél"
+coverCredit: "Fotó: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-hírek, kreatív eszközök, 3D-grafika, nyílt forráskód]
 date: 2026-12-06 06:45
 ---

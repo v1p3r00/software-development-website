@@ -1,6 +1,10 @@
 ---
 title: "Sprout replacement board gives old iPods Wi-Fi and Linux apps"
 description: "The open-source motherboard keeps the screen and click wheel and adds Wi-Fi, Bluetooth and Spotify streaming."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop screen with a terminal window running a Linux system update"
+coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux, maker, open-source]
 date: 2026-11-12 01:15
 ---

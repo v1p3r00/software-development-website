@@ -1,6 +1,10 @@
 ---
 title: Koľko stojí web v roku 2026 – a akú má pre firmu skutočnú hodnotu?
 description: Cenové rozpätia od landing page po podnikové systémy a jednoduché výpočty hodnoty zákazníka, návratnosti investície (ROI) a celkových nákladov (TCO).
+cover: "/articles/how-much-does-a-website-cost-2026/cover.webp"
+coverAlt: "Stolová kalkulačka"
+coverCredit: "Foto: Coyau / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_02.jpg"
 date: 2026-09-30 15:21
 tags: [website cost, e-commerce, roi, customer value, tco]
 image: /articles/how-much-does-a-website-cost-2026/share-sk.jpg

@@ -1,6 +1,10 @@
 ---
 title: "Két kamerával is 8K videót vesz a Motorola Signature 27"
 description: "50 MP-es Sony LYTIA L910 fő szenzora és 200 MP-es periszkópja van, az USA-ban 1599,99 dollár. Log profilt nem listáznak."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Vágószoba egy rádióállomáson"
+coverCredit: "Fotó: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, mobil]
 date: 2026-12-07 01:45
 ---

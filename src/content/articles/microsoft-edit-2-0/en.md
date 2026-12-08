@@ -1,6 +1,10 @@
 ---
 title: "Microsoft's open-source terminal editor Edit 2.0 adds syntax highlighting"
 description: "The release also improves regex search and replace and adds new editing shortcuts."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Developers working on laptops at a hackathon"
+coverCredit: "Photo: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-news, linux, open-source, dev]
 date: 2026-09-18 02:15
 ---

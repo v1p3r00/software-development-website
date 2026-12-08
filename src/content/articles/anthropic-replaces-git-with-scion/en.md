@@ -1,6 +1,10 @@
 ---
 title: "Anthropic replaced Git after AI coding flooded its codebase"
 description: "Daily code changes reached 30,401 in one day, so Anthropic built a replacement called Scion with Claude's help."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Split ergonomic keyboard used for programming"
+coverCredit: "Photo: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-12 10:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Cserealkatrész-hiánnyal küzd az összehajtható iPhone Duo"
 description: "Az Apple-től kiszivárgott információk szerint komoly a pótalkatrészhiány."
+cover: "/images/library/lib-hw-laptop-2/cover.webp"
+coverAlt: "Szervizeléshez szétszedett laptop"
+coverCredit: "Fotó: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-hírek, hardver, kütyük, mobil]
 date: 2026-12-03 10:45
 ---

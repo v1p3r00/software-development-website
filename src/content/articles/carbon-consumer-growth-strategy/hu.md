@@ -1,6 +1,10 @@
 ---
 title: "Tízszeresére nőtt a Carbon 3D-nyomtatott sisakalkatrészeinek volumene"
 description: "A Formnext 2026-on Jason Rolland technológiai igazgató egymillió nyereg mérföldkövéről és márkákkal közös fejlesztésről is beszélt."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D nyomtató nejlon alkatrészt nyomtat"
+coverCredit: "Fotó: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-12-05 23:45
 ---

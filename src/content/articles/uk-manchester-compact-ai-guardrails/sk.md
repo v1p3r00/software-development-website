@@ -1,6 +1,10 @@
 ---
 title: "Britský premiér navrhuje štyri poistky, aby AI zostala pod kontrolou ľudí"
 description: "„Manchesterskú dohodu“ chce presadiť na G20."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Súdna sieň s dreveným obložením"
+coverCredit: "Foto: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-21 10:00
 ---

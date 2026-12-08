@@ -1,6 +1,10 @@
 ---
 title: "SmallRig releases a cage for the Fujifilm X-T6"
 description: "It costs 69.99 dollars alone, 99.99 dollars as a basic kit and 198.99 dollars as an advanced kit."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Pocket cinema camera rigged for filming"
+coverCredit: "Photo: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-news, creative-tools, video-production, cameras]
 date: 2026-12-06 05:45
 ---

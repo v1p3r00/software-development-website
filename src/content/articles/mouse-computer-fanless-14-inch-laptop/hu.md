@@ -1,6 +1,10 @@
 ---
 title: "Ventilátor nélküli 14 hüvelykes Windows-laptopot dobott piacra a Mouse Computer"
 description: "Az 1,27 kg-os A4-I5U01SR-C passzív hűtésű, a memória és a tároló bővíthető, legfeljebb 32 GB RAM-mal."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Háttérvilágítású laptop-billentyűzet"
+coverCredit: "Fotó: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-hírek, hardver, laptopok]
 date: 2026-12-07 09:45
 ---

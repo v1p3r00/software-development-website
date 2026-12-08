@@ -1,6 +1,10 @@
 ---
 title: "LibreOffice 26.8 vyrovnáva zarovnaný text naprieč riadkami"
 description: "Nový Paragraph Composer vo Writeri upravuje medzery vo viacerých riadkoch naraz."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, open source, aplikácie]
 date: 2026-08-26 19:15
 ---

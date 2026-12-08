@@ -1,6 +1,10 @@
 ---
 title: "Nőtt az Amazon felhőbevétele, a szabad pénzáramlás viszont negatívba fordult"
 description: "Az AWS bevétele 39 százalékkal nőtt, de az elmúlt 12 hónap szabad pénzárama mínusz 42,4 milliárd dollárra esett, a bevétel és a nyereség elmaradt a várakozástól."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Tárgyalófülke egy irodaparkban"
+coverCredit: "Fotó: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-hírek, üzlet]
 date: 2026-10-30 00:15
 ---

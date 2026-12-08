@@ -1,6 +1,10 @@
 ---
 title: "Nikon Z70 sa predáva v sade s novým objektívom 16-50 mm f/2.8"
 description: "Telo stojí 2196 dolárov. NIKKOR Z DX 16-50 mm f/2.8 VR váži 330 gramov."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitálna filmová kamera s objektívom"
+coverCredit: "Foto: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-správy, kreatívne nástroje, kamery, video]
 date: 2026-12-05 04:45
 ---

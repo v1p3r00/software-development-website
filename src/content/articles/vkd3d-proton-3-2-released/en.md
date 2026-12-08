@@ -1,6 +1,10 @@
 ---
 title: "VKD3D-Proton 3.2 reworks DXIL to SPIR-V so more new games just work"
 description: "The Direct3D 12 layer behind Valve's Proton got its biggest shader translation overhaul."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, gaming, open-source]
 date: 2026-12-05 01:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "OpenShot 4.0 adds colour grading and a recording dock"
 description: "The open-source video editor moves to Qt 6 and can record audio and the screen."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Video editing room at a radio station"
+coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, creative-tools, video-production, open-source]
 date: 2026-08-31 01:45
 ---

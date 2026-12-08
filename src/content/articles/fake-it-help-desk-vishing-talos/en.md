@@ -1,6 +1,10 @@
 ---
 title: "Fake IT help desk callers needed little more than names and emails"
 description: "Cisco Talos says staff opened remote sessions for the callers, and one case ended in ransomware."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-news, security, ransomware]
 date: 2026-10-30 08:45
 ---

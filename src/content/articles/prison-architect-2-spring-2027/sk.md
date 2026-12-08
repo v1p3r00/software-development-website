@@ -1,6 +1,10 @@
 ---
 title: "Prison Architect 2 je naplánovaný na jar 2027"
 description: "Paradox ukázal nový trailer na PC Gaming Show: Most Wanted 2026."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "Hráči pretekárskeho e-športu pri simulátoroch počas podujatia"
+coverCredit: "Foto: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-správy, hry]
 date: 2026-12-04 10:45
 ---

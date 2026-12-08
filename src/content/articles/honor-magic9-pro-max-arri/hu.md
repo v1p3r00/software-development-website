@@ -1,6 +1,10 @@
 ---
 title: "ARRI LogC3 videót rögzít a Honor Magic9 Pro Max"
 description: "A telefon hátoldalán két 200 MP-es kamera van, ára Kínában 6499 jüantól indul."
+cover: "/images/library/lib-creative-photographer-2/cover.webp"
+coverAlt: "Fényképezőgépet tartó fotós"
+coverCredit: "Fotó: CCØ BAY / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer-camera.jpg"
 tags: [it-hírek, kreatív eszközök, mobil, kamerák]
 date: 2026-09-28 17:15
 ---

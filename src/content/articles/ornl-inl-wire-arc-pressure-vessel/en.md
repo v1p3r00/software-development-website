@@ -1,6 +1,10 @@
 ---
 title: "Oak Ridge and Idaho labs print a nuclear-grade steel pressure vessel"
 description: "The part was made on ORNL's three-arm MedUSA wire-arc platform."
+cover: "/images/library/lib-3dp-farm/cover.webp"
+coverAlt: "Row of 3D printers in a hackerspace print farm"
+coverCredit: "Photo: Majabojarska / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printer_farm_at_Hackerspace_Wroc%C5%82aw.jpg"
 tags: [it-news, maker, 3d-printing, energy]
 date: 2026-08-23 16:15
 ---

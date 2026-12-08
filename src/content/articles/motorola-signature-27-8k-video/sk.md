@@ -1,6 +1,10 @@
 ---
 title: "Motorola Signature 27 natáča 8K video na dvoch kamerách"
 description: "Má hlavný 50 MP snímač Sony LYTIA L910 a 200 MP periskop, v USA stojí 1599,99 dolára. Log profil v špecifikácii nie je."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Strižňa videa v rozhlasovej stanici"
+coverCredit: "Foto: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-správy, kreatívne nástroje, video, mobil]
 date: 2026-12-07 01:45
 ---

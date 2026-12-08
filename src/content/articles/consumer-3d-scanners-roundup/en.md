@@ -1,6 +1,10 @@
 ---
 title: "3D printer brands push into 3D scanners"
 description: "Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo and Shining sell scanners from about 200 to 10,000 dollars, many between 700 and 2,000."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Desktop 3D printer in a library makerspace"
+coverCredit: "Photo: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-news, maker, 3d-printing, 3d-scanning]
 date: 2026-12-07 11:45
 ---

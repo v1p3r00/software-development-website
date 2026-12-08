@@ -1,6 +1,10 @@
 ---
 title: "Poisoned Claude Code extension for Cursor planted an SSH backdoor"
 description: "Tampered versions 2.1.312 and 2.1.313 were listed in Cursor's extension marketplace for about 11 hours on 29 October."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, malware, dev]
 date: 2026-10-30 13:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Felvásárolta a holland Bedrock 3D filamentgyártót a 819 Capital Partners"
 description: "Az emmeni cég a Novio-Scan Holding csoportba kerül."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Asztali 3D nyomtató egy könyvtári alkotóműhelyben"
+coverCredit: "Fotó: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, üzlet]
 date: 2026-08-22 16:15
 ---

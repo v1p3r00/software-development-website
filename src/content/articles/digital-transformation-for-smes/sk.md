@@ -1,6 +1,10 @@
 ---
 title: "Digitálna transformácia pre MSP: kde začať?"
 description: "Praktický plán digitálnej transformácie malých a stredných firiem – od webu a automatizácie po integrácie, AI a softvér na mieru."
+cover: "/articles/digital-transformation-for-smes/cover.webp"
+coverAlt: "Stará mechanická registračná pokladnica v obchode"
+coverCredit: "Foto: Maksym Kozlenko / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:2022-12-19_Cash_register_Oka.jpg"
 tags: [digitalisation, sme, automation, artificial-intelligence, business-software]
 date: 2026-10-17 08:00
 image: /articles/digital-transformation-for-smes/share-sk.jpg

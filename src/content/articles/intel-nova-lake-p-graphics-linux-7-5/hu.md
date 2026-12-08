@@ -1,6 +1,10 @@
 ---
 title: "Alapból bekapcsolja az Intel Nova Lake P grafikáját a Linux 7.5"
 description: "Az Xe3P grafikához már nem kell a force_probe kapcsoló, ahogy a Nova Lake S-nél a Linux 7.3 óta."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, kernel, hardver]
 date: 2026-12-04 20:45
 ---

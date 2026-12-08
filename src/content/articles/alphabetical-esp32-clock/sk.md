@@ -1,6 +1,10 @@
 ---
 title: "ESP32 poháňa hodiny s číslami v abecednom poradí"
 description: "Upravené hodiny z IKEA majú krokové motory, Hallove snímače a čas cez NTP."
+cover: "/images/library/lib-maker-arduino/cover.webp"
+coverAlt: "Rozširujúce dosky naskladané na doske Arduino"
+coverCredit: "Foto: Kushagra Keshari / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Multiple_shields_stacked_on_an_Arduino_board.jpg"
 tags: [it-správy, maker, elektronika]
 date: 2026-12-07 03:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Teradek Bolt 7 adds a 900 MHz radio for camera control"
 description: "The 6 GHz zero-delay video system starts at $5,990 for the 750 kit."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Film students editing at their workstations"
+coverCredit: "Photo: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-news, creative-tools, video-production]
 date: 2026-09-10 16:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "GE-Proton 11-17 prináša ďalšie opravy pre Wayland"
 description: "Komunitná verzia Protonu zlepšuje Windows hry na Linuxe a SteamOS."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, hry]
 date: 2026-12-07 12:45
 ---

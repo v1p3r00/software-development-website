@@ -1,6 +1,10 @@
 ---
 title: "Home lab makes thermal camera lenses from a sulfur polymer"
 description: "The material, made by inverse vulcanisation, can be moulded and lets thermal infrared through."
+cover: "/images/library/lib-maker-cnc/cover.webp"
+coverAlt: "Small CNC machine milling a circuit board"
+coverCredit: "Photo: Psychlist1972 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CNC_PCB_Milling_Machine.jpg"
 tags: [it-news, maker, science]
 date: 2026-12-07 08:15
 ---

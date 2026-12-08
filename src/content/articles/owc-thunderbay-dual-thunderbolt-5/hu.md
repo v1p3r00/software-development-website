@@ -1,6 +1,10 @@
 ---
 title: "Kétfiókos Thunderbolt 5-ös RAID-tároló és dokkoló az OWC ThunderBay Dual"
 description: "Hardveres RAID-et tud, és egyetlen Thunderbolt 5 kábellel csatlakozik."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Vágószoba egy rádióállomáson"
+coverCredit: "Fotó: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, adattárolás]
 date: 2026-12-03 16:45
 ---

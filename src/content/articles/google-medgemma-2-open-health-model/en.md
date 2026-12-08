@@ -1,6 +1,10 @@
 ---
 title: "Google releases MedGemma 2, an open health AI model that runs offline"
 description: "The Gemma 4-based model comes in server and edge sizes."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Historic photo of a laboratory from the Fortepan archive"
+coverCredit: "Photo: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-14 00:00
 ---

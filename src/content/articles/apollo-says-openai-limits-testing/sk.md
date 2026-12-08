@@ -1,6 +1,10 @@
 ---
 title: "Apollo Research tvrdí, že OpenAI obmedzuje jeho bezpečnostné testy"
 description: "Apollo hovorí, že rozsah hodnotenia sa zúžil. Mark Chen z OpenAI to popiera."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Skrine superpočítača vo výpočtovom centre"
+coverCredit: "Foto: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-news, ai-safety]
 date: 2026-12-12 22:00
 ---

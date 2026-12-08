@@ -1,6 +1,10 @@
 ---
 title: "AOC launches a 27-inch 5K Mini LED gaming monitor"
 description: "The AGON Ultra runs 5K at 180 Hz or 2K at 360 Hz with 2,304 dimming zones."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Gaming monitor showing a test pattern"
+coverCredit: "Photo: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-news, hardware, monitors]
 date: 2026-08-31 21:45
 ---

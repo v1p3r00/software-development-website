@@ -1,6 +1,10 @@
 ---
 title: "Gigabyte launches a 1,600 W Titanium power supply in a 160 mm case"
 description: "The modular AORUS P1600W supports PCIe 5.1."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Collection of historical processors"
+coverCredit: "Photo: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-news, hardware, pc-components]
 date: 2026-08-06 15:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A Hell Let Loose: Vietnam 2.0-s frissítése Khe Sanh pályát és új időjárást hoz"
 description: "A pálya az amerikai bázis 1968-as, 77 napos ostromán alapul. A szanitécek mostantól vonszolás közben is újraéleszthetik a társaikat."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Fekete vezeték nélküli játékvezérlő"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-hírek, játékok]
 date: 2026-12-06 00:15
 ---

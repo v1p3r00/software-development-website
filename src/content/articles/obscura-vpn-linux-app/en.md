@@ -1,6 +1,10 @@
 ---
 title: "Obscura VPN releases a Linux desktop app"
 description: "Traffic enters through Obscura and exits through Mullvad."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Developers working on laptops at a hackathon"
+coverCredit: "Photo: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-news, linux, privacy, apps]
 date: 2026-09-22 20:15
 ---

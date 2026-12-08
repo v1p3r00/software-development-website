@@ -1,6 +1,10 @@
 ---
 title: "Kivezetné hivatalos támogatási csatornái közül az IRC-t az Ubuntu"
 description: "Néhány régi felhasználó tiltakozik, a csatornák nem hivatalosan tovább élhetnek."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, disztribúciók]
 date: 2026-09-01 01:45
 ---

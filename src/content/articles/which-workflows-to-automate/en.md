@@ -1,6 +1,10 @@
 ---
 title: "Which workflows are worth automating in a business?"
 description: "Email, quotes, invoicing, reporting and admin: how to find the workflows where automation can actually save time and money."
+cover: "/articles/which-workflows-to-automate/cover.webp"
+coverAlt: "Packaging machine with a conveyor belt"
+coverCredit: "Photo: dean blackburn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Ramen_Packets_(2023713571).jpg"
 tags: [automation, workflows, efficiency, ai, digitalisation]
 date: 2026-10-09 08:00
 image: /articles/which-workflows-to-automate/share.jpg

@@ -1,6 +1,10 @@
 ---
 title: "Faugus Launcher adds Epic Games Store support on Linux"
 description: "The open-source game launcher is quickly improving its Epic support."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, gaming, open-source]
 date: 2026-12-07 14:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Feketelistás kínai AI-cég Nvidia-chipekre épülő felhőn tanít"
 description: "Kutatók szerint a Zhipu a Capital Online számítási kapacitásán tanít, amely főleg Nvidia-chipekre épül."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-17 16:00
 ---

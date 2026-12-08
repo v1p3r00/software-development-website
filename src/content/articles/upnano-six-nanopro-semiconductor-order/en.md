@@ -1,6 +1,10 @@
 ---
 title: "UpNano sells six NanoPro micro 3D printers to a chip customer"
 description: "The Austrian company will deliver the two-photon polymerisation systems to an Asian semiconductor firm in 2027."
+cover: "/images/library/lib-3dp-prints/cover.webp"
+coverAlt: "3D printed cat figure in two colours of filament"
+coverCredit: "Photo: Sumanbargavr / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3d_printed_Cat.jpg"
 tags: [it-news, maker, 3d-printing, chips]
 date: 2026-12-06 11:15
 ---

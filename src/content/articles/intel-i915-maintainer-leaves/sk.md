@@ -1,6 +1,10 @@
 ---
 title: "Správca linuxového ovládača displeja Intel odchádza po 12 rokoch"
 description: "Jani Nikula končí ako správca i915 a odchádza z Intelu."
+cover: "/images/library/lib-linux-stickers/cover.webp"
+coverAlt: "Nálepky a odznaky o Linuxe a slobodnom softvéri na stole"
+coverCredit: "Foto: User:Kowalski7cc / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-správy, linux, jadro]
 date: 2026-12-05 02:15
 ---

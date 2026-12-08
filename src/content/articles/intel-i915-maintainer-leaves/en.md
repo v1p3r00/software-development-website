@@ -1,6 +1,10 @@
 ---
 title: "Intel's Linux display driver maintainer leaves after 12 years"
 description: "Jani Nikula steps down as i915 maintainer and is leaving Intel."
+cover: "/images/library/lib-linux-stickers/cover.webp"
+coverAlt: "Stickers and pins about Linux and free software on a table"
+coverCredit: "Photo: User:Kowalski7cc / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-news, linux, kernel]
 date: 2026-12-05 02:15
 ---

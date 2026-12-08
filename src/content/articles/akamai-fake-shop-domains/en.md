@@ -1,6 +1,10 @@
 ---
 title: "Scammers rebuild fake shops within hours of a takedown"
 description: "Akamai describes a scam with more than 1,200 look-alike .shop domains on a single IP address."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-news, security, malware]
 date: 2026-10-30 07:45
 ---

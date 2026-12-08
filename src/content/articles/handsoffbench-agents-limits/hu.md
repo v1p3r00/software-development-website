@@ -1,6 +1,10 @@
 ---
 title: "HandsOffBench: a csúcs AI-ágensek egyetlen teljes hétköznapi projektet sem fejeztek be"
 description: "Az új teszten a legjobb ágensek a részfeladatok legfeljebb 38,5 százalékát teljesítették."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programkód egy számítógép-monitoron"
+coverCredit: "Fotó: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-22 20:00
 ---

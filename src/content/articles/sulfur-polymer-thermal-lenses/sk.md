@@ -1,6 +1,10 @@
 ---
 title: "V domácom laboratóriu vyrobili šošovky pre termokameru zo sírneho polyméru"
 description: "Materiál z inverznej vulkanizácie sa dá tvarovať a prepúšťa tepelné infračervené žiarenie."
+cover: "/images/library/lib-maker-cnc/cover.webp"
+coverAlt: "Malý CNC stroj frézuje dosku plošných spojov"
+coverCredit: "Foto: Psychlist1972 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CNC_PCB_Milling_Machine.jpg"
 tags: [it-správy, maker, veda]
 date: 2026-12-07 08:15
 ---

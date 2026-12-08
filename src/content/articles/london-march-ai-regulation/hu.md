@@ -1,6 +1,10 @@
 ---
 title: "Tüntetők vonultak Londonban AI-szabályozást követelve"
 description: "Az emberek érdekeit szolgáló AI-törvényeket és új adatközpontokra vonatkozó moratóriumot követeltek."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Egyterű iroda, emberek az asztaluknál"
+coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-hírek, munka]
 date: 2026-12-09 04:00
 ---

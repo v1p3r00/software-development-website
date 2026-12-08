@@ -1,6 +1,10 @@
 ---
 title: "A Rockstar dolgozói nemet mondtak az IWGB szakszervezet elismerésére"
 description: "A nemmel szavazók egy része azt mondta, nem értett egyet a szakszervezet cégről tett kijelentéseivel."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profi játékvezérlő elölről"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-11-30 19:15
 ---

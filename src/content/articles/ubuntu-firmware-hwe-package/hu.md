@@ -1,6 +1,10 @@
 ---
 title: "Külön firmware-csomagot tervez az Ubuntu az újabb kernelekhez"
 description: "A linux-firmware-hwe megakadályozná, hogy az új firmware elrontsa a régebbi GA kernelt használó gépeket."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, disztribúciók, kernel]
 date: 2026-10-28 01:15
 ---

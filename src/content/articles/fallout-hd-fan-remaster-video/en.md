@@ -1,6 +1,10 @@
 ---
 title: "New video shows aimed shots in the fan-made Fallout HD remaster"
 description: "Modder gameace is remaking the first Fallout in HD and showed its combat in action."
+cover: "/images/library/lib-modding-case/cover.webp"
+coverAlt: "Two case modders building a custom PC at a show"
+coverCredit: "Photo: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
+coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-news, gaming, modding]
 date: 2026-12-06 22:45
 ---

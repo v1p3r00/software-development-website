@@ -1,6 +1,10 @@
 ---
 title: "Beta prehliadača Orion od Kagi pre Linux pridáva súkromné okná"
 description: "Verzia 0.4.1 prináša aj správcu sťahovania a náhľady odkazov."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, web, aplikácie]
 date: 2026-08-09 06:15
 ---

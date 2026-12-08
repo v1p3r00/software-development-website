@@ -1,6 +1,10 @@
 ---
 title: "Iluvatar CoreX postavil akcelerátor Tiangai 300 proti Nvidia H200"
 description: "Šanghajská firma hlásila víťazstvo na živej ukážke, nezávislý test však nameral náskok asi 5 percent."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hardvér, čipy, AI]
 date: 2026-10-31 17:45
 ---

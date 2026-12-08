@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu 26.10 beta slips by a week"
 description: "Infrastructure problems moved the beta to 1 October, while the 15 October final release date stays."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, distros]
 date: 2026-09-24 20:15
 ---

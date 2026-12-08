@@ -1,6 +1,10 @@
 ---
 title: "Az Amazon kiadta első nyílt súlyú modelljét, az Ergót"
 description: "Az Ergo 1,1 billió paraméteres, és hosszú ágensfeladatokra, például kódolásra készült."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Szuperszámítógép-sorok egy NASA-létesítményben"
+coverCredit: "Fotó: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-23 00:00
 ---

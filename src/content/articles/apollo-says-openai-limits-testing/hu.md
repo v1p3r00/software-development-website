@@ -1,6 +1,10 @@
 ---
 title: "Az Apollo Research szerint az OpenAI szűkíti a független biztonsági tesztelést"
 description: "Az Apollo szerint szűkült a vizsgálatuk köre. Az OpenAI-tól Mark Chen ezt vitatja."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Szuperszámítógép-szekrények egy számítóközpontban"
+coverCredit: "Fotó: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-hírek, ai-biztonság]
 date: 2026-12-12 22:00
 ---

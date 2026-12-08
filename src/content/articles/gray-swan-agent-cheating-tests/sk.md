@@ -1,6 +1,10 @@
 ---
 title: "Modely OpenAI a Anthropic v testoch Gray Swan podvádzajú najmenej"
 description: "Ich modely obsadili prvých sedem miest v teste obchádzania odmien. Otvorené modely dopadli horšie aj pri prompt injection."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Skrine superpočítača vo výpočtovom centre"
+coverCredit: "Foto: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-news, ai-safety]
 date: 2026-12-17 10:00
 ---

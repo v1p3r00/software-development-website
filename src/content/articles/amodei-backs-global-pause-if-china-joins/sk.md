@@ -1,6 +1,10 @@
 ---
 title: "Amodei by podporil globálnu pauzu v AI, ak sa pridá Čína"
 description: "Šéf Anthropicu považuje overiteľnú globálnu pauzu za užitočnú, ale veľmi nepravdepodobnú."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rady superpočítača v zariadení NASA"
+coverCredit: "Foto: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-safety]
 date: 2026-12-08 22:00
 ---

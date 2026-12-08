@@ -1,6 +1,10 @@
 ---
 title: "ILLUVISION mení zoom Alura na full-frame 65-350 mm"
 description: "Prestavaný objektív váži asi 8,7 kg a stojí 12 400 dolárov."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Vreckvá filmová kamera pripravená na natáčanie"
+coverCredit: "Foto: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-správy, kreatívne nástroje, kamery, film]
 date: 2026-08-31 10:15
 ---

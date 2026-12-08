@@ -1,6 +1,10 @@
 ---
 title: "Térhangot rögzít okostelefonon a Sony ECM-AX10"
 description: "A 24 grammos USB-C-s mikrofon négy kapszulával vesz fel Ambisonics, binaurális vagy sztereó hangot, ára az USA-ban 249,99 dollár."
+cover: "/images/library/lib-creative-studio/cover.webp"
+coverAlt: "Hangstúdió keverőterme"
+coverCredit: "Fotó: Iconicarecordings / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Iconica_Vegas_Recording_Studio,_Control_Room.jpg"
 tags: [it-hírek, kreatív eszközök, hang, mobil]
 date: 2026-10-14 16:45
 ---

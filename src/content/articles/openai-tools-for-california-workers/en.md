@@ -1,6 +1,10 @@
 ---
 title: "OpenAI signs a statewide deal for California government workers"
 description: "State and local government employees in California get access to OpenAI tools."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Meeting pod in a business park"
+coverCredit: "Photo: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-news, business]
 date: 2026-12-12 20:00
 ---

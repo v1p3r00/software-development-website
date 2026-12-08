@@ -1,6 +1,10 @@
 ---
 title: "Útočníci zneužívajú ďalšiu zero-day chybu v zálohovacom plugine Acronis"
 description: "Závažná chyba v autorizácii môže odhaliť citlivé údaje."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Pracovné stoly v súťažnej zóne hackerskej konferencie"
+coverCredit: "Foto: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-správy, bezpečnosť, zraniteľnosti]
 date: 2026-12-04 11:15
 ---

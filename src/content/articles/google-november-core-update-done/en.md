@@ -1,6 +1,10 @@
 ---
 title: "Google's November core update is done, a December one is coming"
 description: "The November update finished rolling out on 24 November and Google pre-announced a December update."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Aisle between server racks in a data center"
+coverCredit: "Photo: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-24 16:00
 ---

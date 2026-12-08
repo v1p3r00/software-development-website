@@ -1,6 +1,10 @@
 ---
 title: "Terrawave's laser melts through a metre of solid basalt"
 description: "The startup wants to drill for geothermal energy almost anywhere and believes it can go on for miles."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Historic photo of a laboratory from the Fortepan archive"
+coverCredit: "Photo: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [it-news, innovation, energy]
 date: 2026-12-05 05:15
 ---

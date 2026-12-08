@@ -1,6 +1,10 @@
 ---
 title: "When is it time to redesign an old website?"
 description: "How do you know whether your old website needs a redesign or a complete rebuild? A practical guide to UX, SEO, technology and redirects."
+cover: "/articles/when-to-redesign-an-old-website/cover.webp"
+coverAlt: "Old building facade under scaffolding during renovation"
+coverCredit: "Photo: Sam Wilson  (taken with LG G6) / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Scaffolding_on_Market_Street_for_the_Manning_Building_renovations.jpg"
 tags: [website, redesign, seo, development, ux]
 date: 2026-10-03 08:00
 image: /articles/when-to-redesign-an-old-website/share.jpg

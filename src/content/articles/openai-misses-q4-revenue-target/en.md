@@ -1,6 +1,10 @@
 ---
 title: "OpenAI trails its Q4 revenue target by nearly 20%"
 description: "Annualised revenue was about 50 billion dollars, and AI stocks fell in premarket trading."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, business]
 date: 2026-12-10 20:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Teradek Bolt 7 pridáva rádio 900 MHz na ovládanie kamery"
 description: "Systém bezdrôtového videa v pásme 6 GHz bez oneskorenia stojí od 5 990 dolárov za súpravu 750."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Študenti filmu strihajú na svojich pracoviskách"
+coverCredit: "Foto: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-správy, kreatívne nástroje, video]
 date: 2026-09-10 16:45
 ---

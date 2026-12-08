@@ -1,6 +1,10 @@
 ---
 title: "Linuxot és DOOM-ot futtat egy régi FortiGate 60 tűzfal"
 description: "Matt Williams az eredeti firmware visszafejtéséből tudta meg, hogyan kell elindítani a beforrasztott 128 MB memóriát."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Elektronikus áramköri lap közelről"
+coverCredit: "Fotó: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-hírek, biztonság, visszafejtés]
 date: 2026-11-17 17:15
 ---

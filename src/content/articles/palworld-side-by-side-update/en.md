@@ -1,6 +1,10 @@
 ---
 title: "Palworld's Side by Side update arrives on 15 December"
 description: "Version 1.1 of the creature survival game comes out in the middle of December."
+cover: "/images/library/lib-gaming-pc/cover.webp"
+coverAlt: "Gaming PC setup with monitor, keyboard and speakers"
+coverCredit: "Photo: Brian Wong / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-04 12:45
 ---

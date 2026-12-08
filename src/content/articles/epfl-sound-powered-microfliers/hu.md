@@ -1,6 +1,10 @@
 ---
 title: "Hanggal hajtott apró repülőket nyomtatott az EPFL"
 description: "A mikrorepülők Helmholtz-rezonanciával alakítják tolóerővé a hangot, motor és elektronika nélkül."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D nyomtató nejlon alkatrészt nyomtat"
+coverCredit: "Fotó: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, tudomány]
 date: 2026-08-21 19:15
 ---

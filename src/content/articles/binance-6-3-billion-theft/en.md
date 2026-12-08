@@ -1,6 +1,10 @@
 ---
 title: "Binance loses 6.3 billion dollars in what may be the largest crypto theft"
 description: "Binance says it may have started with a DevOps engineer's compromised laptop."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Surveillance camera on a pole"
+coverCredit: "Photo: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-news, security, crypto]
 date: 2026-10-30 11:15
 ---

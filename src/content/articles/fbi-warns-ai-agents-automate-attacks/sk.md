@@ -1,6 +1,10 @@
 ---
 title: "FBI varuje, že hackeri automatizujú útoky pomocou AI agentov"
 description: "Upozornenie menuje ARTEX, open source AI nástroj na penetračné testy, používaný pri útokoch od októbra."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Pracovné stoly v súťažnej zóne hackerskej konferencie"
+coverCredit: "Foto: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-11 16:00
 ---

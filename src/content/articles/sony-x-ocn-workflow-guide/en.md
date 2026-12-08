@@ -1,6 +1,10 @@
 ---
 title: "Sony publishes an X-OCN workflow guide for FX5 owners"
 description: "Alister Chapman presents the 9:37 tutorial on Sony's compressed raw format."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Video editing room at a radio station"
+coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, creative-tools, video-production]
 date: 2026-12-04 02:15
 ---

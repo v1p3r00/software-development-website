@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu 26.10 chráni reláciu pracovnej plochy pri nedostatku pamäte"
 description: "Karta prehliadača, ktorá sa vymkne kontrole, už menej pravdepodobne zhodí celú reláciu."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Obrazovka notebooku s terminálom, v ktorom beží aktualizácia Linuxu"
+coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux, distribúcie, jadro]
 date: 2026-09-20 21:15
 ---

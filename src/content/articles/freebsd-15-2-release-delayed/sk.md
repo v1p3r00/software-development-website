@@ -1,6 +1,10 @@
 ---
 title: "FreeBSD 15.2 mešká pre neskoré bezpečnostné upozornenia"
 description: "FreeBSD 15.2-RC2 pridáva ďalší týždeň testovania, takže vydanie 8. decembra sa posúva."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, open source, BSD]
 date: 2026-12-06 04:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "INT DCP Baker v2 writes cinema packages straight to EXT3 drives"
 description: "The 20-dollar Mac app writes to up to four drives in one job and now runs on Intel Macs. v1 owners upgrade free."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Video editing room at a radio station"
+coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, creative-tools, video-production, apps]
 date: 2026-12-07 18:45
 ---

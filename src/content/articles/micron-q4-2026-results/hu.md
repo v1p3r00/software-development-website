@@ -1,6 +1,10 @@
 ---
 title: "86 százalékos bruttó árrést vár a Micron"
 description: "A memóriagyártó a legtöbb várakozást felülmúlta, és szerint egy humanoid robotnak 200 GB-nál több DRAM kellhet."
+cover: "/images/library/lib-hw-ssd-2/cover.webp"
+coverAlt: "NVMe SSD meghajtó"
+coverCredit: "Fotó: Jacek Halicki / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:2017_Dysk_SSD_Plextor_M8Pe(Y)_256GB.jpg"
 tags: [it-hírek, hardver, chipek, adattárolás]
 date: 2026-10-01 03:15
 ---

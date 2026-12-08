@@ -1,6 +1,10 @@
 ---
 title: "Sony vydal návod na prácu s X-OCN pre majiteľov FX5"
 description: "Alister Chapman vysvetľuje komprimovaný raw formát Sony v návode dlhom 9:37."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Strižňa videa v rozhlasovej stanici"
+coverCredit: "Foto: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-správy, kreatívne nástroje, video]
 date: 2026-12-04 02:15
 ---

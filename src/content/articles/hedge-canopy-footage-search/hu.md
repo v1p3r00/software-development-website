@@ -1,6 +1,10 @@
 ---
 title: "A Hedge Canopy leírás alapján talál meg felvételeket, akár lecsatolt meghajtón is"
 description: "A macOS-re és Windowsra készült program kb. 2 GB-os helyi képfelismerő modellt használ, aktiválásonként 179 dollár."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Filmes hallgatók vágnak a munkaállomásaikon"
+coverCredit: "Fotó: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, alkalmazások]
 date: 2026-12-07 17:15
 ---

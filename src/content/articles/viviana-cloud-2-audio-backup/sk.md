@@ -1,6 +1,10 @@
 ---
 title: "Viviana Cloud 2 automaticky zálohuje a nahráva zvuk z natáčania"
 description: "Nahráva, zálohuje, konvertuje a odosiela zvukové súbory a funguje s väčšinou profesionálnych rekordérov."
+cover: "/images/library/lib-creative-audio/cover.webp"
+coverAlt: "Posuvné regulátory zvukového mixážneho pultu"
+coverCredit: "Foto: Lchader / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg"
 tags: [it-správy, kreatívne nástroje, zvuk, video]
 date: 2026-12-04 02:45
 ---

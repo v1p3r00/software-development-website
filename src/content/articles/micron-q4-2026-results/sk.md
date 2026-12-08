@@ -1,6 +1,10 @@
 ---
 title: "Micron očakáva hrubú maržu 86 percent"
 description: "Výrobca pamätí prekonal väčšinu odhadov a tvrdí, že humanoidný robot môže potrebovať viac ako 200 GB DRAM."
+cover: "/images/library/lib-hw-ssd-2/cover.webp"
+coverAlt: "Disk SSD NVMe"
+coverCredit: "Foto: Jacek Halicki / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:2017_Dysk_SSD_Plextor_M8Pe(Y)_256GB.jpg"
 tags: [it-správy, hardvér, čipy, úložiská]
 date: 2026-10-01 03:15
 ---

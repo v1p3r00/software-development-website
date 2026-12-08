@@ -1,6 +1,10 @@
 ---
 title: "Flashed USB-C hub works as a Nintendo Switch 2 dock"
 description: "Nozomi made a hub complete the dock's DisplayPort handshake for TV mode. HDR looked washed out and VRR did not work."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, reverse-engineering, gaming]
 date: 2026-11-12 17:15
 ---

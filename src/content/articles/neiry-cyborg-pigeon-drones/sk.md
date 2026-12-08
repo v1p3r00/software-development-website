@@ -1,6 +1,10 @@
 ---
 title: "Ruský startup Neiry ponúka holuby s mozgovými implantátmi ako prieskumné drony"
 description: "Firma predáva vtáky na letecký prieskum veľkých území."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Archívna fotografia laboratória zo zbierky Fortepan"
+coverCredit: "Foto: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [it-správy, inovácie]
 date: 2026-12-03 22:15
 ---

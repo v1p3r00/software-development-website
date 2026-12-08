@@ -1,6 +1,10 @@
 ---
 title: "Huang a Kongresszusnak: nem gondoltam, hogy Alice Huang kém"
 description: "Közel 12 órás meghallgatáson állítólag elismerte, hogy egyes Nvidia-chipeket Kínába tereltek."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Szilíciumszelet szivárványos tükröződéssel"
+coverCredit: "Fotó: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-22 12:00
 ---

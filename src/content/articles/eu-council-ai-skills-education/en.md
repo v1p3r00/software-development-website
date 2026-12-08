@@ -1,6 +1,10 @@
 ---
 title: "EU countries want AI skills in education and work"
 description: "The Council asked member states to add AI to curricula, train teachers and support people with little access at home."
+cover: "/images/library/lib-regulation-eu-2/cover.webp"
+coverAlt: "European Commission headquarters in Brussels"
+coverCredit: "Photo: EmDee / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-22 16:00
 ---

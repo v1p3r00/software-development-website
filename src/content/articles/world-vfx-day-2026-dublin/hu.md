@@ -1,6 +1,10 @@
 ---
 title: "December 8-án Dublinból jelentkezik ingyenes adással a World VFX Day"
 description: "Az online közvetítés 9:00 GMT-kor kezdődik, és több mint 18 órán át tart."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Mérnök 3D modellen dolgozik a számítógépnél"
+coverCredit: "Fotó: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-hírek, kreatív eszközök, VFX, események]
 date: 2026-12-03 11:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Anthropic tip sends Korean police to a Claude user who joked about a bomb"
 description: "Police found no explosives after the user reportedly wrote a joke threat."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rows of supercomputer racks at a NASA facility"
+coverCredit: "Photo: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-safety]
 date: 2026-12-15 18:00
 ---

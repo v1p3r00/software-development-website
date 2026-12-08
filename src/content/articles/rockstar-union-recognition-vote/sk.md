@@ -1,6 +1,10 @@
 ---
 title: "Zamestnanci Rockstaru hlasovali proti uznaniu odborov IWGB"
 description: "Časť zamestnancov, ktorí hlasovali proti, nesúhlasila s vyhláseniami odborov o firme."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-11-30 19:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Blackmagic PYXIS 12K gets phase-detect autofocus in beta"
 description: "Camera software 10.2.96 is Mac-only for now because the Windows installer is broken."
+cover: "/images/library/lib-creative-photographer/cover.webp"
+coverAlt: "Photographer with a camera on a tripod"
+coverCredit: "Photo: ShenandoahNPS / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer_with_Camera_and_Tripod_(51832409816).jpg"
 tags: [it-news, creative-tools, cameras]
 date: 2026-08-31 12:15
 ---

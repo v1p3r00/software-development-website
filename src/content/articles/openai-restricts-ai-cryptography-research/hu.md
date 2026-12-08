@@ -1,6 +1,10 @@
 ---
 title: "Az OpenAI szigorúan korlátozta AI-kriptográfiai kutatását"
 description: "Mark Chen kutatási vezető leállíttatta, hogy a modelleket titkosítást törő matematikai feladatokra használják."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Lakat és lánc egy régi ajtón"
+coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [ai-hírek, titkosítás]
 date: 2026-12-16 20:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A Baseten 3 milliárd dollárt vont be"
 description: "A G sorozatú körben az inferenciára szakosodott startupot akár 30 milliárd dollárra értékelték."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Tárgyalófülke egy irodaparkban"
+coverCredit: "Fotó: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-15 16:00
 ---

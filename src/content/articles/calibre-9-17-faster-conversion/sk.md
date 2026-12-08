@@ -1,6 +1,10 @@
 ---
 title: "Calibre 9.17 konvertuje e-knihy rýchlejšie a číta JPEG XL"
 description: "Kompresia výstupu MOBI, AZW3 a PDB je rýchlejšia."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, open source, aplikácie]
 date: 2026-10-23 18:45
 ---

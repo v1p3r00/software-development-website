@@ -1,6 +1,10 @@
 ---
 title: "D7VK 2.5 can pretend to be a 3dfx Voodoo 4 for old games"
 description: "The project translates Direct3D 3 to 7 to Vulkan and now adds a Glide compatibility mode."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Developers working on laptops at a hackathon"
+coverCredit: "Photo: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-news, linux, gaming, open-source]
 date: 2026-12-06 03:45
 ---

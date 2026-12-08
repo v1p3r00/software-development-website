@@ -1,6 +1,10 @@
 ---
 title: "Quantum Cyber installs 80 3D printers to make drones"
 description: "The printers run in its production farm in Bridgeport, Connecticut."
+cover: "/images/library/lib-3dp-printer-3/cover.webp"
+coverAlt: "3D printer in a fab lab"
+coverCredit: "Photo: Adoscam / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Imprimante_3D.jpg"
 tags: [it-news, maker, 3d-printing, drones]
 date: 2026-08-31 19:45
 ---

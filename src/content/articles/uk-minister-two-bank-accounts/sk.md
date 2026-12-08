@@ -1,6 +1,10 @@
 ---
 title: "Britský minister pre AI radí mať pre prípad útokov dva bankové účty"
 description: "Kanishka Narayan navrhol záložný účet po útoku na úrad pre prácu a dôchodky."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Pracovné stoly v súťažnej zóne hackerskej konferencie"
+coverCredit: "Foto: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-18 22:00
 ---

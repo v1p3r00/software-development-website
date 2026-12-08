@@ -1,6 +1,10 @@
 ---
 title: "Path tracing mód pre Final Fantasy 7 Rebirth v 10-minútovom videu"
 description: "Módder Catalyst porovnáva veľa scén pred a po. Dátum vydania zatiaľ nie je."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Dva monitory, klávesnica a myš na stole v hernej izbe"
+coverCredit: "Foto: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-správy, hry, modding]
 date: 2026-12-07 15:45
 ---

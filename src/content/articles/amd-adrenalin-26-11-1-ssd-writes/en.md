@@ -1,6 +1,10 @@
 ---
 title: "AMD driver 26.11.1 fixes excessive writes to the system drive"
 description: "The bug could shorten SSD lifespan."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Collection of historical processors"
+coverCredit: "Photo: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-news, hardware, pc-components, gaming]
 date: 2026-11-12 19:45
 ---

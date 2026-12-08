@@ -1,6 +1,10 @@
 ---
 title: "DLSS 5 arrives in Portal with RTX and the Half-Life 2 RTX demo"
 description: "Nvidia adds neural rendering and up to 6x multi frame generation on GeForce RTX 50 cards."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, hardware, graphics, gaming]
 date: 2026-10-24 18:45
 ---

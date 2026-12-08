@@ -1,6 +1,10 @@
 ---
 title: "Négy játékos viheti végig a Crysis teljes kampányát egy kooperatív moddal"
 description: "mucahityurtlu modder új verziója mind a 11 küldetést lefedi."
+cover: "/images/library/lib-gaming-pc-2/cover.webp"
+coverAlt: "Gamer PC világító alkatrészekkel, üveg oldallap mögött"
+coverCredit: "Fotó: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2496-HDR_RAW-Export.png"
 tags: [it-hírek, játékok, modding]
 date: 2026-11-22 13:45
 ---

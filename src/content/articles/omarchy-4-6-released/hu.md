@@ -1,6 +1,10 @@
 ---
 title: "Több helyi AI-t és játékoptimalizálást hoz az Omarchy 4.6"
 description: "Az Arch Linuxra épülő disztribúció új alkalmazásokat is kapott."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, disztribúciók]
 date: 2026-12-05 20:15
 ---

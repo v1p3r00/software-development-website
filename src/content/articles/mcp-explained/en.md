@@ -1,6 +1,10 @@
 ---
 title: "MCP Explained: How Do You Give an AI Access to Tools?"
 description: "Learn how MCP connects AI applications to tools, data and external systems through a standard protocol, and why security matters."
+cover: "/articles/mcp-explained/cover.webp"
+coverAlt: "USB-C cables next to a smartphone port"
+coverCredit: "Photo: Porsche 911GT2 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OnePlus_3_USB_port_and_the_cable.jpg"
 tags: [mcp, ai-agent, ai, automation, development]
 date: 2026-10-28 08:00
 image: /articles/mcp-explained/share.jpg

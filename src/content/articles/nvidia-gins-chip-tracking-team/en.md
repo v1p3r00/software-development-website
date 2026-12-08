@@ -1,6 +1,10 @@
 ---
 title: "Nvidia builds an intelligence team to track where its chips go"
 description: "The GINS team will assess security risks of products and customers and report to Jensen Huang."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-12 12:00
 ---

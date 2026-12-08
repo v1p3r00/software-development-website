@@ -1,6 +1,10 @@
 ---
 title: "M5Stack CoreP4X je vývojová súprava s dotykovým displejom za 59 dolárov"
 description: "Doska je určená na projekty inteligentnej domácnosti a IoT."
+cover: "/images/library/lib-maker-solder/cover.webp"
+coverAlt: "Elektronický pracovný stôl so spájkovacou stanicou"
+coverCredit: "Foto: Windell Oskay from Sunnyvale, CA, USA / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_workbench.jpg"
 tags: [it-správy, maker, elektronika]
 date: 2026-12-07 08:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Heti 5 millió felhasználónál tart a Google Antigravity kódolóalkalmazás"
 description: "A Google a mérföldkő alkalmából nullázta a Gemini használati kvótáit."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Programozáshoz használt osztott, ergonomikus billentyűzet"
+coverCredit: "Fotó: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-14 08:00
 ---

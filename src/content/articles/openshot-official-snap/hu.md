@@ -1,6 +1,10 @@
 ---
 title: "Hivatalos Snap-csomagot kapott az OpenShot videószerkesztő"
 description: "A Snap Store-ból, az App Centerből vagy parancssorból telepíthető."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Filmes hallgatók vágnak a munkaállomásaikon"
+coverCredit: "Fotó: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, linux]
 date: 2026-09-23 01:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Komunitné aplikácie pridávajú ovládanie kamier na monitory Accsoon CineView M7"
 description: "Parallax Monitor za 19,99 dolára ovláda Nikon a RED, RigCtrl je určený pre Panasonic Lumix S."
+cover: "/images/library/lib-creative-camera-2/cover.webp"
+coverAlt: "Kompaktný bezzrkadlový fotoaparát so zoomovým objektívom"
+coverCredit: "Foto: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-G80.jpg"
 tags: [it-správy, kreatívne nástroje, kamery, aplikácie]
 date: 2026-10-14 14:15
 ---

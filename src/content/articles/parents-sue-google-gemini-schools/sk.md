@@ -1,6 +1,10 @@
 ---
 title: "Rodičia žalujú Google, aby odstránil Gemini zo škôl v USA"
 description: "Hromadná žaloba žiada odstrániť Gemini zo vzdelávacích produktov Google."
+cover: "/images/library/lib-regulation-eu-2/cover.webp"
+coverAlt: "Sídlo Európskej komisie v Bruseli"
+coverCredit: "Foto: EmDee / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-22 06:00
 ---

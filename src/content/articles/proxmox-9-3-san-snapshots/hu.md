@@ -1,6 +1,10 @@
 ---
 title: "SAN-tárolón futó virtuális gépekről is készít pillanatképet a Proxmox VE 9.3"
 description: "A pillanatképek már iSCSI-n és Fibre Channelen elért megosztott LVM-en is működnek."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, nyílt forráskód]
 date: 2026-11-26 08:45
 ---

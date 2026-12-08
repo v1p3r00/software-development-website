@@ -1,6 +1,10 @@
 ---
 title: "Ďalší linuxový telefón od Purism prejde na čip SpacemiT K3"
 description: "Librem 5 V2 dostane namiesto novembrového K1 čip K3 s podporou profilu RISC-V RVA23."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, hardvér, mobil]
 date: 2026-12-06 23:15
 ---

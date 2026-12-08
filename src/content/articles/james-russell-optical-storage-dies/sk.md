@@ -1,6 +1,10 @@
 ---
 title: "Zomrel James Russell, ktorého práca viedla k CD a DVD, mal 95 rokov"
 description: "Vynálezy fyzika pripravili cestu optickým nosičom dát."
+cover: "/images/library/lib-retro-computer/cover.webp"
+coverAlt: "Zbierka 8-bitových domácich počítačov z 80. rokov"
+coverCredit: "Foto: Simon Inns / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Acorn_8-bit_microcomputers.jpg"
 tags: [it-správy, história techniky]
 date: 2026-11-30 15:45
 ---

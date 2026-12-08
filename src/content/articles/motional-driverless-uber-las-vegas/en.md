@@ -1,6 +1,10 @@
 ---
 title: "Motional launches driverless robotaxi rides on Uber in Las Vegas"
 description: "Riders can book driverless Motional rides in the regular Uber app."
+cover: "/images/library/lib-ai-gpu/cover.webp"
+coverAlt: "Graphics processor chip on a video card"
+coverCredit: "Photo: Marco123456789~enwiki / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_G94_GPU_9600_GT.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-22 14:00
 ---

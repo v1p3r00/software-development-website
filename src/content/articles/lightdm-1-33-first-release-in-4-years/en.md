@@ -1,6 +1,10 @@
 ---
 title: "LightDM gets its first release in four years"
 description: "Version 1.33.0 from new maintainers adds Qt 6 support while keeping Qt 5 working."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, desktop, open-source]
 date: 2026-08-12 19:45
 ---

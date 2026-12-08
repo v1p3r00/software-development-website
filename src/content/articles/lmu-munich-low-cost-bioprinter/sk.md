@@ -1,6 +1,10 @@
 ---
 title: "Mníchovská nemocnica prerobila stolovú 3D tlačiareň na biotlačiareň"
 description: "Výskumníci z LMU postavili uzavretý hybrid, ktorý tlačí polymérové skelety a hydrogély s bunkami vo filtrovanej komore s UV-C."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Laboratórium biotlače, kde tlačia modely ľudských tkanív"
+coverCredit: "Foto: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-správy, maker, 3D tlač, medicína]
 date: 2026-12-06 02:15
 ---

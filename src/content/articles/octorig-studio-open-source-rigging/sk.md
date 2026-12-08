@@ -1,6 +1,10 @@
 ---
 title: "OctoRig Studio je bezplatná sada na rigovanie postáv v Blenderi"
 description: "Antonio J. Bergoños vydal lokálne open-source nástroje na animáciu tela a tváre postavené na UniRig."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Inžinier pracuje na 3D modeli pri počítači"
+coverCredit: "Foto: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-správy, kreatívne nástroje, 3D grafika, open source]
 date: 2026-12-06 06:45
 ---

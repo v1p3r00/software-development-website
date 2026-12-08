@@ -1,6 +1,10 @@
 ---
 title: "Helyi kooperatív módot és reagáló növényzetet adnak a Final Fantasy 7 Rebirth modjai"
 description: "Egy harmadik mod magasságtérképes parallax textúrákat hoz."
+cover: "/images/library/lib-gaming-pc-2/cover.webp"
+coverAlt: "Gamer PC világító alkatrészekkel, üveg oldallap mögött"
+coverCredit: "Fotó: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2496-HDR_RAW-Export.png"
 tags: [it-hírek, játékok, modding]
 date: 2026-11-23 13:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Négy év után új kiadást kapott a LightDM"
 description: "Az új karbantartók 1.33.0-s verziója Qt 6-támogatást hoz, a Qt 5 továbbra is működik."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, asztali környezet, nyílt forráskód]
 date: 2026-08-12 19:45
 ---

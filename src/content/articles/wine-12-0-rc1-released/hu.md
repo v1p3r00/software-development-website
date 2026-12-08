@@ -1,6 +1,10 @@
 ---
 title: "A Wine 12.0-rc1 elindította a funkciófagyasztást"
 description: "A stabil Wine 12.0 januárban várható. Egy nappal később a Wine-Staging 12.0-RC1 DualSense-javítással érkezett."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, játékok, nyílt forráskód]
 date: 2026-12-05 06:45
 ---

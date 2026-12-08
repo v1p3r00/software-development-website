@@ -1,6 +1,10 @@
 ---
 title: "FBI investigates Alice Huang over possible foreign agent violations"
 description: "Authorities are checking whether the former Megaspeed executive acted for a foreign government without registering."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Silicon wafer with rainbow reflections"
+coverCredit: "Photo: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [ai-news, chips]
 date: 2026-12-09 12:00
 ---

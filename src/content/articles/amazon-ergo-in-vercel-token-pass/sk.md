@@ -1,6 +1,10 @@
 ---
 title: "Amazon Ergo 1.0 je v platenom Token Pass od Vercelu"
 description: "Vývojári s Token Pass na Verceli môžu volať otvorený model Ergo od Amazonu."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programový kód na monitore počítača"
+coverCredit: "Foto: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-10 10:00
 ---

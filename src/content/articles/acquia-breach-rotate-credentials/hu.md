@@ -1,6 +1,10 @@
 ---
 title: "Veszélybe kerültek az ügyfelek hozzáférései az Acquia incidense után"
 description: "A Drupal-tárhelycég azt kéri, hogy az ügyfelek cseréljék le a környezeteikben és pipeline-jaikban tárolt hitelesítő adatokat."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Lakat és lánc egy régi ajtón"
+coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-hírek, biztonság, adatszivárgás]
 date: 2026-12-04 18:45
 ---

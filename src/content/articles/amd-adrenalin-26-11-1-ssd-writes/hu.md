@@ -1,6 +1,10 @@
 ---
 title: "A rendszermeghajtó túlzott írását javítja az AMD 26.11.1-es drivere"
 description: "A hiba rövidíthette az SSD-k élettartamát."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Régi processzorok gyűjteménye"
+coverCredit: "Fotó: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-hírek, hardver, PC-alkatrészek, játékok]
 date: 2026-11-12 19:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Bitcoin klesol na dvojročné minimum pre obavy, že AI prelomí šifrovanie"
 description: "Bitcoin klesol o viac ako 14 % a obchodoval sa okolo 50 700 dolárov."
+cover: "/images/library/lib-crypto/cover.webp"
+coverAlt: "Minca bitcoinu na klávesnici notebooku"
+coverCredit: "Foto: Satheesh Sankaran / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg"
 tags: [ai-news, encryption]
 date: 2026-12-12 08:00
 ---

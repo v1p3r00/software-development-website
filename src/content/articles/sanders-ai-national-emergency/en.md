@@ -1,6 +1,10 @@
 ---
 title: "Bernie Sanders to call AI a national emergency on the Senate floor"
 description: "Sanders planned a floor speech calling for immediate action on AI."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "Berlaymont building, seat of the European Commission"
+coverCredit: "Photo: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-18 12:00
 ---

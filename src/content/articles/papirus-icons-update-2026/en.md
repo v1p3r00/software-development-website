@@ -1,6 +1,10 @@
 ---
 title: "Papirus icon set adds more than 80 icons in its first update since May 2025"
 description: "The release also brings new file type icons."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, desktop, open-source]
 date: 2026-08-04 18:15
 ---

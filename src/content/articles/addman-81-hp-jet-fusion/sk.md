@@ -1,6 +1,10 @@
 ---
 title: "ADDMAN plánuje kúpiť 81 tlačiarní HP Jet Fusion 5620 Pro"
 description: "Objednávka by zvýšila jeho flotilu HP Multi Jet Fusion na viac ako 125 strojov."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D tlačiareň tlačí nylonový diel"
+coverCredit: "Foto: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-správy, maker, 3D tlač]
 date: 2026-09-30 16:45
 ---

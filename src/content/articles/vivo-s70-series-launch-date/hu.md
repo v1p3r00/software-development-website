@@ -1,6 +1,10 @@
 ---
 title: "December 14-én indul Kínában a Vivo S70 sorozat"
 description: "A Flagship Edition a hírek szerint 64 MP-es periszkópkamerát kap."
+cover: "/images/library/lib-hw-laptop-2/cover.webp"
+coverAlt: "Szervizeléshez szétszedett laptop"
+coverCredit: "Fotó: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-hírek, hardver, kütyük, mobil]
 date: 2026-12-06 17:45
 ---

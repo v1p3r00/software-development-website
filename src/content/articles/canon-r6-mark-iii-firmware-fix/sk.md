@@ -1,6 +1,10 @@
 ---
 title: "Firmvér Canon opravuje chybu nedokončeného zápisu na kartu v R6 Mark III"
 description: "Firmvér 1.1.2 pre R6 Mark III a R6 V chybu opravuje a R50 V dostáva podporu mikrofónu DM-E10D."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Vreckvá filmová kamera pripravená na natáčanie"
+coverCredit: "Foto: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-správy, kreatívne nástroje, video, kamery]
 date: 2026-12-07 16:15
 ---

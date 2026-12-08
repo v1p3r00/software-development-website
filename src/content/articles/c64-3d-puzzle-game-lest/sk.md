@@ -1,6 +1,10 @@
 ---
 title: "LEST prináša na Commodore 64 3D logickú hru z vlastného pohľadu"
 description: "Obraz vykresľuje optimalizovanými znakovými bunkami a cache. Pri vývoji pomohol Claude Code."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasická 16-bitová herná konzola s ovládačom"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-správy, hry, retro]
 date: 2026-12-06 20:15
 ---

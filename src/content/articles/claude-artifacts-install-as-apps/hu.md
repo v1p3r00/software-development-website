@@ -1,6 +1,10 @@
 ---
 title: "A Claude artifactok alkalmazásként telepíthetők Macen és Windowson"
 description: "A telepített artifact saját ablakot és ikont kap, a jogosultság a webes szinttől a teljes fájlhozzáférésig állítható."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Programozáshoz használt osztott, ergonomikus billentyűzet"
+coverCredit: "Fotó: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-24 00:00
 ---

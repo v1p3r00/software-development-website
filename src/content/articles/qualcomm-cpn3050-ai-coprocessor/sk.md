@@ -1,6 +1,10 @@
 ---
 title: "AI koprocesor Qualcommu pre telefóny sa vo vlastnej simulácii prehrieva"
 description: "CPN3050 spája AI hardvér s DRAM v jednom puzdre, no telefón dosiahol limit teploty povrchu za menej než 90 sekúnd."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Kremíkový wafer s dúhovými odleskami"
+coverCredit: "Foto: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-správy, hardvér, čipy, mobil]
 date: 2026-12-05 21:15
 ---

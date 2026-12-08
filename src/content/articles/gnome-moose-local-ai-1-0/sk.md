@@ -1,6 +1,10 @@
 ---
 title: "Aplikácia Moose pre lokálnu AI v GNOME dosiahla verziu 1.0"
 description: "Je postavená na GTK a libadwaita a modely spúšťa cez Ollama."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, open source, AI]
 date: 2026-12-06 13:15
 ---

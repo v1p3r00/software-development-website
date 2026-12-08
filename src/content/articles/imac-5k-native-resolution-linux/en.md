@@ -1,6 +1,10 @@
 ---
 title: "Kernel patches bring native resolution to 4K and 5K iMacs on Linux"
 description: "The proposed patches add support for the iMacs' tiled displays."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, kernel, hardware]
 date: 2026-11-27 07:15
 ---

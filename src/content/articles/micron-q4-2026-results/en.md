@@ -1,6 +1,10 @@
 ---
 title: "Micron guides to an 86 percent gross margin"
 description: "The memory maker beat most estimates and said a humanoid robot could need over 200 GB of DRAM."
+cover: "/images/library/lib-hw-ssd-2/cover.webp"
+coverAlt: "NVMe solid-state drive"
+coverCredit: "Photo: Jacek Halicki / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:2017_Dysk_SSD_Plextor_M8Pe(Y)_256GB.jpg"
 tags: [it-news, hardware, chips, storage]
 date: 2026-10-01 03:15
 ---

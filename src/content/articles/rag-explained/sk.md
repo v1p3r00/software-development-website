@@ -1,6 +1,10 @@
 ---
 title: "RAG zrozumiteľne: ako dať AI vaše vlastné znalosti?"
 description: "RAG umožňuje AI odpovedať na základe vašich vlastných dokumentov a dát. Ako funguje chunking, embeddingy, vektorové vyhľadávanie a grounding."
+cover: "/articles/rag-explained/cover.webp"
+coverAlt: "Dlhá ulička medzi knižničnými regálmi"
+coverCredit: "Foto: Asturio Cantabrio / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Kanazawa_Umimirai_Library_2F_bookshelves_ac_(2).jpg"
 tags: [ai, rag, embeddings, vectordatabase, llm]
 date: 2026-10-22 08:00
 image: /articles/rag-explained/share-sk.jpg

@@ -1,6 +1,10 @@
 ---
 title: "Megjelent a The Last of Us Part 2 Remastered többjátékos modja"
 description: "A Twelve Weeks csapatalapú multiplayert adott ki, miután a Sony szeptemberben leállíttatott egy hasonló modot."
+cover: "/images/library/lib-gaming-pc-2/cover.webp"
+coverAlt: "Gamer PC világító alkatrészekkel, üveg oldallap mögött"
+coverCredit: "Fotó: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2496-HDR_RAW-Export.png"
 tags: [it-hírek, játékok, modding]
 date: 2026-11-22 18:15
 ---

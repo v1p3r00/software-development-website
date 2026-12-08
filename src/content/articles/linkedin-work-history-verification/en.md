@@ -1,6 +1,10 @@
 ---
 title: "LinkedIn tests verification of work history by connections"
 description: "After enough verified members confirm a shared job or school, the profile gets a badge."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "CCTV cameras on the edge of a roof"
+coverCredit: "Photo: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-news, security, privacy, web]
 date: 2026-09-28 11:45
 ---

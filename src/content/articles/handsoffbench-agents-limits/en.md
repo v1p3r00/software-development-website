@@ -1,6 +1,10 @@
 ---
 title: "HandsOffBench: top AI agents finished no full everyday project"
 description: "Frontier agents completed at most 38.5% of subtasks in the new benchmark."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-22 20:00
 ---

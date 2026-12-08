@@ -1,6 +1,10 @@
 ---
 title: "Unreal Engine 6 will ship without Blueprints and the Actor Gameplay Framework"
 description: "Epic first said both would be phased out over time. It now drops them from the start in favour of AI-driven tools."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Pro game controller seen from the front"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-news, gaming, game-dev]
 date: 2026-11-23 22:15
 ---

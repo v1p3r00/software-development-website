@@ -1,6 +1,10 @@
 ---
 title: "Kína fellép az AI-val készült „vulgáris” mikrodrámák áradata ellen"
 description: "A hatóság azután lépett, hogy nyolc hónap alatt kb. 430 000 mikrodráma jelent meg."
+cover: "/images/library/lib-regulation-parliament/cover.webp"
+coverAlt: "Az Európai Parlament strasbourgi ülésterme"
+coverCredit: "Fotó: Diliff / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-16 12:00
 ---

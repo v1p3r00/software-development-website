@@ -1,6 +1,10 @@
 ---
 title: "300 millió fölé nőtt a Spotify előfizetőinek száma"
 description: "Az előfizetők száma a második negyedévben 9 százalékkal nőtt az áremelések ellenére."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Irodai dolgozó az asztalánál egy csendes irodában"
+coverCredit: "Fotó: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [it-hírek, üzlet, hang]
 date: 2026-08-04 17:15
 ---

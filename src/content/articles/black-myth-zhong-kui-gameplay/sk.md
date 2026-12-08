@@ -1,6 +1,10 @@
 ---
 title: "Black Myth: Zhong Kui dostal 15-minútové video z hrania"
 description: "Druhá hra série Black Myth od Game Science ukazuje hrdinu v boji."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Výstavná hala na veľtrhu Gamescom"
+coverCredit: "Foto: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-08-20 05:45
 ---

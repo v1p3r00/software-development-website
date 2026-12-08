@@ -1,6 +1,10 @@
 ---
 title: "Amazon's cloud revenue grows but free cash flow turns negative"
 description: "AWS sales rose 39 percent, but trailing free cash flow fell to minus $42.4 billion and revenue and profit missed forecasts."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Meeting pod in a business park"
+coverCredit: "Photo: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-news, business]
 date: 2026-10-30 00:15
 ---

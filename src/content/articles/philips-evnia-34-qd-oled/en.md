@@ -1,6 +1,10 @@
 ---
 title: "Philips Evnia 34M2C8600P uses a fifth-generation QD-OLED panel"
 description: "The 34-inch 1800R curved monitor runs at 280 Hz."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Gaming monitor showing a test pattern"
+coverCredit: "Photo: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-news, hardware, monitors]
 date: 2026-09-17 18:15
 ---

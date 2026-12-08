@@ -1,6 +1,10 @@
 ---
 title: "Linux 7.2 pridáva plánovanie s ohľadom na cache a rýchlejšie ext4 a Btrfs"
 description: "Prispelo viac ako 2 100 ľudí a odstránilo sa vyše 13 000 riadkov kódu emulácie i486."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, jadro]
 date: 2026-08-17 02:15
 ---

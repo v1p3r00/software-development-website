@@ -1,6 +1,10 @@
 ---
 title: "Zdrojový kód kompilátora Borland C++ 2.0 zrekonštruovali"
 description: "Projekt borland-reborn tvrdí, že zo zdrojov vzniknú bajtovo zhodné nástroje. Pomohol nástroj Exhume postavený na Claude Code."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, reverzné inžinierstvo, vývoj]
 date: 2026-11-13 17:15
 ---

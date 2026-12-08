@@ -1,6 +1,10 @@
 ---
 title: "Az Nvidia egyik kulcspartnere részben kínai állami tulajdonban van"
 description: "A VSTECS tulajdonosai között állami szereplők vannak, igazgatóságában katonai kötődésű tagok ülnek. Szabálysértéssel nem vádolják."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-18 06:00
 ---

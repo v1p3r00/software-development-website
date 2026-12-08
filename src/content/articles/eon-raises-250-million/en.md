@@ -1,6 +1,10 @@
 ---
 title: "Data backup startup Eon raises 250 million dollars at a 7 billion valuation"
 description: "Eon backs up company data so AI tools can use it. Its valuation was 4 billion a year ago."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, business]
 date: 2026-12-20 14:00
 ---

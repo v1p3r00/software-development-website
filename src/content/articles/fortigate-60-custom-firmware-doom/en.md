@@ -1,6 +1,10 @@
 ---
 title: "Old FortiGate 60 firewall boots Linux and runs DOOM"
 description: "Matt Williams reverse-engineered the original firmware to learn how to start the box's 128 MB of soldered RAM."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, reverse-engineering]
 date: 2026-11-17 17:15
 ---

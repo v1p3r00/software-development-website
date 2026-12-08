@@ -1,6 +1,10 @@
 ---
 title: "Több mint háromszorosára nőtt Dél-Korea chipexportja az AI-adatközpontok miatt"
 description: "A novemberi chipexport 264,9 százalékkal, 62,98 milliárd dollárra nőtt, a teljes export havi rekordot döntött."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Mintázott szilíciumszelet közelről"
+coverCredit: "Fotó: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-22 22:00
 ---

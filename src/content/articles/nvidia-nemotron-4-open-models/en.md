@@ -1,6 +1,10 @@
 ---
 title: "Nvidia launches the Nemotron 4 open model family"
 description: "Nvidia announced open-weight coding and agent models in three sizes."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-23 08:00
 ---

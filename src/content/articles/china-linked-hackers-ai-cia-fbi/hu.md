@@ -1,6 +1,10 @@
 ---
 title: "Kínához köthető hackerek valószínűleg AI-eszközzel törtek be a CIA és az FBI hálózatába"
 description: "Amerikai tisztviselők szerint az Artex eszközt használták. A betörések súlyossága még nem ismert."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Munkaasztalok egy hackerkonferencia versenyterében"
+coverCredit: "Fotó: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-hírek, kiberbiztonság]
 date: 2026-12-12 16:00
 ---

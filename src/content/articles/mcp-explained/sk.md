@@ -1,6 +1,10 @@
 ---
 title: "MCP zrozumiteľne: ako sprístupniť AI nástroje?"
 description: "Ako MCP prepája AI aplikácie s nástrojmi, dátami a externými systémami cez štandardný protokol a prečo je pri tom kľúčová bezpečnosť."
+cover: "/articles/mcp-explained/cover.webp"
+coverAlt: "Káble USB-C vedľa konektora smartfónu"
+coverCredit: "Foto: Porsche 911GT2 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OnePlus_3_USB_port_and_the_cable.jpg"
 tags: [mcp, ai-agent, ai, automation, development]
 date: 2026-10-28 08:00
 image: /articles/mcp-explained/share-sk.jpg

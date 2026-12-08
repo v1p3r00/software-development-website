@@ -1,6 +1,10 @@
 ---
 title: "Sony ECM-W5 wireless mic sends 32-bit float audio through the camera shoe"
 description: "The $399.99 kit has two transmitters with up to 64 GB of backup recording each, plus timecode."
+cover: "/images/library/lib-creative-audio/cover.webp"
+coverAlt: "Faders of an audio mixing console"
+coverCredit: "Photo: Lchader / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg"
 tags: [it-news, creative-tools, audio, video-production]
 date: 2026-10-15 14:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "SmallRig uviedol klietku pre Fujifilm X-T6"
 description: "Samotná stojí 69,99 dolára, základná súprava 99,99 a rozšírená 198,99 dolára."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Vreckvá filmová kamera pripravená na natáčanie"
+coverCredit: "Foto: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-správy, kreatívne nástroje, video, kamery]
 date: 2026-12-06 05:45
 ---

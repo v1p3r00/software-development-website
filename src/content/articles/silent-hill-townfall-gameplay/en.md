@@ -1,6 +1,10 @@
 ---
 title: "Almost three hours of Silent Hill: Townfall gameplay appear online"
 description: "Streamer CohhCarnage shared three videos of early play."
+cover: "/images/library/lib-gaming-convention/cover.webp"
+coverAlt: "Visitors playing a fighting game at Gamescom"
+coverCredit: "Photo: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
 tags: [it-news, gaming, game-industry]
 date: 2026-09-20 15:45
 ---

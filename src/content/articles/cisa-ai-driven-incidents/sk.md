@@ -1,6 +1,10 @@
 ---
 title: "CISA rieši množstvo kybernetických incidentov poháňaných AI"
 description: "Americká agentúra vyzýva na základnú ochranu proti hackerským nástrojom založeným na agentoch."
+cover: "/images/library/lib-security-hacker-conf/cover.webp"
+coverAlt: "Tímy na hackerskej súťaži capture-the-flag na DEF CON"
+coverCredit: "Foto: Tony Webster / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-20 10:00
 ---

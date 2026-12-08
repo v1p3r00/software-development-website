@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu Wiki gets its first overhaul in 16 years"
 description: "It moves from a Python 2 stack to MediaWiki, with search suggestions, dark mode and a visual editor."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, distros, web]
 date: 2026-09-22 21:15
 ---

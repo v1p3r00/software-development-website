@@ -1,6 +1,10 @@
 ---
 title: "Google a Molecule.one testovali chemickú reakciu navrhnutú AI"
 description: "V mesačnom experimente AI pomohla navrhnúť reakciu, ktorá vytvára väzbu uhlík-uhlík."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Archívna fotografia laboratória zo zbierky Fortepan"
+coverCredit: "Foto: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-10 00:00
 ---

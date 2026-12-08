@@ -1,6 +1,10 @@
 ---
 title: "Google Pillowfort umožňuje tvoriť 2D a 3D hry s Gemini"
 description: "Experimentálny nástroj pomáha vytvoriť a zverejniť hru pomocou Gemini 4."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Klaster výpočtových uzlov s GPU prepojených káblami"
+coverCredit: "Foto: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-19 08:00
 ---

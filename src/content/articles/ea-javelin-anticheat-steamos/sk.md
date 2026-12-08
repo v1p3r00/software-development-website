@@ -1,6 +1,10 @@
 ---
 title: "EA zvažuje anticheat Javelin pre SteamOS"
 description: "Pracovný inzerát EA na manažéra anticheat inžinierstva spomína aj prácu súvisiacu so SteamOS na Linuxe."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Výstavná hala na veľtrhu Gamescom"
+coverCredit: "Foto: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-správy, hry, linux]
 date: 2026-12-07 14:45
 ---

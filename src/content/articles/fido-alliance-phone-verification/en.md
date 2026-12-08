@@ -1,6 +1,10 @@
 ---
 title: "FIDO Alliance works on phishing-resistant phone number checks"
 description: "PNPV is meant to replace SMS one-time passwords with an interoperable method."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Work tables in the contest area of a hacker conference"
+coverCredit: "Photo: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-news, security, mobile]
 date: 2026-12-05 20:45
 ---

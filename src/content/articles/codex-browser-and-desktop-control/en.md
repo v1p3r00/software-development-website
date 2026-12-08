@@ -1,6 +1,10 @@
 ---
 title: "OpenAI's Codex can now use a browser and a desktop in the cloud"
 description: "Codex can build, test and debug web apps in Codex Cloud and keeps working after you close your laptop."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-19 16:00
 ---

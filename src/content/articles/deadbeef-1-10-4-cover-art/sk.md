@@ -1,6 +1,10 @@
 ---
 title: "DeaDBeeF 1.10.4 pridáva úpravu obalov a vrátenie rozloženia"
 description: "Open-source prehrávač hudby prehrá aj HLS streamy cez ffmpeg a opäť sťahuje obaly z MusicBrainz."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, open source, zvuk]
 date: 2026-12-07 05:45
 ---

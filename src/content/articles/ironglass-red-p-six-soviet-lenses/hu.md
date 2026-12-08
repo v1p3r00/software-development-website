@@ -1,6 +1,10 @@
 ---
 title: "Hat szovjet objektívre bővült az IronGlass RED P sorozat"
 description: "Új a Jupiter-3 50 mm, a Helios-40 85 mm és a Tair-11 135 mm. Mindegyikből 50 darab készül, 5500 dolláros áron."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitális filmkamera objektívvel"
+coverCredit: "Fotó: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-hírek, kreatív eszközök, videókészítés, kamerák]
 date: 2026-12-07 05:15
 ---

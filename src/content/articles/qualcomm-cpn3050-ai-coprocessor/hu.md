@@ -1,6 +1,10 @@
 ---
 title: "A Qualcomm telefonos AI-társprocesszora a saját szimulációjában is túlmelegszik"
 description: "A CPN3050 AI-hardvert és egybetokozott DRAM-ot párosít, de a telefon 90 másodpercen belül elérte a burkolat hőmérsékleti határát."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Szilíciumszelet szivárványos tükröződéssel"
+coverCredit: "Fotó: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-hírek, hardver, chipek, mobil]
 date: 2026-12-05 21:15
 ---

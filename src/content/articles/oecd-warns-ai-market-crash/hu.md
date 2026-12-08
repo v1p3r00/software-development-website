@@ -1,6 +1,10 @@
 ---
 title: "OECD: egy AI-vezérelt piaci összeomlás a világgazdaságot is megütheti"
 description: "Az OECD emelte 2026-os növekedési előrejelzését, de AI-hoz kötődő kockázatokra figyelmeztet."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "A New York-i tőzsde épülete a Wall Streeten"
+coverCredit: "Fotó: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-13 20:00
 ---

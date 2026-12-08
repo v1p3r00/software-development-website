@@ -1,6 +1,10 @@
 ---
 title: "Angelbird introduces CFexpress Type A 4.0 cards"
 description: "Prices run from $199 for 200 GB to $899.99 for 1.6 TB, with reads up to 1,870 MB/s."
+cover: "/images/library/lib-creative-photographer/cover.webp"
+coverAlt: "Photographer with a camera on a tripod"
+coverCredit: "Photo: ShenandoahNPS / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer_with_Camera_and_Tripod_(51832409816).jpg"
 tags: [it-news, creative-tools, storage, cameras]
 date: 2026-09-10 17:15
 ---

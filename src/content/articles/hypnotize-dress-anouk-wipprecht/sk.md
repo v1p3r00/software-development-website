@@ -1,6 +1,10 @@
 ---
 title: "Anouk Wipprecht vytvorila šaty ovládané mozgom"
 description: "Hypnotize Dress holandskej dizajnérky nadväzuje na skoršie diela, napríklad SpeakerDress z roku 2017."
+cover: "/images/library/lib-maker-solder/cover.webp"
+coverAlt: "Elektronický pracovný stôl so spájkovacou stanicou"
+coverCredit: "Foto: Windell Oskay from Sunnyvale, CA, USA / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_workbench.jpg"
 tags: [it-správy, maker, 3D tlač, elektronika]
 date: 2026-09-29 18:15
 ---

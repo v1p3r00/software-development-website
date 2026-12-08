@@ -1,6 +1,10 @@
 ---
 title: "Jelöletlen AI-zenék milliós lejátszásokkal a nagy streamingplatformokon"
 description: "Milliós lejátszású AI-dalok jelentek meg AI-címke nélkül, a jelölés következetlen."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Öt okostelefon egymás mellett"
+coverCredit: "Fotó: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-hírek, média]
 date: 2026-12-09 02:00
 ---

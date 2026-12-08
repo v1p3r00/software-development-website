@@ -1,6 +1,10 @@
 ---
 title: "Szoftveres rádió fut egy ESP32-P4 panelen"
 description: "A projekt egy Waveshare érintőképernyős panelt kapcsol össze egy RTL-SDR-rel és egy ESP32-C5-tel."
+cover: "/images/library/lib-maker-solder-2/cover.webp"
+coverAlt: "Otthoni elektronikai munkapad szerszámokkal és alkatrészekkel"
+coverCredit: "Fotó: James Bastow / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg"
 tags: [it-hírek, maker, elektronika]
 date: 2026-12-07 10:45
 ---

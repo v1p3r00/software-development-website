@@ -1,6 +1,10 @@
 ---
 title: "Steam Snap v testovaní prechádza na základ core26"
 description: "Nový kanál stavia na Ubuntu 26.04 LTS a novšie ovládače GPU dodáva samostatný snap."
+cover: "/images/library/lib-linux-stickers/cover.webp"
+coverAlt: "Nálepky a odznaky o Linuxe a slobodnom softvéri na stole"
+coverCredit: "Foto: User:Kowalski7cc / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-správy, linux, hry, distribúcie]
 date: 2026-09-20 23:15
 ---

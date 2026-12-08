@@ -1,6 +1,10 @@
 ---
 title: "Megjelent a Morrowind Rebirth 7.2 új tárgyakkal és jobb textúrákkal"
 description: "A trancemaster_1988 nevű modder átdolgozása a The Elder Scrolls III-hoz hosszú hibalistát is javít."
+cover: "/images/library/lib-gaming-pc-2/cover.webp"
+coverAlt: "Gamer PC világító alkatrészekkel, üveg oldallap mögött"
+coverCredit: "Fotó: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2496-HDR_RAW-Export.png"
 tags: [it-hírek, játékok, modding]
 date: 2026-10-24 22:15
 ---

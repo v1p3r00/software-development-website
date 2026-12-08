@@ -1,6 +1,10 @@
 ---
 title: "GE-Proton 11-17 brings more Wayland fixes"
 description: "The community Proton build improves Windows games on Linux and SteamOS."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, gaming]
 date: 2026-12-07 12:45
 ---

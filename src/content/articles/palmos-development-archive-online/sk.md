@@ -1,6 +1,10 @@
 ---
 title: "Veľký archív vývoja pre Palm OS je online"
 description: "Aaron Ardiri zverejnil na GitHube nástroje, zdrojové kódy a dokumentáciu."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Laboratórium biotlače, kde tlačia modely ľudských tkanív"
+coverCredit: "Foto: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-správy, maker, retro, open source]
 date: 2026-11-01 07:15
 ---

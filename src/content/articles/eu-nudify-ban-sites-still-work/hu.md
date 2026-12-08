@@ -1,6 +1,10 @@
 ---
 title: "Életbe lépett az uniós tilalom a „nudify” appokra, de a legtöbb oldal még működik"
 description: "Egy vizsgálat szerint a legnépszerűbb ilyen oldalak többsége továbbra is elérhető az EU-ból."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Faburkolatos tárgyalóterem"
+coverCredit: "Fotó: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-17 22:00
 ---

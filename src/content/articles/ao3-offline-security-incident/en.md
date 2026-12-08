@@ -1,6 +1,10 @@
 ---
 title: "Archive of Our Own may stay offline for up to four weeks after a security incident"
 description: "The fan fiction site's status posts drew millions of views within two hours."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-news, security, web]
 date: 2026-10-29 23:15
 ---

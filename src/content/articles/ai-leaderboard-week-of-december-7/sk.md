@@ -1,6 +1,10 @@
 ---
 title: "Rebríček AI modelov za týždeň od 7. decembra"
 description: "Index Artificial Analysis vedie Claude Fable 5.2. Na OpenRouteri má najväčší podiel tokenov DeepSeek V4.1 Flash."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Klaster výpočtových uzlov s GPU prepojených káblami"
+coverCredit: "Foto: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-08 14:00
 ---

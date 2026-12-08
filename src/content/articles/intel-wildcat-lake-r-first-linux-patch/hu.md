@@ -1,6 +1,10 @@
 ---
 title: "Megjelent az első Linux-patch az Intel Wildcat Lake R-hez"
 description: "A pletykák szerint 2027-ben jön a Wildcat Lake frissítése az Intel 18A-P gyártástechnológiáján."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Szilíciumszelet szivárványos tükröződéssel"
+coverCredit: "Fotó: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-hírek, hardver, chipek, linux]
 date: 2026-12-06 22:15
 ---

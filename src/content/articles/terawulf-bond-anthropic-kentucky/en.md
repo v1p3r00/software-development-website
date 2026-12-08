@@ -1,6 +1,10 @@
 ---
 title: "TeraWulf plans a 5 billion dollar bond sale for Anthropic's Kentucky data centre"
 description: "The bonds would fund three buildings leased to Anthropic."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rows of servers in a university data center"
+coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-11 06:00
 ---

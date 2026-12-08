@@ -1,6 +1,10 @@
 ---
 title: "Aries Global získal 500 miliónov dolárov na nákup softvérových firiem a ich zlepšenie pomocou AI"
 description: "Britská firma dostala financovanie bez riedenia od General Catalyst."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, business]
 date: 2026-12-21 12:00
 ---

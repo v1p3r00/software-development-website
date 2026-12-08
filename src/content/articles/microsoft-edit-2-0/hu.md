@@ -1,6 +1,10 @@
 ---
 title: "Szintaxiskiemelést kapott a Microsoft nyílt forrású Edit 2.0 terminálos szerkesztője"
 description: "A kiadás a reguláris kifejezéses keresést és cserét is javítja, és új szerkesztési billentyűparancsokat hoz."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Fejlesztők laptopokon dolgoznak egy hackathonon"
+coverCredit: "Fotó: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-hírek, linux, nyílt forráskód, fejlesztés]
 date: 2026-09-18 02:15
 ---

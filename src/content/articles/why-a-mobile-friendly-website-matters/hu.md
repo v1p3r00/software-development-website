@@ -1,6 +1,10 @@
 ---
 title: "Miért fontos a mobilbarát weboldal? – A desktop-only weboldalak problémái"
 description: "Miért lehet probléma, ha egy weboldal csak desktopon működik jól? UX, sebesség, konverzió és Google keresés mobilon."
+cover: "/articles/why-a-mobile-friendly-website-matters/cover.webp"
+coverAlt: "Három ember a telefonját nézi egy váróban"
+coverCredit: "Fotó: Chris Olszewski / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Young_people_texting_on_smartphones.jpg"
 tags: [mobilbarát, weboldal, ux, seo, teljesítmény]
 date: 2026-10-06 08:00
 image: /articles/why-a-mobile-friendly-website-matters/share-hu.jpg

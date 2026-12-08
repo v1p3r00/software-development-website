@@ -1,6 +1,10 @@
 ---
 title: "LLM vs. SLM: mi a különbség, és mikor melyiket érdemes használni?"
 description: "LLM vagy SLM? Megmutatjuk, mikor érdemes nagy vagy kis nyelvi modellt választanod költség, sebesség, adatvédelem és infrastruktúra alapján."
+cover: "/articles/llm-vs-slm/cover.webp"
+coverAlt: "Raspberry Pi 4 egylapos számítógép"
+coverCredit: "Fotó: Laserlicht / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Side.jpg"
 tags: [ai, llm, slm, adatvédelem, automatizáció]
 date: 2026-10-19 08:00
 image: /articles/llm-vs-slm/share-hu.jpg

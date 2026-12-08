@@ -1,6 +1,10 @@
 ---
 title: "Hátsó szűrőfoglalatos PL-adaptereket adott ki a NiSi"
 description: "Az E, RF és Z bajonetthez készült ATHENA adapterek darabja 269 dollár, az 1–5 fényértékes VND-hez külön polárszűrő tartozik."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitális filmkamera objektívvel"
+coverCredit: "Fotó: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-hírek, kreatív eszközök, kamerák, film]
 date: 2026-10-15 10:45
 ---

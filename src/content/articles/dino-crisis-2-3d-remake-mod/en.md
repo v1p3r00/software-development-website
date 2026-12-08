@@ -1,6 +1,10 @@
 ---
 title: "Modder turns Dino Crisis 2 into a 3D third-person game"
 description: "The project is at a very early stage and has a work-in-progress gameplay video."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Two monitors, keyboard and mouse on a desk in a gaming room"
+coverCredit: "Photo: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-news, gaming, modding]
 date: 2026-10-30 14:15
 ---

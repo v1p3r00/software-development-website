@@ -1,6 +1,10 @@
 ---
 title: "Official images show the Motorola Razr Flex 27 foldable"
 description: "The phone is expected early next year at a likely lower price."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Backlit laptop keyboard"
+coverCredit: "Photo: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-news, hardware, gadgets, mobile]
 date: 2026-12-06 19:45
 ---

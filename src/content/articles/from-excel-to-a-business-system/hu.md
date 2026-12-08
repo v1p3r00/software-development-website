@@ -1,6 +1,10 @@
 ---
 title: "Excelből vállalati rendszer? – Mikor nő ki egy vállalkozás az Excelből?"
 description: "Mikor válik az Excel üzleti kockázattá? Megmutatjuk a figyelmeztető jeleket és az átállás lehetőségeit SaaS-tól az egyedi rendszerig."
+cover: "/articles/from-excel-to-a-business-system/cover.webp"
+coverAlt: "Laptop nyitott táblázattal és grafikonnal egy asztalon"
+coverCredit: "Fotó: MikeRun / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lab-notebook-spreadsheet-simulation.jpg"
 tags: [excel, digitalizáció, automatizálás, saas, vállalati-rendszer]
 date: 2026-10-12 08:00
 image: /articles/from-excel-to-a-business-system/share-hu.jpg

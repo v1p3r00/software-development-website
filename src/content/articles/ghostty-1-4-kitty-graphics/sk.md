@@ -1,6 +1,10 @@
 ---
 title: "Terminál Ghostty 1.4 pridáva plný grafický protokol Kitty"
 description: "Vyšiel po siedmich mesiacoch vývoja a zobrazí aj animované obrázky."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Vývojári pracujú na notebookoch na hackathone"
+coverCredit: "Foto: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-správy, linux, open source, vývoj]
 date: 2026-10-29 06:15
 ---

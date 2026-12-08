@@ -1,6 +1,10 @@
 ---
 title: "Aplikácia RED Control 4.0.2 v bete podporuje Nikon ZR"
 description: "Kamera sa pripojí cez USB alebo Wi-Fi. V-RAPTOR a KOMODO-X dostávajú beta podporu EL Zone."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Vreckvá filmová kamera pripravená na natáčanie"
+coverCredit: "Foto: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-správy, kreatívne nástroje, video, kamery]
 date: 2026-12-05 12:15
 ---

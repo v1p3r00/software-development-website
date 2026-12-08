@@ -1,6 +1,10 @@
 ---
 title: "Elbocsátott néhány Goodreads-mérnököt az Amazon"
 description: "Csak a csapat egy részét érinti, mégis újra felmerült, hogy az Amazon felhagyhat a könyves alkalmazással."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Egyterű iroda, emberek az asztaluknál"
+coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [it-hírek, üzlet]
 date: 2026-12-04 23:15
 ---

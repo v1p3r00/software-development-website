@@ -1,6 +1,10 @@
 ---
 title: "Natív 1000 Hz-es IPS játékmonitort dobott piacra az AOC"
 description: "Az 1080p-s AGON PRO AGP257FT 1050 Hz-ig húzható."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Gamer monitor tesztábrával"
+coverCredit: "Fotó: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-hírek, hardver, monitorok]
 date: 2026-09-30 17:45
 ---

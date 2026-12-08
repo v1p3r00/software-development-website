@@ -1,6 +1,10 @@
 ---
 title: "Asistent na programovanie beží úplne offline na Raspberry Pi 5"
 description: "Návod Martina Woodwarda spúšťa qwen2.5-coder 1.5B na AI HAT+ 2 s API kompatibilným s OpenAI cez LiteLLM."
+cover: "/images/library/lib-maker-raspberry/cover.webp"
+coverAlt: "Jednodoskový počítač Raspberry Pi 4"
+coverCredit: "Foto: Laserlicht / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Side.jpg"
 tags: [it-správy, maker, elektronika, AI]
 date: 2026-11-29 05:15
 ---
