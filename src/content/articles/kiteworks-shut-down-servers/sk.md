@@ -17,7 +17,7 @@ Podľa Franka Balonisa z bezpečnostného vedenia Kiteworks firma dostala od org
 
 Kiteworks neuviedla, ktorý úrad ju varoval ani ktorá skupina môže za hrozbou stáť. FBI sa odmietla vyjadriť a CISA sa k veci oficiálne nevyjadrila. Číslo CVE ani technické detaily neboli zverejnené.
 
-Firma uvádza, že má tisíce zákazníkov v zdravotníctve, technológiách, školstve, automobilovom priemysle a verejnej správe. Podľa zistení Kevina Beaumonta, ktorý sa venuje bezpečnostnému výskumu, je z internetu dostupných najmenej 1000 systémov Kiteworks, hoci podľa TechCrunch je to pravdepodobne viac než počet dotknutých zákazníkov. Vypnutie serverov má svoju cenu: jeden zákazník zo zdravotníctva server okamžite vypol, čo lekárom skomplikovalo kontakt s pacientmi.
+Firma uvádza, že má tisíce zákazníkov v zdravotníctve, technológiách, školstve, automobilovom priemysle a verejnej správe. Podľa bezpečnostného výskumu Kevina Beaumonta je z internetu dostupných najmenej 1000 systémov Kiteworks, hoci podľa TechCrunch je to pravdepodobne viac než počet dotknutých zákazníkov. Vypnutie serverov má svoju cenu: jeden zákazník zo zdravotníctva server okamžite vypol, čo lekárom skomplikovalo kontakt s pacientmi.
 
 ## Známy cieľ
 
