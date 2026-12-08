@@ -1,5 +1,5 @@
 /**
- * Refreshes src/data/youtube.json, the newest videos of the site's YouTube channel,
+ * Refreshes src/data/youtube.json, the newest videos of the recommended YouTube channel,
  * from the channel's public feed (no API key). Runs first in npm run build, so the
  * hourly deploy shows the newest video. If YouTube cannot be reached, the file in the
  * repository stays as it is and the build goes on.

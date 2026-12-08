@@ -8,7 +8,7 @@ import { spawnSync } from 'node:child_process';
 
 process.env.BUILD_NOW ??= new Date().toISOString();
 
-// the newest video of the YouTube channel for the channel box (keeps the saved list if YouTube is not reached)
+// the newest video of the recommended YouTube channel (keeps the saved list if YouTube is not reached)
 spawnSync('node', ['scripts/youtube/latest.mjs'], { stdio: 'inherit' });
 
 const steps = [

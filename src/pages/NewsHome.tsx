@@ -169,7 +169,7 @@ export default function NewsHome() {
             </section>
           ))}
 
-          {/* the YouTube channel: in the side column on wide screens, here below that */}
+          {/* recommended YouTube channel: in the side column on wide screens, here below that */}
           <YouTubeBox place="front-main" variant="wide" className="mt-10 lg:hidden" />
 
           <div className="mt-10 flex flex-wrap justify-center gap-3">

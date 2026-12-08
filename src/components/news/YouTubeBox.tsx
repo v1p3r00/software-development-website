@@ -6,8 +6,8 @@ import { cx } from '../ui';
 
 const TEXT = {
   en: {
-    title: 'Our YouTube channel',
-    lede: 'True stories, animated: con men, rock stars, gurus and forgotten people. Drawn and made by the author of this site. New videos almost every day.',
+    title: 'Recommended',
+    lede: 'A YouTube channel of true stories, animated: con men, rock stars, gurus and forgotten people. New videos almost every day.',
     newest: 'Newest video',
     play: 'Play video',
     note: 'The video loads from YouTube when you start it.',
@@ -15,8 +15,8 @@ const TEXT = {
     all: 'All videos',
   },
   hu: {
-    title: 'YouTube-csatornánk',
-    lede: 'Igaz történetek animálva: szélhámosok, rocksztárok, guruk és elfeledett emberek. Az oldal szerzője rajzolja és készíti. Angol nyelven, szinte minden nap új videóval.',
+    title: 'Ajánlott tartalom',
+    lede: 'YouTube-csatorna igaz történetekről, animálva: szélhámosok, rocksztárok, guruk és elfeledett emberek. Angol nyelven, szinte minden nap új videóval.',
     newest: 'Legújabb videó',
     play: 'Videó lejátszása',
     note: 'A videó a YouTube-ról töltődik be, amikor elindítod.',
@@ -24,8 +24,8 @@ const TEXT = {
     all: 'Összes videó',
   },
   sk: {
-    title: 'Náš kanál na YouTube',
-    lede: 'Skutočné príbehy v animácii: podvodníci, rockové hviezdy, guruovia a zabudnuté osudy. Kreslí a pripravuje ich autor tohto webu. V angličtine, nové videá takmer každý deň.',
+    title: 'Odporúčaný obsah',
+    lede: 'Kanál na YouTube so skutočnými príbehmi v animácii: podvodníci, rockové hviezdy, guruovia a zabudnuté osudy. V angličtine, nové videá takmer každý deň.',
     newest: 'Najnovšie video',
     play: 'Prehrať video',
     note: 'Video sa načíta z YouTube, keď ho spustíte.',
@@ -49,7 +49,7 @@ function YouTubeIcon({ className = '' }: { className?: string }) {
 }
 
 /**
- * The box for the site's YouTube channel: what the channel is, its newest video and a
+ * A recommended YouTube channel (shown as recommended content, not as the site's own): what the channel is, its newest video and a
  * subscribe button. The video is a preview picture until it is clicked, then YouTube's
  * player (youtube-nocookie.com) loads in its place, as with the embeds in articles.
  * The video list is src/data/youtube.json, refreshed by every build (scripts/youtube/latest.mjs).
@@ -92,6 +92,10 @@ export default function YouTubeBox({ place, variant = 'side', className = '' }: 
             height={360}
             loading="lazy"
             decoding="async"
+            // no broken-picture icon if the preview cannot load: the black frame with the play button stays
+            onError={(e) => {
+              e.currentTarget.style.visibility = 'hidden';
+            }}
             className="h-full w-full object-cover transition-opacity group-hover:opacity-90"
           />
           <span className="absolute left-1/2 top-1/2 h-12 w-[68px] -translate-x-1/2 -translate-y-1/2 rounded-xl bg-black/70 transition-colors group-hover:bg-[#e00] group-focus-visible:bg-[#e00]">

@@ -319,7 +319,7 @@ function ArticleView({ data }: { data: ArticleData }) {
             </aside>
           )}
 
-          {/* the site's YouTube channel */}
+          {/* recommended content: a YouTube channel */}
           <YouTubeBox place="article" variant="wide" className="mt-12" />
 
           {data.related.length > 0 && (
