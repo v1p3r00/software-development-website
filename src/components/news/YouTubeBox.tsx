@@ -7,8 +7,6 @@ import { cx } from '../ui';
 const TEXT = {
   en: {
     title: 'Recommended',
-    lede: 'A YouTube channel of true stories, animated: con men, rock stars, gurus and forgotten people. New videos almost every day.',
-    newest: 'Newest video',
     play: 'Play video',
     note: 'The video loads from YouTube when you start it.',
     subscribe: 'Subscribe',
@@ -16,8 +14,6 @@ const TEXT = {
   },
   hu: {
     title: 'Ajánlott tartalom',
-    lede: 'YouTube-csatorna igaz történetekről, animálva: szélhámosok, rocksztárok, guruk és elfeledett emberek. Angol nyelven, szinte minden nap új videóval.',
-    newest: 'Legújabb videó',
     play: 'Videó lejátszása',
     note: 'A videó a YouTube-ról töltődik be, amikor elindítod.',
     subscribe: 'Feliratkozom',
@@ -25,8 +21,6 @@ const TEXT = {
   },
   sk: {
     title: 'Odporúčaný obsah',
-    lede: 'Kanál na YouTube so skutočnými príbehmi v animácii: podvodníci, rockové hviezdy, guruovia a zabudnuté osudy. V angličtine, nové videá takmer každý deň.',
-    newest: 'Najnovšie video',
     play: 'Prehrať video',
     note: 'Video sa načíta z YouTube, keď ho spustíte.',
     subscribe: 'Odoberať',
@@ -49,8 +43,8 @@ function YouTubeIcon({ className = '' }: { className?: string }) {
 }
 
 /**
- * A recommended YouTube channel (shown as recommended content, not as the site's own): what the channel is, its newest video and a
- * subscribe button. The video is a preview picture until it is clicked, then YouTube's
+ * A recommended YouTube channel (shown as recommended content, not as the site's own): the channel's newest video, its name and a
+ * subscribe button, without a description. The video is a preview picture until it is clicked, then YouTube's
  * player (youtube-nocookie.com) loads in its place, as with the embeds in articles.
  * The video list is src/data/youtube.json, refreshed by every build (scripts/youtube/latest.mjs).
  * `side`: stacked, for side columns. `wide`: picture beside the text from small screens up.
@@ -112,19 +106,11 @@ export default function YouTubeBox({ place, variant = 'side', className = '' }: 
         <YouTubeIcon className="h-[14px] w-[20px] shrink-0" />
         {tx.title}
       </h2>
-      <div className={cx('mt-4 grid gap-4', wide && 'sm:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] sm:gap-6')}>
-        <div className={cx(wide && 'sm:order-2')}>
-          {player}
-          {video && (
-            <p className="mt-2 text-[13px] leading-snug text-muted">
-              <span className="font-semibold text-text/80">{tx.newest}:</span> {video.title}
-            </p>
-          )}
-        </div>
-        <div className={cx(wide && 'sm:order-1 sm:flex sm:flex-col')}>
+      <div className={cx('mt-4 grid gap-4', wide && 'sm:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] sm:items-center sm:gap-6')}>
+        {player}
+        <div>
           <div className="font-serif text-lg font-semibold leading-tight text-text">{youtube.channel}</div>
-          <p className="mt-2 text-[14.5px] leading-relaxed text-text/85">{tx.lede}</p>
-          <div className={cx('mt-4 grid gap-2', wide && 'sm:mt-auto sm:grid-cols-2 sm:pt-4')}>
+          <div className="mt-3 grid gap-2">
             <a href={`${CHANNEL}?sub_confirmation=1`} target="_blank" rel="noopener noreferrer" onClick={click('subscribe')} className="nw-btn">
               {tx.subscribe}
             </a>
