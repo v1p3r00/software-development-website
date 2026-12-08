@@ -32,4 +32,4 @@ Blog o šetričoch obrazovky uvádza, že musia dobre vyzerať, dobre fungovať 
 Ďalšie vydanie Cinnamonu prinesie nový šetrič s rovnakými nastaveniami a starý ponechá ako záložný. Vydanie po ňom starý šetrič vypustí a zjednoduší, kedy a ako sa obrazovka zamyká. K používateľom sa nová uzamknutá obrazovka dostane v Linux Mint 23, ktorý má vyjsť neskôr v roku 2026 na základe Ubuntu 26.04 LTS, a v ďalších distribúciách, ktoré nový Cinnamon zabalia.
 Písali o tom aj: [The Linux Mint Blog](https://blog.linuxmint.com/?p=5010)
 
-Zdroj: [The Linux Mint Blog](https://blog.linuxmint.com/?p=5010), 4. marca 2026
+Zdroj: [OMG! Ubuntu](https://www.omgubuntu.co.uk/2026/03/linux-mint-cinnamon-lock-screen-screensaver), 4. marca 2026

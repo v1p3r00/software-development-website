@@ -32,4 +32,4 @@ Lefebvre azt írta a képernyővédőkről, hogy jól kell kinézniük, jól kel
 A következő Cinnamon-kiadás ugyanazokkal a beállításokkal hozza az új képernyővédőt, a régit pedig tartalékként megtartja. Az azt követő kiadás elhagyja a régi képernyővédőt, és egyszerűsíti, mikor és hogyan zárolódik a képernyő. Az új zárolási képernyő a 2026 későbbi részére várt, Ubuntu 26.04 LTS-re épülő Linux Mint 23-ban, valamint az új Cinnamont csomagoló más disztribúciókban jut el a felhasználókhoz.
 Erről írt még: [The Linux Mint Blog](https://blog.linuxmint.com/?p=5010)
 
-Forrás: [The Linux Mint Blog](https://blog.linuxmint.com/?p=5010), 2026. március 4.
+Forrás: [OMG! Ubuntu](https://www.omgubuntu.co.uk/2026/03/linux-mint-cinnamon-lock-screen-screensaver), 2026. március 4.

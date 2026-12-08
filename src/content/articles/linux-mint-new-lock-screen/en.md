@@ -32,4 +32,4 @@ The team fixed a long-standing bug in which the session could appear briefly bef
 The next Cinnamon release will ship the new screensaver with the same settings and keep the old one as a fallback. The release after that will drop the old screensaver and simplify when and how the screen locks. The new lock screen will reach users in Linux Mint 23, due later in 2026 and based on Ubuntu 26.04 LTS, and in other distributions that package the new Cinnamon.
 Also reported by: [The Linux Mint Blog](https://blog.linuxmint.com/?p=5010)
 
-Source: [The Linux Mint Blog](https://blog.linuxmint.com/?p=5010), 4 March 2026
+Source: [OMG! Ubuntu](https://www.omgubuntu.co.uk/2026/03/linux-mint-cinnamon-lock-screen-screensaver), 4 March 2026
