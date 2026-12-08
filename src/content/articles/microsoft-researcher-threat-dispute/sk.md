@@ -1,5 +1,5 @@
 ---
-title: "Microsoft čelí kritike za vyhrážky bezpečnostnému výskumníkovi"
+title: "Microsoft čelí kritike za vyhrážky voči bezpečnostnému výskumu"
 description: "Verejný spor oživil debatu o tom, kto zodpovedá za bezpečnosť softvéru."
 cover: "/images/library/lib-security-locks/cover.webp"
 coverAlt: "Súprava nástrojov na otváranie zámkov"
