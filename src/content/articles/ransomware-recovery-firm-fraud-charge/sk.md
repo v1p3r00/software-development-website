@@ -1,6 +1,10 @@
 ---
 title: "Spoluzakladateľ firmy na obnovu dát vraj tajne platil ransomvérovým gangom"
 description: "Jeho floridská firma podľa obžaloby tvrdila obetiam, že neplatí. Čelí trom bodom obžaloby z podvodu."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-správy, bezpečnosť, ransomvér]
 date: 2026-11-26 12:15
 ---

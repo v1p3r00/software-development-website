@@ -1,6 +1,10 @@
 ---
 title: "F5 kúpi startup Zenity za 700 miliónov dolárov"
 description: "Zenity mapuje AI agentov vo firme a upozorňuje na rizikové oprávnenia."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-15 12:00
 ---

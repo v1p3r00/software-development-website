@@ -1,6 +1,10 @@
 ---
 title: "Az indiai kormány vezette a Soket AI 27 millió dolláros körét"
 description: "A startup fejlesztette az Eka-1 nyílt súlyú modellt."
+cover: "/images/library/lib-business-stock-2/cover.webp"
+coverAlt: "A frankfurti tőzsde kereskedési terme"
+coverCredit: "Fotó: Ank Kumar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar,_Infosys)_01.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-21 02:00
 ---

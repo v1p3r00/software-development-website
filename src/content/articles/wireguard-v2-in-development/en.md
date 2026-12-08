@@ -1,6 +1,10 @@
 ---
 title: "WireGuard v2 is in development to guard against AI cryptanalysis"
 description: "Lead developer Jason Donenfeld confirmed the work, citing fears that AI could break current cryptography."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, security, open-source]
 date: 2026-12-04 18:15
 ---

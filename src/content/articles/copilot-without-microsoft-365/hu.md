@@ -1,6 +1,10 @@
 ---
 title: "A Microsoft már Microsoft 365 nélkül is árulja a Copilotot"
 description: "A Copilot Business havi 18 dollár felhasználónként a december 31-ig leadott éves rendelésekre."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Szuperszámítógép-szekrények egy számítóközpontban"
+coverCredit: "Fotó: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-22 04:00
 ---

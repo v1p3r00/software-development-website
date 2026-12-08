@@ -1,6 +1,10 @@
 ---
 title: "Megjelent a FLUX 3.1 képmodell hárommásodperces szerkesztéssel"
 description: "A Black Forest Labs modelljének gyors és minőségi módja megapixelenként 1,5, illetve 3 centbe kerül."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Szerversorok egy egyetemi adatközpontban"
+coverCredit: "Fotó: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-12 14:00
 ---

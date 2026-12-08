@@ -1,6 +1,10 @@
 ---
 title: "A W4 Games átadta konzolportoló eszközeit a Godot alapítványnak"
 description: "Az arra jogosult fejlesztők ingyen kapják meg a konzolos portolás technológiáját, nem kell a W4-től megvenniük."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profi játékvezérlő elölről"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-hírek, játékok, játékfejlesztés, nyílt forráskód]
 date: 2026-12-05 03:45
 ---

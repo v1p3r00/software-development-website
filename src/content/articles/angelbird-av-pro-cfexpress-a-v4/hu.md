@@ -1,6 +1,10 @@
 ---
 title: "CFexpress Type A 4.0 kártyákat mutatott be az Angelbird"
 description: "Az árak a 200 GB-os 199 dollártól az 1,6 TB-os 899,99 dollárig terjednek, az olvasás akár 1870 MB/s."
+cover: "/images/library/lib-creative-photographer/cover.webp"
+coverAlt: "Fotós állványra szerelt fényképezőgéppel"
+coverCredit: "Fotó: ShenandoahNPS / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer_with_Camera_and_Tripod_(51832409816).jpg"
 tags: [it-hírek, kreatív eszközök, adattárolás, kamerák]
 date: 2026-09-10 17:15
 ---

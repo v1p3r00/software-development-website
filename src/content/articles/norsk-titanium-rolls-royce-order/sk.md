@@ -1,6 +1,10 @@
 ---
 title: "Rolls-Royce objednal tlačený titánový diel motora od Norsk Titanium"
 description: "Diel vyrobený technológiou RPD od firmy z Osla sa hodnotí pre súčasné civilné letecké programy."
+cover: "/images/library/lib-3dp-metal/cover.webp"
+coverAlt: "Priemyselná 3D tlačiareň vyrába veľký diel"
+coverCredit: "Foto: U.S. Air Force photo by Staff Sgt. Heather Ley / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:31st_MXS_metals_shop_new_3D_printing_capability_will_save_man_hours,_money_(8529135).jpg"
 tags: [it-správy, maker, 3D tlač, letectvo]
 date: 2026-10-31 16:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "WEF čaká do roku 2032 čistý prírastok 89 miliónov miest, z AI však málo"
 description: "Zamestnávatelia celkovo očakávajú 217 miliónov nových a 128 miliónov zaniknutých miest. Samotná AI vytvorí asi 19 miliónov a zruší asi 18 miliónov."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-10 04:00
 ---

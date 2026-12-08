@@ -1,6 +1,10 @@
 ---
 title: "Google and Molecule.one test an AI-designed chemistry reaction"
 description: "In a month-long experiment, AI helped devise a reaction that forms a carbon-carbon bond."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Historic photo of a laboratory from the Fortepan archive"
+coverCredit: "Photo: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-10 00:00
 ---

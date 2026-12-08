@@ -1,6 +1,10 @@
 ---
 title: "Kedy sa oplatí vybudovať vlastný zákaznícky portál?"
 description: "Dokumenty, stavy, faktúry, objednávky a komunikácia na jednom mieste. Kedy by si mala firma vybudovať vlastný zákaznícky portál?"
+cover: "/articles/when-to-build-a-customer-portal/cover.webp"
+coverAlt: "Samoobslužné objednávacie terminály v reštaurácii rýchleho občerstvenia"
+coverCredit: "Foto: Tdorante10 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Burger_King_164th_St_td_(2019-01-08)_01_-_Self_Service_Kiosks.jpg"
 tags: [customer-portal, web-development, crm, gdpr, digitalisation]
 date: 2026-10-13 08:00
 image: /articles/when-to-build-a-customer-portal/share-sk.jpg

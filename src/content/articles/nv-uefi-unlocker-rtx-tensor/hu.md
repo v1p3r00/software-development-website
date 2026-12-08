@@ -1,6 +1,10 @@
 ---
 title: "Nyílt forrású eszköz növeli a GeForce RTX kártyák AI-teljesítményét"
 description: "A physicsdolphin nevű GitHub-felhasználó NV UEFI Unlocker programja VBIOS-írás nélkül oldja fel a Tensor magokat az RTX 20, 30 és 40 sorozaton."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, hardver, grafika, visszafejtés]
 date: 2026-10-31 17:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Egyszerű felületet kapott a Blender Cycles renderelője a Simplerben"
 description: "Az ingyenes, GPL-es windowsos program Blender 5.2-t futtat épületek, belső terek és tájak fotorealisztikus képeihez."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Mérnök 3D modellen dolgozik a számítógépnél"
+coverCredit: "Fotó: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-hírek, kreatív eszközök, 3D-grafika, nyílt forráskód]
 date: 2026-12-07 01:15
 ---

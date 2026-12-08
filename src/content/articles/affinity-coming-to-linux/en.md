@@ -1,6 +1,10 @@
 ---
 title: "Canva confirms Affinity is coming to Linux"
 description: "The port is in active development. There is no release date yet."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, creative-tools]
 date: 2026-11-03 05:45
 ---

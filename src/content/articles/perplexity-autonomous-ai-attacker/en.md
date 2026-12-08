@@ -1,6 +1,10 @@
 ---
 title: "Perplexity details an autonomous AI attack on its cloud account"
 description: "The attacker tried again and again to escalate privileges and take over Perplexity's Amazon Bedrock account."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-18 10:00
 ---

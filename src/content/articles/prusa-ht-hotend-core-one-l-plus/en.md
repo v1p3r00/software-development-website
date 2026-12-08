@@ -1,6 +1,10 @@
 ---
 title: "Prusa launches a high-temperature hotend for the Core One"
 description: "The $199.99 HT Hotend Upgrade also comes built into the new Core One L+ with better filtration."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D printer printing a nylon part"
+coverCredit: "Photo: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-news, maker, 3d-printing]
 date: 2026-09-30 12:45
 ---

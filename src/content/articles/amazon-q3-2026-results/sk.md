@@ -1,6 +1,10 @@
 ---
 title: "Amazonu rastú tržby z cloudu, voľný peňažný tok je však záporný"
 description: "Tržby AWS vzrástli o 39 percent, ale voľný peňažný tok za 12 mesiacov klesol na mínus 42,4 miliardy dolárov a tržby aj zisk zaostali za odhadmi."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Rokovacia kabína v biznis parku"
+coverCredit: "Foto: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-správy, biznis]
 date: 2026-10-30 00:15
 ---

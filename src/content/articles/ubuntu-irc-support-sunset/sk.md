@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu chce ukončiť IRC ako oficiálny kanál podpory"
 description: "Niektorí dlhoroční používatelia nesúhlasia a kanály môžu fungovať neoficiálne ďalej."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Obrazovka notebooku s terminálom, v ktorom beží aktualizácia Linuxu"
+coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux, distribúcie]
 date: 2026-09-01 01:45
 ---

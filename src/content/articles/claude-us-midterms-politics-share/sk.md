@@ -1,6 +1,10 @@
 ---
 title: "V deň volieb sa asi 10 % rozhovorov s Claude v USA týkalo politiky"
 description: "Anthropic zaznamenal rekordné používanie počas volieb v roku 2026 a zneužitie bolo veľmi zriedkavé."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-11 04:00
 ---

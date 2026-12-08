@@ -1,6 +1,10 @@
 ---
 title: "Véglegesítette a Nikon a beépített telekonverteres NIKKOR Z 120–300 mm f/2,8-at"
 description: "Az 1,4x-es konverterrel 168–420 mm f/4 lesz belőle. Az USA-ban 13 999,95 dollár."
+cover: "/images/library/lib-creative-camera-2/cover.webp"
+coverAlt: "Kompakt tükör nélküli fényképezőgép zoomobjektívvel"
+coverCredit: "Fotó: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-G80.jpg"
 tags: [it-hírek, kreatív eszközök, kamerák]
 date: 2026-10-30 10:45
 ---

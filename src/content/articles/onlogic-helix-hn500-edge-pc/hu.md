@@ -1,6 +1,10 @@
 ---
 title: "Az OnLogic Helix HN500 ventilátor nélküli Jetson mini PC, legfeljebb 157 TOPS-szal"
 description: "Az olcsóbb modell kisebb Jetson Orin NX modult kap, és kevesebb csatlakozója van, mint a HN800-nak."
+cover: "/images/library/lib-hw-minipc/cover.webp"
+coverAlt: "Egy kézben elférő mini PC"
+coverCredit: "Fotó: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:ZOTC_ZBOX_mini-PC_-_In_Hand_(5763974959).jpg"
 tags: [it-hírek, hardver, mini PC]
 date: 2026-12-07 07:15
 ---

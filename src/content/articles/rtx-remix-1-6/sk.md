@@ -1,6 +1,10 @@
 ---
 title: "RTX Remix 1.6 pridáva DLSS 5 a experimentálnu podporu Minecraft Java"
 description: "Modovací nástroj od Nvidie dostal aj až šesťnásobné generovanie snímok a podporu Windows on Arm."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hry, modding, grafika]
 date: 2026-10-24 01:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Új igazgatótanácsa van az Automatticnak a Matt Mullenweg elleni sikertelen lépés után"
 description: "A WordPress.com tulajdonosa napokig tartó vezérigazgatói válság után alakította át a testületet."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Irodai dolgozó az asztalánál egy csendes irodában"
+coverCredit: "Fotó: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [it-hírek, üzlet, web]
 date: 2026-09-26 02:15
 ---

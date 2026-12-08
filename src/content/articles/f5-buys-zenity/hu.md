@@ -1,6 +1,10 @@
 ---
 title: "Az F5 700 millió dollárért megveszi a Zenity ágensbiztonsági startupot"
 description: "A Zenity feltérképezi a cégnél futó AI-ágenseket, és jelzi a kockázatos jogosultságokat."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-hírek, kiberbiztonság]
 date: 2026-12-15 12:00
 ---

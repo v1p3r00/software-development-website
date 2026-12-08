@@ -1,6 +1,10 @@
 ---
 title: "Apple Watch v teste nahrával rozhovory cudzích ľudí"
 description: "404 Media zistilo, že Siri Recap a Live Rewind v kaviarni zachytili a zhrnuli reč ľudí naokolo."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Bezpečnostná kamera na stĺpe"
+coverCredit: "Foto: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-správy, bezpečnosť, súkromie, gadgety]
 date: 2026-12-02 16:15
 ---

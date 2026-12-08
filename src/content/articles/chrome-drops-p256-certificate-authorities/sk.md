@@ -1,6 +1,10 @@
 ---
 title: "Chrome od marca 2027 prestane dôverovať certifikačným autoritám P-256"
 description: "Weby, ktoré na ne spoliehajú, potrebujú nové certifikáty do 15. marca 2027."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Visiaci zámok a reťaz na starých dverách"
+coverCredit: "Foto: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [ai-news, encryption]
 date: 2026-12-15 04:00
 ---

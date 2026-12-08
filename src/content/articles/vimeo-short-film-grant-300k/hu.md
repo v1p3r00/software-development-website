@@ -1,6 +1,10 @@
 ---
 title: "300 ezer dollárra duplázta rövidfilmes ösztöndíját a Vimeo"
 description: "Öt filmes kap egyenként 60 ezer dollárt, a jelentkezési határidő 2026. október 16."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitális filmkamera objektívvel"
+coverCredit: "Fotó: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-hírek, kreatív eszközök, film]
 date: 2026-09-29 12:45
 ---

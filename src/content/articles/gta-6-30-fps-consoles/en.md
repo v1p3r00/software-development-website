@@ -1,6 +1,10 @@
 ---
 title: "GTA 6 targets 30 fps on all consoles"
 description: "Rockstar promises no 60 fps mode on consoles, and a PC version has not been announced."
+cover: "/images/library/lib-gaming-pc/cover.webp"
+coverAlt: "Gaming PC setup with monitor, keyboard and speakers"
+coverCredit: "Photo: Brian Wong / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg"
 tags: [it-news, gaming, games]
 date: 2026-11-11 12:45
 ---

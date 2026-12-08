@@ -1,6 +1,10 @@
 ---
 title: "Intel rozširuje prenosy USB4STREAM medzi počítačmi v Linuxe 7.5"
 description: "Nová funkcia podporuje zapojenia, kde je cez USB4 prepojených viac ako dva počítače."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, jadro]
 date: 2026-12-07 02:15
 ---

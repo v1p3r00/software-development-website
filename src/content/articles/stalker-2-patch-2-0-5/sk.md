@@ -1,6 +1,10 @@
 ---
 title: "Záplata 2.0.5 pre STALKER 2 prináša vyše 200 opráv"
 description: "GSC Game World zlepšil aj výkon v misii Uninvited Guests."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-09-11 13:45
 ---

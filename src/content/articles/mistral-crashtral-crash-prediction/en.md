@@ -1,6 +1,10 @@
 ---
 title: "Mistral's Crashtral model predicts car crash damage in seconds"
 description: "The physics foundation model is in early preview. Open weights are planned for January 2027."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Aisle between server racks in a data center"
+coverCredit: "Photo: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-18 20:00
 ---

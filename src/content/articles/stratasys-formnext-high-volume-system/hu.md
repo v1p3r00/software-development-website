@@ -1,6 +1,10 @@
 ---
 title: "Nagy sorozatú polimer gyártórendszert mutat be a Stratasys a Formnexten"
 description: "A gép a Formnext 2026-on debütál, amelyet november 17. és 20. között rendeznek a frankfurti vásárközpontban."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Egymás mellett dolgozó 3D nyomtatók"
+coverCredit: "Fotó: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, események]
 date: 2026-10-29 19:15
 ---

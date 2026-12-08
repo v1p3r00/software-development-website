@@ -1,6 +1,10 @@
 ---
 title: "DeepSeek zverejnil kód na beh svojich modelov na čipoch Huawei"
 description: "Engine DeepInfer spúšťa model V4.1 Flash na čipoch Huawei Ascend."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Skrine superpočítača vo výpočtovom centre"
+coverCredit: "Foto: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-news, ai-models]
 date: 2026-12-23 14:00
 ---

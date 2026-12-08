@@ -1,6 +1,10 @@
 ---
 title: "Tesla Semi smeruje do sériovej výroby"
 description: "Elektrický ťahač má dojazd 500 míľ a Tesla ich chce vyrábať 50 000 ročne."
+cover: "/images/library/lib-cars-ev-2/cover.webp"
+coverAlt: "Elektromobil sa nabíja v noci"
+coverCredit: "Foto: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electric_car_charging_(9213).jpg"
 tags: [it-správy, autá]
 date: 2026-09-25 18:45
 ---

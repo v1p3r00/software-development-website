@@ -1,6 +1,10 @@
 ---
 title: "Linux Mint bude automaticky mazať staré jadrá"
 description: "Týždenná úloha sleduje jadrá podľa série a používateľ si zvolí, koľko ich nechá."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, distribúcie, jadro]
 date: 2026-08-10 19:15
 ---

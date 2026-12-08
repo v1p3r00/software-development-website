@@ -1,6 +1,10 @@
 ---
 title: "Tripo P2.0 generates 3D models with quad topology"
 description: "Tripo says the model, released on 21 September, is the first AI 3D generator to output quads natively."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Engineer working on a 3D model at a computer"
+coverCredit: "Photo: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-news, creative-tools, 3d-graphics, ai]
 date: 2026-09-23 10:45
 ---

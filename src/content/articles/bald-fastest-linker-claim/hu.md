@@ -1,6 +1,10 @@
 ---
 title: "A leggyorsabb linkernek mondja magát az új, nyílt forrású Bald"
 description: "A Molddal, a Wilddel, a GNU ld-vel és az LLVM LLD-vel versenyez."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, fejlesztés, nyílt forráskód]
 date: 2026-12-05 01:45
 ---

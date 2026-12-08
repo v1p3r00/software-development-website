@@ -1,6 +1,10 @@
 ---
 title: "Humanoid robot startup Foundation fires a co-founder over a loan"
 description: "Mike LeBlanc has sued for wrongful termination over a 4.6 million dollar company loan."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Office worker at a desk in a quiet office"
+coverCredit: "Photo: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [ai-news, business]
 date: 2026-12-16 14:00
 ---

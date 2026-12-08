@@ -1,6 +1,10 @@
 ---
 title: "Blacklisted Chinese AI firm Zhipu linked to a cloud firm using Nvidia chips"
 description: "Researchers say Zhipu trains models on Capital Online's compute, which relies mostly on Nvidia chips."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-17 16:00
 ---

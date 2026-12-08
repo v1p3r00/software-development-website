@@ -1,6 +1,10 @@
 ---
 title: "James Russell, whose work led to the CD and DVD, dies at 95"
 description: "The physicist's inventions paved the way for optical storage media."
+cover: "/images/library/lib-retro-computer/cover.webp"
+coverAlt: "Collection of 8-bit home computers from the 1980s"
+coverCredit: "Photo: Simon Inns / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Acorn_8-bit_microcomputers.jpg"
 tags: [it-news, history]
 date: 2026-11-30 15:45
 ---

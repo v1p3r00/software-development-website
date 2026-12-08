@@ -1,6 +1,10 @@
 ---
 title: "Crusoe ruší plán za 1,25 miliardy dolárov na napájanie dátových centier turbínami Boom"
 description: "Boom Supersonic uvádza, že jeho stacionárne elektrárne už nie sú v najbližších plánoch Crusoe."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rady serverov v univerzitnom dátovom centre"
+coverCredit: "Foto: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [it-správy, dátové centrá, energetika]
 date: 2026-09-26 02:45
 ---

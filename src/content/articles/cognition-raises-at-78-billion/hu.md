@@ -1,6 +1,10 @@
 ---
 title: "A Cognition több mint 3 milliárd dollárt gyűjtött 78 milliárdos értékeléssel"
 description: "A Devin kódolóágens fejlesztőjének éves bevételi üteme 1,4 milliárd dollár."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Klasszikus IBM Model M mechanikus billentyűzet"
+coverCredit: "Fotó: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-15 06:00
 ---

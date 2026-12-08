@@ -1,6 +1,10 @@
 ---
 title: "Útmutatót adott ki az ETSI a kvantumos véletlenszám-generátorokhoz"
 description: "A TR 104 171 jelentés azokat az eszköz- és rendszerszintű gyengeségeket tárgyalja, amelyek rontják a kimenet biztonságát."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Elektronikus áramköri lap közelről"
+coverCredit: "Fotó: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-hírek, biztonság, tudomány]
 date: 2026-09-28 07:15
 ---

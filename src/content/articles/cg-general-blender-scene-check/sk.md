@@ -1,6 +1,10 @@
 ---
 title: "CG General pred renderovaním hľadá chyby v scénach Blenderu"
 description: "Doplnok navrhne opravy, ale sám nič nemení."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Inžinier pracuje na 3D modeli pri počítači"
+coverCredit: "Foto: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-správy, kreatívne nástroje, 3D grafika, Blender]
 date: 2026-12-06 19:15
 ---

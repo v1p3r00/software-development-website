@@ -1,6 +1,10 @@
 ---
 title: "Az Ai2 Molmo 3 térérzéket ad egy nyílt képi modellnek"
 description: "A nyílt látás-nyelv modellek távolságot, felületi irányt és nézetek közti egyezést becsülnek."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Kábelekkel összekötött GPU-s számítási csomópontok"
+coverCredit: "Fotó: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-18 08:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "OpenAI opens Dots agents to ChatGPT Plus"
 description: "Dots agents move from the 100-dollar Pro plan into the 20-dollar Plus plan."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rows of supercomputer racks at a NASA facility"
+coverCredit: "Photo: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-20 08:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Digital transformation for SMEs: where should you start?"
 description: "A practical roadmap for SME digital transformation, from websites and automation to integrations, AI and custom software."
+cover: "/articles/digital-transformation-for-smes/cover.webp"
+coverAlt: "An old mechanical cash register in a shop"
+coverCredit: "Photo: Maksym Kozlenko / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:2022-12-19_Cash_register_Oka.jpg"
 tags: [digitalisation, sme, automation, artificial-intelligence, business-software]
 date: 2026-10-17 08:00
 image: /articles/digital-transformation-for-smes/share.jpg

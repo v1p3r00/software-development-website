@@ -1,6 +1,10 @@
 ---
 title: "Négy új kiterjesztést hoz a Vulkan 1.4.370"
 description: "Megjelent a Khronos grafikus API-jának frissítése."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, grafika, nyílt forráskód]
 date: 2026-12-04 19:45
 ---

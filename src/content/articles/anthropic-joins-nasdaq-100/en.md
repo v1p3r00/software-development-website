@@ -1,6 +1,10 @@
 ---
 title: "Anthropic will join the Nasdaq-100 on 21 December"
 description: "Nasdaq confirmed fast-entry inclusion about two weeks after the IPO."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Meeting pod in a business park"
+coverCredit: "Photo: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-news, business]
 date: 2026-12-14 18:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu chce nahradiť mriežku aplikácií spúšťačom s voliteľnou lokálnou AI"
 description: "Didier Roche z Canonicalu opísal jeden spúšťač pre aplikácie, súbory a voliteľné AI funkcie s textovým aj hlasovým vstupom."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, distribúcie, AI]
 date: 2026-11-25 06:45
 ---

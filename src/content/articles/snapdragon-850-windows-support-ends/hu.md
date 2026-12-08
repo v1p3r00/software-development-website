@@ -1,6 +1,10 @@
 ---
 title: "A Windows 11 26H2 az utolsó frissítés a Snapdragon 850-hez"
 description: "A Microsoft a korai Windows on Arm chipet ezt követően nem támogatottként listázza."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Háttérvilágítású laptop-billentyűzet"
+coverCredit: "Fotó: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-hírek, hardver, chipek, laptopok]
 date: 2026-09-30 18:45
 ---

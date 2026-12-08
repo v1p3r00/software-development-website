@@ -1,6 +1,10 @@
 ---
 title: "Az AI gyorsabban növeli a csalásokat, mint a zsarolóvírusokat"
 description: "Az automatizált csalások, például az üzleti e-mailes átverések gyorsabban nőnek, mint a zsarolóvírusos támadások."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-hírek, kiberbiztonság]
 date: 2026-12-20 22:00
 ---

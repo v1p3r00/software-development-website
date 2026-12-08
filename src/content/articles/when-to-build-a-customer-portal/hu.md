@@ -1,6 +1,10 @@
 ---
 title: "Mikor érdemes saját ügyfélportált fejleszteni?"
 description: "Dokumentumok, státuszok, számlák, rendelések és kommunikáció egy helyen. Mikor éri meg saját ügyfélportált fejleszteni?"
+cover: "/articles/when-to-build-a-customer-portal/cover.webp"
+coverAlt: "Önkiszolgáló rendelőterminálok egy gyorsétteremben"
+coverCredit: "Fotó: Tdorante10 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Burger_King_164th_St_td_(2019-01-08)_01_-_Self_Service_Kiosks.jpg"
 tags: [ügyfélportál, webfejlesztés, crm, gdpr, digitalizáció]
 date: 2026-10-13 08:00
 image: /articles/when-to-build-a-customer-portal/share-hu.jpg

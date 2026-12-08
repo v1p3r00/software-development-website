@@ -1,6 +1,10 @@
 ---
 title: "Demonštranti v Londýne žiadali reguláciu AI"
 description: "Žiadali zákony o AI v záujme ľudí a moratórium na nové dátové centrá."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-09 04:00
 ---

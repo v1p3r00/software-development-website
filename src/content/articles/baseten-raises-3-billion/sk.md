@@ -1,6 +1,10 @@
 ---
 title: "Baseten získal 3 miliardy dolárov"
 description: "Kolo série G oceňuje startup zameraný na inferenciu až na 30 miliárd dolárov."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Rokovacia kabína v biznis parku"
+coverCredit: "Foto: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-news, business]
 date: 2026-12-15 16:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Planned European AI data centres could emit as much CO2 as Belgium"
 description: "Emissions could rise to 130 million tonnes a year if every planned project is built."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rows of servers in a university data center"
+coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-12 06:00
 ---

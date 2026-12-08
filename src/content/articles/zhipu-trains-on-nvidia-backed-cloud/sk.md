@@ -1,6 +1,10 @@
 ---
 title: "Čínska AI firma Zhipu na čiernej listine trénuje na cloude s čipmi Nvidia"
 description: "Podľa výskumníkov Zhipu trénuje modely na výpočtovom výkone Capital Online, ktorý stojí hlavne na čipoch Nvidia."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-17 16:00
 ---

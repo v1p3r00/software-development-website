@@ -1,6 +1,10 @@
 ---
 title: "Szobahőmérsékleten nyer lítiumot a spodumenből az MIT módszere"
 description: "Nem kell 1000 °C fölé hevíteni az ásványt, így a lítium előállítási költsége közel a felére eshet."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Tárgyalófülke egy irodaparkban"
+coverCredit: "Fotó: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-hírek, innováció, energia]
 date: 2026-12-02 21:45
 ---

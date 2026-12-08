@@ -1,6 +1,10 @@
 ---
 title: "Windows 11 26H2 je posledná aktualizácia pre Snapdragon 850"
 description: "Microsoft po tejto verzii uvádza starší čip pre Windows on Arm ako nepodporovaný."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Podsvietená klávesnica notebooku"
+coverCredit: "Foto: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-správy, hardvér, čipy, notebooky]
 date: 2026-09-30 18:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "CISA vydala ScubaGear 2.0 a ScubaGoggles 1.1"
 description: "Open-source nástroje porovnávajú nastavenia Microsoft 365 a Google Workspace s bezpečnostnými odporúčaniami CISA."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, open source, verejný sektor]
 date: 2026-10-28 11:45
 ---

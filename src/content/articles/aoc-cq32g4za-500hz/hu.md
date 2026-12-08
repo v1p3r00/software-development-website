@@ -1,6 +1,10 @@
 ---
 title: "Legkisebb felbontásán 500 Hz-et tud az AOC 321 dolláros monitora"
 description: "A 31,5 colos CQ32G4ZA QHD-ben 260, FHD-ben 360, HD-ben 500 Hz-en fut."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Gamer monitor tesztábrával"
+coverCredit: "Fotó: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-hírek, hardver, monitorok]
 date: 2026-08-06 14:45
 ---

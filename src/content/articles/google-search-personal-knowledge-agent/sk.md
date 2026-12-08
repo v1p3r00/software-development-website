@@ -1,6 +1,10 @@
 ---
 title: "Google chce z Vyhľadávania urobiť osobného znalostného agenta"
 description: "Interný plán opisuje Vyhľadávanie, ktoré sa naučí záujmy používateľa a koná za neho."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Ulička medzi serverovými rackmi v dátovom centre"
+coverCredit: "Foto: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-24 06:00
 ---

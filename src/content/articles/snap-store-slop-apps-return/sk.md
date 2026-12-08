@@ -1,6 +1,10 @@
 ---
 title: "Do Snap Store sa vrátilo vyše 100 odstránených nekvalitných aplikácií"
 description: "Prišli pod ôsmimi novými menami vydavateľov s rovnakou šablónou a odkazom na dary."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, bezpečnosť, distribúcie]
 date: 2026-12-03 19:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Activision buys Methodical Games to make the next Halo"
 description: "Xbox made the purchase after a run of layoffs and studio sales. The game has no confirmed PC release yet."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "Racing esports players at simulator rigs during a live event"
+coverCredit: "Photo: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-03 22:45
 ---

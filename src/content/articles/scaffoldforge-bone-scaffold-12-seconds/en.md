@@ -1,6 +1,10 @@
 ---
 title: "ScaffoldForge designs a printable bone scaffold in 12 seconds"
 description: "Researchers at Beijing Rehabilitation Hospital report about 12 seconds on one GPU, against 8,400 seconds with topology optimization."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Inside a bioprinting lab that prints models of human tissue"
+coverCredit: "Photo: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-news, maker, 3d-printing, medicine]
 date: 2026-10-31 19:45
 ---

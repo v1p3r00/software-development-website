@@ -1,6 +1,10 @@
 ---
 title: "Az Anthropic nyilvánosságra hozta előtanítási veszteséggörbéjét"
 description: "Jared Kaplan szerint a veszteség hasznos, de korlátozott mérőszám a csúcs AI fejlesztési tempójához."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Szuperszámítógép-szekrények egy számítóközpontban"
+coverCredit: "Fotó: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-hírek, ai-biztonság]
 date: 2026-12-13 22:00
 ---

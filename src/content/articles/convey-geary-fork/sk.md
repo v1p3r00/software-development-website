@@ -1,6 +1,10 @@
 ---
 title: "Convey je fork e-mailového klienta Geary na GTK4"
 description: "Pridáva rozhranie libadwaita a podporu účtov Microsoft 365."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, open source, aplikácie]
 date: 2026-09-20 04:45
 ---

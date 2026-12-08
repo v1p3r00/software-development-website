@@ -1,6 +1,10 @@
 ---
 title: "GIMP 3.2.8 improves right-to-left text"
 description: "It is the fourth maintenance release of the 3.2 series."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, creative-tools, open-source]
 date: 2026-11-04 00:15
 ---

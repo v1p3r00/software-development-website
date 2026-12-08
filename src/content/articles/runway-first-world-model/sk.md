@@ -1,6 +1,10 @@
 ---
 title: "Runway vydal svoj prvý model sveta"
 description: "Jeho najnovší video model dostal natívny zvuk."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Študenti filmu strihajú na svojich pracoviskách"
+coverCredit: "Foto: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-správy, kreatívne nástroje, AI, video]
 date: 2025-12-11 18:15
 ---

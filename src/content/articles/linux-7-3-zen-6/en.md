@@ -1,6 +1,10 @@
 ---
 title: "Linux 7.3 adds early support for AMD Zen 6"
 description: "The kernel also brings native RGB controls for Ryzen AI Halo systems and laptop fixes."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, kernel, chips]
 date: 2026-08-31 16:15
 ---

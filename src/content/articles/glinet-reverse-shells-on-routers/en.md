@@ -1,6 +1,10 @@
 ---
 title: "GL.iNet admits it opened reverse shells on customer routers"
 description: "The company did it while responding to a November breach, from an IP address researchers had flagged as suspicious."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, networking]
 date: 2026-12-05 17:15
 ---

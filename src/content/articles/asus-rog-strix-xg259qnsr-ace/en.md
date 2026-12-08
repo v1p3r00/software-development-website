@@ -1,6 +1,10 @@
 ---
 title: "Asus launches a 420 Hz IPS esports monitor"
 description: "The 24.5-inch ROG Strix XG259QNSR Ace comes in black and white versions."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Gaming monitor showing a test pattern"
+coverCredit: "Photo: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-news, hardware, monitors]
 date: 2026-08-06 17:15
 ---

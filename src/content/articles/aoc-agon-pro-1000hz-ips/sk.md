@@ -1,6 +1,10 @@
 ---
 title: "AOC uviedol herný IPS monitor s natívnymi 1000 Hz"
 description: "1080p AGON PRO AGP257FT sa dá pretaktovať na 1050 Hz."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Herný monitor zobrazujúci testovací obrazec"
+coverCredit: "Foto: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-správy, hardvér, monitory]
 date: 2026-09-30 17:45
 ---

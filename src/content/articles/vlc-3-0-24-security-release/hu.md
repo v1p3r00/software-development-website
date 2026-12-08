@@ -1,6 +1,10 @@
 ---
 title: "Több mint 130 hibát javít a VLC 3.0.24"
 description: "A VideoLAN szerint ez a legnagyobb biztonsági kiadásuk, és ATRAC3 meg ATRAC9 dekódolást is hoz."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, nyílt forráskód, sérülékenységek]
 date: 2026-09-30 02:15
 ---

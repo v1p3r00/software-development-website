@@ -1,6 +1,10 @@
 ---
 title: "Csendesebb előerősítőt és IP54 védelmet kapott a Deity PR-2ii zsebfelvevő"
 description: "Csiptetős mikrofonnal 259 dollár. A Deity szerint a saját zaj 5,4 dB-lel kisebb."
+cover: "/images/library/lib-creative-audio/cover.webp"
+coverAlt: "Hangkeverőpult tolószabályzói"
+coverCredit: "Fotó: Lchader / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg"
 tags: [it-hírek, kreatív eszközök, hang, videókészítés]
 date: 2026-11-10 11:15
 ---

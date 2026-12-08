@@ -1,6 +1,10 @@
 ---
 title: "Website, online shop or web application? What is the difference and which do you need?"
 description: "Website, online shop or web application? Learn the practical differences, costs and complexity so you can choose the right solution for your business."
+cover: "/articles/website-webshop-or-web-application/cover.webp"
+coverAlt: "Paying online with a card at a laptop"
+coverCredit: "Photo: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Child_hands_credit_card_to_adult_while_sitting_at_table_with_laptop.jpg"
 tags: [website, ecommerce, webapp, development, business]
 date: 2026-10-01 08:00
 image: /articles/website-webshop-or-web-application/share.jpg

@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu 24.04 LTS users can now upgrade to 26.04 LTS"
 description: "Canonical enabled direct in-place upgrades, which users can run now or put off."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop screen with a terminal window running a Linux system update"
+coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux, distros]
 date: 2026-09-29 19:45
 ---

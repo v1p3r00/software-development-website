@@ -1,6 +1,10 @@
 ---
 title: "Linux Mint 22.3 HWE installer ships Linux 7.0"
 description: "The refreshed image boots kernel 7.0 by default for newer hardware."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, distros, kernel]
 date: 2026-08-10 17:45
 ---

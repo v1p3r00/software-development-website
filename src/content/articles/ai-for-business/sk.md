@@ -1,6 +1,10 @@
 ---
 title: "Umelá inteligencia vo firme: príležitosti, riziká a zakázané použitia"
 description: Kde prináša AI firme skutočnú hodnotu a kde sa nesmie použiť. Praktické príklady, zakázané praktiky podľa AI Act a riziká v oblasti ochrany údajov.
+cover: "/articles/ai-for-business/cover.webp"
+coverAlt: "Notebook, kalkulačka a poznámky na kancelárskom stole"
+coverCredit: "Foto: AnonymousUnknown author / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg"
 date: 2026-09-30 17:05
 tags: [artificial intelligence, ai act, automation, data protection, digitalisation]
 image: /articles/ai-for-business/share-sk.jpg

@@ -1,6 +1,10 @@
 ---
 title: "Starý firewall FortiGate 60 spúšťa Linux aj DOOM"
 description: "Matt Williams spätne analyzoval pôvodný firmvér, aby zistil, ako inicializovať prispájkovaných 128 MB RAM."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, reverzné inžinierstvo]
 date: 2026-11-17 17:15
 ---

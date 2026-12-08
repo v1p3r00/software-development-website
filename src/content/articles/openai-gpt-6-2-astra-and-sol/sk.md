@@ -1,6 +1,10 @@
 ---
 title: "OpenAI vydal GPT-6.2 Astra a Sol"
 description: "Astra je na zložité projekty, Sol na každodennú prácu. Cena API pre Astru je o 20 % nižšia než pri GPT-6 Astra."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Skrine superpočítača vo výpočtovom centre"
+coverCredit: "Foto: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-news, ai-models]
 date: 2026-12-24 20:00
 ---

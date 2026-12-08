@@ -1,6 +1,10 @@
 ---
 title: "Štyri z dvanástich filmov nominovaných na Zlatý glóbus točili na film"
 description: "Šesť vzniklo na digitálnych kamerách ARRI a jeden na RED. Odysea vedie s deviatimi nomináciami."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitálna filmová kamera s objektívom"
+coverCredit: "Foto: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-správy, kreatívne nástroje, video, kamery]
 date: 2026-12-06 03:15
 ---

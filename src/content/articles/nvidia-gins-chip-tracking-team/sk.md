@@ -1,6 +1,10 @@
 ---
 title: "Nvidia zakladá spravodajský tím na sledovanie, kam idú jej čipy"
 description: "Tím GINS bude posudzovať bezpečnostné riziká produktov a zákazníkov a bude podliehať Jensenovi Huangovi."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-12 12:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "GIMP works on a successor to the XCF file format"
 description: "The binary format, in use since 1997, has growing limits."
+cover: "/images/library/lib-creative-drawing-tablet-2/cover.webp"
+coverAlt: "Graphics tablet with its pen"
+coverCredit: "Photo: Joe Ravi / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Wacom_Intuos4_Pen_Tablet.jpg"
 tags: [it-news, creative-tools, open-source, graphics]
 date: 2026-08-21 00:15
 ---

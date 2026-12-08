@@ -1,6 +1,10 @@
 ---
 title: "2029-ig felvázolta Ascend AI-chipjeinek menetrendjét a Huawei"
 description: "Az Ascend 960 2027-ben jön, a 970 és a 980 288, illetve 384 GB memóriát kap."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Mintázott szilíciumszelet közelről"
+coverCredit: "Fotó: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [it-hírek, hardver, chipek, AI]
 date: 2026-09-17 16:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Leica zoomot és Four Thirds szenzort párosít a Panasonic Lumix L10"
 description: "Az 1499 dolláros gép 5,6K 30p videót rögzít V-Loggal."
+cover: "/images/library/lib-creative-photographer/cover.webp"
+coverAlt: "Fotós állványra szerelt fényképezőgéppel"
+coverCredit: "Fotó: ShenandoahNPS / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer_with_Camera_and_Tripod_(51832409816).jpg"
 tags: [it-hírek, kreatív eszközök, kamerák]
 date: 2026-05-13 00:15
 ---

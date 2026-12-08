@@ -1,6 +1,10 @@
 ---
 title: "PUBG creator Brendan Greene's studio files for bankruptcy"
 description: "PlayerUnknown Productions, founded after the success of PUBG, appears to have filed for bankruptcy and closed."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Exhibition hall at Gamescom"
+coverCredit: "Photo: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-news, gaming, game-industry]
 date: 2026-12-05 02:45
 ---

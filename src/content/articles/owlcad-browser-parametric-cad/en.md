@@ -1,6 +1,10 @@
 ---
 title: "OwlCAD brings parametric CAD for 3D printing to the browser"
 description: "Spare Matter's beta needs no installation or account."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Desktop 3D printer in a library makerspace"
+coverCredit: "Photo: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-news, maker, 3d-printing, apps]
 date: 2026-09-30 12:15
 ---

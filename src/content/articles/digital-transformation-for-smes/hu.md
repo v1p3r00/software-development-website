@@ -1,6 +1,10 @@
 ---
 title: "Digitális transzformáció KKV-knak – Hol érdemes elkezdeni?"
 description: "Hogyan digitalizáld a vállalkozásodat lépésről lépésre? Weboldaltól az automatizáción és integrációkon át az AI-ig."
+cover: "/articles/digital-transformation-for-smes/cover.webp"
+coverAlt: "Régi mechanikus pénztárgép egy üzletben"
+coverCredit: "Fotó: Maksym Kozlenko / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:2022-12-19_Cash_register_Oka.jpg"
 tags: [digitalizáció, kkv, automatizáció, mesterséges-intelligencia, üzleti-szoftver]
 date: 2026-10-17 08:00
 image: /articles/digital-transformation-for-smes/share-hu.jpg

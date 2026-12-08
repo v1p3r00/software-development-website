@@ -1,6 +1,10 @@
 ---
 title: "AWS Greenlight turns plain-English rules into hard limits for AI agents"
 description: "It converts written rules into formally verified policies that restrict what an agent can do in the Strands Box sandbox."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Split ergonomic keyboard used for programming"
+coverCredit: "Photo: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-20 04:00
 ---

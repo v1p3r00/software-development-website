@@ -1,6 +1,10 @@
 ---
 title: "Melyik munkafolyamatot érdemes automatizálni egy vállalkozásban?"
 description: "Email, ajánlatkérés, számlázás, riportok és adminisztráció: hogyan találd meg azokat a folyamatokat, ahol az automatizálás valóban megtérül?"
+cover: "/articles/which-workflows-to-automate/cover.webp"
+coverAlt: "Csomagológép szállítószalaggal"
+coverCredit: "Fotó: dean blackburn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Ramen_Packets_(2023713571).jpg"
 tags: [automatizálás, munkafolyamat, hatékonyság, ai, digitalizáció]
 date: 2026-10-09 08:00
 image: /articles/which-workflows-to-automate/share-hu.jpg

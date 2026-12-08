@@ -1,6 +1,10 @@
 ---
 title: "Pohľad do dielne LAIKA, kde 3D tlačia postavičky pre animované filmy"
 description: "Video ukazuje, ako farebná polyjet tlač vyrába diely postáv bez ručného maľovania."
+cover: "/images/library/lib-3dp-metal/cover.webp"
+coverAlt: "Priemyselná 3D tlačiareň vyrába veľký diel"
+coverCredit: "Foto: U.S. Air Force photo by Staff Sgt. Heather Ley / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:31st_MXS_metals_shop_new_3D_printing_capability_will_save_man_hours,_money_(8529135).jpg"
 tags: [it-správy, maker, 3D tlač, film]
 date: 2026-12-06 16:45
 ---

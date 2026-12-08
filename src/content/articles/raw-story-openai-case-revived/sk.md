@@ -1,6 +1,10 @@
 ---
 title: "Odvolací súd obnovil žalobu Raw Story proti OpenAI"
 description: "Súd uznal, že médiá majú právo žalovať, a vrátil prípad na nižší súd."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Päť smartfónov vedľa seba"
+coverCredit: "Foto: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-news, media]
 date: 2026-12-12 02:00
 ---

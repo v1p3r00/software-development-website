@@ -1,6 +1,10 @@
 ---
 title: "Az Eon 250 millió dollárt vont be 7 milliárdos értékeléssel"
 description: "Az Eon úgy menti a vállalati adatokat, hogy AI-eszközök is használhassák. Egy éve még 4 milliárdot ért."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Egyterű iroda, emberek az asztaluknál"
+coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-20 14:00
 ---

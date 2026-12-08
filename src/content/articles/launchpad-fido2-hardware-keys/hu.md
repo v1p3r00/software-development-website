@@ -1,6 +1,10 @@
 ---
 title: "FIDO2 kulcshoz köthető a Launchpad API-hozzáférése"
 description: "Egy ellopott belépési token a USB-s biztonsági kulcs nélkül használhatatlan."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, biztonság]
 date: 2026-11-03 19:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Egyes PPA-khoz is lehet hibát bejelenteni a Launchpadon"
 description: "A személyes csomagtárolók saját hibakövetőt kaptak."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, fejlesztés]
 date: 2026-10-26 01:45
 ---

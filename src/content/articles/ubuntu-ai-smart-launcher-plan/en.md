@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu plans a launcher with optional local AI to replace the app grid"
 description: "Canonical's Didier Roche described one launcher for apps, files and optional AI features with text and voice input."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, distros, ai]
 date: 2026-11-25 06:45
 ---

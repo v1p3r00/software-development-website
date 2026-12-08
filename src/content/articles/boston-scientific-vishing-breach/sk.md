@@ -1,6 +1,10 @@
 ---
 title: "Telefonický phishing na Boston Scientific zasiahol 177 789 ľudí"
 description: "Útočníci sa dostali do cloudových aplikácií a vzali osobné a zdravotné údaje. Firma si to všimla 12. mája 2026."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Visiaci zámok a reťaz na starých dverách"
+coverCredit: "Foto: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-správy, bezpečnosť, únik dát]
 date: 2026-11-30 14:15
 ---

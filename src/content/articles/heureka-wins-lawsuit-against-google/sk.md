@@ -1,6 +1,10 @@
 ---
 title: "Majiteľ Árukereső Heureka Group vyhral spor s Googlom"
 description: "Je to prvý porovnávač cien, ktorý vyhral spor s Googlom pre zneužitie dominantného postavenia."
+cover: "/images/library/lib-regulation-gavel/cover.webp"
+coverAlt: "Sudcovské kladivko na stole"
+coverCredit: "Foto: Blogtrepreneur / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg"
 tags: [it-správy, regulácia, biznis]
 date: 2026-12-04 15:15
 ---

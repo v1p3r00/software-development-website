@@ -1,6 +1,10 @@
 ---
 title: "GTA VI soundtrack debuts at number one on the Billboard 200"
 description: "It is the first video game album to top the chart. It has new songs from popular artists."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Two monitors, keyboard and mouse on a desk in a gaming room"
+coverCredit: "Photo: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-01 21:15
 ---

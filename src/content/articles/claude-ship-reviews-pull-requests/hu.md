@@ -1,6 +1,10 @@
 ---
 title: "A Claude Ship átnézi és jóváhagyja a pull requesteket"
 description: "A Code Review mellé két béta ágenst ad, amelyek szabályfájl alapján hagyhatnak jóvá változtatásokat."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Klasszikus IBM Model M mechanikus billentyűzet"
+coverCredit: "Fotó: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-24 08:00
 ---

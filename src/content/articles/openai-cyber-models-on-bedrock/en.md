@@ -1,6 +1,10 @@
 ---
 title: "OpenAI brings its security models to Amazon Bedrock"
 description: "Eligible customers can use OpenAI's security models on Bedrock and get up to 25 million dollars in AWS credits."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-21 04:00
 ---

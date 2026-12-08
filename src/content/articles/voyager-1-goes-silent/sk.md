@@ -1,6 +1,10 @@
 ---
 title: "Voyager 1 bol viac ako deň ticho"
 description: "Spojenie sa stratilo 18. a 19. októbra, keď vypadla skupina trysiek a prevzali ich záložné."
+cover: "/images/library/lib-space-rocket-2/cover.webp"
+coverAlt: "Dlhá expozícia štartu a pristátia rakety v noci"
+coverCredit: "Foto: SpaceX / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg"
 tags: [it-správy, vesmír]
 date: 2026-10-31 22:15
 ---

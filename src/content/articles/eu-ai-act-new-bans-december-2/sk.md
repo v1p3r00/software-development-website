@@ -1,6 +1,10 @@
 ---
 title: "Od 2. decembra platia nové zákazy v AI Act EÚ"
 description: "Zakázaná je AI, ktorá bez súhlasu vytvára intímne obrázky skutočných ľudí. Generatívne systémy musia strojovo čitateľne označovať výstupy."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Súdna sieň s dreveným obložením"
+coverCredit: "Foto: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-20 00:00
 ---

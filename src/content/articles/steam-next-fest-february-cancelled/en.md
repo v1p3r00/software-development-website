@@ -1,6 +1,10 @@
 ---
 title: "Valve cancels February's Steam Next Fest as game submissions pile up"
 description: "A surge of submitted games has overwhelmed Valve's review process. The June edition goes ahead."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Five smartphones side by side"
+coverCredit: "Photo: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-news, media]
 date: 2026-12-15 22:00
 ---

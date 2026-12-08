@@ -1,6 +1,10 @@
 ---
 title: "Ukrainian ransomware attacker gets nearly six years in US prison"
 description: "Artem Stryzhak hit hospitals, agencies and law firms, and the US offers $11 million for a co-conspirator."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, ransomware]
 date: 2026-10-28 14:45
 ---

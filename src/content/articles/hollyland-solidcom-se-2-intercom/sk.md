@@ -1,6 +1,10 @@
 ---
 title: "Hollyland Solidcom SE 2 je bezdrôtový intercom pre natáčanie"
 description: "Predáva sa v sadách po dvoch až ôsmich kusoch, dosah má až 280 metrov a šum zníži až o 20 dB."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Strižňa videa v rozhlasovej stanici"
+coverCredit: "Foto: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-správy, kreatívne nástroje, video]
 date: 2026-12-05 03:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Z minimálnych cloudových obrazov Ubuntu omylom zmizol xxd"
 description: "Odstránenie pollinate zmenilo závislosti, v auguste takto zmizol curl."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, distribúcie, DevOps]
 date: 2026-09-22 05:15
 ---

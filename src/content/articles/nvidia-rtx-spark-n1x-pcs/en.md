@@ -1,6 +1,10 @@
 ---
 title: "Nvidia RTX Spark PCs with the N1X chip arrive in October"
 description: "The top version has a 20-core CPU, a 6,144-core GPU and up to 128 GB of memory."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, hardware, chips, laptops]
 date: 2026-09-03 19:15
 ---

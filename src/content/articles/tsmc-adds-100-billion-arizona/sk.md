@@ -1,6 +1,10 @@
 ---
 title: "TSMC pridáva 100 miliárd dolárov do svojho areálu v Arizone"
 description: "Celkový záväzok TSMC v Arizone je teraz 265 miliárd dolárov."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Kremíkový wafer s dúhovými odleskami"
+coverCredit: "Foto: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [ai-news, chips]
 date: 2026-12-18 18:00
 ---

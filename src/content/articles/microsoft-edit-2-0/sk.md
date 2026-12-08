@@ -1,6 +1,10 @@
 ---
 title: "Open-source terminálový editor Edit 2.0 od Microsoftu má zvýrazňovanie syntaxe"
 description: "Vydanie zlepšuje aj hľadanie a nahrádzanie cez regulárne výrazy a pridáva nové skratky."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Vývojári pracujú na notebookoch na hackathone"
+coverCredit: "Foto: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-správy, linux, open source, vývoj]
 date: 2026-09-18 02:15
 ---

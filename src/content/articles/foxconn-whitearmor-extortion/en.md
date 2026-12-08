@@ -1,6 +1,10 @@
 ---
 title: "Foxconn confirms a server hack as attackers demand 15 million dollars"
 description: "The WhiteArmor ransomware group says it stole recruitment and employee records."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, ransomware]
 date: 2026-12-03 19:15
 ---

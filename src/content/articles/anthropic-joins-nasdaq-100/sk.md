@@ -1,6 +1,10 @@
 ---
 title: "Anthropic vstúpi 21. decembra do indexu Nasdaq-100"
 description: "Nasdaq potvrdil rýchle zaradenie asi dva týždne po IPO."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Rokovacia kabína v biznis parku"
+coverCredit: "Foto: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-news, business]
 date: 2026-12-14 18:00
 ---

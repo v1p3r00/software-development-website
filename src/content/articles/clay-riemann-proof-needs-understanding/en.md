@@ -1,6 +1,10 @@
 ---
 title: "Clay Institute says an AI-assisted Riemann proof needs human understanding"
 description: "Levent Alpöge says he found a formally verified proof of the Riemann Hypothesis with Claude."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Historic photo of a laboratory from the Fortepan archive"
+coverCredit: "Photo: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-09 00:00
 ---

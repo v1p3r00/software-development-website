@@ -1,6 +1,10 @@
 ---
 title: "Google's Antigravity coding app reaches 5 million weekly users"
 description: "Google reset Gemini usage quotas to mark the milestone."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Split ergonomic keyboard used for programming"
+coverCredit: "Photo: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-14 08:00
 ---

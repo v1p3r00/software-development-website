@@ -1,6 +1,10 @@
 ---
 title: "60 fps fölött fut 4K-ban a Gears of War: E-Day bétája RTX 5090-en"
 description: "A nyílt béta tesztelői DLSS 4.5 Quality mellett mérték ezt, egy nappal a korai hozzáférés előtt."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, játékok, grafika]
 date: 2026-08-05 23:45
 ---

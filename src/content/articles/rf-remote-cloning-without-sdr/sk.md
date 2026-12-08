@@ -1,6 +1,10 @@
 ---
 title: "Diaľkové ovládanie svietidla naklonovali bez SDR"
 description: "Henrik použil rádiá nRF24 a CC2500 s ESP32, skopíroval 2,4 GHz ovládač a zapojil lampu do Home Assistant."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, reverzné inžinierstvo]
 date: 2026-11-24 17:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Sony ECM-AX10 records spatial audio on smartphones"
 description: "The 24 g USB-C mic has four capsules for Ambisonics, binaural or stereo and costs $249.99 in the US."
+cover: "/images/library/lib-creative-studio/cover.webp"
+coverAlt: "Control room of a recording studio"
+coverCredit: "Photo: Iconicarecordings / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Iconica_Vegas_Recording_Studio,_Control_Room.jpg"
 tags: [it-news, creative-tools, audio, mobile]
 date: 2026-10-14 16:45
 ---

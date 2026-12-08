@@ -1,6 +1,10 @@
 ---
 title: "Poľský inštitút verejného zdravia obmedzil IT prepojenia po incidente"
 description: "Poľský Národný inštitút verejného zdravia po incidente z 30. novembra odpojil niektoré externé služby."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-správy, bezpečnosť, verejný sektor]
 date: 2026-12-04 21:45
 ---

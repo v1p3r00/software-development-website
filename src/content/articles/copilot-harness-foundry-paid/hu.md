@@ -1,6 +1,10 @@
 ---
 title: "Fizetős lett a Copilot harness a Foundry Agent Service-ben"
 description: "A Microsoft a modell- és eszközhasználat mellett vCPU-óra és GiB-óra alapján is számláz."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Klasszikus IBM Model M mechanikus billentyűzet"
+coverCredit: "Fotó: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-22 10:00
 ---

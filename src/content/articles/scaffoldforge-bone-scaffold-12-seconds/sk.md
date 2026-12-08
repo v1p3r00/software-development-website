@@ -1,6 +1,10 @@
 ---
 title: "ScaffoldForge navrhne tlačiteľnú kostnú výstuž za 12 sekúnd"
 description: "Vedci z pekinskej rehabilitačnej nemocnice uvádzajú asi 12 sekúnd na jednej GPU oproti 8 400 sekundám pri topologickej optimalizácii."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Laboratórium biotlače, kde tlačia modely ľudských tkanív"
+coverCredit: "Foto: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-správy, maker, 3D tlač, medicína]
 date: 2026-10-31 19:45
 ---

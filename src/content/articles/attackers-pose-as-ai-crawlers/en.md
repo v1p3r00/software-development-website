@@ -1,6 +1,10 @@
 ---
 title: "Attackers disguise credential scans as AI crawler traffic"
 description: "GreyNoise says the scans pose as crawlers from OpenAI, Anthropic, Google and Perplexity."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, web]
 date: 2026-08-31 19:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Fake crypto conference invite targets security researchers"
 description: "An impostor posing as a crypto news staffer used Google Docs to deliver malware."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, malware]
 date: 2026-08-20 23:15
 ---

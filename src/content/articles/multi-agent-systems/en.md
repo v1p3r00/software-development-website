@@ -1,6 +1,10 @@
 ---
 title: "Multi-agent systems: why several AI agents can beat one super-agent"
 description: "One AI agent or several? Learn how specialised agents, orchestration and delegation work, what they cost and when a single agent is enough."
+cover: "/articles/multi-agent-systems/cover.webp"
+coverAlt: "Cooks working side by side in a restaurant kitchen"
+coverCredit: "Photo: Alex Proimos from Sydney, Australia / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Chefs_in_the_Kitchen_(6948413018).jpg"
 tags: [multi-agent, ai-agent, orchestration, ai, mcp]
 date: 2026-10-31 08:00
 image: /articles/multi-agent-systems/share.jpg

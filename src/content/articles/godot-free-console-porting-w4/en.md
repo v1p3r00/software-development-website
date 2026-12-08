@@ -1,6 +1,10 @@
 ---
 title: "W4 Games gives its Godot console porting tools to the Godot Foundation"
 description: "Authorised developers can now get the console porting technology for free instead of buying it from W4."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Pro game controller seen from the front"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-news, gaming, game-dev, open-source]
 date: 2026-12-05 03:45
 ---

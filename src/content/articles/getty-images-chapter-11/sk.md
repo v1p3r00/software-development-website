@@ -1,6 +1,10 @@
 ---
 title: "Getty Images požiada o ochranu pred veriteľmi"
 description: "Rodina Getty a Koch Equity Development vložia až 533 miliónov dolárov nového kapitálu, prispievateľov sa to nedotkne."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Strižňa videa v rozhlasovej stanici"
+coverCredit: "Foto: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-správy, kreatívne nástroje, biznis]
 date: 2026-10-14 12:15
 ---

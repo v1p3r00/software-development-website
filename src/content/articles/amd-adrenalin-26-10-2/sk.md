@@ -1,6 +1,10 @@
 ---
 title: "AMD Adrenalin 26.10.2 opravuje výpadky a pády na Radeon RX 9000 a 7000"
 description: "Voliteľný ovládač nasleduje po verzii 26.10.1, ktorá priniesla FSR 4.1 aj na sériu RX 6000."
+cover: "/images/library/lib-hw-ssd/cover.webp"
+coverAlt: "2,5-palcový disk SSD SATA"
+coverCredit: "Foto: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Samsung_870_QVO_8TB_SATA_2,5_Zoll_Internes_Solid_State_Drive_(SSD)_(MZ-77Q8T0BW)_20211008_SSD023_corr.png"
 tags: [it-správy, hardvér, grafika]
 date: 2026-10-30 21:15
 ---

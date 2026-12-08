@@ -1,6 +1,10 @@
 ---
 title: "GM zaplatí 220 miliónov dolárov za predaj údajov vodičov"
 description: "GM musí odteraz pred zberom alebo zdieľaním údajov o jazde a polohe získať výslovný súhlas vodičov."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Bezpečnostná kamera na stĺpe"
+coverCredit: "Foto: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-správy, bezpečnosť, súkromie, autá]
 date: 2026-10-29 23:45
 ---

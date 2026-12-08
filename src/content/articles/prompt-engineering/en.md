@@ -1,6 +1,10 @@
 ---
 title: "Prompt engineering: how to give an AI instructions it really understands"
 description: "Good AI output starts with good instructions. Learn how to use context, roles, constraints, examples and structured output to get more reliable results."
+cover: "/articles/prompt-engineering/cover.webp"
+coverAlt: "Hands typing on a backlit keyboard in the dark"
+coverCredit: "Photo: Colin / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg"
 tags: [prompt-engineering, prompting, ai, llm, artificial-intelligence]
 date: 2026-11-01 08:00
 image: /articles/prompt-engineering/share.jpg

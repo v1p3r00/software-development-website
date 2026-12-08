@@ -1,6 +1,10 @@
 ---
 title: "Softvérové rádio beží na doske ESP32-P4"
 description: "Projekt spája dotykovú dosku Waveshare s RTL-SDR a ESP32-C5 na príjem."
+cover: "/images/library/lib-maker-solder-2/cover.webp"
+coverAlt: "Domáci elektronický pracovný stôl s nástrojmi a súčiastkami"
+coverCredit: "Foto: James Bastow / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg"
 tags: [it-správy, maker, elektronika]
 date: 2026-12-07 10:45
 ---

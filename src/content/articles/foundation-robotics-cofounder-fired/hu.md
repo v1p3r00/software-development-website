@@ -1,6 +1,10 @@
 ---
 title: "Egy kölcsön miatt kirúgták a Foundation humanoidrobot-cég társalapítóját"
 description: "Mike LeBlanc jogellenes elbocsátás miatt perelt egy 4,6 millió dolláros céges kölcsön ügyében."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Irodai dolgozó az asztalánál egy csendes irodában"
+coverCredit: "Fotó: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-16 14:00
 ---

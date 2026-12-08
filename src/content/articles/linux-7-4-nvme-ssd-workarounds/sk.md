@@ -1,6 +1,10 @@
 ---
 title: "Linux 7.4-rc6 prináša obchádzku pre SSD Micron 2100 a UMIS"
 description: "Kandidát obsahuje veľa opráv NVMe vrátane diskov Micron 2100 a UMIS AM6B0."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, jadro, hardvér]
 date: 2026-12-06 14:45
 ---

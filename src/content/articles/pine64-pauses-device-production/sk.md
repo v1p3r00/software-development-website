@@ -1,6 +1,10 @@
 ---
 title: "Pine64 pozastavuje výrobu linuxových zariadení pre drahšie súčiastky"
 description: "Zásoby PineNote a PineTab 2 by sa mali minúť do troch mesiacov."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, hardvér, open source]
 date: 2026-08-19 19:15
 ---

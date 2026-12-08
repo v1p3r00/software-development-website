@@ -1,6 +1,10 @@
 ---
 title: "USC tlačí ohybné MRI cievky pre bábätká"
 description: "Jedna cievka vznikne za menej ako 10 minút asi za 30 dolárov a dáva zhruba štvornásobný kontrast."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Laboratórium biotlače, kde tlačia modely ľudských tkanív"
+coverCredit: "Foto: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-správy, maker, 3D tlač, medicína]
 date: 2026-08-31 12:45
 ---

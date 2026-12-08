@@ -1,6 +1,10 @@
 ---
 title: "Dark Souls 3 path tracing mod runs with DLSS 5"
 description: "Modder Ganaboy shared a video of the latest beta build."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Two monitors, keyboard and mouse on a desk in a gaming room"
+coverCredit: "Photo: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-news, gaming, modding, graphics]
 date: 2026-09-21 15:15
 ---

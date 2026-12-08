@@ -1,6 +1,10 @@
 ---
 title: "An ESP32 runs a clock with its numbers in alphabetical order"
 description: "The modified IKEA clock uses stepper motors, Hall sensors for homing and NTP for the time."
+cover: "/images/library/lib-maker-arduino/cover.webp"
+coverAlt: "Several shields stacked on an Arduino board"
+coverCredit: "Photo: Kushagra Keshari / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Multiple_shields_stacked_on_an_Arduino_board.jpg"
 tags: [it-news, maker, electronics]
 date: 2026-12-07 03:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "December 15-én jön a Palworld Side by Side frissítése"
 description: "A szörnygyűjtögetős túlélőjáték 1.1-es verziója december közepén jelenik meg."
+cover: "/images/library/lib-gaming-pc/cover.webp"
+coverAlt: "Gamer PC monitorral, billentyűzettel és hangszórókkal"
+coverCredit: "Fotó: Brian Wong / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg"
 tags: [it-hírek, játékok]
 date: 2026-12-04 12:45
 ---

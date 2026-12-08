@@ -1,6 +1,10 @@
 ---
 title: "Strihový nástroj Eddie AI mení predplatné na kredity"
 description: "Balíky začínajú na 10 dolároch za 1 000 kreditov a asi 100 nástrojov MCP umožňuje strihať z chatových asistentov."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Strižňa videa v rozhlasovej stanici"
+coverCredit: "Foto: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-správy, kreatívne nástroje, video, AI]
 date: 2026-08-28 12:15
 ---

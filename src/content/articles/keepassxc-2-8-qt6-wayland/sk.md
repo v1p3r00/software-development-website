@@ -1,6 +1,10 @@
 ---
 title: "KeePassXC 2.8 prechádza na Qt6 a automaticky píše aj na Waylande"
 description: "Správca hesiel pridáva aj odomknutie odtlačkom prsta."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Vývojári pracujú na notebookoch na hackathone"
+coverCredit: "Foto: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-správy, linux, bezpečnosť, open source]
 date: 2026-10-22 20:45
 ---

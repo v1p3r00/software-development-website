@@ -1,6 +1,10 @@
 ---
 title: "GPT-6.2 Astra vyriešil najťažší kybernetický test britského AISI za päť hodín"
 description: "Britský inštitút pre bezpečnosť AI uvádza čas 5 hodín 18 minút a varuje, že ochrana nemusí stíhať."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-19 10:00
 ---

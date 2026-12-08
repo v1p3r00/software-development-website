@@ -1,6 +1,10 @@
 ---
 title: "Microsoft publishes Fable's PC system requirements"
 description: "The action RPG from Playground Games is built around fairy tale, Britishness and choices."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Pro game controller seen from the front"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-news, gaming, game-industry]
 date: 2026-08-29 11:15
 ---

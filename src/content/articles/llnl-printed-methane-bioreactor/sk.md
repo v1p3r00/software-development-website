@@ -1,6 +1,10 @@
 ---
 title: "Tlačený bioreaktor z LLNL premieňa odpadový metán na sukcinát"
 description: "Vedci uvádzajú viac ako desaťnásobný výkon oproti kvapalným systémom pri nižšej spotrebe."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Viacero 3D tlačiarní pracujúcich vedľa seba"
+coverCredit: "Foto: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-správy, maker, 3D tlač, veda]
 date: 2026-09-23 19:15
 ---

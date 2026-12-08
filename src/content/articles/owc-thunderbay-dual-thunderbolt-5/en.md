@@ -1,6 +1,10 @@
 ---
 title: "OWC ThunderBay Dual is a two-bay Thunderbolt 5 RAID and dock"
 description: "It has hardware RAID and connects with one Thunderbolt 5 cable."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Video editing room at a radio station"
+coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, creative-tools, video-production, storage]
 date: 2026-12-03 16:45
 ---

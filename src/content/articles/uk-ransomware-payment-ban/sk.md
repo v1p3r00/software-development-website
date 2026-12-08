@@ -1,6 +1,10 @@
 ---
 title: "Británia pokračuje v zákaze platenia výkupného vo verejnom sektore"
 description: "Verejné inštitúcie a kritická infraštruktúra by nesmeli platiť výkupné a väčšie firmy by museli útoky hlásiť."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "Kamery CCTV na okraji strechy"
+coverCredit: "Foto: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-správy, bezpečnosť, regulácia]
 date: 2026-12-04 16:15
 ---

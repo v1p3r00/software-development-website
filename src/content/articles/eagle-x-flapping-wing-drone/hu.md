@@ -1,6 +1,10 @@
 ---
 title: "Szárnycsapkodó, vitorlázó távirányítós sas az Eagle X"
 description: "A csapkodó szárnyú drón a Kickstarteren gyűjt."
+cover: "/images/library/lib-maker-solder-2/cover.webp"
+coverAlt: "Otthoni elektronikai munkapad szerszámokkal és alkatrészekkel"
+coverCredit: "Fotó: James Bastow / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg"
 tags: [it-hírek, maker, drónok]
 date: 2026-12-02 19:15
 ---

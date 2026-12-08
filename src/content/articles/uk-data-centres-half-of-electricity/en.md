@@ -1,6 +1,10 @@
 ---
 title: "UK's 140 planned data centres could use half of its 2025 electricity"
 description: "If all are built, data centres would use the equivalent of 51% of the UK's 2025 electricity."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Aisle between server racks in a data center"
+coverCredit: "Photo: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-10 06:00
 ---

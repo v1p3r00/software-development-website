@@ -1,6 +1,10 @@
 ---
 title: "OpenAI tento rok spáli 45 miliárd dolárov"
 description: "Podľa The Information sú výdavky asi o 80 % vyššie, než sa plánovalo."
+cover: "/images/library/lib-business-stock-2/cover.webp"
+coverAlt: "Obchodná sála frankfurtskej burzy"
+coverCredit: "Foto: Ank Kumar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar,_Infosys)_01.jpg"
 tags: [ai-news, business]
 date: 2026-12-19 14:00
 ---

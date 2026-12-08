@@ -1,6 +1,10 @@
 ---
 title: "SEO alebo Google Ads? Čo firma naozaj potrebuje?"
 description: "SEO alebo Google Ads? Porovnanie nákladov, rýchlosti, prínosov a obmedzení oboch prístupov – a kedy dáva zmysel ich kombinácia."
+cover: "/articles/seo-or-google-ads/cover.webp"
+coverAlt: "Billboardy a obrazovky na Times Square"
+coverCredit: "Foto: Kevani for Wikimedia Foundation / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Wikipedia_Times_Square_Billboard_10.jpg"
 tags: [seo, google-ads, marketing, website, business]
 date: 2026-10-05 08:00
 image: /articles/seo-or-google-ads/share-sk.jpg

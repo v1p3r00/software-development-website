@@ -1,6 +1,10 @@
 ---
 title: "Súprava Shure MV360 nahráva priestorový zvuk 360 stupňov cez USB-C"
 description: "Nahrá mono, stereo, binaurálny aj plný 360-stupňový zvuk do telefónu a počítača."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Študenti filmu strihajú na svojich pracoviskách"
+coverCredit: "Foto: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-správy, kreatívne nástroje, zvuk, video]
 date: 2026-12-04 09:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Hogyan lehet összekötni két különálló üzleti rendszert?"
 description: "API, webhook, middleware, Zapier, Make vagy egyedi fejlesztés? Megmutatjuk, hogyan érdemes két üzleti rendszert összekötni."
+cover: "/articles/how-to-connect-two-business-systems/cover.webp"
+coverAlt: "Patchpanel rendezetten vezetett hálózati kábelekkel"
+coverCredit: "Fotó: Inisheer / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CERN-20060225-01.jpg"
 tags: [api, webhook, automatizálás, integráció, üzlet]
 date: 2026-10-11 08:00
 image: /articles/how-to-connect-two-business-systems/share-hu.jpg

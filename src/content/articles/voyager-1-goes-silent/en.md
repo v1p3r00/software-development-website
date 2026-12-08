@@ -1,6 +1,10 @@
 ---
 title: "Voyager 1 went silent for more than a day"
 description: "Contact was lost on 18 and 19 October when a group of thrusters went offline and backups took over."
+cover: "/images/library/lib-space-rocket-2/cover.webp"
+coverAlt: "Long exposure of a rocket launch and landing at night"
+coverCredit: "Photo: SpaceX / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg"
 tags: [it-news, space]
 date: 2026-10-31 22:15
 ---

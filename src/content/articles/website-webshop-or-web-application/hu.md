@@ -1,6 +1,10 @@
 ---
 title: "Weboldal, webshop vagy webalkalmazás? – Mi a különbség, és mire van szükséged?"
 description: "Weboldal, webshop vagy webalkalmazás? Megmutatjuk a különbségeket, a költségeket és azt, mikor melyik megoldás lehet jó a vállalkozásodnak."
+cover: "/articles/website-webshop-or-web-application/cover.webp"
+coverAlt: "Kártyás online fizetés laptopon"
+coverCredit: "Fotó: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Child_hands_credit_card_to_adult_while_sitting_at_table_with_laptop.jpg"
 tags: [weboldal, webshop, webalkalmazás, fejlesztés, vállalkozás]
 date: 2026-10-01 08:00
 image: /articles/website-webshop-or-web-application/share-hu.jpg

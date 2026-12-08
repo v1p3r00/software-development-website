@@ -1,6 +1,10 @@
 ---
 title: "Tripo P2.0 generuje 3D modely so štvoruholníkovou topológiou"
 description: "Podľa Tripo je model vydaný 21. septembra prvým AI generátorom 3D, ktorý priamo vytvára štvoruholníky."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Inžinier pracuje na 3D modeli pri počítači"
+coverCredit: "Foto: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-správy, kreatívne nástroje, 3D grafika, AI]
 date: 2026-09-23 10:45
 ---

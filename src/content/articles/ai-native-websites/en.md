@@ -1,6 +1,10 @@
 ---
 title: "AI-native websites: how does a website change when AI agents use it too?"
 description: "What is an AI-native website? Explore machine-readable content, structured data, APIs, MCP, agent-friendly UX and the emerging agentic web."
+cover: "/articles/ai-native-websites/cover.webp"
+coverAlt: "Laptop showing a web page in a browser"
+coverCredit: "Photo: Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_G500s_laptop-2905.jpg"
 tags: [ai-native, ai-agents, mcp, web-development, structured-data]
 date: 2026-11-06 08:00
 image: /articles/ai-native-websites/share.jpg

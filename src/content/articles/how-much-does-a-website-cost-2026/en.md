@@ -1,6 +1,10 @@
 ---
 title: How much does a website cost in 2026 – and what is it really worth to a business?
 description: Price ranges from landing pages to enterprise systems, plus simple calculations of customer value, return on investment (ROI) and total cost of ownership (TCO).
+cover: "/articles/how-much-does-a-website-cost-2026/cover.webp"
+coverAlt: "Desk calculator"
+coverCredit: "Photo: Coyau / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_02.jpg"
 date: 2026-09-30 15:21
 tags: [website cost, e-commerce, roi, customer value, tco]
 image: /articles/how-much-does-a-website-cost-2026/share.jpg

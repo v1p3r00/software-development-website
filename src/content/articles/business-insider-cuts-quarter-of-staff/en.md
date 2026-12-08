@@ -1,6 +1,10 @@
 ---
 title: "Business Insider to cut about 25% of staff as AI hits web traffic"
 description: "It is the publisher's third round of cuts this year, after falling traffic and changes in how people find news."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Five smartphones side by side"
+coverCredit: "Photo: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-news, media]
 date: 2026-12-14 02:00
 ---

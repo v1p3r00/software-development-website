@@ -1,6 +1,10 @@
 ---
 title: "GPD MicroPC 2 dostáva verziu s Core 3 N350"
 description: "7-palcové vreckové PC si zachováva dizajn. Verzia s novým čipom je v ponuke, no zatiaľ vypredaná."
+cover: "/images/library/lib-hw-minipc/cover.webp"
+coverAlt: "Mini PC, ktoré sa zmestí do dlane"
+coverCredit: "Foto: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:ZOTC_ZBOX_mini-PC_-_In_Hand_(5763974959).jpg"
 tags: [it-správy, hardvér, mini PC]
 date: 2026-12-06 12:15
 ---

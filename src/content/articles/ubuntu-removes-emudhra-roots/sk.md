@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu odstránil dva koreňové certifikáty, ktoré overovali eMudhra"
 description: "Aktualizácia ca-certificates prišla spolu s opravami chyby php2shell."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, bezpečnosť]
 date: 2026-10-22 01:45
 ---

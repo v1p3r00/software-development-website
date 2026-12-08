@@ -1,6 +1,10 @@
 ---
 title: "Google plans to turn Search into a personal knowledge agent, report says"
 description: "An internal roadmap describes Search learning users' interests and acting on their behalf."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Aisle between server racks in a data center"
+coverCredit: "Photo: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-24 06:00
 ---

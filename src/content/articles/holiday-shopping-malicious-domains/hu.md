@@ -1,6 +1,10 @@
 ---
 title: "Több mint 4400 rosszindulatú webáruház-domain várja az ünnepi vásárlókat"
 description: "A FortiGuard Labs 90 nap alatt több mint 24 000 új, vásárlással kapcsolatos domaint talált."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-hírek, biztonság, kártevők]
 date: 2026-11-26 08:15
 ---

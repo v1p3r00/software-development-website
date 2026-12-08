@@ -1,6 +1,10 @@
 ---
 title: "Nyílt firmware készült a Miniware forrasztóeszközeire"
 description: "Az OpenWare a TS1C pákán és az MHP50 melegítőlapon fut, egyedi fűtési profilokat és Web Bluetooth-vezérlést ad."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Elektronikus áramköri lap közelről"
+coverCredit: "Fotó: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-hírek, biztonság, visszafejtés, maker]
 date: 2026-12-07 00:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Az USA-ba is elhozza Pocket nevű játékkészítő alkalmazását a Meta"
 description: "A kis játékok AI-alapú készítésére és megosztására szolgáló appot először Brazíliában tesztelték."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Öt okostelefon egymás mellett"
+coverCredit: "Fotó: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [it-hírek, alkalmazások, játékfejlesztés]
 date: 2026-08-20 19:15
 ---

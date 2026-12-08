@@ -1,6 +1,10 @@
 ---
 title: "Eon získal 250 miliónov dolárov pri ocenení 7 miliárd"
 description: "Eon zálohuje firemné dáta tak, aby ich mohli používať AI nástroje. Pred rokom mal hodnotu 4 miliardy."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, business]
 date: 2026-12-20 14:00
 ---

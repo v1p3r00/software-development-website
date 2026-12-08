@@ -1,6 +1,10 @@
 ---
 title: "Ignite 2026: Word, Excel a PowerPoint v aplikácii Copilot"
 description: "V aplikácii Copilot sa dajú vytvárať a upravovať súbory Office. Microsoft ohlásil aj agenta Autopilot a Workspaces."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rady serverov v univerzitnom dátovom centre"
+coverCredit: "Foto: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-24 22:00
 ---

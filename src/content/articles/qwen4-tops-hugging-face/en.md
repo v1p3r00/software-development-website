@@ -1,6 +1,10 @@
 ---
 title: "Alibaba's open Qwen4-35B-A3B tops Hugging Face's trending list"
 description: "The Apache 2.0 model has about 35 billion parameters, with 3.8 billion active per token."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Cluster of GPU computing nodes linked by cables"
+coverCredit: "Photo: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-16 08:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Tencent: otvorený model Hy4 vyriešil desaťročia starý geometrický problém"
 description: "Hy4 údajne dokázal posledný otvorený prípad otázky z röntgenového výskumu z roku 1961."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Archívna fotografia laboratória zo zbierky Fortepan"
+coverCredit: "Foto: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-15 20:00
 ---

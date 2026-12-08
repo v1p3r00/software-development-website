@@ -1,6 +1,10 @@
 ---
 title: "Nikon finalises the NIKKOR Z 120-300mm f/2.8 with a built-in teleconverter"
 description: "The 1.4x converter turns it into a 168-420mm f/4. It costs 13,999.95 dollars in the US."
+cover: "/images/library/lib-creative-camera-2/cover.webp"
+coverAlt: "Compact mirrorless camera with a zoom lens"
+coverCredit: "Photo: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-G80.jpg"
 tags: [it-news, creative-tools, cameras]
 date: 2026-10-30 10:45
 ---

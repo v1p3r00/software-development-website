@@ -1,6 +1,10 @@
 ---
 title: "Britský minister hospodárstva odmieta nový zákon o AI"
 description: "Jonathan Reynolds tvrdí, že samostatný zákon by mohol Británii zablokovať prístup k zahraničným špičkovým modelom."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "Budova Berlaymont, sídlo Európskej komisie"
+coverCredit: "Foto: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-09 18:00
 ---

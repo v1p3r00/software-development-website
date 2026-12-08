@@ -1,6 +1,10 @@
 ---
 title: "MI6 chief calls for AI crisis hotlines with China"
 description: "The head of MI6 wants direct crisis lines with China to manage AI risks."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-09 16:00
 ---

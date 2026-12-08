@@ -1,6 +1,10 @@
 ---
 title: "Honor Magic9 Pro Max nahráva video v ARRI LogC3"
 description: "Telefón má dva zadné 200 MP fotoaparáty a v Číne stojí od 6 499 jüanov."
+cover: "/images/library/lib-creative-photographer-2/cover.webp"
+coverAlt: "Fotograf drží fotoaparát"
+coverCredit: "Foto: CCØ BAY / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer-camera.jpg"
 tags: [it-správy, kreatívne nástroje, mobil, kamery]
 date: 2026-09-28 17:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Az AMD Adrenalin 26.10.2 javítja a Radeon RX 9000 és 7000 időtúllépéseit és összeomlásait"
 description: "Az opcionális meghajtó a 26.10.1-et követi, amely az RX 6000-es sorozatra is elhozta az FSR 4.1-et."
+cover: "/images/library/lib-hw-ssd/cover.webp"
+coverAlt: "2,5 hüvelykes SATA SSD meghajtó"
+coverCredit: "Fotó: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Samsung_870_QVO_8TB_SATA_2,5_Zoll_Internes_Solid_State_Drive_(SSD)_(MZ-77Q8T0BW)_20211008_SSD023_corr.png"
 tags: [it-hírek, hardver, grafika]
 date: 2026-10-30 21:15
 ---

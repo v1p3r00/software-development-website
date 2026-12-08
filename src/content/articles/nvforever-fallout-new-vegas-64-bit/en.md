@@ -1,6 +1,10 @@
 ---
 title: "NVForever moves Fallout: New Vegas to a 64-bit engine"
 description: "A team of modders spent months on the port and has released a new version."
+cover: "/images/library/lib-modding-case/cover.webp"
+coverAlt: "Two case modders building a custom PC at a show"
+coverCredit: "Photo: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
+coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-news, gaming, modding]
 date: 2026-12-07 15:15
 ---

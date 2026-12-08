@@ -1,6 +1,10 @@
 ---
 title: "Hét méteres, nyomtatott rohamcsónakot teszteltek az amerikai tengerészgyalogosok"
 description: "A habanyagú csónakot Okinaván próbálták ki a Valiant Shield 26 gyakorlaton."
+cover: "/images/library/lib-3dp-printer/cover.webp"
+coverAlt: "Működő 3D nyomtató egy hackerkongresszuson"
+coverCredit: "Fotó: Leonhard Lenz / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printer_at_35c3_01.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-08-28 19:15
 ---

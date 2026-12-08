@@ -1,6 +1,10 @@
 ---
 title: "AI-assisted camera firmware hacks add open gate RAW and shutter angle"
 description: "Community mods cover Sony, SIGMA, Nikon, Canon, Ricoh and Hasselblad cameras. They are unofficial and tied to firmware versions."
+cover: "/images/library/lib-creative-photographer-2/cover.webp"
+coverAlt: "Photographer holding a camera"
+coverCredit: "Photo: CCØ BAY / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer-camera.jpg"
 tags: [it-news, creative-tools, cameras, reverse-engineering]
 date: 2026-11-09 22:15
 ---

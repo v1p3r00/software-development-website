@@ -1,6 +1,10 @@
 ---
 title: "Macron says companies, not CEOs, should answer for rogue AI agents"
 description: "He wants AI companies liable for harm caused by agents but does not want to target executives personally."
+cover: "/images/library/lib-regulation-court/cover.webp"
+coverAlt: "Courtroom of the European Court of Human Rights"
+coverCredit: "Photo: Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
+coverSource: "https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG"
 tags: [ai-news, regulation]
 date: 2026-12-21 00:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Xbox mení schvaľovací proces hier pre vývojárov"
 description: "Microsoft tvrdí, že zmeny prinesú vývojárom technické aj logistické zlepšenia."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-12-03 18:45
 ---

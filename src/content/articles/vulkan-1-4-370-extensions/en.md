@@ -1,6 +1,10 @@
 ---
 title: "Vulkan 1.4.370 adds four extensions"
 description: "The Khronos graphics API update is out."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, graphics, open-source]
 date: 2026-12-04 19:45
 ---

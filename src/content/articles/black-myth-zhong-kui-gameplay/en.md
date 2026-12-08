@@ -1,6 +1,10 @@
 ---
 title: "Black Myth: Zhong Kui gets a 15-minute gameplay video"
 description: "Game Science's second Black Myth game shows its hero in combat."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Exhibition hall at Gamescom"
+coverCredit: "Photo: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-news, gaming, game-industry]
 date: 2026-08-20 05:45
 ---

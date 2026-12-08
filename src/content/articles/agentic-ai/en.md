@@ -1,6 +1,10 @@
 ---
 title: "Agentic AI: How Does an AI Plan and Carry Out a Task on Its Own?"
 description: "How agentic AI plans tasks, uses tools, remembers context, learns from feedback and knows when a human needs to step in."
+cover: "/articles/agentic-ai/cover.webp"
+coverAlt: "Industrial robots sorting goods on a factory line"
+coverCredit: "Photo: KUKA Roboter GmbH, Bachmann / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg"
 tags: [agentic-ai, ai-agent, automation, ai, business]
 date: 2026-10-27 08:00
 image: /articles/agentic-ai/share.jpg

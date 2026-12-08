@@ -1,6 +1,10 @@
 ---
 title: "Sorrendi letöltést és IPv6-os trackereket hoz a Transmission 4.1"
 description: "A BitTorrent-kliens µTP teljesítménye is javul."
+cover: "/images/library/lib-linux-stickers/cover.webp"
+coverAlt: "Linuxos és szabad szoftveres matricák és kitűzők egy asztalon"
+coverCredit: "Fotó: User:Kowalski7cc / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-hírek, linux, nyílt forráskód]
 date: 2026-01-28 19:45
 ---

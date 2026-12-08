@@ -1,6 +1,10 @@
 ---
 title: "Android NDK r31 will run on ARM64 Linux machines"
 description: "Developers will no longer need an x86_64 Linux host to build native Android code."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, dev, mobile]
 date: 2026-12-06 15:45
 ---

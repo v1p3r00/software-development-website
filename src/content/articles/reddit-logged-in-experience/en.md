@@ -1,6 +1,10 @@
 ---
 title: "Reddit moves toward a logged-in experience as search traffic falls"
 description: "The company says AI changes how people find information and it wants to protect its audience."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [it-news, web, business]
 date: 2026-10-29 22:45
 ---

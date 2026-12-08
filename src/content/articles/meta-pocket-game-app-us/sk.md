@@ -1,6 +1,10 @@
 ---
 title: "Meta prináša aplikáciu Pocket na tvorbu hier do USA"
 description: "AI aplikáciu na tvorbu a zdieľanie malých hier najprv testovali v Brazílii."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Päť smartfónov vedľa seba"
+coverCredit: "Foto: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [it-správy, aplikácie, vývoj hier]
 date: 2026-08-20 19:15
 ---

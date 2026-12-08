@@ -1,6 +1,10 @@
 ---
 title: "Avid Media Composer 2026.8 pridáva automatický strih multicam"
 description: "PhraseFindAI vyberá zábery podľa prepisu a bezplatná verzia už nemá obmedzenie."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Strižňa videa v rozhlasovej stanici"
+coverCredit: "Foto: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-správy, kreatívne nástroje, video]
 date: 2026-08-31 17:45
 ---

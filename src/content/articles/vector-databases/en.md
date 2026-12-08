@@ -1,6 +1,10 @@
 ---
 title: "Vector databases: why is a traditional SQL database not enough for AI?"
 description: "What does a vector database do that traditional SQL does not? Learn about vector search, filtering, hybrid search and pgvector."
+cover: "/articles/vector-databases/cover.webp"
+coverAlt: "Inside a hard disk drive: platters and read head"
+coverCredit: "Photo: Alchemist-hp (talk) www.pse-mendelejew.de / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hard_disk_head_crash.jpg"
 tags: [ai, vectordatabase, vectors, postgresql, semantic-search]
 date: 2026-10-24 08:00
 image: /articles/vector-databases/share.jpg

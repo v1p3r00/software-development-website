@@ -1,6 +1,10 @@
 ---
 title: "State of Decay 3 enters Early Access on 2 March 2027"
 description: "Undead Labs found a new publisher in Secret Mode after the game left Xbox Game Studios."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "Racing esports players at simulator rigs during a live event"
+coverCredit: "Photo: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-02 21:15
 ---

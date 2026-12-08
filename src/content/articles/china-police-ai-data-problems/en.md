@@ -1,6 +1,10 @@
 ---
 title: "China police say over 60% of inspected firms had AI data problems"
 description: "Problems with sourcing, labelling or using training data were found, and over 200 AI services failed security requirements."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Wood-panelled courtroom"
+coverCredit: "Photo: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-08 18:00
 ---

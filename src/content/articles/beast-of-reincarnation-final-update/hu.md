@@ -1,6 +1,10 @@
 ---
 title: "Megkapta utolsó tervezett frissítését a Beast of Reincarnation"
 description: "A Game Freak kilencedik megjelenés utáni foltjával a táborhelyeken is átöltöztethető Emma."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profi játékvezérlő elölről"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-10-26 23:45
 ---

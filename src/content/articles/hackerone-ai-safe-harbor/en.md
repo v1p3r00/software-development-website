@@ -1,6 +1,10 @@
 ---
 title: "HackerOne extends safe harbor to good-faith AI testing"
 description: "Researchers get legal protection when probing AI systems."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, ai, bug-bounty]
 date: 2026-01-20 17:15
 ---

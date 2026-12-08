@@ -1,6 +1,10 @@
 ---
 title: "Čínska polícia: viac ako 60 % kontrolovaných firiem malo problém s dátami pre AI"
 description: "Našli problémy so získavaním, označovaním alebo používaním trénovacích dát a vyše 200 AI služieb nesplnilo bezpečnostné požiadavky."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Súdna sieň s dreveným obložením"
+coverCredit: "Foto: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-08 18:00
 ---

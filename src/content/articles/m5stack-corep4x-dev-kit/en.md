@@ -1,6 +1,10 @@
 ---
 title: "M5Stack CoreP4X is a 59-dollar dev kit with a touchscreen"
 description: "The board is aimed at smart home and IoT projects."
+cover: "/images/library/lib-maker-solder/cover.webp"
+coverAlt: "Electronics workbench with a soldering station"
+coverCredit: "Photo: Windell Oskay from Sunnyvale, CA, USA / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_workbench.jpg"
 tags: [it-news, maker, electronics]
 date: 2026-12-07 08:45
 ---

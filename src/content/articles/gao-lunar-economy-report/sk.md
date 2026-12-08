@@ -1,6 +1,10 @@
 ---
 title: "Americký kontrolný úrad uvádza odhad 300 miliárd dolárov pre ekonomiku Mesiaca"
 description: "Správa GAO cituje odhad Deloitte pre rok 2050. Vŕtacia misia NASA PRIME-1 skončila asi po 10 hodinách."
+cover: "/images/library/lib-space-rocket-2/cover.webp"
+coverAlt: "Dlhá expozícia štartu a pristátia rakety v noci"
+coverCredit: "Foto: SpaceX / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg"
 tags: [it-správy, vesmír]
 date: 2026-12-04 21:15
 ---

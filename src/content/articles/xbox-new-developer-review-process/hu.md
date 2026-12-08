@@ -1,6 +1,10 @@
 ---
 title: "Átalakítja a fejlesztői jóváhagyási folyamatot az Xbox"
 description: "A Microsoft szerint a változások technikai és logisztikai könnyítést hoznak a fejlesztőknek."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profi játékvezérlő elölről"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-12-03 18:45
 ---

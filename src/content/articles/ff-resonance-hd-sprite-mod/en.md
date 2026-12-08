@@ -1,6 +1,10 @@
 ---
 title: "Final Fantasy Resonance gets an HD sprite remaster mod"
 description: "PompokoTH redrew the pixel art for heroes, monsters, NPCs and icons."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Two monitors, keyboard and mouse on a desk in a gaming room"
+coverCredit: "Photo: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-news, gaming, modding]
 date: 2026-10-29 20:45
 ---

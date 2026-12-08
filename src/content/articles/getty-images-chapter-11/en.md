@@ -1,6 +1,10 @@
 ---
 title: "Getty Images plans to file for Chapter 11 protection"
 description: "The Getty family and Koch Equity Development commit up to $533 million in new equity, and contributors are not affected."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Video editing room at a radio station"
+coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, creative-tools, business]
 date: 2026-10-14 12:15
 ---

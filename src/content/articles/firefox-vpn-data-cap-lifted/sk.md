@@ -1,6 +1,10 @@
 ---
 title: "Bezplatná VPN vo Firefoxe nemá do 31. januára dátový limit"
 description: "Mozilla od 10. novembra zrušila mesačný limit 50 GB."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, open source, súkromie]
 date: 2026-11-12 19:15
 ---

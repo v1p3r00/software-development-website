@@ -1,6 +1,10 @@
 ---
 title: "Volania Gemini 2.5 API sú presmerované, Gemini 4 Carbon a Argon zdraželi dvojnásobne"
 description: "Staré názvy modelov Gemini 2.5 ukazujú na novšie modely a niektoré zmeny parametrov môžu pokaziť existujúci kód."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programový kód na monitore počítača"
+coverCredit: "Foto: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-22 00:00
 ---

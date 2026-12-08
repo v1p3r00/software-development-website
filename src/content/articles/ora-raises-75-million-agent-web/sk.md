@@ -1,6 +1,10 @@
 ---
 title: "Izraelský startup Ora získal 75 miliónov dolárov"
 description: "Ora stavia infraštruktúru, s ktorou AI agenti prechádzajú weby a dokončujú transakcie."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Rokovacia kabína v biznis parku"
+coverCredit: "Foto: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-news, business]
 date: 2026-12-18 00:00
 ---

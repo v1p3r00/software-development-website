@@ -1,6 +1,10 @@
 ---
 title: "WEF expects 89 million net new jobs by 2032, but few from AI"
 description: "Employers expect 217 million jobs created and 128 million lost overall. AI itself adds about 19 million and removes about 18 million."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-10 04:00
 ---

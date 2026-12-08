@@ -1,6 +1,10 @@
 ---
 title: "Framework opens pre-orders for a 99-dollar wireless keyboard with touchpad"
 description: "It runs open-source ZMK firmware, and the CAD files are public for repairs."
+cover: "/images/library/lib-hw-laptop-2/cover.webp"
+coverAlt: "Laptop opened up for servicing"
+coverCredit: "Photo: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-news, hardware, gadgets, open-source]
 date: 2026-11-28 06:15
 ---

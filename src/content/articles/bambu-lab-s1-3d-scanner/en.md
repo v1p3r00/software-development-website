@@ -1,6 +1,10 @@
 ---
 title: "Bambu Lab launches its first 3D scanner, the 1,699-dollar S1"
 description: "It comes with the free Bambu Scan app."
+cover: "/images/library/lib-3dp-prints/cover.webp"
+coverAlt: "3D printed cat figure in two colours of filament"
+coverCredit: "Photo: Sumanbargavr / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3d_printed_Cat.jpg"
 tags: [it-news, maker, 3d-printing, 3d-scanning]
 date: 2026-11-28 13:15
 ---

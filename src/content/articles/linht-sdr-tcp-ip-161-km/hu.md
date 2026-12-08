@@ -1,6 +1,10 @@
 ---
 title: "Kézi SDR-rel 161,7 km-re küldtek TCP/IP-csomagokat a hegyek fölött"
 description: "Vlastimil Slinták FART protokollja egy LinHT rádión futott 2 W-tal és Yagi-antennákkal."
+cover: "/images/library/lib-maker-arduino-2/cover.webp"
+coverAlt: "Próbapanelhez kötött Arduino lap"
+coverCredit: "Fotó: Valerio Bozzolan / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Linux_Day_Ivrea_2021_-_talk_FabLab_Arduino_sensore_qualit%C3%A0_aria.jpg"
 tags: [it-hírek, maker, elektronika]
 date: 2026-11-28 23:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Gears of War: E-Day patch fixes campaign bugs"
 description: "The 26 October update fixes camera problems, broken mission goals, a stuck train car and missing dialogue."
+cover: "/images/library/lib-gaming-convention/cover.webp"
+coverAlt: "Visitors playing a fighting game at Gamescom"
+coverCredit: "Photo: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
 tags: [it-news, gaming, game-industry]
 date: 2026-10-26 23:15
 ---

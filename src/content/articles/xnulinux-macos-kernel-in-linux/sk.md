@@ -1,6 +1,10 @@
 ---
 title: "XNULinux spúšťa pracovné prostredie macOS na Linuxe bez virtuálky"
 description: "Experimentálny projekt načíta jadro Apple XNU ako modul v jadre Linuxu. Vyskúšať sa to zatiaľ nedá ľahko."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, reverzné inžinierstvo, linux]
 date: 2026-11-26 05:15
 ---

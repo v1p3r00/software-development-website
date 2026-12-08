@@ -1,6 +1,10 @@
 ---
 title: "Közös hálózati teszteket kezdhet Magyarországon a One és a SpaceX"
 description: "Az NMHH kísérleti rádióengedélyt adott a telefonra közvetlenül sugárzó műholdas tesztekhez. Kereskedelmi szolgáltatás még nem indulhat."
+cover: "/images/library/lib-co-spacex/cover.webp"
+coverAlt: "Felszálló Falcon 9 rakéta"
+coverCredit: "Fotó: SpaceX / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_(33361035200).jpg"
 tags: [it-hírek, távközlés, űrkutatás]
 date: 2026-12-02 11:15
 ---

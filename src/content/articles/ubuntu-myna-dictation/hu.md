@@ -1,6 +1,10 @@
 ---
 title: "Myna néven helyi beszédfelismerő eszközt tesztel az Ubuntu"
 description: "A kísérleti diktálóeszköz motorja és modelljei Snapként, a beállítóprogram PPA-ból érhető el."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, disztribúciók, AI]
 date: 2026-09-24 06:45
 ---

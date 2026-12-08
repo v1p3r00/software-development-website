@@ -1,6 +1,10 @@
 ---
 title: "Windows-szerű ablakelrendezéseket kap az Ubuntu 26.10"
 description: "Ablakhúzáskor a képernyő tetején elrendezésválasztó jelenik meg előre megadott területekkel."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, disztribúciók, asztali környezet]
 date: 2026-09-25 01:15
 ---

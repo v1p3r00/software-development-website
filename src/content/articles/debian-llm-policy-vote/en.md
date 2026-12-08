@@ -1,6 +1,10 @@
 ---
 title: "Debian rejects an LLM ban and keeps disclosure voluntary"
 description: "Developers voted until 28 August on a policy that encourages but does not require disclosure."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Developers working on laptops at a hackathon"
+coverCredit: "Photo: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-news, linux, open-source, ai]
 date: 2026-08-31 11:15
 ---

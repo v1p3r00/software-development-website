@@ -1,6 +1,10 @@
 ---
 title: "DERELIKT gets a new gameplay trailer"
 description: "The PS1-style shooter from Visuwyg and Hyperstrange is set in orbit around Saturn."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Classic 16-bit video game console with controller"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-news, gaming, game-industry, retro]
 date: 2026-08-07 00:15
 ---

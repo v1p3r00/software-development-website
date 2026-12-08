@@ -1,6 +1,10 @@
 ---
 title: "Napelemes robotmedúza úszik magától"
 description: "Robert Skinner robotja kondenzátorokban tárolja az energiát, és bütykös karral löki magát felfelé."
+cover: "/images/library/lib-maker-solder/cover.webp"
+coverAlt: "Elektronikai munkapad forrasztóállomással"
+coverCredit: "Fotó: Windell Oskay from Sunnyvale, CA, USA / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_workbench.jpg"
 tags: [it-hírek, maker, elektronika]
 date: 2026-11-28 15:15
 ---

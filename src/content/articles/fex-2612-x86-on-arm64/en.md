@@ -1,6 +1,10 @@
 ---
 title: "FEX 2612 speeds up x86_64 games on ARM64 Linux"
 description: "The emulator, used by the Steam Frame, gets further JIT improvements."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Developers working on laptops at a hackathon"
+coverCredit: "Photo: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-news, linux, gaming, open-source]
 date: 2026-12-05 13:45
 ---

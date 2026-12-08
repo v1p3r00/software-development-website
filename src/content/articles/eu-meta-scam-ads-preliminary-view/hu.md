@@ -1,6 +1,10 @@
 ---
 title: "Az EU szerint a Meta nem mérte fel kellően a csaló hirdetések kockázatát"
 description: "Az Európai Bizottság Facebook- és Instagram-hirdetésekről szóló előzetes álláspontja újabb bírsághoz vezethet."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Faburkolatos tárgyalóterem"
+coverCredit: "Fotó: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [it-hírek, szabályozás]
 date: 2026-12-04 13:45
 ---

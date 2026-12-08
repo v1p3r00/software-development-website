@@ -1,6 +1,10 @@
 ---
 title: "AOC uviedol 27-palcový herný 5K monitor s Mini LED"
 description: "AGON Ultra beží v 5K pri 180 Hz alebo v 2K pri 360 Hz a má 2 304 stmievacích zón."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Herný monitor zobrazujúci testovací obrazec"
+coverCredit: "Foto: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-správy, hardvér, monitory]
 date: 2026-08-31 21:45
 ---

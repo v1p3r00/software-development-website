@@ -1,6 +1,10 @@
 ---
 title: "Huawei lays out Ascend AI chips through 2029"
 description: "The Ascend 960 comes in 2027, while the 970 and 980 bring 288 GB and 384 GB of memory."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Close-up of a patterned silicon wafer"
+coverCredit: "Photo: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [it-news, hardware, chips, ai]
 date: 2026-09-17 16:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A brit miniszterelnök négy biztosítékot javasol, hogy az ember irányítsa az AI-t"
 description: "A „Manchesteri egyezményt” a G20 elé viszik."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Faburkolatos tárgyalóterem"
+coverCredit: "Fotó: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-21 10:00
 ---

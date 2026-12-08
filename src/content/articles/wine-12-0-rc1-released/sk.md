@@ -1,6 +1,10 @@
 ---
 title: "Wine 12.0-rc1 začína zmrazenie funkcií"
 description: "Stabilné Wine 12.0 sa čaká v januári. Wine-Staging 12.0-RC1 priniesol opravu ovládača DualSense."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, hry, open source]
 date: 2026-12-05 06:45
 ---

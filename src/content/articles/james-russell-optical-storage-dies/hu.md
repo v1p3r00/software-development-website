@@ -1,6 +1,10 @@
 ---
 title: "95 éves korában elhunyt James Russell, akinek munkája nélkül nem lett volna CD és DVD"
 description: "A fizikus találmányai készítették elő az optikai adathordozók útját."
+cover: "/images/library/lib-retro-computer/cover.webp"
+coverAlt: "1980-as évekbeli 8 bites otthoni számítógépek gyűjteménye"
+coverCredit: "Fotó: Simon Inns / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Acorn_8-bit_microcomputers.jpg"
 tags: [it-hírek, technikatörténet]
 date: 2026-11-30 15:45
 ---

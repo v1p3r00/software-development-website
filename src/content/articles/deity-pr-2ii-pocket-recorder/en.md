@@ -1,6 +1,10 @@
 ---
 title: "Deity PR-2ii pocket recorder has a quieter preamp and IP54 sealing"
 description: "It costs 259 dollars with a lavalier mic. Deity says self-noise drops by 5.4 dB."
+cover: "/images/library/lib-creative-audio/cover.webp"
+coverAlt: "Faders of an audio mixing console"
+coverCredit: "Photo: Lchader / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg"
 tags: [it-news, creative-tools, audio, video-production]
 date: 2026-11-10 11:15
 ---

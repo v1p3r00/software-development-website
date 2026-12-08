@@ -1,6 +1,10 @@
 ---
 title: "Instagram Edits comes to the Mac with a multi-track timeline"
 description: "The free app runs on Apple silicon, imports LUTs and exports 4K without a watermark."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Video editing room at a radio station"
+coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, creative-tools, video-production, apps]
 date: 2026-11-10 15:15
 ---

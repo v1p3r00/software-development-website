@@ -1,6 +1,10 @@
 ---
 title: "Talianský spyware bol v App Store šesť mesiacov"
 description: "Podľa 404 Media mal sledovací softvér firmy UltraMob v obchode pol roka."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, mobil]
 date: 2026-12-01 20:45
 ---

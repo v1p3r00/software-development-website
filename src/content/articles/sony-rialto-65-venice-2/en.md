@@ -1,6 +1,10 @@
 ---
 title: "Sony RIALTO 65 brings a 65 mm sensor to the VENICE 2"
 description: "The 1.5 kg extension records 9.6K open gate and is due in the first half of 2027."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Pocket cinema camera rigged for filming"
+coverCredit: "Photo: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-news, creative-tools, cameras, video-production]
 date: 2026-10-29 16:15
 ---

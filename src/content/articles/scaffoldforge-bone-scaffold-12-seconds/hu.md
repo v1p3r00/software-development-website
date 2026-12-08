@@ -1,6 +1,10 @@
 ---
 title: "12 másodperc alatt tervez nyomtatható csontvázat a ScaffoldForge"
 description: "A pekingi rehabilitációs kórház kutatói szerint egy GPU-n nagyjából 12 másodperc kell, a topológiaoptimalizálással 8400."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Bionyomtató labor, ahol emberi szövetek modelljeit nyomtatják"
+coverCredit: "Fotó: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, orvostudomány]
 date: 2026-10-31 19:45
 ---

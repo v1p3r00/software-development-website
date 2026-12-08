@@ -1,6 +1,10 @@
 ---
 title: "Snapmaker a Phaetus uviedli hotend s vysokým prietokom pre U1"
 description: "Liber za 34,99 dolára mal v testoch až o 87 percent vyšší objemový prietok než sériový diel."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Viacero 3D tlačiarní pracujúcich vedľa seba"
+coverCredit: "Foto: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-správy, maker, 3D tlač]
 date: 2026-09-23 13:15
 ---

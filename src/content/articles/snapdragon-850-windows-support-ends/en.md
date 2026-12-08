@@ -1,6 +1,10 @@
 ---
 title: "Windows 11 26H2 is the last update for the Snapdragon 850"
 description: "Microsoft lists the early Windows on Arm chip as unsupported after that version."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Backlit laptop keyboard"
+coverCredit: "Photo: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-news, hardware, chips, laptops]
 date: 2026-09-30 18:45
 ---

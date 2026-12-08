@@ -1,6 +1,10 @@
 ---
 title: "Google DeepMind zverejnil CellGemma na predpoveď reakcie buniek na lieky"
 description: "Model postavený na Gemma 4 E4B beží na jednej GPU v pracovnej stanici."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Moderné biochemické laboratórium"
+coverCredit: "Foto: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-news, science]
 date: 2026-12-17 12:00
 ---

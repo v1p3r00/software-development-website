@@ -1,6 +1,10 @@
 ---
 title: "Blender-jeleneteket importál a 3ds Maxba az R2M"
 description: "A Panoptikon bővítménye a 3ds Max 2021–2027 verziókat támogatja, havi 9 vagy örökös licenccel 99 euró."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Mérnök 3D modellen dolgozik a számítógépnél"
+coverCredit: "Fotó: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-hírek, kreatív eszközök, 3D-grafika, alkalmazások]
 date: 2026-12-04 08:15
 ---

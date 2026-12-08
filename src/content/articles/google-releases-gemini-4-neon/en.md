@@ -1,6 +1,10 @@
 ---
 title: "Google releases Gemini 4 Neon"
 description: "The new model sits between Carbon and Hydrogen and a context window of one million tokens."
+cover: "/images/library/lib-ai-gpu/cover.webp"
+coverAlt: "Graphics processor chip on a video card"
+coverCredit: "Photo: Marco123456789~enwiki / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_G94_GPU_9600_GT.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-24 18:00
 ---

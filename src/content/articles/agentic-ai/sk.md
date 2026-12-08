@@ -1,6 +1,10 @@
 ---
 title: "Agentic AI: ako AI sama naplánuje a vykoná úlohu?"
 description: "Ako agentic AI plánuje úlohy, používa nástroje, pamätá si kontext, učí sa zo spätnej väzby a vie, kedy má zasiahnuť človek."
+cover: "/articles/agentic-ai/cover.webp"
+coverAlt: "Priemyselné roboty triedia tovar na výrobnej linke"
+coverCredit: "Foto: KUKA Roboter GmbH, Bachmann / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg"
 tags: [agentic-ai, ai-agent, automation, ai, business]
 date: 2026-10-27 08:00
 image: /articles/agentic-ai/share-sk.jpg

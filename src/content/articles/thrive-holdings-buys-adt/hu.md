@@ -1,6 +1,10 @@
 ---
 title: "15,3 milliárd dollárért vásárolja meg az ADT-t a Thrive Holdings"
 description: "Az OpenAI által támogatott cég mesterséges intelligenciát vinne az ADT otthoni biztonsági szolgáltatásaiba."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Tárgyalófülke egy irodaparkban"
+coverCredit: "Fotó: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-hírek, üzlet, biztonság]
 date: 2026-10-29 22:15
 ---

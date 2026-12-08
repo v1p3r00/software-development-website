@@ -1,6 +1,10 @@
 ---
 title: "Az SK hynix a hírek szerint 2027-ben leállítja a 24 GB-os telefonmemória gyártását"
 description: "A csúcstelefonok elveszíthetik a 24 GB-os változatot, miközben a DRAM ára emelkedik."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Mintázott szilíciumszelet közelről"
+coverCredit: "Fotó: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [it-hírek, hardver, chipek, mobil]
 date: 2026-12-07 02:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Union vote at Google DeepMind in London"
 description: "The vote could lead to bargaining for 1,200 employees over military AI work."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Office worker at a desk in a quiet office"
+coverCredit: "Photo: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [ai-news, work]
 date: 2026-12-16 00:00
 ---

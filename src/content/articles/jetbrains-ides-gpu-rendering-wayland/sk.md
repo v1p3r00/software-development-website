@@ -1,6 +1,10 @@
 ---
 title: "IDE od JetBrains na Waylande predvolene vykresľujú cez GPU"
 description: "Verzia 2026.3 zapína Vulkan pre IntelliJ IDEA, PyCharm a ďalšie IDE pri natívnom behu na Waylande."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, vývoj, desktop]
 date: 2026-11-30 06:45
 ---

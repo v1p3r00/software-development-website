@@ -1,6 +1,10 @@
 ---
 title: "Hugging Face report: open models trail the leaders by two to five months"
 description: "Chinese labs now make three of the five most-liked models on the platform."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rows of supercomputer racks at a NASA facility"
+coverCredit: "Photo: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-14 12:00
 ---

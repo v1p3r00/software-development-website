@@ -1,6 +1,10 @@
 ---
 title: "Reddit prechádza na režim s prihlásením, keďže ubúda návštevnosť z vyhľadávačov"
 description: "Firma tvrdí, že AI mení spôsob hľadania informácií, a chce chrániť svoje publikum."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programový kód na monitore počítača"
+coverCredit: "Foto: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [it-správy, web, biznis]
 date: 2026-10-29 22:45
 ---

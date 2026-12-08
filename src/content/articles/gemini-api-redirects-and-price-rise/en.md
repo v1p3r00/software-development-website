@@ -1,6 +1,10 @@
 ---
 title: "Gemini 2.5 API calls redirected, Gemini 4 Carbon and Argon double in price"
 description: "Old Gemini 2.5 model names now point to newer models, and some parameter changes can break existing code."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-22 00:00
 ---

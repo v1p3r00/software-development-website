@@ -1,6 +1,10 @@
 ---
 title: "Két, az eMudhrát hitelesítő gyökértanúsítványt távolított el az Ubuntu"
 description: "A ca-certificates frissítés a php2shell hiba javításával együtt érkezett."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, biztonság]
 date: 2026-10-22 01:45
 ---

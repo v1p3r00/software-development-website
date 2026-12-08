@@ -1,6 +1,10 @@
 ---
 title: "Az NSA korlátozná az AI-val végzett kriptográfiai kutatást"
 description: "Az amerikai Nemzetbiztonsági Ügynökség átvilágítási szabályokat fontolgat az AI-modellekkel végzett kódtörő kutatásra."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Lakat és lánc egy régi ajtón"
+coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [ai-hírek, titkosítás]
 date: 2026-12-08 08:00
 ---

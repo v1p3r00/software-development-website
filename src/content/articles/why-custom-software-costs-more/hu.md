@@ -1,6 +1,10 @@
 ---
 title: "Miért kerül egy egyedi szoftver többe, mint egy kész alkalmazás?"
 description: "Egy kész alkalmazás olcsóbbnak tűnik, de hosszú távon nem mindig az. Nézzük meg a fejlesztés, előfizetés, integráció és fenntartás valódi költségét."
+cover: "/articles/why-custom-software-costs-more/cover.webp"
+coverAlt: "Régi asztalosműhely kéziszerszámokkal és munkapaddal"
+coverCredit: "Fotó: Silar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:020210815_122954_Vintage_Carpenter_Workshop,_Sanok.jpg"
 tags: [egyedi-szoftver, kész-szoftver, tco, szoftverfejlesztés, digitalizáció]
 date: 2026-10-16 08:00
 image: /articles/why-custom-software-costs-more/share-hu.jpg

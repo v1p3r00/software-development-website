@@ -1,6 +1,10 @@
 ---
 title: "Keveset árul el az SAP a GitHub-környezetét ért betörésről"
 description: "Az SAP szerint nincs jele annak, hogy az ügyfelek üzleti adataihoz hozzáfértek volna."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Lakat és lánc egy régi ajtón"
+coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-hírek, biztonság, adatszivárgás]
 date: 2026-11-30 15:15
 ---

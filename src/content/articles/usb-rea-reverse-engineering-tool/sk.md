@@ -1,6 +1,10 @@
 ---
 title: "usb-rea vyrobí z nahratej USB komunikácie kostru ovládača"
 description: "Nástroj Emira Mrkaljevića nahráva USB prenos s označenými akciami a vytvorí report, kostru ovládača v Pythone a disektor pre Wireshark."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, reverzné inžinierstvo, open source]
 date: 2026-11-15 17:15
 ---

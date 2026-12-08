@@ -1,6 +1,10 @@
 ---
 title: "CISA releases ScubaGear 2.0 and ScubaGoggles 1.1"
 description: "The open-source tools check Microsoft 365 and Google Workspace settings against CISA's security baselines."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, open-source, government]
 date: 2026-10-28 11:45
 ---

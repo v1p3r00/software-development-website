@@ -1,6 +1,10 @@
 ---
 title: "ADDMAN plans to buy 81 HP Jet Fusion 5620 Pro printers"
 description: "The order would take its HP Multi Jet Fusion fleet past 125 systems."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D printer printing a nylon part"
+coverCredit: "Photo: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-news, maker, 3d-printing]
 date: 2026-09-30 16:45
 ---

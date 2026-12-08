@@ -1,6 +1,10 @@
 ---
 title: "Megnyerte a Google elleni pert az Árukereső.hu tulajdonosa"
 description: "A Heureka Group az első árösszehasonlító oldal, amely erőfölénnyel való visszaélés miatt nyert pert a Google ellen."
+cover: "/images/library/lib-regulation-gavel/cover.webp"
+coverAlt: "Bírói kalapács egy asztalon"
+coverCredit: "Fotó: Blogtrepreneur / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg"
 tags: [it-hírek, szabályozás, üzlet]
 date: 2026-12-04 15:15
 ---

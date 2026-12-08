@@ -1,6 +1,10 @@
 ---
 title: "JetBrains TeamCity flaw exploited one day after disclosure"
 description: "CVE-2026-136858 lets attackers pose as a build agent and intercept the builds assigned to it."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-news, security, devops]
 date: 2026-12-04 16:45
 ---

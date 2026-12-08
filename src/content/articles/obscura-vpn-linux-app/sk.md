@@ -1,6 +1,10 @@
 ---
 title: "Obscura VPN vydal aplikáciu pre Linux"
 description: "Prevádzka vstupuje cez Obscuru a vychádza cez Mullvad."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Vývojári pracujú na notebookoch na hackathone"
+coverCredit: "Foto: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-správy, linux, súkromie, aplikácie]
 date: 2026-09-22 20:15
 ---

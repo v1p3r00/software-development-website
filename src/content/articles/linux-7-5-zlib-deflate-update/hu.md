@@ -1,6 +1,10 @@
 ---
 title: "A Linux 7.5 lecseréli az 1998-as zlib-kódot"
 description: "A kernel tömörítőkódja a zlib 1.1.3-on alapul, és a legfrissebb upstream verzióra frissül."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, kernel]
 date: 2026-12-06 17:15
 ---

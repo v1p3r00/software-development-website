@@ -1,6 +1,10 @@
 ---
 title: "Útočníci mieria na manažment servery Check Point a F5 BIG-IP APM"
 description: "Check Point vydal núdzové opravy chyby CVE-2026-93616, zneužívanej od 23. júla."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Pracovné stoly v súťažnej zóne hackerskej konferencie"
+coverCredit: "Foto: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-správy, bezpečnosť, zraniteľnosti]
 date: 2026-09-23 13:45
 ---

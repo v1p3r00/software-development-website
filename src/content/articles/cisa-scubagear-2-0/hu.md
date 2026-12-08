@@ -1,6 +1,10 @@
 ---
 title: "Megjelent a CISA ScubaGear 2.0 és ScubaGoggles 1.1 eszköze"
 description: "A nyílt forrású programok a Microsoft 365 és a Google Workspace beállításait vetik össze a CISA biztonsági alapkövetelményeivel."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-hírek, biztonság, nyílt forráskód, közszféra]
 date: 2026-10-28 11:45
 ---

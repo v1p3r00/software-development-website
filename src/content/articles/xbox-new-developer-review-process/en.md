@@ -1,6 +1,10 @@
 ---
 title: "Xbox reworks its game review process for developers"
 description: "Microsoft says the changes to its developer pipeline will bring technical and logistical improvements."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Pro game controller seen from the front"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-news, gaming, game-industry]
 date: 2026-12-03 18:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Amazon releases Ergo, its first open-weight AI model"
 description: "Ergo has 1.1 trillion parameters and is built for long agent tasks such as coding."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rows of supercomputer racks at a NASA facility"
+coverCredit: "Photo: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-23 00:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Generatívna AI: ako sa z jednoduchého promptu stane text, obrázok, zvuk alebo kód?"
 description: "Ako sa z promptu stane text, obrázok, zvuk či kód? Zrozumiteľný sprievodca generatívnou AI, Transformermi, difúznymi modelmi a ich limitmi."
+cover: "/articles/generative-ai-explained/cover.webp"
+coverAlt: "Stará tlačiareň so sadzobnicami a ručným lisom"
+coverCredit: "Foto: Rodw / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Printing_press_(Albion).JPG"
 tags: [ai, generative-ai, transformers, diffusion, automation]
 date: 2026-10-20 08:00
 image: /articles/generative-ai-explained/share-sk.jpg

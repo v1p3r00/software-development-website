@@ -1,6 +1,10 @@
 ---
 title: "Fine-tuning: when do you need to train your own model, and when is RAG enough?"
 description: "Fine-tuning, prompting or RAG? Learn when each approach makes sense, what data you need and where the real costs of customising an AI system appear."
+cover: "/articles/fine-tuning-or-rag/cover.webp"
+coverAlt: "Archive shelves full of document boxes"
+coverCredit: "Photo: Samuel Zeller samuelzeller / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Archive_storage_(Unsplash).jpg"
 tags: [fine-tuning, rag, prompting, ai, llm]
 date: 2026-11-03 08:00
 image: /articles/fine-tuning-or-rag/share.jpg

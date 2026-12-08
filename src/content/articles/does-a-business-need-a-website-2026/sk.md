@@ -1,6 +1,10 @@
 ---
 title: Potrebuje firma v roku 2026 web?
 description: Facebook, Instagram a Firemný profil Google – stačí to? Kedy sa zaobídete bez webu, kedy je nevyhnutný a čo by pre vás mal robiť.
+cover: "/articles/does-a-business-need-a-website-2026/cover.webp"
+coverAlt: "Malé obchody pozdĺž hlavnej ulice"
+coverCredit: "Foto: Tyler A. McNeil / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Broad_Street_storefronts_in_Waterford,_New_York.jpg"
 date: 2026-09-30 15:00
 tags: [websites, online presence, seo, social media, small business]
 image: /articles/does-a-business-need-a-website-2026/share-sk.jpg

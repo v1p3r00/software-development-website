@@ -1,6 +1,10 @@
 ---
 title: "Prison Architect 2 is planned for spring 2027"
 description: "Paradox showed a new trailer at the PC Gaming Show: Most Wanted 2026."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "Racing esports players at simulator rigs during a live event"
+coverCredit: "Photo: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-04 10:45
 ---

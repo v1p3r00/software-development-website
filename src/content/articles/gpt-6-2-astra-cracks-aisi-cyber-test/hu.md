@@ -1,6 +1,10 @@
 ---
 title: "A GPT-6.2 Astra öt óra alatt megoldotta a brit AISI legnehezebb kibertesztjét"
 description: "A brit AI-biztonsági intézet szerint a modell 5 óra 18 perc alatt végzett, és a védelmek lemaradhatnak."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [ai-hírek, kiberbiztonság]
 date: 2026-12-19 10:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A fellebbviteli bíróság újraindította a Raw Story perét az OpenAI ellen"
 description: "A bíróság szerint a lapoknak van perlési joguk, és visszaküldte az ügyet az alsóbb fokra."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Öt okostelefon egymás mellett"
+coverCredit: "Fotó: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-hírek, média]
 date: 2026-12-12 02:00
 ---

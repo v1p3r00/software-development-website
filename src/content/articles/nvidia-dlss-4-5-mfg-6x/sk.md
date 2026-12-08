@@ -1,6 +1,10 @@
 ---
 title: "NVIDIA spúšťa DLSS 4.5 Dynamic Multi Frame Generation a režim 6X"
 description: "Nový ovládač a aktualizácia NVIDIA App ich prinášajú na karty RTX 50."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hardvér, grafické karty, hry]
 date: 2026-03-31 16:45
 ---

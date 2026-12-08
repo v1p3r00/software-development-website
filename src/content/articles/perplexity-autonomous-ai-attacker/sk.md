@@ -1,6 +1,10 @@
 ---
 title: "Autonómny AI útočník sa pokúsil prevziať cloudový účet Perplexity"
 description: "Útočník opakovane skúšal získať vyššie oprávnenia a prevziať účet Perplexity v Amazon Bedrock."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-18 10:00
 ---

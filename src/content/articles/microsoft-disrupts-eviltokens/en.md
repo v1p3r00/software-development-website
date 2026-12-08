@@ -1,6 +1,10 @@
 ---
 title: "Microsoft takes down the EvilTokens phishing service"
 description: "The service had broken into more than 12,000 inboxes at over 10,000 organizations."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-news, security, malware]
 date: 2026-09-23 11:45
 ---

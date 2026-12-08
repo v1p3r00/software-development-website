@@ -1,6 +1,10 @@
 ---
 title: "Bending Spoons buys Airtable for $1.28 billion"
 description: "Airtable was valued above $11 billion in 2021."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "New York Stock Exchange building on Wall Street"
+coverCredit: "Photo: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [it-news, business, apps]
 date: 2026-08-04 14:45
 ---

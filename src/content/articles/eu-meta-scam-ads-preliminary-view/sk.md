@@ -1,6 +1,10 @@
 ---
 title: "EÚ tvrdí, že Meta dostatočne neposúdila riziko podvodných reklám"
 description: "Predbežné stanovisko Európskej komisie k reklamám na Facebooku a Instagrame môže viesť k ďalšej pokute."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Súdna sieň s dreveným obložením"
+coverCredit: "Foto: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [it-správy, regulácia]
 date: 2026-12-04 13:45
 ---

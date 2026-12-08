@@ -1,6 +1,10 @@
 ---
 title: "Újabb engedélyezési botrányba került a Google belgiumi adatközpontja"
 description: "Az építkezés újabb környezetvédelmi és engedélyezési vitát váltott ki."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Szerversorok egy egyetemi adatközpontban"
+coverCredit: "Fotó: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [it-hírek, adatközpontok]
 date: 2026-12-01 18:45
 ---

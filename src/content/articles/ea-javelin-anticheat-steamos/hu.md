@@ -1,6 +1,10 @@
 ---
 title: "Az EA a SteamOS-re is elhozná a Javelin csalásvédelmet"
 description: "Az EA egyik álláshirdetése szerint a csalásvédelmi vezető feladatai között a SteamOS-hez kapcsolódó munka is szerepel."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Kiállítócsarnok a Gamescomon"
+coverCredit: "Fotó: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-hírek, játékok, linux]
 date: 2026-12-07 14:45
 ---

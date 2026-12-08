@@ -1,6 +1,10 @@
 ---
 title: "Odborári z Micronu na Taiwane začali hladovku na neurčito"
 description: "Protestujú, že mesto Taoyuan neuznalo odbory registrované 27. októbra. Mediácia je naplánovaná na 18. decembra."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Kremíkový wafer s dúhovými odleskami"
+coverCredit: "Foto: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-správy, hardvér, čipy]
 date: 2026-12-06 01:15
 ---

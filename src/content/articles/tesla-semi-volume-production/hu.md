@@ -1,6 +1,10 @@
 ---
 title: "Tömeggyártásba kerül a Tesla Semi"
 description: "Az elektromos kamion hatótávja 500 mérföld, a Tesla évi 50 ezret gyártana belőle."
+cover: "/images/library/lib-cars-ev-2/cover.webp"
+coverAlt: "Éjszaka töltődő elektromos autó"
+coverCredit: "Fotó: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electric_car_charging_(9213).jpg"
 tags: [it-hírek, autók]
 date: 2026-09-25 18:45
 ---

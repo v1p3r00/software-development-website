@@ -1,6 +1,10 @@
 ---
 title: "US judge rebukes a lawyer who read AI answers to the court"
 description: "The lawyer typed the judge's questions into his phone and read the AI's answers aloud during a hearing."
+cover: "/images/library/lib-regulation-court/cover.webp"
+coverAlt: "Courtroom of the European Court of Human Rights"
+coverCredit: "Photo: Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
+coverSource: "https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG"
 tags: [ai-news, regulation]
 date: 2026-12-21 20:00
 ---

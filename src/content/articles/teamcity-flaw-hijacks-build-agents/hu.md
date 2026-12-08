@@ -1,6 +1,10 @@
 ---
 title: "Egy nappal a nyilvánosságra hozatal után már kihasználták a TeamCity hibáját"
 description: "A CVE-2026-136858 révén a támadó build agentnek adhatja ki magát, és elfoghatja a neki kiosztott buildeket."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-hírek, biztonság, DevOps]
 date: 2026-12-04 16:45
 ---

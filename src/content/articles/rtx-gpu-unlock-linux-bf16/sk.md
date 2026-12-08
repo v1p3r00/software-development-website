@@ -1,6 +1,10 @@
 ---
 title: "Open-source GPU Unlock zvyšuje na Linuxe výkon RTX 3090 Ti v BF16"
 description: "Projekt od Zagitta podľa správ zvyšuje výkon BF16 z 87,5 na 157 TFLOPS a inferenciu vo vLLM až o 36 percent."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hardvér, grafika, linux, reverzné inžinierstvo]
 date: 2026-10-24 18:15
 ---

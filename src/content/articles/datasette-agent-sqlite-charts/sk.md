@@ -1,6 +1,10 @@
 ---
 title: "Datasette Agent: AI agent kreslí grafy z dát v SQLite"
 description: "Ukážka predvádza AI agenta, ktorý v Datasette analyzuje dáta zo SQLite a kreslí grafy."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Delená ergonomická klávesnica na programovanie"
+coverCredit: "Foto: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-09 10:00
 ---

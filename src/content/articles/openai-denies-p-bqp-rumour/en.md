@@ -1,6 +1,10 @@
 ---
 title: "OpenAI denies P=BQP rumour that rattled the crypto market"
 description: "OpenAI researchers called an unsupported claim about a complexity proof that could threaten RSA false."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Padlock and chain on an old door"
+coverCredit: "Photo: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [ai-news, encryption]
 date: 2026-12-11 08:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Mozilla vydala Llamafile 0.10.7 po troch mesiacoch"
 description: "Llamafile balí jazykový model do jedného spustiteľného súboru."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, open source, AI]
 date: 2026-12-05 14:15
 ---

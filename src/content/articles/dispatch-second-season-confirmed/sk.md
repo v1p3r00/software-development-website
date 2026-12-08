@@ -1,6 +1,10 @@
 ---
 title: "Dispatch dostane druhú sériu"
 description: "AdHoc Studio potvrdilo druhú sériu, ktorá je zatiaľ v ranej fáze vývoja."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Čierny bezdrôtový herný ovládač"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-správy, hry]
 date: 2026-12-04 14:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "OpenWare je otvorený firmvér pre spájkovačky Miniware"
 description: "Beží na spájkovačke TS1C a ohrevnej doske MHP50 a pridáva vlastné profily ohrevu a ovládanie cez Web Bluetooth."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, reverzné inžinierstvo, maker]
 date: 2026-12-07 00:15
 ---

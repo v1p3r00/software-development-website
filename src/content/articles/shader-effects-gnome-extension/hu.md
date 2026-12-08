@@ -1,6 +1,10 @@
 ---
 title: "Retró CRT-szűrőket tesz a GNOME asztalra a Shader Effects"
 description: "A bővítmény GPU-val számolt képsorokat és ragyogást tesz az egész képernyőre vagy kiválasztott ablakokra."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, asztali környezet]
 date: 2026-10-24 06:45
 ---

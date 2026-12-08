@@ -1,6 +1,10 @@
 ---
 title: "IronGlass RED P set grows to six rehoused Soviet lenses"
 description: "New are the Jupiter-3 50mm, Helios-40 85mm and Tair-11 135mm. 50 units of each are made at 5,500 dollars apiece."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digital cinema camera with a lens"
+coverCredit: "Photo: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-news, creative-tools, video-production, cameras]
 date: 2026-12-07 05:15
 ---

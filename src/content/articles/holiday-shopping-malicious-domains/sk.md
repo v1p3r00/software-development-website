@@ -1,6 +1,10 @@
 ---
 title: "Na sviatočných nakupujúcich čaká vyše 4400 škodlivých domén"
 description: "FortiGuard Labs našlo za 90 dní viac ako 24 000 nových nákupných domén."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-správy, bezpečnosť, malvér]
 date: 2026-11-26 08:15
 ---

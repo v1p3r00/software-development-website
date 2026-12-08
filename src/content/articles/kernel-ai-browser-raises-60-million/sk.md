@@ -1,6 +1,10 @@
 ---
 title: "Startup Kernel získal 60 miliónov dolárov"
 description: "Kernel prevádzkuje cloudové prehliadače pre AI agentov. Kolo viedol Lightspeed."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Rokovacia kabína v biznis parku"
+coverCredit: "Foto: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-news, business]
 date: 2026-12-22 18:00
 ---

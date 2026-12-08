@@ -1,6 +1,10 @@
 ---
 title: "Google's Belgian data centre build runs into a new permit dispute"
 description: "The construction has caused a fresh environmental and permitting controversy."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rows of servers in a university data center"
+coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [it-news, data-centers]
 date: 2026-12-01 18:45
 ---

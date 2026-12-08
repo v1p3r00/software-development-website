@@ -1,6 +1,10 @@
 ---
 title: "Unreal Revived brings DX12, VR and widescreen to the 1998 classic"
 description: "The project, formerly Unreal VR, now covers the whole original campaign."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Classic 16-bit video game console with controller"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-news, gaming, modding, retro]
 date: 2026-09-12 20:45
 ---

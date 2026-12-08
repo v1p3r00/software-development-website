@@ -1,6 +1,10 @@
 ---
 title: "Maker Faire Rome 2026 zaplnil Gazometro Ostiense"
 description: "Na podujatí 23. októbra vystúpila robotická kapela berlínskeho umelca Kolju Kuglera."
+cover: "/images/library/lib-maker-space-2/cover.webp"
+coverAlt: "Spájkovacie stanice pripravené na workshop v hackerspace"
+coverCredit: "Foto: Dbrgn / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_stations_at_Coredump_Hackerspace.jpg"
 tags: [it-správy, maker, podujatia]
 date: 2026-10-29 17:45
 ---

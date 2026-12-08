@@ -1,6 +1,10 @@
 ---
 title: "Egy mod a teljes GTA Vice City kampányt átviszi a GTA 4-be"
 description: "Az Advanced Vice City Next Gen a Vice City teljes történetét és tartalmát hozza a GTA 4 motorjába. A régebbi Vice City Nextgen Edition utódja."
+cover: "/images/library/lib-gaming-pc/cover.webp"
+coverAlt: "Gamer PC monitorral, billentyűzettel és hangszórókkal"
+coverCredit: "Fotó: Brian Wong / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg"
 tags: [it-hírek, játékok, modding]
 date: 2026-12-07 17:45
 ---

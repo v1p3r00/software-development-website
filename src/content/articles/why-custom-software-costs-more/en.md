@@ -1,6 +1,10 @@
 ---
 title: "Why does custom software cost more than an off-the-shelf app?"
 description: "Off-the-shelf software often looks cheaper, but is it over time? Compare development, subscriptions, integrations, maintenance and total cost of ownership."
+cover: "/articles/why-custom-software-costs-more/cover.webp"
+coverAlt: "Old carpenter workshop with hand tools and workbench"
+coverCredit: "Photo: Silar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:020210815_122954_Vintage_Carpenter_Workshop,_Sanok.jpg"
 tags: [custom-software, off-the-shelf, tco, software-development, digitalisation]
 date: 2026-10-16 08:00
 image: /articles/why-custom-software-costs-more/share.jpg

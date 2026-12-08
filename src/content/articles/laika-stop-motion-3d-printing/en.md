@@ -1,6 +1,10 @@
 ---
 title: "Inside LAIKA's 3D printing shop for stop-motion films"
 description: "A video tour shows how full-colour polyjet printing makes character parts without hand painting."
+cover: "/images/library/lib-3dp-metal/cover.webp"
+coverAlt: "Industrial 3D printer producing a large part"
+coverCredit: "Photo: U.S. Air Force photo by Staff Sgt. Heather Ley / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:31st_MXS_metals_shop_new_3D_printing_capability_will_save_man_hours,_money_(8529135).jpg"
 tags: [it-news, maker, 3d-printing, film]
 date: 2026-12-06 16:45
 ---

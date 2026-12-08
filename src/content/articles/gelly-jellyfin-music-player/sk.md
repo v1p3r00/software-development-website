@@ -1,6 +1,10 @@
 ---
 title: "Gelly je desktopový prehrávač hudby pre Jellyfin a Navidrome"
 description: "Je napísaný v Ruste s GTK4 a libadwaita a funguje aj so servermi kompatibilnými so Subsonic."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, open source, zvuk]
 date: 2026-10-30 01:45
 ---

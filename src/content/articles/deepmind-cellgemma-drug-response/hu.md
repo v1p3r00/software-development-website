@@ -1,6 +1,10 @@
 ---
 title: "A DeepMind nyílt forráskódúvá tette a CellGemmát"
 description: "A modell azt jelzi előre, hogyan reagálnak a sejtek a gyógyszerekre, és egyetlen munkaállomás-GPU-n fut."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Modern biokémiai laboratórium"
+coverCredit: "Fotó: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-hírek, tudomány]
 date: 2026-12-17 12:00
 ---

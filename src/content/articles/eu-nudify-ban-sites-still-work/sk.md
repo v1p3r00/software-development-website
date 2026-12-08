@@ -1,6 +1,10 @@
 ---
 title: "Zákaz aplikácií na „vyzliekanie“ v EÚ platí, väčšina webov však funguje"
 description: "Audit zistil, že väčšina populárnych stránok je z krajín EÚ stále dostupná."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Súdna sieň s dreveným obložením"
+coverCredit: "Foto: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-17 22:00
 ---

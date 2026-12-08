@@ -1,6 +1,10 @@
 ---
 title: "Az Automattic megvette a Miles nevű AI-tervezőt WordPresshez"
 description: "A Miles promptokból vagy meglévő oldalakból designbriefet és blokk-témát készít."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Programozáshoz használt osztott, ergonomikus billentyűzet"
+coverCredit: "Fotó: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-16 04:00
 ---

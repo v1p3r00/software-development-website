@@ -1,6 +1,10 @@
 ---
 title: "Japonská Dai-ichi Life chce na kybernetickú obranu používať Claude Mythos"
 description: "Poisťovňa plánuje nasadiť Mythos od februára 2027."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Pracovné stoly v súťažnej zóne hackerskej konferencie"
+coverCredit: "Foto: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-16 10:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Mozikba került az első teljesen AI-val készült játékfilm"
 description: "A „Gods Don't Give Gifts” korlátozottan Los Angelesben fut, januárban szélesebb körben is bemutatják."
+cover: "/images/library/lib-mobile-smartphones-2/cover.webp"
+coverAlt: "Különböző operációs rendszereket futtató okostelefonok"
+coverCredit: "Fotó: Carlos Varela / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg"
 tags: [ai-hírek, média]
 date: 2026-12-11 02:00
 ---

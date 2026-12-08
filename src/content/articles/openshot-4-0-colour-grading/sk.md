@@ -1,6 +1,10 @@
 ---
 title: "OpenShot 4.0 pridáva farebné korekcie a panel na nahrávanie"
 description: "Open-source strihový program prešiel na Qt 6 a vie nahrávať zvuk aj obrazovku."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Strižňa videa v rozhlasovej stanici"
+coverCredit: "Foto: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-správy, kreatívne nástroje, video, open source]
 date: 2026-08-31 01:45
 ---

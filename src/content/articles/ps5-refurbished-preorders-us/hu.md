@@ -1,6 +1,10 @@
 ---
 title: "Már a felújított PS5-ökre is csak előrendelést vesz fel a Sony az USA-ban"
 description: "Elfogytak a PS5-készletek a tengerentúlon, pedig a Sony nyáron még elég készlettel számolt év végére."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "E-sport versenyzők szimulátorokban egy élő eseményen"
+coverCredit: "Fotó: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-hírek, játékok, konzolok]
 date: 2026-12-04 20:15
 ---

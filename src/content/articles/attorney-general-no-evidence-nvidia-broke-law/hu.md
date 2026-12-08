@@ -1,6 +1,10 @@
 ---
 title: "Az amerikai főügyész szerint nincs bizonyíték arra, hogy az Nvidia törvényt sértett"
 description: "Todd Blanche jó vállalati polgárnak nevezte az Nvidiát, és szerinte nincs információja arról, hogy ott bárki bűncselekményt követett volna el."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-08 12:00
 ---

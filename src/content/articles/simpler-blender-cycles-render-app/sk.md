@@ -1,6 +1,10 @@
 ---
 title: "Simpler dáva renderu Cycles z Blenderu jednoduché rozhranie"
 description: "Bezplatná aplikácia pod GPL pre Windows spúšťa Blender 5.2 na fotorealistické obrázky budov, interiérov a krajiny."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Inžinier pracuje na 3D modeli pri počítači"
+coverCredit: "Foto: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-správy, kreatívne nástroje, 3D grafika, open source]
 date: 2026-12-07 01:15
 ---

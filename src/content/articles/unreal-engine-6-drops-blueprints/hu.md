@@ -1,6 +1,10 @@
 ---
 title: "Blueprints és Actor Gameplay Framework nélkül jön az Unreal Engine 6"
 description: "Az Epic korábban fokozatos kivezetést ígért. Most már az első verzióból kihagyja őket, és AI-alapú eszközökre épít."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profi játékvezérlő elölről"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-hírek, játékok, játékfejlesztés]
 date: 2026-11-23 22:15
 ---

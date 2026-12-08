@@ -1,6 +1,10 @@
 ---
 title: "European Commission asks for feedback on the AI Act rights assessment template"
 description: "Feedback on the template for fundamental rights impact assessments is open until 15 January 2027."
+cover: "/images/library/lib-regulation-parliament/cover.webp"
+coverAlt: "Plenary chamber of the European Parliament in Strasbourg"
+coverCredit: "Photo: Diliff / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-23 02:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A Doom 3 motorjában építi újra a Doom II összes pályáját egy mod"
 description: "A 2010-ben indult projekt júliusban új, nem hivatalos változatot kapott."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasszikus 16 bites játékkonzol vezérlővel"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-hírek, játékok, modding, retró]
 date: 2026-08-07 10:45
 ---

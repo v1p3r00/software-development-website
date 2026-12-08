@@ -1,6 +1,10 @@
 ---
 title: "Štúdio tvorcu PUBG Brendana Greena podalo návrh na bankrot"
 description: "PlayerUnknown Productions, založené po úspechu PUBG, podľa všetkého podalo návrh na bankrot a zatvorilo sa."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Výstavná hala na veľtrhu Gamescom"
+coverCredit: "Foto: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-12-05 02:45
 ---

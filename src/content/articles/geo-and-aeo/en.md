@@ -1,6 +1,10 @@
 ---
 title: "GEO and AEO: how can your website appear in AI answers?"
 description: "GEO, AEO and AI Search explained: what can help your website appear in AI answers, what remains uncertain and which SEO myths to ignore."
+cover: "/articles/geo-and-aeo/cover.webp"
+coverAlt: "Hands holding up a smartphone in a crowd"
+coverCredit: "Photo: Cpl. Clayton Filipowicz / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Toys_for_Tots,_President_Obama_visits_Joint_Base_Anacostia-Bolling_141210-M-LX723-009.jpg"
 tags: [geo, aeo, ai-search, seo, ai]
 date: 2026-11-05 08:00
 image: /articles/geo-and-aeo/share.jpg

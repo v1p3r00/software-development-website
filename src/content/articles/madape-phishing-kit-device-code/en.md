@@ -1,6 +1,10 @@
 ---
 title: "MadApe phishing kit takes Microsoft 365 access without a password"
 description: "Group-IB says it abuses device code sign-in to get access and refresh tokens."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, malware]
 date: 2026-11-30 12:15
 ---

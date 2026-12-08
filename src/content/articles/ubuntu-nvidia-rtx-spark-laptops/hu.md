@@ -1,6 +1,10 @@
 ---
 title: "Kísérleti jelleggel fut az Ubuntu az Nvidia RTX Spark Arm-laptopokon"
 description: "A Canonical Ubuntu 26.04-alapú koncepciós képfájlt adott ki, amely még nem éles használatra való, és például az alvó mód sem megbízható."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, linux, disztribúciók, hardver]
 date: 2026-12-01 23:45
 ---

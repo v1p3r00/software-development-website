@@ -1,6 +1,10 @@
 ---
 title: "Intel drží sériovú výrobu 14A na začiatok roka 2028"
 description: "Sériová výroba na tomto procese sa začne v prvom štvrťroku 2028, ako firma avizovala."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Kremíkový wafer s dúhovými odleskami"
+coverCredit: "Foto: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-správy, hardvér, čipy]
 date: 2026-09-16 22:45
 ---

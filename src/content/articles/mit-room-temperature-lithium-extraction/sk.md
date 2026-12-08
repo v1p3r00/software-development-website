@@ -1,6 +1,10 @@
 ---
 title: "MIT rozpúšťa spodumén pri izbovej teplote a získava lítium"
 description: "Metóda nevyžaduje pražiť minerál nad 1000 °C a môže takmer zmenšiť cenu lítia na polovicu."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Rokovacia kabína v biznis parku"
+coverCredit: "Foto: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-správy, inovácie, energetika]
 date: 2026-12-02 21:45
 ---

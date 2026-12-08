@@ -1,6 +1,10 @@
 ---
 title: "FBI vyšetruje Alice Huang pre možné porušenie pravidiel o zahraničných agentoch"
 description: "Úrady preverujú, či bývalá manažérka Megaspeed konala v mene zahraničnej vlády."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Kremíkový wafer s dúhovými odleskami"
+coverCredit: "Foto: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [ai-news, chips]
 date: 2026-12-09 12:00
 ---

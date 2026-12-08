@@ -1,6 +1,10 @@
 ---
 title: "Az FBI figyelmeztet: a hackerek AI-ágensekkel automatizálják a támadásokat"
 description: "A riasztás az ARTEX nyílt forrású, AI-alapú behatolástesztelő eszközt nevezi meg, amelyet októbertől használnak támadásokban."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Munkaasztalok egy hackerkonferencia versenyterében"
+coverCredit: "Fotó: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-hírek, kiberbiztonság]
 date: 2026-12-11 16:00
 ---

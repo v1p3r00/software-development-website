@@ -1,6 +1,10 @@
 ---
 title: "Pirelli Cyber Tire dáva do pneumatík Bluetooth senzory"
 description: "Engadget vyskúšal inteligentnú pneumatiku, na ktorú sú podľa Pirelli vodiči pripravení."
+cover: "/images/library/lib-hw-laptop-2/cover.webp"
+coverAlt: "Notebook otvorený na servis"
+coverCredit: "Foto: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-správy, hardvér, inovácie, autá]
 date: 2026-12-06 05:15
 ---

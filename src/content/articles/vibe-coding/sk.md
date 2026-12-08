@@ -1,6 +1,10 @@
 ---
 title: "Vibe coding: dá sa s AI vytvoriť aplikácia bez programovania?"
 description: "Vibe coding umožňuje tvoriť aplikácie pomocou kódu generovaného AI. Čo funguje pri prototypoch, kde sú riziká a kedy stále potrebujete vývojára."
+cover: "/articles/vibe-coding/cover.webp"
+coverAlt: "Programátor pracuje na kóde v notebooku"
+coverCredit: "Foto: Tirza van Dijk tirzavandijk / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_coding_programs_(Unsplash).jpg"
 tags: [vibe-coding, ai-development, programming, ai-agents, software-development]
 date: 2026-11-04 08:00
 image: /articles/vibe-coding/share-sk.jpg

@@ -1,6 +1,10 @@
 ---
 title: "DarkMe RAT switches from zero-days to plain phishing emails"
 description: "The remote access trojan was earlier tied to a group that targeted traders and crypto users."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, malware]
 date: 2026-09-23 16:45
 ---

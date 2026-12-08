@@ -1,6 +1,10 @@
 ---
 title: "GTA 6 cieli na všetkých konzolách na 30 fps"
 description: "Rockstar nesľubuje režim 60 fps na konzolách a verziu pre PC zatiaľ neohlásil."
+cover: "/images/library/lib-gaming-pc/cover.webp"
+coverAlt: "Herná zostava PC s monitorom, klávesnicou a reproduktormi"
+coverCredit: "Foto: Brian Wong / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg"
 tags: [it-správy, hry]
 date: 2026-11-11 12:45
 ---

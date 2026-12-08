@@ -1,6 +1,10 @@
 ---
 title: "Firefox 159 brings Wayland fixes and a Passwords sidebar"
 description: "The password tool now shows in the sidebar by default."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, open-source, web]
 date: 2026-10-27 03:45
 ---

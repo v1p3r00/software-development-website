@@ -1,6 +1,10 @@
 ---
 title: "Bazzite vydal rýchlu aktualizáciu kvôli Fortnite a Easy Anti-Cheat v2"
 description: "Herná distribúcia zlepšila podporu Linuxovej bety Fortnite."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, hry, distribúcie]
 date: 2026-12-04 15:45
 ---

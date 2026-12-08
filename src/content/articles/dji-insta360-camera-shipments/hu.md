@@ -1,6 +1,10 @@
 ---
 title: "2025-ben több kézi kamerát szállított a DJI, mint a CIPA összes tagja együtt"
 description: "Az IDC szerint a DJI több mint 10 millió kézi kamerát adott el, a CIPA-tagok együtt nagyjából 9,4 millió fényképezőgépet."
+cover: "/images/library/lib-creative-camera-2/cover.webp"
+coverAlt: "Kompakt tükör nélküli fényképezőgép zoomobjektívvel"
+coverCredit: "Fotó: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-G80.jpg"
 tags: [it-hírek, kreatív eszközök, kamerák, üzlet]
 date: 2026-09-30 10:15
 ---

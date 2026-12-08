@@ -1,6 +1,10 @@
 ---
 title: "Appeals court revives Raw Story's AI training lawsuit against OpenAI"
 description: "The Second Circuit found the outlets have standing and sent the case back to a lower court."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Five smartphones side by side"
+coverCredit: "Photo: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-news, media]
 date: 2026-12-12 02:00
 ---

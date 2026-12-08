@@ -1,6 +1,10 @@
 ---
 title: "Bývalý vývojár Microsoftu Dave Plummer vydal správcu úloh TMOG pre Linux"
 description: "Multiplatformová beta beží aj na Windows a macOS."
+cover: "/images/library/lib-linux-stickers/cover.webp"
+coverAlt: "Nálepky a odznaky o Linuxe a slobodnom softvéri na stole"
+coverCredit: "Foto: User:Kowalski7cc / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-správy, linux, aplikácie]
 date: 2026-09-24 01:15
 ---

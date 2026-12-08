@@ -1,6 +1,10 @@
 ---
 title: "Megnyílt a fejlesztés az Ubuntu 27.04 \"Tenacious T-Rex\" előtt"
 description: "Az archívum október 30-án nyílt meg. A béta április 1-jén, a végleges kiadás 2027. április 22-én jön."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, disztribúciók]
 date: 2026-10-30 23:15
 ---

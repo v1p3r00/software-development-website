@@ -1,6 +1,10 @@
 ---
 title: "Banshee music player returns as a Snap"
 description: "Alan Pope packaged Banshee 2.6.2, the last stable release from 2014."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, open-source, audio]
 date: 2026-09-25 19:45
 ---

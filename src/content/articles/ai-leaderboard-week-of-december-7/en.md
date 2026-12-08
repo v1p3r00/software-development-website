@@ -1,6 +1,10 @@
 ---
 title: "AI model leaderboard for the week of 7 December"
 description: "Claude Fable 5.2 leads the Artificial Analysis index. DeepSeek V4.1 Flash has the largest token share on OpenRouter."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Cluster of GPU computing nodes linked by cables"
+coverCredit: "Photo: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-08 14:00
 ---

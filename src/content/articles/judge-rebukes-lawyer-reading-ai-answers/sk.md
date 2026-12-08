@@ -1,6 +1,10 @@
 ---
 title: "Americká sudkyňa pokarhala právnika, ktorý súdu čítal odpovede AI"
 description: "Právnik počas pojednávania písal otázky sudkyne do telefónu a nahlas čítal odpovede AI."
+cover: "/images/library/lib-regulation-court/cover.webp"
+coverAlt: "Pojednávacia sieň Európskeho súdu pre ľudské práva"
+coverCredit: "Foto: Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
+coverSource: "https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG"
 tags: [ai-news, regulation]
 date: 2026-12-21 20:00
 ---

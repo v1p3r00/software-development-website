@@ -1,6 +1,10 @@
 ---
 title: "Creality uviedol viacfarebnú tlačiareň SparkX i8 na Indiegogo"
 description: "Prví podporovatelia zaplatia 309 dolárov namiesto cenníkových 399."
+cover: "/images/library/lib-3dp-prints/cover.webp"
+coverAlt: "Postavička mačky vytlačená z dvoch farieb filamentu"
+coverCredit: "Foto: Sumanbargavr / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3d_printed_Cat.jpg"
 tags: [it-správy, maker, 3D tlač]
 date: 2026-09-22 16:15
 ---

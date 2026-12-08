@@ -1,6 +1,10 @@
 ---
 title: "A választás napján az amerikai Claude-beszélgetések kb. 10 százaléka szólt politikáról"
 description: "Az Anthropic rekordhasználatot mért a 2026-os félidős választáskor, a választási visszaélés rendkívül ritka volt."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Egyterű iroda, emberek az asztaluknál"
+coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-hírek, munka]
 date: 2026-12-11 04:00
 ---

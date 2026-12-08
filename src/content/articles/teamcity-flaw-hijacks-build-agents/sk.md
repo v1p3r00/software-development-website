@@ -1,6 +1,10 @@
 ---
 title: "Chybu v JetBrains TeamCity zneužili deň po zverejnení"
 description: "CVE-2026-136858 umožňuje útočníkovi vydávať sa za build agenta a zachytiť jeho buildy."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-správy, bezpečnosť, DevOps]
 date: 2026-12-04 16:45
 ---

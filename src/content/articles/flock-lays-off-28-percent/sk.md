@@ -1,6 +1,10 @@
 ---
 title: "Firma Flock s kamerami na čítanie ŠPZ prepustí 28 percent ľudí"
 description: "Interný e-mail šéfa Garretta Langleyho označuje tento rok za najťažší v histórii firmy."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Pracovník pri stole v tichej kancelárii"
+coverCredit: "Foto: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [it-správy, biznis, súkromie]
 date: 2026-12-02 20:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Bloodborne PC Remaster Mod 1.13 zlepšuje osvetlenie"
 description: "Módder fromsoftserve upravil osvetlenie hráča a lesklé povrchy na aktualizovaných mapách."
+cover: "/images/library/lib-gaming-pc-2/cover.webp"
+coverAlt: "Herné PC so svietiacimi komponentmi za skleneným bokom"
+coverCredit: "Foto: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2496-HDR_RAW-Export.png"
 tags: [it-správy, hry, modding]
 date: 2026-10-29 20:15
 ---

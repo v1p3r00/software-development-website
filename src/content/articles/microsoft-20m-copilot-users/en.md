@@ -1,6 +1,10 @@
 ---
 title: "Microsoft reports over 20 million paid Copilot users"
 description: "The figure came with the company's quarterly results."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Aisle between server racks in a data center"
+coverCredit: "Photo: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [it-news, ai, big-tech]
 date: 2026-04-30 02:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "TV Time končí 15. júla"
 description: "Materská firma Whip Media sa presúva k firemným AI produktom."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Päť smartfónov vedľa seba"
+coverCredit: "Foto: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [it-správy, aplikácie]
 date: 2026-07-02 18:15
 ---

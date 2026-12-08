@@ -1,6 +1,10 @@
 ---
 title: "Feltűnt a boltokban az Acer Veriton RA110 mini PC, akár 128 GB RAM-mal"
 description: "Több konfigurációban listázzák, az árak között nagy a különbség."
+cover: "/images/library/lib-hw-minipc/cover.webp"
+coverAlt: "Egy kézben elférő mini PC"
+coverCredit: "Fotó: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:ZOTC_ZBOX_mini-PC_-_In_Hand_(5763974959).jpg"
 tags: [it-hírek, hardver, mini PC]
 date: 2026-12-07 09:15
 ---

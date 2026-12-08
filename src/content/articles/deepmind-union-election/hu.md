@@ -1,6 +1,10 @@
 ---
 title: "Szakszervezeti szavazás a Google DeepMind londoni irodájában"
 description: "A szavazás nyomán 1200 dolgozó kollektív tárgyalást kezdhet a katonai célú AI-munkáról."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Irodai dolgozó az asztalánál egy csendes irodában"
+coverCredit: "Fotó: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [ai-hírek, munka]
 date: 2026-12-16 00:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Kiszivárogtak az HMD XR30 strapabíró telefon adatai"
 description: "120 Hz-es kijelzője, Gorilla Glass Armor 2 üvege, Snapdragon chipje és vezeték nélküli töltése lehet."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Háttérvilágítású laptop-billentyűzet"
+coverCredit: "Fotó: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-hírek, hardver, kütyük, mobil]
 date: 2026-12-07 13:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Creality warns of a first-half loss after its Hong Kong IPO"
 description: "It expects a loss of RMB 53 to 63 million, against a RMB 107 million profit a year earlier."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Desktop 3D printer in a library makerspace"
+coverCredit: "Photo: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-news, maker, 3d-printing, business]
 date: 2026-08-21 21:15
 ---

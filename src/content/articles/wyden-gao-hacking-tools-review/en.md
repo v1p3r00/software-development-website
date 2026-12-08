@@ -1,6 +1,10 @@
 ---
 title: "Senator Wyden asks for a review of federal hacking tool use"
 description: "The request covers spyware use by the FBI, DEA, ICE's HSI and the Secret Service."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "CCTV cameras on the edge of a roof"
+coverCredit: "Photo: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-news, security, government, privacy]
 date: 2026-08-21 16:15
 ---

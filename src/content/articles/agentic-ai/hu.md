@@ -1,6 +1,10 @@
 ---
 title: "Agentic AI: hogyan működik egy AI, amely önállóan tervezi meg a feladat végrehajtását?"
 description: "Hogyan tervez, használ eszközöket, tanul a visszajelzésből és kér emberi segítséget egy agentic AI rendszer?"
+cover: "/articles/agentic-ai/cover.webp"
+coverAlt: "Ipari robotok árut válogatnak egy gyártósoron"
+coverCredit: "Fotó: KUKA Roboter GmbH, Bachmann / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg"
 tags: [agentic-ai, ai-agent, automatizáció, ai, üzlet]
 date: 2026-10-27 08:00
 image: /articles/agentic-ai/share-hu.jpg

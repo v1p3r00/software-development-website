@@ -1,6 +1,10 @@
 ---
 title: "A Georgia city manager used ChatGPT to draft a data centre ordinance"
 description: "The council adopted an ordinance that referred to zoning districts the city does not have."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "Berlaymont building, seat of the European Commission"
+coverCredit: "Photo: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-19 00:00
 ---

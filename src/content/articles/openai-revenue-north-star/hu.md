@@ -1,6 +1,10 @@
 ---
 title: "Az OpenAI-nál a bevétel lesz a fő mutató egy esetleges tőzsdei bevezetés előtt"
 description: "Greg Brockman belső levele szerint a heti felhasználószám helyett a bevétel lesz a legfontosabb szám."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "A New York-i tőzsde épülete a Wall Streeten"
+coverCredit: "Fotó: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-11 20:00
 ---

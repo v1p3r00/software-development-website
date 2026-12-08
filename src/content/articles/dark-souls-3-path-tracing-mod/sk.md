@@ -1,6 +1,10 @@
 ---
 title: "Mód s path tracingom pre Dark Souls 3 beží s DLSS 5"
 description: "Modder Ganaboy zverejnil video najnovšej beta verzie."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Dva monitory, klávesnica a myš na stole v hernej izbe"
+coverCredit: "Foto: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-správy, hry, modding, grafika]
 date: 2026-09-21 15:15
 ---

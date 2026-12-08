@@ -1,6 +1,10 @@
 ---
 title: "Linuxos asztali alkalmazást kapott az Obscura VPN"
 description: "A forgalom az Obscurán lép be, és a Mullvadon keresztül távozik."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Fejlesztők laptopokon dolgoznak egy hackathonon"
+coverCredit: "Fotó: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-hírek, linux, adatvédelem, alkalmazások]
 date: 2026-09-22 20:15
 ---

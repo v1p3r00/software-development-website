@@ -1,6 +1,10 @@
 ---
 title: "Megtelt a Gazometro Ostiense a Maker Faire Rome 2026-on"
 description: "Az október 23-i rendezvényen Kolja Kugler berlini művész robotzenekara is fellépett."
+cover: "/images/library/lib-maker-space-2/cover.webp"
+coverAlt: "Forrasztóállomások egy hackerspace-workshopon"
+coverCredit: "Fotó: Dbrgn / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_stations_at_Coredump_Hackerspace.jpg"
 tags: [it-hírek, maker, események]
 date: 2026-10-29 17:45
 ---

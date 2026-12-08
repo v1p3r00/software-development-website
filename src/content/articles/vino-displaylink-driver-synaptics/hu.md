@@ -1,6 +1,10 @@
 ---
 title: "Visszatért a visszafejtett DisplayLink-driver a Synaptics jogi fenyegetése ellenére"
 description: "A Rustban írt Vino driver néhány kódrész eltávolításával újra elérhető. A fejlesztő vitatja a Synaptics szabadalmi igényeit."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Elektronikus áramköri lap közelről"
+coverCredit: "Fotó: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-hírek, biztonság, visszafejtés, linux]
 date: 2026-12-05 23:15
 ---

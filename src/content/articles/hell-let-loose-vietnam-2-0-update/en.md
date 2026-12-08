@@ -1,6 +1,10 @@
 ---
 title: "Hell Let Loose: Vietnam 2.0 adds a Khe Sanh map and new weather"
 description: "The map is based on the 77-day siege of the American base in 1968. Medics can now revive players while dragging them."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Black wireless game controller"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-06 00:15
 ---

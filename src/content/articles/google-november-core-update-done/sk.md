@@ -1,6 +1,10 @@
 ---
 title: "Novembrová core aktualizácia Google skončila, prichádza decembrová"
 description: "Novembrová aktualizácia sa dokončila 24. novembra a Google ohlásil decembrovú."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Ulička medzi serverovými rackmi v dátovom centre"
+coverCredit: "Foto: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-24 16:00
 ---

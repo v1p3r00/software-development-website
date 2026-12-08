@@ -1,6 +1,10 @@
 ---
 title: "Miracle-wm 0.11 adds an overview mode"
 description: "One tap of the action key opens a window picker, and a double tap opens workspaces."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, desktop]
 date: 2026-09-17 19:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A coding assistant runs fully offline on a Raspberry Pi 5"
 description: "Martin Woodward's guide runs qwen2.5-coder 1.5B on an AI HAT+ 2 with an OpenAI-compatible API through LiteLLM."
+cover: "/images/library/lib-maker-raspberry/cover.webp"
+coverAlt: "Raspberry Pi 4 single-board computer"
+coverCredit: "Photo: Laserlicht / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Side.jpg"
 tags: [it-news, maker, electronics, ai]
 date: 2026-11-29 05:15
 ---

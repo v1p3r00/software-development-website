@@ -1,6 +1,10 @@
 ---
 title: "R2M imports Blender scenes into 3ds Max"
 description: "Panoptikon's plugin supports 3ds Max 2021 to 2027 and costs 9 euros a month or 99 euros perpetual."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Engineer working on a 3D model at a computer"
+coverCredit: "Photo: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-news, creative-tools, 3d-graphics, apps]
 date: 2026-12-04 08:15
 ---

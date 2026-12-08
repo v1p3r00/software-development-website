@@ -1,6 +1,10 @@
 ---
 title: "A Final Fantasy Resonance az első HD-2D stílusú Final Fantasy"
 description: "A Brave Exviusra épülő játék október 26-án jön PC-re."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Fekete vezeték nélküli játékvezérlő"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-06-09 23:45
 ---

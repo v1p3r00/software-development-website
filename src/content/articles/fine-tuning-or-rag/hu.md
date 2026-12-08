@@ -1,6 +1,10 @@
 ---
 title: "Fine-tuning: mikor kell saját modellt tanítani, és mikor elég a RAG?"
 description: "Fine-tuning, prompting vagy RAG? Megmutatjuk, mikor melyik megoldás éri meg, milyen adatok kellenek hozzá, és hol jelennek meg a valódi költségek."
+cover: "/articles/fine-tuning-or-rag/cover.webp"
+coverAlt: "Iratdobozokkal teli archívumi polcok"
+coverCredit: "Fotó: Samuel Zeller samuelzeller / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Archive_storage_(Unsplash).jpg"
 tags: [fine-tuning, rag, prompting, ai, llm]
 date: 2026-11-03 08:00
 image: /articles/fine-tuning-or-rag/share-hu.jpg

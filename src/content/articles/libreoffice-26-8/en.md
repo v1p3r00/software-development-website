@@ -1,6 +1,10 @@
 ---
 title: "LibreOffice 26.8 balances justified text across lines"
 description: "Writer's new Paragraph Composer evens out spacing over several lines at once."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, open-source, apps]
 date: 2026-08-26 19:15
 ---

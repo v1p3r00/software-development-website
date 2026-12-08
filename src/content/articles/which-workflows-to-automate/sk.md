@@ -1,6 +1,10 @@
 ---
 title: "Ktoré firemné procesy sa oplatí automatizovať?"
 description: "E-maily, cenové ponuky, fakturácia, reporty a administratíva: ako nájsť procesy, pri ktorých automatizácia naozaj ušetrí čas aj peniaze."
+cover: "/articles/which-workflows-to-automate/cover.webp"
+coverAlt: "Baliaci stroj s dopravníkovým pásom"
+coverCredit: "Foto: dean blackburn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Ramen_Packets_(2023713571).jpg"
 tags: [automation, workflows, efficiency, ai, digitalisation]
 date: 2026-10-09 08:00
 image: /articles/which-workflows-to-automate/share-sk.jpg

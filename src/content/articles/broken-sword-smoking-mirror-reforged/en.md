@@ -1,6 +1,10 @@
 ---
 title: "Broken Sword: The Smoking Mirror Reforged comes out on 21 January"
 description: "The remake of the second Broken Sword adventure has its release date."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Pro game controller seen from the front"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-03 16:15
 ---

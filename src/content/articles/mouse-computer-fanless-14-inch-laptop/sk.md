@@ -1,6 +1,10 @@
 ---
 title: "Mouse Computer uviedol 14-palcový notebook s Windows bez ventilátora"
 description: "Model A4-I5U01SR-C váži 1,27 kg, chladí sa pasívne a pamäť aj úložisko sa dajú vymeniť, až do 32 GB RAM."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Podsvietená klávesnica notebooku"
+coverCredit: "Foto: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-správy, hardvér, notebooky]
 date: 2026-12-07 09:45
 ---

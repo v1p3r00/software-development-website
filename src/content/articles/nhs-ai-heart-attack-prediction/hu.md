@@ -1,6 +1,10 @@
 ---
 title: "Az angol NHS AI-tesztet vezet be, amely tíz évvel előre jelzi a szívroham kockázatát"
 description: "A NICE a CaRi-Heartot ajánlja azoknak, akik mellkasi fájdalom miatt szív-CT-t kapnak."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Modern biokémiai laboratórium"
+coverCredit: "Fotó: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-hírek, tudomány]
 date: 2026-12-16 18:00
 ---

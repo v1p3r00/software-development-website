@@ -1,6 +1,10 @@
 ---
 title: "Sony takes only pre-orders for refurbished PS5s in the US"
 description: "PS5 stock ran out in the US. Over the summer Sony expected enough supply by the end of the year."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "Racing esports players at simulator rigs during a live event"
+coverCredit: "Photo: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-news, gaming, consoles]
 date: 2026-12-04 20:15
 ---

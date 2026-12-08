@@ -1,6 +1,10 @@
 ---
 title: "Quake gets a free expansion, Dawn of the Machine"
 description: "MachineGames and id Software released it at QuakeCon."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Classic 16-bit video game console with controller"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-news, gaming, game-industry, retro]
 date: 2026-08-06 23:45
 ---

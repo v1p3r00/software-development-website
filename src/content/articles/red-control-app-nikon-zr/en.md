@@ -1,6 +1,10 @@
 ---
 title: "RED Control app 4.0.2 adds beta support for the Nikon ZR"
 description: "The camera connects over USB or Wi-Fi. EL Zone support arrives in beta for V-RAPTOR and KOMODO-X."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Pocket cinema camera rigged for filming"
+coverCredit: "Photo: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-news, creative-tools, video-production, cameras]
 date: 2026-12-05 12:15
 ---

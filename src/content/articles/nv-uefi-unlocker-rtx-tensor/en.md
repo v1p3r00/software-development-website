@@ -1,6 +1,10 @@
 ---
 title: "Open-source NV UEFI Unlocker raises AI compute on GeForce RTX cards"
 description: "GitHub user physicsdolphin's tool unlocks Tensor Core throughput on RTX 20, 30 and 40 cards without flashing the VBIOS."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, hardware, graphics, reverse-engineering]
 date: 2026-10-31 17:15
 ---

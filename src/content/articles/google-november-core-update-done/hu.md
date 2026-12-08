@@ -1,6 +1,10 @@
 ---
 title: "Lezárult a Google novemberi core update-je, jön a decemberi"
 description: "A novemberi frissítés november 24-én fejeződött be, a Google előre jelezte a decemberit."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Folyosó szerverszekrények között egy adatközpontban"
+coverCredit: "Fotó: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-24 16:00
 ---

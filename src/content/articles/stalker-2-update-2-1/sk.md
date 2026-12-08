@@ -1,6 +1,10 @@
 ---
 title: "Aktualizácia 2.1 pre STALKER 2 vylepšuje A-Life a opravuje chyby v úlohách"
 description: "Záplata od GSC Game World robí boj spoľahlivejším a pridáva nové možnosti zobrazenia pre NPC postavy."
+cover: "/images/library/lib-gaming-convention/cover.webp"
+coverAlt: "Návštevníci hrajú bojovú hru na veľtrhu Gamescom"
+coverCredit: "Foto: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-10-26 16:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Nový QD-Mini LED monitor od TCL má vstavaný čip na upscaling"
 description: "31,5-palcový Thunderbird 32U8B prepína medzi 4K pri 160 Hz a 1080p pri 320 Hz a režim 1080p doostruje NPU."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Herný monitor zobrazujúci testovací obrazec"
+coverCredit: "Foto: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-správy, hardvér, monitory]
 date: 2026-12-06 13:45
 ---

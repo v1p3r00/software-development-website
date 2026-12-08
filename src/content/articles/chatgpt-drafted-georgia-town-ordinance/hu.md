@@ -1,6 +1,10 @@
 ---
 title: "Egy georgiai város ChatGPT-vel íratta az adatközponti rendeletét"
 description: "A képviselő-testület olyan rendeletet fogadott el, amely nem létező övezetekre hivatkozik."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "A Berlaymont-épület, az Európai Bizottság székhelye"
+coverCredit: "Fotó: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-19 00:00
 ---

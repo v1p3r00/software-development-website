@@ -1,6 +1,10 @@
 ---
 title: "A DeepSeek nyílt forráskódúvá tette a Huawei-chipeken futó motorját"
 description: "A DeepInfer motor a V4.1 Flash modellt futtatja Huawei Ascend chipeken."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Szuperszámítógép-szekrények egy számítóközpontban"
+coverCredit: "Fotó: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-23 14:00
 ---

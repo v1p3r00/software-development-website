@@ -1,6 +1,10 @@
 ---
 title: "An open-source upscaler wants to compete with Nvidia's DLSS"
 description: "The project targets AI upscaling and frame generation, where DLSS is seen as the leader."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, gaming, hardware, open-source]
 date: 2026-12-07 06:45
 ---

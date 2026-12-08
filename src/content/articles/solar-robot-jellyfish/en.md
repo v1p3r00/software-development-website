@@ -1,6 +1,10 @@
 ---
 title: "A solar powered robot jellyfish swims on its own"
 description: "Robert Skinner's robot stores charge in capacitors and fires a cam-driven arm to push upward."
+cover: "/images/library/lib-maker-solder/cover.webp"
+coverAlt: "Electronics workbench with a soldering station"
+coverCredit: "Photo: Windell Oskay from Sunnyvale, CA, USA / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_workbench.jpg"
 tags: [it-news, maker, electronics]
 date: 2026-11-28 15:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Már a 3D-nyomtató-gyártók is szkennereket árulnak"
 description: "A Bambu, a Creality, a Revopoint, a 3DMAKERPRO, az Elegoo és a Shining szkennerei kb. 200 és 10 000 dollár között vannak, sok 700 és 2000 dollár között."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Asztali 3D nyomtató egy könyvtári alkotóműhelyben"
+coverCredit: "Fotó: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, 3D-szkennelés]
 date: 2026-12-07 11:45
 ---

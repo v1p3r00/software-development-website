@@ -1,6 +1,10 @@
 ---
 title: "Linux 7.0-s kernellel érkezik a Linux Mint 22.3 HWE telepítője"
 description: "A frissített lemezkép az újabb hardverek miatt alapból a 7.0-s kernelt indítja."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, disztribúciók, kernel]
 date: 2026-08-10 17:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Útočníci prenikli do servera Artifactory organizácie OpenInfra Europe"
 description: "Balíky stiahnuté od 28. augusta do 15. septembra 2026 môžu byť napadnuté."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, open source, malvér]
 date: 2026-09-30 14:15
 ---

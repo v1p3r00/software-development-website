@@ -1,6 +1,10 @@
 ---
 title: "PC trailer na Call of Duty: Modern Warfare 4 ukazuje viac ako 800 nastavení"
 description: "Video od Activisionu potvrdzuje aj podporu ray tracingu na PC."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-09-30 13:15
 ---

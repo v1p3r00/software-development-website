@@ -1,6 +1,10 @@
 ---
 title: "Protokol A2A: ako spolu komunikujú AI agenti?"
 description: "Ako A2A umožňuje AI agentom navzájom sa nájsť, delegovať úlohy a spolupracovať – a v čom sa v multiagentových systémoch líši od MCP."
+cover: "/articles/a2a-protocol/cover.webp"
+coverAlt: "Telefónne operátorky spájajú hovory na ústredni"
+coverCredit: "Foto: David Bedard / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:JBER_telephone_operators_connect_calls,_people_120124-A-ZY202-001.jpg"
 tags: [a2a, ai-agent, multi-agent, mcp, automation]
 date: 2026-10-30 08:00
 image: /articles/a2a-protocol/share-sk.jpg

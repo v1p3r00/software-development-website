@@ -1,6 +1,10 @@
 ---
 title: "Spotify passes 300 million paying subscribers"
 description: "Subscribers grew 9 percent in the second quarter despite price rises."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Office worker at a desk in a quiet office"
+coverCredit: "Photo: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [it-news, business, audio]
 date: 2026-08-04 17:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "First Linux patch appears for Intel Wildcat Lake R"
 description: "Rumours point to a Wildcat Lake refresh in 2027 on Intel's 18A-P process."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Silicon wafer with rainbow reflections"
+coverCredit: "Photo: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-news, hardware, chips, linux]
 date: 2026-12-06 22:15
 ---

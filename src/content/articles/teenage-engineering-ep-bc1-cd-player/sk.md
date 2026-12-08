@@ -1,6 +1,10 @@
 ---
 title: "Teenage Engineering vyrobil svoj prvý CD prehrávač"
 description: "EP/BC-1 nechá disk na očiach a ovláda sa prvkami ako mixážny pult."
+cover: "/images/library/lib-hw-laptop-2/cover.webp"
+coverAlt: "Notebook otvorený na servis"
+coverCredit: "Foto: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-správy, hardvér, gadgety, zvuk]
 date: 2026-12-05 08:45
 ---

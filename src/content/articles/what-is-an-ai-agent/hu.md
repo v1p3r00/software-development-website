@@ -1,6 +1,10 @@
 ---
 title: "AI Agent – Mi az, és miben különbözik egy chatbottól?"
 description: "Az AI agent nem csak válaszol: gondolkodik, eszközöket használ, emlékszik és lépéseket hajt végre egy cél eléréséhez."
+cover: "/articles/what-is-an-ai-agent/cover.webp"
+coverAlt: "Kis humanoid robot egy szobában"
+coverCredit: "Fotó: Kartverket / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:UBTECH_Alpha_1PRO_Humanoid_Robot_-_hack4no_2016.jpg"
 tags: [ai-agent, chatbot, ai, automatizáció, üzlet]
 date: 2026-10-26 08:00
 image: /articles/what-is-an-ai-agent/share-hu.jpg

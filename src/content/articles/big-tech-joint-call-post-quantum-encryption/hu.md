@@ -1,6 +1,10 @@
 ---
 title: "A nagy techcégek közösen sürgetik a poszt-kvantum titkosítást"
 description: "Kilenc cég, köztük az OpenAI, az Anthropic, a Google, az Apple és a Microsoft állt ki az amerikai kormány felhívása mellett."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Lakat és lánc egy régi ajtón"
+coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [ai-hírek, titkosítás]
 date: 2026-12-13 08:00
 ---

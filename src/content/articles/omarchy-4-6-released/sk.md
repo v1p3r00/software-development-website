@@ -1,6 +1,10 @@
 ---
 title: "Omarchy 4.6 pridáva viac lokálnej AI a herných úprav"
 description: "Distribúcia postavená na Arch Linuxe prináša aj nové aplikácie."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, distribúcie]
 date: 2026-12-05 20:15
 ---

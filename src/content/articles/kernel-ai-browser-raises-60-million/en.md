@@ -1,6 +1,10 @@
 ---
 title: "AI browser startup Kernel raises 60 million dollars"
 description: "Kernel runs cloud browsers for AI agents. Lightspeed led the round."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Meeting pod in a business park"
+coverCredit: "Photo: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-news, business]
 date: 2026-12-22 18:00
 ---

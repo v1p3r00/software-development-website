@@ -1,6 +1,10 @@
 ---
 title: "Közel 20 százalékkal marad el az OpenAI a negyedik negyedéves bevételi céltól"
 description: "Az éves szintre vetített bevétel kb. 50 milliárd dollár volt, az AI-részvények tőzsdenyitás előtt estek."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Egyterű iroda, emberek az asztaluknál"
+coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-10 20:00
 ---

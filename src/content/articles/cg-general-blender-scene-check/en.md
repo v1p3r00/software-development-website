@@ -1,6 +1,10 @@
 ---
 title: "CG General checks Blender scenes for problems before rendering"
 description: "The add-on reports fixes but changes nothing on its own."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Engineer working on a 3D model at a computer"
+coverCredit: "Photo: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-news, creative-tools, 3d-graphics, blender]
 date: 2026-12-06 19:15
 ---

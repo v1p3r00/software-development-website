@@ -1,6 +1,10 @@
 ---
 title: "Microsoft: a gyorsabb AI-feladatvégzés nem mindig növeli a termelékenységet"
 description: "A feladatokon megspórolt idő az ellenőrzésen és az átdolgozáson elveszhet."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Irodai dolgozó az asztalánál egy csendes irodában"
+coverCredit: "Fotó: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [ai-hírek, munka]
 date: 2026-12-14 04:00
 ---

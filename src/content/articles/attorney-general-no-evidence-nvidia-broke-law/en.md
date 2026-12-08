@@ -1,6 +1,10 @@
 ---
 title: "US Attorney General says he has seen no evidence Nvidia broke the law"
 description: "Todd Blanche called Nvidia a good corporate citizen and said he has no information that anyone there committed a crime."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-08 12:00
 ---

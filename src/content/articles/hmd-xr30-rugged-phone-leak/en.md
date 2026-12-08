@@ -1,6 +1,10 @@
 ---
 title: "HMD XR30 rugged phone specs leak"
 description: "It is said to have a 120 Hz display, Gorilla Glass Armor 2, a Snapdragon chip and wireless charging."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Backlit laptop keyboard"
+coverCredit: "Photo: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-news, hardware, gadgets, mobile]
 date: 2026-12-07 13:15
 ---

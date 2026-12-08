@@ -1,6 +1,10 @@
 ---
 title: "Microsoft: rýchlejšia práca s AI nemusí zvýšiť produktivitu"
 description: "Čas ušetrený na úlohách sa môže stratiť pri kontrole a prerábaní."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Pracovník pri stole v tichej kancelárii"
+coverCredit: "Foto: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [ai-news, work]
 date: 2026-12-14 04:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Multi-Agent Systems: miért lehet jobb több AI-agent, mint egyetlen szuper-agent?"
 description: "Több AI-agent vagy egyetlen? Megmutatjuk a specializált agentek, delegálás és orchestráció előnyeit, költségeit és tipikus hibáit."
+cover: "/articles/multi-agent-systems/cover.webp"
+coverAlt: "Szakácsok dolgoznak egymás mellett egy étterem konyhájában"
+coverCredit: "Fotó: Alex Proimos from Sydney, Australia / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Chefs_in_the_Kitchen_(6948413018).jpg"
 tags: [multi-agent, ai-agent, orchestration, ai, mcp]
 date: 2026-10-31 08:00
 image: /articles/multi-agent-systems/share-hu.jpg

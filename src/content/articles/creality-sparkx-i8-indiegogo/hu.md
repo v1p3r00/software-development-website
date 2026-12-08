@@ -1,6 +1,10 @@
 ---
 title: "Indiegogón indította SparkX i8 többszínű nyomtatóját a Creality"
 description: "A korai támogatók 309 dollárt fizetnek a 399 dolláros listaár helyett."
+cover: "/images/library/lib-3dp-prints/cover.webp"
+coverAlt: "Kétszínű filamentből nyomtatott macskafigura"
+coverCredit: "Fotó: Sumanbargavr / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3d_printed_Cat.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-09-22 16:15
 ---

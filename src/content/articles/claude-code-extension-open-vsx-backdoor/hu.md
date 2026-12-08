@@ -1,6 +1,10 @@
 ---
 title: "SSH hátsó kaput telepített egy megmérgezett Claude Code-bővítmény a Cursorban"
 description: "A módosított 2.1.312-es és 2.1.313-as verzió október 29-én nagyjából 11 órán át volt elérhető a Cursor bővítménypiacán."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-hírek, biztonság, kártevők, fejlesztés]
 date: 2026-10-30 13:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Simpler puts Blender's Cycles renderer behind a simple interface"
 description: "The free GPL app for Windows runs Blender 5.2 for photoreal stills of buildings, interiors and landscapes."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Engineer working on a 3D model at a computer"
+coverCredit: "Photo: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-news, creative-tools, 3d-graphics, open-source]
 date: 2026-12-07 01:15
 ---

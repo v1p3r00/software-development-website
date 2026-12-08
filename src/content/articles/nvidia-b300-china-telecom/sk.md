@@ -1,6 +1,10 @@
 ---
 title: "Bezpečnostná firma našla GPU Nvidia B300 v sieti China Telecom"
 description: "Podľa firmy Lava tam napriek americkým exportným obmedzeniam beží 32 čipov Blackwell Ultra."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hardvér, čipy, regulácia]
 date: 2026-10-23 23:15
 ---

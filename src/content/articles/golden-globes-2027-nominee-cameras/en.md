@@ -1,6 +1,10 @@
 ---
 title: "Four of twelve Golden Globe best picture nominees were shot on film"
 description: "Six used ARRI digital cameras and one a RED. The Odyssey leads with nine nominations."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digital cinema camera with a lens"
+coverCredit: "Photo: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-news, creative-tools, video-production, cameras]
 date: 2026-12-06 03:15
 ---

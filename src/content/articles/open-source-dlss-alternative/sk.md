@@ -1,6 +1,10 @@
 ---
 title: "Open-source upscaler chce konkurovať Nvidia DLSS"
 description: "Projekt mieri na AI upscaling a generovanie snímok, kde je DLSS považované za lídra."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hry, hardvér, open source]
 date: 2026-12-07 06:45
 ---

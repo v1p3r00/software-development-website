@@ -1,6 +1,10 @@
 ---
 title: "Objavil sa prvý linuxový patch pre Intel Wildcat Lake R"
 description: "Podľa fám príde v roku 2027 refresh Wildcat Lake na procese Intel 18A-P."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Kremíkový wafer s dúhovými odleskami"
+coverCredit: "Foto: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-správy, hardvér, čipy, linux]
 date: 2026-12-06 22:15
 ---

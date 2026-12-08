@@ -1,6 +1,10 @@
 ---
 title: "TeraWulf chystá dlhopisy za 5 miliárd dolárov na dátové centrum Anthropicu v Kentucky"
 description: "Dlhopisy majú financovať tri budovy prenajaté Anthropicu."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rady serverov v univerzitnom dátovom centre"
+coverCredit: "Foto: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-11 06:00
 ---

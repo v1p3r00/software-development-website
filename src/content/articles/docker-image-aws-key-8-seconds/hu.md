@@ -1,6 +1,10 @@
 ---
 title: "Kevesebb mint 8 másodperc alatt használták ki a botok egy Docker-képbe szivárgott AWS-kulcsot"
 description: "A Stony Brook kutatói 300 csalikép-fájlt tettek nyilvános tárolókba a méréshez."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-hírek, biztonság, DevOps]
 date: 2026-11-25 13:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Televízor Hisense sleduje, čo pozeráte, aj s vypnutými reklamami"
 description: "Rozbor britského modelu 55U65QEVS s VIDAA U09.60 ukázal, že posiela odtlačky obsahu reklamnej firme."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Bezpečnostná kamera na stĺpe"
+coverCredit: "Foto: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-správy, bezpečnosť, súkromie]
 date: 2026-12-05 21:45
 ---

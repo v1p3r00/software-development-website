@@ -1,6 +1,10 @@
 ---
 title: "Szülők perelik a Google-t, hogy vegye ki a Geminit az iskolákból"
 description: "A szövetségi csoportos per a Gemini eltávolítását kéri a Google oktatási termékeiből."
+cover: "/images/library/lib-regulation-eu-2/cover.webp"
+coverAlt: "Az Európai Bizottság brüsszeli székháza"
+coverCredit: "Fotó: EmDee / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-22 06:00
 ---

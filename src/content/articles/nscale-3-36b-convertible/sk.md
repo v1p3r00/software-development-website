@@ -1,6 +1,10 @@
 ---
 title: "Britská cloudová firma Nscale získala pred IPO v USA 3,36 miliardy dolárov"
 description: "Medzi investormi sú Third Point a Nvidia a peniaze pôjdu na dátové centrá pre AI."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Ulička medzi serverovými rackmi v dátovom centre"
+coverCredit: "Foto: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [it-správy, dátové centrá, biznis]
 date: 2026-09-25 21:45
 ---

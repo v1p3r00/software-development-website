@@ -1,6 +1,10 @@
 ---
 title: "Reasoning modely: čo znamená, že AI „premýšľa“?"
 description: "Reasoning modely venujú náročným problémom viac výpočtového výkonu. Čo to znamená, koľko to stojí a kedy to firma naozaj potrebuje."
+cover: "/articles/reasoning-models/cover.webp"
+coverAlt: "Starší muž premýšľa nad šachovým ťahom"
+coverCredit: "Foto: Jorge Royan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Paris_-_Playing_chess_at_the_Jardins_du_Luxembourg_-_2966.jpg"
 tags: [ai, reasoning, llm, inference, automation]
 date: 2026-10-21 08:00
 image: /articles/reasoning-models/share-sk.jpg

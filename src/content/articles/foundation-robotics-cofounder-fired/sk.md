@@ -1,6 +1,10 @@
 ---
 title: "Startup Foundation prepustil spoluzakladateľa pre pôžičku"
 description: "Mike LeBlanc podal žalobu za neoprávnené prepustenie kvôli firemnej pôžičke 4,6 milióna dolárov."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Pracovník pri stole v tichej kancelárii"
+coverCredit: "Foto: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [ai-news, business]
 date: 2026-12-16 14:00
 ---

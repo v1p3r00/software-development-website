@@ -1,6 +1,10 @@
 ---
 title: "Developer connects Claude to a 100-dollar drone"
 description: "Oleksandr Gorpynich asked Claude to fly the drone and find a picture on a wall."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-11 10:00
 ---

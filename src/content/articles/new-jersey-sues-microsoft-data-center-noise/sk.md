@@ -1,6 +1,10 @@
 ---
 title: "Obyvatelia New Jersey žalujú Microsoft pre hluk z dátového centra"
 description: "Žaloba sa týka Microsoftu a Nebiusu a dátového centra vo Vinelande."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rady serverov v univerzitnom dátovom centre"
+coverCredit: "Foto: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-13 06:00
 ---

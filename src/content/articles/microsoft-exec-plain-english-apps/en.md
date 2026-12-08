@@ -1,6 +1,10 @@
 ---
 title: "Microsoft executive: writing code is going the way of assembly"
 description: "Charles Lamanna expects developers to describe apps in plain English. He also recommended Claude Code."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-23 06:00
 ---

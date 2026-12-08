@@ -1,6 +1,10 @@
 ---
 title: "Gigabyte uviedol 1 600 W zdroj Titanium v 160 mm skrinke"
 description: "Modulárny AORUS P1600W podporuje PCIe 5.1."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Zbierka historických procesorov"
+coverCredit: "Foto: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-správy, hardvér, PC komponenty]
 date: 2026-08-06 15:45
 ---

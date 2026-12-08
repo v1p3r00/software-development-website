@@ -1,6 +1,10 @@
 ---
 title: "Megemelte a modokhoz használható archívumok számát a Fallout 4 frissítése"
 description: "A BA2-korlát 256-ról 1024-re nő, így nagyobb modgyűjtemények is futhatnak."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Két monitor, billentyűzet és egér egy gamer szoba asztalán"
+coverCredit: "Fotó: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-hírek, játékok, modding]
 date: 2026-08-19 00:45
 ---

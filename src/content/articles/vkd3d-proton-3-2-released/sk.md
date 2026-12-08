@@ -1,6 +1,10 @@
 ---
 title: "VKD3D-Proton 3.2 prerába preklad DXIL na SPIR-V, viac nových hier pôjde hneď"
 description: "Vrstva Direct3D 12 pod Protonom od Valve dostala veľkú úpravu prekladu shaderov."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, hry, open source]
 date: 2026-12-05 01:15
 ---

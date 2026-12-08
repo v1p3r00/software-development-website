@@ -1,6 +1,10 @@
 ---
 title: "Tales of Eternia Remastered vyjde na PC 16. októbra"
 description: "Bandai Namco prerába hru z PSP."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasická 16-bitová herná konzola s ovládačom"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-správy, hry, herný priemysel, retro]
 date: 2026-06-09 23:15
 ---

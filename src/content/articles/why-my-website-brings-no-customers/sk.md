@@ -1,6 +1,10 @@
 ---
 title: "Prečo mi web neprináša zákazníkov? 10 častých chýb"
 description: "10 častých chýb webu, ktoré vás môžu stáť zákazníkov – od slabého SEO a pomalých stránok po vágny obsah, mobilný UX a chýbajúce meranie."
+cover: "/articles/why-my-website-brings-no-customers/cover.webp"
+coverAlt: "Prázdny obchodný priestor bez zákazníkov"
+coverCredit: "Foto: Quam LAiwoldz / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:HK_SYP_%E8%A5%BF%E7%92%B0_Sai_Ying_Pun_%E7%9A%87%E5%90%8E%E5%A4%A7%E9%81%93%E8%A5%BF_Queen%27s_Road_West_May_2019_SSG_03_empty_shop_interior_Kai_Bo.jpg"
 tags: [website, seo, ux, conversion, marketing]
 date: 2026-10-02 08:00
 image: /articles/why-my-website-brings-no-customers/share-sk.jpg

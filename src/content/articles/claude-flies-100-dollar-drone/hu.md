@@ -1,6 +1,10 @@
 ---
 title: "Egy fejlesztő 100 dolláros drónra kötötte a Claude-ot"
 description: "Oleksandr Gorpynich azt kérte a Claude-tól, hogy a drónnal keressen meg egy képet a falon."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programkód egy számítógép-monitoron"
+coverCredit: "Fotó: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-11 10:00
 ---

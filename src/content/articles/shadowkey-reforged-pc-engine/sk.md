@@ -1,6 +1,10 @@
 ---
 title: "Fanúšikovia priniesli Elder Scrolls: Shadowkey z N-Gage na PC"
 description: "Shadowkey Reforged spúšťa hru pre Nokia N-Gage z roku 2004 na novom engine."
+cover: "/images/library/lib-gaming-arcade/cover.webp"
+coverAlt: "Rad arkádových automatov v hernej sále"
+coverCredit: "Foto: Arcade Perfect / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Retrovolt_Arcade_2017_-_Arcade_Machines_1.jpg"
 tags: [it-správy, hry, modding, retro]
 date: 2026-11-11 21:45
 ---

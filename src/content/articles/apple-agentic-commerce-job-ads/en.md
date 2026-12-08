@@ -1,6 +1,10 @@
 ---
 title: "Apple job ads show it wants to sell products through AI agents"
 description: "The listings suggest Apple is preparing to sell hardware through chatbots and agents."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Cluster of GPU computing nodes linked by cables"
+coverCredit: "Photo: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-24 10:00
 ---

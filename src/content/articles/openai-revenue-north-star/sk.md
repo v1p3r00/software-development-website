@@ -1,6 +1,10 @@
 ---
 title: "OpenAI robí z tržieb hlavnú metriku pred možným vstupom na burzu"
 description: "Podľa interného listu Grega Brockmana nahrádzajú tržby počet týždenných používateľov."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "Budova newyorskej burzy na Wall Street"
+coverCredit: "Foto: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-11 20:00
 ---

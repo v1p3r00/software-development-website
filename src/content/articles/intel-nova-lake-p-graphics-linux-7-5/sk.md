@@ -1,6 +1,10 @@
 ---
 title: "Linux 7.5 predvolene zapne grafiku Intel Nova Lake P"
 description: "Grafika Xe3P už nebude potrebovať voľbu force_probe, podobne ako Nova Lake S od Linuxu 7.3."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Obrazovka notebooku s terminálom, v ktorom beží aktualizácia Linuxu"
+coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux, jadro, hardvér]
 date: 2026-12-04 20:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "DJI v roku 2025 dodal viac ručných kamier ako všetci členovia CIPA spolu"
 description: "IDC napočítalo vyše 10 miliónov ručných kamier DJI oproti asi 9,4 milióna fotoaparátov od členov CIPA."
+cover: "/images/library/lib-creative-camera-2/cover.webp"
+coverAlt: "Kompaktný bezzrkadlový fotoaparát so zoomovým objektívom"
+coverCredit: "Foto: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-G80.jpg"
 tags: [it-správy, kreatívne nástroje, kamery, biznis]
 date: 2026-09-30 10:15
 ---

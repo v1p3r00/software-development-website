@@ -1,6 +1,10 @@
 ---
 title: "2028 elejére tervezi a 14A tömeggyártását az Intel"
 description: "A gyártástechnológia sorozatgyártása 2028 első negyedévében indul, a korábbi előrejelzésnek megfelelően."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Szilíciumszelet szivárványos tükröződéssel"
+coverCredit: "Fotó: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-hírek, hardver, chipek]
 date: 2026-09-16 22:45
 ---

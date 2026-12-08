@@ -1,6 +1,10 @@
 ---
 title: "Lucid Gravity vytvoril rekord v dojazde elektrického SUV"
 description: "Na jedno nabitie prešiel 1002,98 km, čo je Guinnessov rekord sériového elektrického SUV."
+cover: "/images/library/lib-cars-ev-2/cover.webp"
+coverAlt: "Elektromobil sa nabíja v noci"
+coverCredit: "Foto: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electric_car_charging_(9213).jpg"
 tags: [it-správy, autá, inovácie]
 date: 2026-12-07 04:45
 ---

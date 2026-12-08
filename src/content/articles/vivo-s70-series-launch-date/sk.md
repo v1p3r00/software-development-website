@@ -1,6 +1,10 @@
 ---
 title: "Séria Vivo S70 príde v Číne 14. decembra"
 description: "Verzia Flagship Edition má vraj 64 MP periskopický fotoaparát."
+cover: "/images/library/lib-hw-laptop-2/cover.webp"
+coverAlt: "Notebook otvorený na servis"
+coverCredit: "Foto: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-správy, hardvér, gadgety, mobil]
 date: 2026-12-06 17:45
 ---

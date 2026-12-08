@@ -1,6 +1,10 @@
 ---
 title: "Android car head units get botnet malware through built-in updaters"
 description: "Kaspersky says infected units become ad fraud tools and proxy nodes."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, malware, cars]
 date: 2026-08-24 13:15
 ---

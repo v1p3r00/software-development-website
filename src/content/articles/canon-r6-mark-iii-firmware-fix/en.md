@@ -1,6 +1,10 @@
 ---
 title: "Canon firmware fixes an incomplete card recording bug on the R6 Mark III"
 description: "Firmware 1.1.2 for the R6 Mark III and R6 V fixes the bug, and the R50 V gets DM-E10D microphone support."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Pocket cinema camera rigged for filming"
+coverCredit: "Photo: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-news, creative-tools, video-production, cameras]
 date: 2026-12-07 16:15
 ---

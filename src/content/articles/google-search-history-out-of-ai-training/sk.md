@@ -1,6 +1,10 @@
 ---
 title: "Google umožní vylúčiť históriu vyhľadávania z trénovania AI"
 description: "Nové nastavenie ponechá históriu zapnutú, ale budúca aktivita vo Vyhľadávaní, Mapách a Shoppingu nebude trénovať generatívne modely."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Skrine superpočítača vo výpočtovom centre"
+coverCredit: "Foto: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-news, ai-models]
 date: 2026-12-24 14:00
 ---

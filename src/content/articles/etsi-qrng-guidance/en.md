@@ -1,6 +1,10 @@
 ---
 title: "ETSI publishes guidance on quantum random number generators"
 description: "Report TR 104 171 covers device and system weaknesses that can make their output less secure."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, science]
 date: 2026-09-28 07:15
 ---

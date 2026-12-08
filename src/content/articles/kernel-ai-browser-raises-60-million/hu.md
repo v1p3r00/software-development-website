@@ -1,6 +1,10 @@
 ---
 title: "A Kernel AI-böngésző startup 60 millió dollárt gyűjtött"
 description: "A Kernel felhőben futó böngészőket ad AI-ágenseknek. A kört a Lightspeed vezette."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Tárgyalófülke egy irodaparkban"
+coverCredit: "Fotó: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-22 18:00
 ---

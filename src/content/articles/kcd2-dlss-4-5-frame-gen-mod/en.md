@@ -1,6 +1,10 @@
 ---
 title: "Mod adds DLSS 4.5 multi-frame generation to Kingdom Come: Deliverance 2"
 description: "The game shipped with DLSS Super Resolution but no frame generation."
+cover: "/images/library/lib-modding-case/cover.webp"
+coverAlt: "Two case modders building a custom PC at a show"
+coverCredit: "Photo: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
+coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-news, gaming, modding]
 date: 2026-10-30 13:15
 ---

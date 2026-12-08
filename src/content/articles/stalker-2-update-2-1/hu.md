@@ -1,6 +1,10 @@
 ---
 title: "Az S.T.A.L.K.E.R. 2 2.1-es frissítése javítja az A-Life rendszert és a küldetéshibákat"
 description: "A GSC Game World foltja megbízhatóbbá teszi a harcot, és új megjelenítési beállításokat ad a nem játszható karakterekhez."
+cover: "/images/library/lib-gaming-convention/cover.webp"
+coverAlt: "Látogatók verekedős játékot próbálnak a Gamescomon"
+coverCredit: "Fotó: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-10-26 16:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Self-spreading npm malware targets developers"
 description: "19 typosquatted packages steal credentials and spread."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, supply-chain, malware]
 date: 2026-02-24 15:45
 ---

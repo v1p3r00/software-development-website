@@ -1,6 +1,10 @@
 ---
 title: "160 mm-es házban 1600 wattos Titanium tápot adott ki a Gigabyte"
 description: "A moduláris AORUS P1600W PCIe 5.1-et támogat."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Régi processzorok gyűjteménye"
+coverCredit: "Fotó: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-hírek, hardver, PC-alkatrészek]
 date: 2026-08-06 15:45
 ---

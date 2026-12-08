@@ -1,6 +1,10 @@
 ---
 title: "Megjelent a Bambu Lab első 3D-szkennere, az 1699 dolláros S1"
 description: "Mellé jár az ingyenes Bambu Scan alkalmazás."
+cover: "/images/library/lib-3dp-prints/cover.webp"
+coverAlt: "Kétszínű filamentből nyomtatott macskafigura"
+coverCredit: "Fotó: Sumanbargavr / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3d_printed_Cat.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, 3D-szkennelés]
 date: 2026-11-28 13:15
 ---

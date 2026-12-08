@@ -1,6 +1,10 @@
 ---
 title: "3D-nyomtatott titán ütőfelületet kapott a COBRA Golf új drivere"
 description: "Az SVT driver szerepel az USGA megfelelőségi listáján, és januárban kerül boltba. A COBRA-nak már 26 nyomtatott ütőmodellje van."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Egymás mellett dolgozó 3D nyomtatók"
+coverCredit: "Fotó: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-12-06 18:15
 ---

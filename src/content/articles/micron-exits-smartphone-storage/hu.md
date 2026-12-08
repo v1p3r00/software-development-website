@@ -1,6 +1,10 @@
 ---
 title: "A Micron gyakorlatilag kiszáll a telefonos tárolóchipekből"
 description: "A Micron a mobil NAND-gyártást adatközponti SSD-kre állítja át, telefonmemóriát továbbra is gyárt."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Mintázott szilíciumszelet közelről"
+coverCredit: "Fotó: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-14 10:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Aries Global gets 500 million dollars to buy and improve software firms with AI"
 description: "General Catalyst provided the non-dilutive funding to the UK company."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, business]
 date: 2026-12-21 12:00
 ---

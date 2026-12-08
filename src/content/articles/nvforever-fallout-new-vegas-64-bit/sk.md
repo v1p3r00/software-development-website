@@ -1,6 +1,10 @@
 ---
 title: "NVForever prenáša Fallout: New Vegas na 64-bitový engine"
 description: "Tím módderov pracoval na porte niekoľko mesiacov a vydal novú verziu."
+cover: "/images/library/lib-modding-case/cover.webp"
+coverAlt: "Dvaja moderi stavajú vlastnú skriňu PC na výstave"
+coverCredit: "Foto: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
+coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-správy, hry, modding]
 date: 2026-12-07 15:15
 ---

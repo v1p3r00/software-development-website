@@ -1,6 +1,10 @@
 ---
 title: "Indiai IT-szakszervezet védelmet kér az AI miatti elbocsátások ellen"
 description: "A NITES olyan nemzeti szabályozást kér, amely előírja az AI miatti leépítések bejelentését és a végkielégítést."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Egyterű iroda, emberek az asztaluknál"
+coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-hírek, munka]
 date: 2026-12-15 02:00
 ---

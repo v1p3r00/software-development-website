@@ -1,6 +1,10 @@
 ---
 title: "Google commits 17 billion dollars to a Georgia data centre campus"
 description: "The campus will be built in Columbia County, Georgia."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rows of servers in a university data center"
+coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-09 06:00
 ---

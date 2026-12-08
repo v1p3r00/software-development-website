@@ -1,6 +1,10 @@
 ---
 title: "Tesla Semi heads for volume production"
 description: "The electric truck has a 500-mile range, and Tesla plans to build 50,000 a year."
+cover: "/images/library/lib-cars-ev-2/cover.webp"
+coverAlt: "Electric car charging at night"
+coverCredit: "Photo: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electric_car_charging_(9213).jpg"
 tags: [it-news, cars]
 date: 2026-09-25 18:45
 ---

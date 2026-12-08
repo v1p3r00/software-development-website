@@ -1,6 +1,10 @@
 ---
 title: "Második évadot kap a Dispatch"
 description: "Az AdHoc Studio megerősítette a második évadot, amely még a fejlesztés korai szakaszában tart."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Fekete vezeték nélküli játékvezérlő"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-hírek, játékok]
 date: 2026-12-04 14:45
 ---

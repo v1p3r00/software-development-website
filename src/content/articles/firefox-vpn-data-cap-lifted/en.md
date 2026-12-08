@@ -1,6 +1,10 @@
 ---
 title: "Firefox's free VPN drops its 50 GB cap until 31 January"
 description: "Mozilla lifted the monthly data limit from 10 November."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, open-source, privacy]
 date: 2026-11-12 19:15
 ---

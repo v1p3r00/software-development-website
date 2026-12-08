@@ -1,6 +1,10 @@
 ---
 title: "Új játékmenet-előzetest kapott a DERELIKT"
 description: "A Visuwyg és a Hyperstrange PS1-stílusú lövöldözős játéka a Szaturnusz körüli pályán játszódik."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasszikus 16 bites játékkonzol vezérlővel"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-hírek, játékok, játékipar, retró]
 date: 2026-08-07 00:15
 ---

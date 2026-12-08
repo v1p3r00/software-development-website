@@ -1,6 +1,10 @@
 ---
 title: "Prompt engineering: ako dať AI pokyny, ktorým naozaj porozumie"
 description: "Dobrý výstup AI začína dobrými pokynmi. Ako využiť kontext, roly, obmedzenia, príklady a štruktúrovaný výstup na spoľahlivejšie výsledky."
+cover: "/articles/prompt-engineering/cover.webp"
+coverAlt: "Ruky píšu na podsvietenej klávesnici v tme"
+coverCredit: "Foto: Colin / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg"
 tags: [prompt-engineering, prompting, ai, llm, artificial-intelligence]
 date: 2026-11-01 08:00
 image: /articles/prompt-engineering/share-sk.jpg

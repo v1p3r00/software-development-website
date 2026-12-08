@@ -1,6 +1,10 @@
 ---
 title: "Reliance's Jio and Accenture form a 480 million dollar enterprise AI venture"
 description: "Each partner invests 240 million dollars in AI tools for company operations."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Meeting pod in a business park"
+coverCredit: "Photo: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-news, business]
 date: 2026-12-18 14:00
 ---

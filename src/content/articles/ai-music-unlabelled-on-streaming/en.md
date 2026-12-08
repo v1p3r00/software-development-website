@@ -1,6 +1,10 @@
 ---
 title: "AI-made music streams unlabelled on major platforms"
 description: "AI-generated songs with millions of plays appeared without AI labels, and labelling was inconsistent."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Five smartphones side by side"
+coverCredit: "Photo: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-news, media]
 date: 2026-12-09 02:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "2027. március 4-én jelenik meg a Cassette Beasts 2002"
 description: "A Raw Fury és a Bytten Studio kitűzte az új szörnygyűjtögetős játék dátumát."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Fekete vezeték nélküli játékvezérlő"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-hírek, játékok]
 date: 2026-12-04 12:15
 ---

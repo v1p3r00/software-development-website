@@ -1,6 +1,10 @@
 ---
 title: "Firefox 156 uses less CPU on large JPEGs"
 description: "It scales images during decoding with libjpeg-turbo and starts the PDF viewer faster."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop screen with a terminal window running a Linux system update"
+coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux, open-source, web]
 date: 2026-09-15 01:15
 ---

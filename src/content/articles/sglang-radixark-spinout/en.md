@@ -1,6 +1,10 @@
 ---
 title: "Open source SGLang project spins out as RadixArk"
 description: "The UC Berkeley inference project is valued at $400 million."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Aisle between server racks in a data center"
+coverCredit: "Photo: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [it-news, ai, open-source]
 date: 2026-01-22 01:45
 ---

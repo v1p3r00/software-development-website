@@ -1,6 +1,10 @@
 ---
 title: "Jelszó nélkül szerez Microsoft 365-hozzáférést a MadApe adathalász készlet"
 description: "A Group-IB szerint az eszközkódos bejelentkezéssel szerez hozzáférési és frissítési tokeneket."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-hírek, biztonság, kártevők]
 date: 2026-11-30 12:15
 ---

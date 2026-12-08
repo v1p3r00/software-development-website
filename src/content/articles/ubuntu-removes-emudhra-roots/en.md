@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu removes two root certificates that vouched for eMudhra"
 description: "The ca-certificates update ships with fixes for the php2shell flaw."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, security]
 date: 2026-10-22 01:45
 ---

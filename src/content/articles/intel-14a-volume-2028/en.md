@@ -1,6 +1,10 @@
 ---
 title: "Intel keeps 14A volume production on track for early 2028"
 description: "Volume output on the node starts in the first quarter of 2028, in line with earlier guidance."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Silicon wafer with rainbow reflections"
+coverCredit: "Photo: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-news, hardware, chips]
 date: 2026-09-16 22:45
 ---

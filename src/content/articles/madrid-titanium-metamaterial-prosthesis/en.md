@@ -1,6 +1,10 @@
 ---
 title: "Madrid hospital implants a printed titanium metamaterial bone"
 description: "Gregorio Marañón hospital fitted the custom prosthesis to a 38-year-old with a tibial sarcoma."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Inside a bioprinting lab that prints models of human tissue"
+coverCredit: "Photo: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-news, maker, 3d-printing, medicine]
 date: 2026-08-22 12:45
 ---

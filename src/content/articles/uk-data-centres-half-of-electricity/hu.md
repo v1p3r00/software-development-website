@@ -1,6 +1,10 @@
 ---
 title: "A 140 tervezett brit adatközpont a 2025-ös áramfogyasztás felét vinné el"
 description: "Ha mind megépül, az adatközpontok a 2025-ös brit áramfogyasztás 51 százalékának megfelelő energiát használnának."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Folyosó szerverszekrények között egy adatközpontban"
+coverCredit: "Fotó: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [ai-hírek, adatközpontok]
 date: 2026-12-10 06:00
 ---

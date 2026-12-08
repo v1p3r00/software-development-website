@@ -1,6 +1,10 @@
 ---
 title: "Amazon now requires approval before sellers list AI toys"
 description: "Testers had found unsafe chatbot conversations in AI-enabled toys."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "Berlaymont building, seat of the European Commission"
+coverCredit: "Photo: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-17 06:00
 ---

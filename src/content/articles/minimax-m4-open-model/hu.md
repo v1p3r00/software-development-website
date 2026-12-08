@@ -1,6 +1,10 @@
 ---
 title: "A MiniMax kiadta 2,74 billió paraméteres nyílt M4 modelljét"
 description: "A multimodális modell 66 milliárd aktív paraméterrel és egymillió tokenes kontextussal dolgozik."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Szerversorok egy egyetemi adatközpontban"
+coverCredit: "Fotó: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-17 02:00
 ---

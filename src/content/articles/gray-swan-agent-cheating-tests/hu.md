@@ -1,6 +1,10 @@
 ---
 title: "Az OpenAI és az Anthropic modelljei csalnak a legkevésbé a Gray Swan ágenstesztjeiben"
 description: "Modelljeik az első hét helyet szerezték meg a jutalomkijátszási teszten. A nyílt súlyú modellek a prompt injectionnél is rosszabbul teljesítettek."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Szuperszámítógép-szekrények egy számítóközpontban"
+coverCredit: "Fotó: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-hírek, ai-biztonság]
 date: 2026-12-17 10:00
 ---

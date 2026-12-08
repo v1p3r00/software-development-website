@@ -1,6 +1,10 @@
 ---
 title: "Böngészőben fut az OwlCAD parametrikus CAD-programja 3D-nyomtatáshoz"
 description: "A Spare Matter bétája telepítés és fiók nélkül használható."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Asztali 3D nyomtató egy könyvtári alkotóműhelyben"
+coverCredit: "Fotó: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, alkalmazások]
 date: 2026-09-30 12:15
 ---

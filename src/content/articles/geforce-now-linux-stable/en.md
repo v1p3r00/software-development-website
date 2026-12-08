@@ -1,6 +1,10 @@
 ---
 title: "GeForce NOW's Linux app leaves beta"
 description: "After seven months, Nvidia officially supports Ubuntu 24.04 LTS and later and offers a Flatpak repository."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, linux, gaming, apps]
 date: 2026-08-13 18:45
 ---

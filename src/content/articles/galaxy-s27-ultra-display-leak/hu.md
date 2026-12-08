@@ -1,6 +1,10 @@
 ---
 title: "3000 nites kijelzőt jósolnak a Galaxy S27 Ultrának"
 description: "A telefon elhagyhatja a 3x-os teleobjektívet, és a 3x-os képeket egy új, 200 MP-es főszenzor kivágásából készítheti."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Háttérvilágítású laptop-billentyűzet"
+coverCredit: "Fotó: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-hírek, hardver, kütyük, mobil]
 date: 2026-12-06 21:15
 ---

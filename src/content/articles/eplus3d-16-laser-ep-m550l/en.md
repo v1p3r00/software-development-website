@@ -1,6 +1,10 @@
 ---
 title: "Eplus3D launches a 16-laser metal printer, the EP-M550L"
 description: "The powder bed fusion system has a 550 by 550 mm build area and automatic powder handling."
+cover: "/images/library/lib-3dp-printer/cover.webp"
+coverAlt: "3D printer at work at a hacker congress"
+coverCredit: "Photo: Leonhard Lenz / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printer_at_35c3_01.jpg"
 tags: [it-news, maker, 3d-printing]
 date: 2026-11-27 09:45
 ---

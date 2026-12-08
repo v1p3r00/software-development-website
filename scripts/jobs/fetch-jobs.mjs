@@ -48,9 +48,9 @@ const IT_TITLE = new RegExp(
   [
     'develop', 'engineer', 'software', 'programm', 'devops', '\\bsre\\b', 'site reliability', 'front[- ]?end', 'back[- ]?end', 'full[- ]?stack',
     '\\bdata\\b', 'machine learning', '\\bml\\b', '\\bai\\b', '\\bllm', '\\bqa\\b', 'quality assurance', 'tester', '\\btest', 'architect',
-    'security', 'cyber', 'cloud', 'android', '\\bios\\b', 'mobile', '\\bweb', 'php', 'java', 'python', 'golang', '\\bgo\\b', '\\.net', 'c\\+\\+', 'c#',
+    'security', 'cyber', 'cloud', 'android', '\\bios\\b', 'mobile', 'web develop', 'webfejleszt', 'php', 'java', 'python', 'golang', '\\bgo\\b', '\\.net', 'c\\+\\+', 'c#',
     'react', 'angular', 'node', 'typescript', 'kotlin', 'swift', 'rust', 'scala', 'sysadmin', 'system administrator', 'network', 'database', '\\bdba\\b',
-    'scrum', 'product owner', '\\bit\\b', '\\bux\\b', 'ui designer', 'game designer', 'embedded', 'firmware', 'sap', 'salesforce', 'analyst', 'kubernetes',
+    'scrum', 'product owner', '\\bit\\b', '\\bux\\b', 'ui designer', 'game designer', 'embedded', 'firmware', 'sap', 'salesforce', '(data|business|system|bi|it) analyst', 'kubernetes', '\\bict\\b', '\\bplc\\b',
     // Hungarian and Slovak
     'fejleszt', 'programoz', 'szoftver', 'tesztel', 'rendszergazda', 'üzemeltet', 'informatik', 'adatbázis', 'adatelemz',
     'vývojár', 'programátor', 'softvér', 'testovač', 'správca', 'informatik', 'analytik',
@@ -58,7 +58,7 @@ const IT_TITLE = new RegExp(
   'i',
 );
 // engineer / analyst jobs outside IT
-const NOT_IT = /business develop|mechanical|electrical engineer|civil engineer|process engineer|manufacturing|production engineer|quality engineer(?!.*software)|chemical|hvac|construction|sales(?! engineer)|account (executive|manager)|recruit|accountant|financial analyst|credit analyst|legal|marketing (manager|specialist)|warehouse|driver|nurse|technician(?!.*it)|gépész|villamos/i;
+const NOT_IT = /business develop|content (operations|writer|manager|specialist)|corporate analyst|mechanical|electrical engineer|civil engineer|process engineer|manufacturing|production engineer|quality engineer(?!.*software)|chemical|hvac|construction|sales(?! engineer)|account (executive|manager)|recruit|accountant|financial analyst|credit analyst|legal|marketing (manager|specialist)|warehouse|driver|nurse|technician(?!.*it)|gépész|villamos/i;
 
 const HU = /hungary|magyarorsz|budapest|debrecen|szeged|pécs|pecs|győr|gyor|miskolc|kecskemét|kecskemet|székesfehérvár|szekesfehervar|veszprém|veszprem|\bhu\b/i;
 const SK = /slovakia|slovensk|bratislava|košice|kosice|žilina|zilina|banská bystrica|banska bystrica|nitra|trnava|prešov|presov|trenčín|trencin|\bsk\b/i;
@@ -76,14 +76,16 @@ function categoryOf(title) {
   const t = title.toLowerCase();
   if (/secur|cyber|pentest|soc\b|biztonság|bezpečnos/.test(t)) return 'security';
   if (/\bqa\b|quality assurance|test|tesztel|testovač/.test(t)) return 'qa';
-  if (/devops|\bsre\b|site reliability|platform|infrastructure|cloud|kubernetes|sysadmin|system admin|network|rendszergazda|üzemeltet|správca/.test(t)) return 'devops';
+  if (/devops|\bsre\b|site reliability|platform|infrastructure|infrastruktúra|cloud|kubernetes|sysadmin|system admin|network|\bict\b|vmware|citrix|sharepoint|support engineer|rendszergazda|üzemeltet|správca/.test(t)) return 'devops';
   if (/data|machine learning|\bml\b|\bai\b|\bllm|analyst|analytics|\bbi\b|adat|analytik/.test(t)) return 'data';
   if (/android|\bios\b|mobile|flutter|react native|swift|kotlin|mobil/.test(t)) return 'mobile';
   if (/full[- ]?stack/.test(t)) return 'fullstack';
   if (/front[- ]?end|react|angular|vue|\bui\b|\bweb\b/.test(t)) return 'frontend';
   if (/back[- ]?end|java|python|golang|\bgo\b|\.net|c#|php|node|ruby|scala|rust|c\+\+|embedded|firmware/.test(t)) return 'backend';
   if (/ux|designer|dizájn/.test(t)) return 'design';
-  if (/product owner|product manager|scrum|project manager|engineering manager|team lead|head of|cto|vp /.test(t)) return 'lead';
+  if (/architect|product owner|product manager|business process owner|scrum|agile coach|project manager|engineering manager|operation manager|team lead|head of|cto|vp /.test(t)) return 'lead';
+  // a developer or engineer job that names no stack
+  if (/develop|engineer|programm|fejleszt|programoz|vývoj|plc/.test(t)) return 'dev';
   return 'other';
 }
 

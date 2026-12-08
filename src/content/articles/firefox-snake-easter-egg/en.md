@@ -1,6 +1,10 @@
 ---
 title: "Firefox hides a Snake game in the address bar"
 description: "A calculation that equals 150 shows a Firefox icon that opens the game."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, open-source, web]
 date: 2026-11-06 06:15
 ---

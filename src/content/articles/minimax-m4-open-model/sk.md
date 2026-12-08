@@ -1,6 +1,10 @@
 ---
 title: "MiniMax vydal M4, otvorený model s 2,74 bilióna parametrov"
 description: "Multimodálny model má 66 miliárd aktívnych parametrov a kontext s miliónom tokenov."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rady serverov v univerzitnom dátovom centre"
+coverCredit: "Foto: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-17 02:00
 ---

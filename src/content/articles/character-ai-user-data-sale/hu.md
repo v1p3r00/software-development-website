@@ -1,6 +1,10 @@
 ---
 title: "A csődbe ment Character.AI 10 millió dollárért adná el a felhasználói adatokat"
 description: "Az eladás 21 millió amerikai fiók adatait érinti. 42 állami főügyész tiltakozik."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "A New York-i tőzsde épülete a Wall Streeten"
+coverCredit: "Fotó: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-22 08:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "FBI zabavila bulletproof hostingového poskytovateľa Virtualine"
 description: "Operácia Omegaline získala doménu virtualine.net s pomocou Nemecka, Holandska a Spojeného kráľovstva."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, malvér]
 date: 2026-10-28 13:45
 ---

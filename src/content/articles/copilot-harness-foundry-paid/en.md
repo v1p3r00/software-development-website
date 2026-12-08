@@ -1,6 +1,10 @@
 ---
 title: "Copilot harness in Foundry Agent Service becomes paid"
 description: "Microsoft now charges for compute per vCPU-hour and GiB-hour, on top of model and tool usage."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Classic IBM Model M mechanical keyboard"
+coverCredit: "Photo: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-22 10:00
 ---

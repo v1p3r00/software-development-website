@@ -1,6 +1,10 @@
 ---
 title: "Minisforum AtomMan G1 Pro dostal Radeon RX 9060 XT"
 description: "Mini PC za 1 759 dolárov spája 16 GB kartu obmedzenú na 140 W s procesorom Ryzen 9 8945HX."
+cover: "/images/library/lib-hw-minipc/cover.webp"
+coverAlt: "Mini PC, ktoré sa zmestí do dlane"
+coverCredit: "Foto: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:ZOTC_ZBOX_mini-PC_-_In_Hand_(5763974959).jpg"
 tags: [it-správy, hardvér, mini PC, grafika]
 date: 2026-09-30 18:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Character.AI v konkurze chce predať údaje používateľov za 10 miliónov dolárov"
 description: "Predaj sa týka údajov z 21 miliónov amerických účtov. Namieta 42 štátnych prokurátorov."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "Budova newyorskej burzy na Wall Street"
+coverCredit: "Foto: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-22 08:00
 ---

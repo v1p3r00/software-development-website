@@ -1,6 +1,10 @@
 ---
 title: "Anthropic nahradil Git, keď kódovú základňu zaplavil kód od AI"
 description: "Za jeden deň pribudlo 30 401 zmien kódu, preto s pomocou Claude postavili náhradu s názvom Scion."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Delená ergonomická klávesnica na programovanie"
+coverCredit: "Foto: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-12 10:00
 ---

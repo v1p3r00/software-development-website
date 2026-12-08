@@ -1,6 +1,10 @@
 ---
 title: "A Scale AI a Spotify volt pénzügyi igazgatóját szerződtette"
 description: "Paul Vogel 2027 elején lesz a Scale AI pénzügyi vezetője."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Irodai dolgozó az asztalánál egy csendes irodában"
+coverCredit: "Fotó: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-21 22:00
 ---

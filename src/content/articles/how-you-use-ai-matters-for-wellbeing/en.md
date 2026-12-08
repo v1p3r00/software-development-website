@@ -1,6 +1,10 @@
 ---
 title: "Anthropic study: how people use Claude matters more than how much"
 description: "Intentional use was linked to higher wellbeing. The study is observational, so it shows correlation only."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-13 04:00
 ---

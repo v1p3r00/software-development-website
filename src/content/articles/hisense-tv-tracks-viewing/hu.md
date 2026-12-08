@@ -1,6 +1,10 @@
 ---
 title: "A Hisense tévé kikapcsolt személyre szabott hirdetésekkel is követi, mit nézel"
 description: "Egy brit 55U65QEVS vizsgálata szerint a VIDAA U09.60 rendszer továbbra is tartalom-ujjlenyomatokat küld egy reklámcégnek."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Térfigyelő kamera egy oszlopon"
+coverCredit: "Fotó: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-hírek, biztonság, adatvédelem]
 date: 2026-12-05 21:45
 ---

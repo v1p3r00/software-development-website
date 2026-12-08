@@ -1,6 +1,10 @@
 ---
 title: "Nvidia launches Model Risk Bench to check AI models for safety risks"
 description: "The set of shared risk definitions and tests was built with Microsoft."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, ai-safety]
 date: 2026-12-18 02:00
 ---

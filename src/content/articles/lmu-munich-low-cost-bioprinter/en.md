@@ -1,6 +1,10 @@
 ---
 title: "Munich hospital turns a desktop 3D printer into a bioprinter"
 description: "LMU researchers built an enclosed hybrid that prints polymer scaffolds and cell-laden hydrogels in a filtered chamber with UV-C cleaning."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Inside a bioprinting lab that prints models of human tissue"
+coverCredit: "Photo: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-news, maker, 3d-printing, medicine]
 date: 2026-12-06 02:15
 ---

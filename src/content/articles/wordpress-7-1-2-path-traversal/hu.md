@@ -1,6 +1,10 @@
 ---
 title: "Kritikus, hitelesítés nélkül kihasználható hibát javít a WordPress 7.1.2"
 description: "A CVE-2026-87902 a 4.7.0 és a 7.1.1 közötti összes kiadást érinti."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Lakat és lánc egy régi ajtón"
+coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-hírek, biztonság, sérülékenységek, web]
 date: 2026-09-23 12:15
 ---

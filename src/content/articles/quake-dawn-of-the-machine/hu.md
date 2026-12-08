@@ -1,6 +1,10 @@
 ---
 title: "Ingyenes kiegészítőt kapott a Quake, Dawn of the Machine néven"
 description: "A MachineGames és az id Software a QuakeConon adta ki."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasszikus 16 bites játékkonzol vezérlővel"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-hírek, játékok, játékipar, retró]
 date: 2026-08-06 23:45
 ---

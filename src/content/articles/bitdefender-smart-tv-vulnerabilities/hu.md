@@ -1,6 +1,10 @@
 ---
 title: "Az otthoni sérülékenységek 22,7 százaléka okostévékhez köthető"
 description: "A Bitdefender jelentése januártól szeptemberig kb. 10,4 millió otthoni router adatait dolgozza fel."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "Térfigyelő kamerák egy tető szélén"
+coverCredit: "Fotó: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-hírek, biztonság, adatvédelem, kütyük]
 date: 2026-10-30 07:15
 ---

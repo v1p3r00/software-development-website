@@ -1,6 +1,10 @@
 ---
 title: "Aikido becomes Europe's most valuable security startup"
 description: "The AI security firm raised 370 million dollars at a 4 billion dollar valuation."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-17 04:00
 ---

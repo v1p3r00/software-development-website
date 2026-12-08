@@ -1,6 +1,10 @@
 ---
 title: "Activision QA testers ratify a three-year union contract"
 description: "The contract raises pay and improves working conditions for the testers."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Exhibition hall at Gamescom"
+coverCredit: "Photo: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-news, gaming, game-industry]
 date: 2026-12-03 21:45
 ---

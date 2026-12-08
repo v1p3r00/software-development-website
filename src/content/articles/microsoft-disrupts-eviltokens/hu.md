@@ -1,6 +1,10 @@
 ---
 title: "Lekapcsolta az EvilTokens adathalász szolgáltatást a Microsoft"
 description: "A szolgáltatással több mint 10 ezer szervezet 12 ezernél több postafiókjába törtek be."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-hírek, biztonság, kártevők]
 date: 2026-09-23 11:45
 ---

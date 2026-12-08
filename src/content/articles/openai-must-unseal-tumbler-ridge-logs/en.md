@@ -1,6 +1,10 @@
 ---
 title: "Judge rejects OpenAI bid to keep a shooter's ChatGPT logs sealed"
 description: "Most of the Tumbler Ridge shooter's logs must be made public, except operational guidance and details that identify third parties."
+cover: "/images/library/lib-regulation-parliament/cover.webp"
+coverAlt: "Plenary chamber of the European Parliament in Strasbourg"
+coverCredit: "Photo: Diliff / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-11 18:00
 ---

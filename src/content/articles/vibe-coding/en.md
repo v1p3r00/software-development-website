@@ -1,6 +1,10 @@
 ---
 title: "Vibe coding: can you build an app with AI without programming?"
 description: "Vibe coding lets you build applications with AI-generated code. Here is what works for prototypes, where the risks are and when you still need a developer."
+cover: "/articles/vibe-coding/cover.webp"
+coverAlt: "Programmer working on code on a laptop"
+coverCredit: "Photo: Tirza van Dijk tirzavandijk / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_coding_programs_(Unsplash).jpg"
 tags: [vibe-coding, ai-development, programming, ai-agents, software-development]
 date: 2026-11-04 08:00
 image: /articles/vibe-coding/share.jpg

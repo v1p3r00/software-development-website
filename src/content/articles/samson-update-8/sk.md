@@ -1,6 +1,10 @@
 ---
 title: "Aktualizácia 8 pre Samson pridáva hrateľný bojový tutoriál"
 description: "Tutoriál ukazuje aj časť minulosti hlavnej postavy."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Čierny bezdrôtový herný ovládač"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-09-21 21:45
 ---

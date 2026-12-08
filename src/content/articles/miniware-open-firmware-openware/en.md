@@ -1,6 +1,10 @@
 ---
 title: "OpenWare is open firmware for Miniware soldering gear"
 description: "It runs on the TS1C soldering iron and MHP50 hot plate and adds custom heating profiles and Web Bluetooth control."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, reverse-engineering, maker]
 date: 2026-12-07 00:15
 ---

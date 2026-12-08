@@ -1,6 +1,10 @@
 ---
 title: "Amazon prepustil časť inžinierov Goodreads"
 description: "Týka sa to len časti tímu, no znovu ožili obavy, že Amazon aplikáciu o knihách opustí."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [it-správy, biznis]
 date: 2026-12-04 23:15
 ---

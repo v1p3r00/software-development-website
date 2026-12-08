@@ -1,6 +1,10 @@
 ---
 title: "Ghostty 1.4 terminal adds the full Kitty graphics protocol"
 description: "The release comes after seven months of work and supports animated images."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Developers working on laptops at a hackathon"
+coverCredit: "Photo: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-news, linux, open-source, dev]
 date: 2026-10-29 06:15
 ---

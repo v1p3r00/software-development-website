@@ -1,6 +1,10 @@
 ---
 title: "California will require a human option when AI handles customer service"
 description: "From 1 January 2027 large businesses must disclose chatbot use and offer access to a person under AB 1609."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "Berlaymont building, seat of the European Commission"
+coverCredit: "Photo: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-10 18:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Rezet is nyomtat már a Markforged FX10 ipari nyomtató"
 description: "A Nano Dimension rezet adott a géphez, amely eddig kompozitokat és acélokat, például 17-4PH-t és 316L-t nyomtatott."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Egymás mellett dolgozó 3D nyomtatók"
+coverCredit: "Fotó: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-12-06 11:45
 ---

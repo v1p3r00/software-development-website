@@ -1,6 +1,10 @@
 ---
 title: "Tailscale opravil chyby v SSH, ktoré umožňovali pohyb v rámci tailnetu"
 description: "Útočník s prístupom k jednému zariadeniu mohol získať vyššie oprávnenia na iných strojoch v tej istej sieti."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, zraniteľnosti, siete]
 date: 2026-10-28 15:15
 ---

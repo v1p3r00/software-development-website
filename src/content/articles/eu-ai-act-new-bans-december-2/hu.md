@@ -1,6 +1,10 @@
 ---
 title: "December 2-től új tilalmak élnek az EU AI Actben"
 description: "Tilos lett valós személyekről beleegyezés nélkül intim képet készítő AI. A generatív rendszereknek géppel olvasható módon jelölniük kell a kimenetüket."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Faburkolatos tárgyalóterem"
+coverCredit: "Fotó: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-20 00:00
 ---

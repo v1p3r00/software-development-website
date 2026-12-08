@@ -1,6 +1,10 @@
 ---
 title: "Micron Taiwan union leaders start an indefinite hunger strike"
 description: "They protest that Taoyuan has not recognised a union registered on 27 October. Mediation is set for 18 December."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Silicon wafer with rainbow reflections"
+coverCredit: "Photo: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-news, hardware, chips]
 date: 2026-12-06 01:15
 ---

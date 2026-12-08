@@ -1,6 +1,10 @@
 ---
 title: "RTX Remix 1.6 adds DLSS 5 and experimental Minecraft Java support"
 description: "Nvidia's modding toolkit also gains up to 6x frame generation and Windows on Arm support."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, gaming, modding, graphics]
 date: 2026-10-24 01:45
 ---

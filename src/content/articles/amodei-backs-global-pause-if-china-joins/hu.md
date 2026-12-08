@@ -1,6 +1,10 @@
 ---
 title: "Amodei támogatna egy globális AI-szünetet, ha Kína is csatlakozik"
 description: "Az Anthropic vezetője szerint egy ellenőrizhető globális szünet megérné, de nagyon valószínűtlennek tartja."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Szuperszámítógép-sorok egy NASA-létesítményben"
+coverCredit: "Fotó: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-hírek, ai-biztonság]
 date: 2026-12-08 22:00
 ---

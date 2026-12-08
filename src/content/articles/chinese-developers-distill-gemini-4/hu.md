@@ -1,6 +1,10 @@
 ---
 title: "Kínai fejlesztők a Gemini 4-et próbálják desztillálni"
 description: "A hírek szerint azután fordultak a Gemini 4 felé, hogy az Anthropic és az OpenAI lezárta modelljeit."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Kábelekkel összekötött GPU-s számítási csomópontok"
+coverCredit: "Fotó: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-10 14:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Commerce Secretary Lutnick will testify publicly on Nvidia exports on 17 December"
 description: "The Commerce Department confirmed a public hearing instead of the earlier closed-door plan."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-22 02:00
 ---

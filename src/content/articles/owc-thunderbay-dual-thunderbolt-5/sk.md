@@ -1,6 +1,10 @@
 ---
 title: "OWC ThunderBay Dual je dvojpozičný RAID a dok s Thunderbolt 5"
 description: "Má hardvérový RAID a pripája sa jedným káblom Thunderbolt 5."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Strižňa videa v rozhlasovej stanici"
+coverCredit: "Foto: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-správy, kreatívne nástroje, video, úložiská]
 date: 2026-12-03 16:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Doska Sprout dáva starým iPodom Wi-Fi a linuxové aplikácie"
 description: "Open-source základná doska zachová displej a koliesko a pridá Wi-Fi, Bluetooth a Spotify."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Obrazovka notebooku s terminálom, v ktorom beží aktualizácia Linuxu"
+coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux, maker, open source]
 date: 2026-11-12 01:15
 ---

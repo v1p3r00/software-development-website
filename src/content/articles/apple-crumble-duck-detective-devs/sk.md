@@ -1,6 +1,10 @@
 ---
 title: "Autori Duck Detective vydali detektívku Apple Crumble"
 description: "Hra sa odohráva na 84. narodeninách babičky, kde ju jeden z hostí chce napadnúť."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry]
 date: 2026-12-03 11:15
 ---

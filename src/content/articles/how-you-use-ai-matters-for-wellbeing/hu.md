@@ -1,6 +1,10 @@
 ---
 title: "Anthropic-kutatás: az AI használatának módja többet számít, mint a mennyisége"
 description: "A tudatos használat jobb közérzettel járt együtt. A megfigyeléses kutatás összefüggést mutat, ok-okozatot nem."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Egyterű iroda, emberek az asztaluknál"
+coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-hírek, munka]
 date: 2026-12-13 04:00
 ---

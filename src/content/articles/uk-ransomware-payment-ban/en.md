@@ -1,6 +1,10 @@
 ---
 title: "UK moves ahead with a ban on ransom payments for the public sector"
 description: "Public bodies and critical infrastructure could not pay ransoms, and larger companies would have to report attacks."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "CCTV cameras on the edge of a roof"
+coverCredit: "Photo: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-news, security, regulation]
 date: 2026-12-04 16:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Fázisérzékelős autofókuszt kapott bétában a Blackmagic PYXIS 12K"
 description: "A 10.2.96-os kameraszoftver egyelőre csak Macre érhető el, mert a windowsos telepítő hibás."
+cover: "/images/library/lib-creative-photographer/cover.webp"
+coverAlt: "Fotós állványra szerelt fényképezőgéppel"
+coverCredit: "Fotó: ShenandoahNPS / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer_with_Camera_and_Tripod_(51832409816).jpg"
 tags: [it-hírek, kreatív eszközök, kamerák]
 date: 2026-08-31 12:15
 ---

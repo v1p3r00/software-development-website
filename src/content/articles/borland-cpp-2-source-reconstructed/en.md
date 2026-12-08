@@ -1,6 +1,10 @@
 ---
 title: "Borland C++ 2.0 compiler source rebuilt from the binaries"
 description: "The borland-reborn project says its source builds byte-identical copies of the original tools. A Claude Code based tool called Exhume helped."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, reverse-engineering, dev]
 date: 2026-11-13 17:15
 ---

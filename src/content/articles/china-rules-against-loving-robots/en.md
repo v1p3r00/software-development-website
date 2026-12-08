@@ -1,6 +1,10 @@
 ---
 title: "China proposes rules to stop people falling in love with robots"
 description: "The draft would require robots to remind users they are not human and to offer a switch for emotional mode."
+cover: "/images/library/lib-regulation-court/cover.webp"
+coverAlt: "Courtroom of the European Court of Human Rights"
+coverCredit: "Photo: Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
+coverSource: "https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG"
 tags: [ai-news, regulation]
 date: 2026-12-15 14:00
 ---
