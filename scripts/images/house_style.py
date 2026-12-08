@@ -106,6 +106,8 @@ def main():
     ap.add_argument('--force', action='store_true')
     ap.add_argument('--share', action='store_true', help='also write photo-share.jpg (long-form articles)')
     ap.add_argument('--out', default=None, help='folder to write to (default public/articles/<slug>)')
+    ap.add_argument('--plain', action='store_true', help='press material: only scale, no grading (press terms forbid changes)')
+    ap.add_argument('--allow-crop', action='store_true', help='with --plain, allow cutting a picture that is not 16:9')
     a = ap.parse_args()
     fx, fy = (float(v) for v in a.focus.split(','))
     out = a.out or os.path.join(PUB, 'articles', a.slug)
@@ -117,7 +119,17 @@ def main():
     if src.width < 1200:
         print(f'warning: source is only {src.width}px wide', file=sys.stderr)
     seed = sum(map(ord, a.slug))
+    if a.plain and abs(src.width / src.height - 16 / 9) > 0.02 and not a.allow_crop:
+        sys.exit(f'{src.width}x{src.height} is not 16:9: press pictures may not be altered, pick a 16:9 one (or --allow-crop if the terms allow cropping)')
     framed = crop_16_9(src, fx, fy)
+    if a.plain:
+        framed.resize((1280, 720), Image.LANCZOS).save(os.path.join(out, 'cover.webp'), 'WEBP', quality=82, method=6)
+        framed.resize((640, 360), Image.LANCZOS).save(os.path.join(out, 'cover-640.webp'), 'WEBP', quality=80, method=6)
+        share = os.path.join(out, 'photo-share.jpg')
+        if os.path.exists(share):
+            os.remove(share)
+        print(f'ok {os.path.relpath(out, ROOT)}/cover.webp (plain)')
+        return
     # graded at each size, so the grain stays fine on both
     cover = grade(framed.resize((1280, 720), Image.LANCZOS), seed)
     cover.save(os.path.join(out, 'cover.webp'), 'WEBP', quality=72, method=6)

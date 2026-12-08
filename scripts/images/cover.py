@@ -69,6 +69,8 @@ OK_LICENCES = re.compile(r'^(cc0|public domain|pd|cc by(-sa)? ?[1-4]\.0|cc by(-s
 LABEL = {
     'photo': {'en': 'Photo', 'hu': 'Fotó', 'sk': 'Foto'},
     'ai': {'en': 'Illustration: AI-generated image', 'hu': 'Illusztráció: AI-generált kép', 'sk': 'Ilustrácia: obrázok vytvorený AI'},
+    # publisher press kits: editorial use only, never graded or otherwise changed
+    'press': {'en': 'Image: {who}, press material', 'hu': 'Kép: {who}, sajtóanyag', 'sk': 'Obrázok: {who}, tlačový materiál'},
 }
 
 # the look every generated picture is asked for, so it sits with the photos
@@ -245,18 +247,21 @@ def save_library(lib):
         f.write('\n')
 
 
-def finish(slug, source_file, credits, source_url, alts, focus, library=None):
+def finish(slug, source_file, credits, source_url, alts, focus, library=None, plain=(), match=None):
     if library:
         # one shared picture: no per-article share picture, recorded in library.json
         out = os.path.join(LIBRARY_DIR, library)
-        sys.argv = ['house_style', source_file, library, '--focus', focus, '--force', '--out', out]
+        sys.argv = ['house_style', source_file, library, '--focus', focus, '--force', '--out', out, *plain]
         house_style.main()
         lib = load_library()
+        old = lib.get(library, {})
         lib[library] = {'cover': f'/images/library/{library}/cover.webp', 'alt': alts, 'credit': credits, 'source': source_url}
+        if match or old.get('match'):
+            lib[library]['match'] = match or old['match']
         save_library(lib)
         print(f'ok library {library}: {credits["en"]}')
         return
-    sys.argv = ['house_style', source_file, slug, '--focus', focus, '--force'] + ([] if is_news(slug) else ['--share'])
+    sys.argv = ['house_style', source_file, slug, '--focus', focus, '--force', *plain] + ([] if is_news(slug) or plain else ['--share'])
     house_style.main()
     set_frontmatter(slug, {
         lang: {'cover': f'/articles/{slug}/cover.webp', 'coverAlt': alts.get(lang), 'coverCredit': credits[lang], 'coverSource': source_url}
@@ -294,8 +299,9 @@ def pick_from_library(slug, meta, lib):
         w = m.get('weight', {})
         named = any(re.search(r'\b' + re.escape(x) + r'\b', title) for x in m.get('words', []))
         # every picture of a named company or product fits equally well
-        scored.append(((True, True, 0) if named else (False, main in w, sum(w[t] for t in tags if t in w)), pid))
-    top = max((s for s, _ in scored), default=(False, False, 0))
+        # a game's own press picture (priority 2) beats its company's picture (1)
+        scored.append(((m.get('priority', 1), True, 0) if named else (0, main in w, sum(w[t] for t in tags if t in w)), pid))
+    top = max((s for s, _ in scored), default=(0, False, 0))
     if top[0] or top[2]:
         best = [pid for s, pid in scored if s == top]
     else:
@@ -378,6 +384,21 @@ def cmd_local(a):
     finish(a.slug, a.file, credits, a.source, alts_of(a), a.focus, a.library)
 
 
+def cmd_press(a):
+    """A picture from a publisher's or developer's press kit: kept as it is (only scaled), credited to them."""
+    if a.url:
+        tmp = tempfile.NamedTemporaryFile(suffix='.img', delete=False)
+        tmp.write(get(a.url, timeout=120))
+        tmp.close()
+        source_file = tmp.name
+    else:
+        source_file = a.file
+    credits = {lang: LABEL['press'][lang].format(who=a.publisher) for lang in ('en', 'hu', 'sk')}
+    match = {'words': a.words, 'priority': 2} if a.words else None
+    plain = ['--plain'] + (['--allow-crop'] if a.allow_crop else [])
+    finish(a.slug, source_file, credits, a.source, alts_of(a), a.focus, a.library, plain, match)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest='cmd', required=True)
@@ -386,7 +407,7 @@ def main():
     s.add_argument('--limit', type=int, default=20)
     s.add_argument('--all', action='store_true', help='also list small, portrait or not freely licensed files')
     s.set_defaults(fn=cmd_search)
-    for name, fn in (('wikimedia', cmd_wikimedia), ('generate', cmd_generate), ('local', cmd_local)):
+    for name, fn in (('wikimedia', cmd_wikimedia), ('generate', cmd_generate), ('local', cmd_local), ('press', cmd_press)):
         p = sub.add_parser(name)
         where = p.add_mutually_exclusive_group(required=True)
         where.add_argument('slug', nargs='?')
@@ -398,6 +419,14 @@ def main():
             p.add_argument('subject', help='what the picture shows, in English')
             p.add_argument('--model', default='gpt-image-1')
             p.add_argument('--quality', default='medium')
+        if name == 'press':
+            src = p.add_mutually_exclusive_group(required=True)
+            src.add_argument('--file', help='picture downloaded from the press kit')
+            src.add_argument('--url', help='direct link to the picture in the press kit')
+            p.add_argument('--publisher', required=True, help='who the credit names, e.g. "Pearl Abyss"')
+            p.add_argument('--source', required=True, help='press kit page whose terms allow editorial use')
+            p.add_argument('--words', nargs='+', help='with --library: game names in English titles that get this picture')
+            p.add_argument('--allow-crop', action='store_true', help='only if the press terms allow cropping')
         if name == 'local':
             p.add_argument('file')
             p.add_argument('--credit', required=True, help='"Photo: Name / Source"')
