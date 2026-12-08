@@ -16,7 +16,7 @@ import type { Next } from './faq';
 import { byKind, faqItem, itemById, search, setArticles, tokens } from './knowledge';
 import { loadSearchIndex } from '../../data/searchIndex';
 import type { Item } from './knowledge';
-import { PORTFOLIO } from '../../lib/routes';
+import { SERVICES } from '../../lib/routes';
 
 /* ------------------------------------------------------------------ *
  * The site assistant: answers from the site's own content and a set   *
@@ -332,7 +332,8 @@ export default function SupportPanel({ open, onClose, request }: { open: boolean
     (what: ShowWhat) => {
       const pick: Record<ShowWhat, () => Item[]> = {
         services: () => byKind(lang, 'service'),
-        projects: () => byKind(lang, 'project').slice(0, 8),
+        // the case studies are gone: "show me your work" answers with the services
+        projects: () => byKind(lang, 'service'),
         demos: () => byKind(lang, 'lab'),
         landings: () => byKind(lang, 'landing'),
         articles: () => byKind(lang, 'article').slice(0, 6),
@@ -341,7 +342,7 @@ export default function SupportPanel({ open, onClose, request }: { open: boolean
       if (what === 'stack') return answerFaq('stack');
       const items = pick[what]();
       say([{ from: 'bot', text: T.showIntro[what] }, { from: 'bot', cards: items.map(card) }], [
-        ...(what !== 'projects' ? [{ label: T.show.projects, act: { t: 'show', what: 'projects' } } as Chip] : []),
+        ...(what !== 'services' && what !== 'projects' ? [{ label: T.show.services, act: { t: 'show', what: 'services' } } as Chip] : []),
         ...(what !== 'demos' ? [{ label: T.show.demos, act: { t: 'show', what: 'demos' } } as Chip] : []),
         { label: T.menu.order, act: { t: 'order' }, primary: true },
         ...followUps(),
@@ -375,7 +376,7 @@ export default function SupportPanel({ open, onClose, request }: { open: boolean
       const techHit = top.item.kind === 'tech' ? top.item : null;
 
       if (techHit) {
-        say([{ from: 'bot', text: techHit.text }], [{ label: T.show.projects, act: { t: 'show', what: 'projects' } }, { label: T.menu.order, act: { t: 'order' }, primary: true }, ...followUps()]);
+        say([{ from: 'bot', text: techHit.text }], [{ label: T.show.services, act: { t: 'show', what: 'services' } }, { label: T.menu.order, act: { t: 'order' }, primary: true }, ...followUps()]);
         return;
       }
       if (faqHit && (faqHit === top || faqHit.score >= top.score * 0.8) && faqHit.score >= 2 && (faqHit.coverage >= 0.5 || words <= 2)) {
@@ -562,7 +563,7 @@ export default function SupportPanel({ open, onClose, request }: { open: boolean
       setMode({ m: 'chat' });
       say([{ from: 'bot', text: t.order.sent, tone: 'ok' }], menuChips().slice(1));
     } else {
-      say([{ from: 'bot', text: `${t.order.failed} ${site.email}`, tone: 'error' }], [
+      say([{ from: 'bot', text: t.order.failed, tone: 'error' }], [
         { label: t.order.retry, act: { t: 'send' }, primary: true },
         { label: t.order.edit, act: { t: 'edit' } },
       ]);
@@ -586,7 +587,7 @@ export default function SupportPanel({ open, onClose, request }: { open: boolean
       setSending(false);
       setMode({ m: 'chat' });
       if (ok) say([{ from: 'bot', text: t.humanSent, tone: 'ok' }], menuChips());
-      else say([{ from: 'bot', text: `${t.order.failed} ${site.email}`, tone: 'error' }], menuChips());
+      else say([{ from: 'bot', text: t.order.failed, tone: 'error' }], menuChips());
     },
     [say, menuChips],
   );
@@ -927,7 +928,7 @@ function Message({
 }
 
 function CardView({ c, T, lp, onLike, onNavigate, single }: { c: Card; T: Text; lp: (p: string) => string; onLike: (t: string) => void; onNavigate: () => void; single: boolean }) {
-  const href = c.path ? (c.path.startsWith('/#') ? `${lp(PORTFOLIO)}${c.path.slice(1)}` : lp(c.path)) : undefined;
+  const href = c.path ? (c.path.startsWith('/#') ? `${lp(SERVICES)}${c.path.slice(1)}` : lp(c.path)) : undefined;
   return (
     <article className={cx('flex shrink-0 snap-start flex-col border border-line bg-surface', single ? 'w-[88%]' : 'w-[230px]')}>
       {c.image ? (

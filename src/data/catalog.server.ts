@@ -15,8 +15,8 @@ import type { Article, ArticleVersion } from './articles.ts';
 import { BUILD_NOW, inLang, shownLang } from './articles.ts';
 import { coverOf, DESKS, inRubric, isNews, RUBRICS, rubricOf } from './news.ts';
 import type { Rubric } from './news.ts';
-import { featuredArticleSlugs, serviceGroups } from './growth.ts';
-import type { ArticleData, Card, FrontData, ListData, PageData, RefsData } from './pageData.ts';
+import { featuredArticleSlugs } from './growth.ts';
+import type { ArticleData, Card, FrontData, ListData, PageData } from './pageData.ts';
 import { localePath, langOfPath, stripLang } from '../i18n/paths.ts';
 import { PER_PAGE, articleHref, parseArticlePath, parseListPath } from '../lib/routes.ts';
 
@@ -406,14 +406,6 @@ export function pageDataFor(url: string, c = loadCatalog(), now = BUILD_NOW): Pa
   }
   const slug = parseArticlePath(bare);
   if (slug) return articleData(c, slug, lang, now);
-  if (/^\/portfolio\/?$/.test(bare)) {
-    const refs: RefsData = { kind: 'refs', refs: {} };
-    for (const s of serviceGroups.map((g) => g.articleSlug)) {
-      const a = c.bySlug.get(s);
-      if (a) refs.refs[s] = inLang(a, lang).title;
-    }
-    return refs;
-  }
   return { kind: 'none' };
 }
 

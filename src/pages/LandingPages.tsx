@@ -6,7 +6,7 @@ import LandingCover from '../components/LandingCover';
 import { loadLanding } from '../data/landingLoaders';
 import { Arrow, CornerMarks, Section, SectionHeader } from '../components/ui';
 import { useGoToSection } from '../hooks/useGoToSection';
-import { PORTFOLIO } from '../lib/routes';
+import { SERVICES } from '../lib/routes';
 
 export default function LandingPages() {
   const { t, lp, lang } = useI18n();
@@ -87,7 +87,7 @@ export default function LandingPages() {
           <p className="mt-2 max-w-[60ch] text-sm leading-relaxed text-muted sm:text-base">{tl.ctaText}</p>
         </div>
         <a
-          href={`${lp(PORTFOLIO)}#contact`}
+          href={`${lp(SERVICES)}#contact`}
           onClick={goTo('contact')}
           data-cursor="follow"
           className="hero-cta group inline-flex shrink-0 items-center justify-center gap-3 bg-accent px-7 py-4 font-mono text-[13.5px] font-semibold uppercase tracking-tech text-onaccent transition-colors hover:bg-text"

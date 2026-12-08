@@ -2,10 +2,11 @@ import type { Rubric } from '../data/news';
 
 /**
  * The site is a news front page first: `/` lists the articles and news.
- * The personal portfolio (work, services, demos, about and the contact form)
- * lives on its own page, and every "#contact"-style section link points there.
+ * The services (website, web app, mobile app, brand identity), how the work goes
+ * and the contact form live on their own page, and every "#contact"-style section
+ * link points there. The old /portfolio/ and /project/<id>/ addresses redirect here.
  */
-export const PORTFOLIO = '/portfolio/';
+export const SERVICES = '/services/';
 
 /** every article and brief, newest first, 30 to a page: /articles/, /articles/page/2/ … */
 export const ARCHIVE = '/articles/';

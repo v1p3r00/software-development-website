@@ -990,7 +990,7 @@ function Footer() {
         </div>
         <div className="kv-footer-base">
           <span>© {new Date().getFullYear()} Kinvel</span>
-          <span>Kinvel One is a fictional brand — a landing page concept by David Mészáros.</span>
+          <span>Kinvel One is a fictional brand — a landing page concept by SoftwareDevelopment.hu.</span>
         </div>
       </div>
     </footer>

@@ -1,15 +1,12 @@
 import type { L10n, Lang, VisualKey } from '../../data/projects';
 import { LANGS, projects } from '../../data/projects';
-import { services } from '../../data/services';
+import { SERVICES_PAGE } from '../../i18n/servicesPage';
 import { labs } from '../../data/labs';
 import { readyLandings } from '../../data/landings';
 import type { Card } from '../../data/pageData';
 import { technologies } from '../../data/technologies';
 import { tracks } from '../../data/interview/tracks';
 import { modules } from '../../data/courseSyllabus';
-import { en } from '../../i18n/en';
-import { hu } from '../../i18n/hu';
-import { sk } from '../../i18n/sk';
 import { faqs } from './faq';
 import { industryDemo } from '../../data/industryDemo';
 import { industries } from '../../data/industries';
@@ -195,18 +192,12 @@ function addWords(map: Map<string, number>, text: string | undefined, weight: nu
 
 /* ---------- the index ---------- */
 
-const PROJECT_SUMMARY_OVERRIDE: Record<string, L10n> = {
-  // the case study pages name the clients; the assistant describes them generically
-  'bank-projects': {
-    en: 'Modernization of banking platforms: core business systems and integrations developed for a Hungarian bank.',
-    hu: 'Banki platformok modernizációja: üzleti rendszerek és integrációk fejlesztése egy magyar bank számára.',
-    sk: 'Modernizácia bankových platforiem: vývoj kľúčových podnikových systémov a integrácií pre maďarskú banku.',
-  },
-  'reporting-system': {
-    en: 'Reporting and data solutions for a large industrial company, built inside its own laboratory information system.',
-    hu: 'Riportálási és adatmegoldások egy nagy ipari vállalat számára, a vállalat saját laborinformációs rendszerén belül.',
-    sk: 'Reportingové a dátové riešenia pre veľkú priemyselnú spoločnosť, vytvorené priamo v jej vlastnom laboratórnom informačnom systéme.',
-  },
+/** extra search words per service (the copy itself is in i18n/servicesPage.ts) */
+const SERVICE_WORDS: Record<string, string> = {
+  website: 'website weboldal honlap web landing webshop eshop shop seo stranka webstranka',
+  webapp: 'webapp web app application alkalmazas portal admin dashboard rendszer system software szoftver aplikacia system',
+  mobile: 'mobile mobil app ios android iphone telefon phone applikacio alkalmazas aplikacia',
+  brand: 'brand branding identity arculat arculattervezes logo logó design grafika vizualna identita dizajn',
 };
 
 /** the modernization showcase (the case components themselves are heavy, so their text lives here) */
@@ -258,7 +249,6 @@ export function knowledge(lang: Lang): Item[] {
   const hit = cache[lang];
   if (hit) return hit;
   const L = (v: L10n) => v[lang];
-  const dict = { en, hu, sk }[lang];
   const items: Item[] = [];
   /** indexes every language version, so a query in any language finds the item */
   const both = (map: Map<string, number>, v: Partial<L10n> | undefined, w: number) => {
@@ -274,36 +264,16 @@ export function knowledge(lang: Lang): Item[] {
     items.push({ id: `faq:${f.id}`, kind: 'faq', title: L(f.q), text: L(f.a), faq: f, words });
   }
 
-  for (const s of services) {
+  for (const s of SERVICES_PAGE[lang].services) {
     const words = new Map<string, number>();
-    both(words, s.title, 3);
-    both(words, s.desc, 1);
-    both(words, s.flow.system, 1.5);
-    items.push({ id: `service:${s.id}`, kind: 'service', title: L(s.title), text: L(s.desc), meta: tag({ en: 'SERVICE', hu: 'SZOLGÁLTATÁS', sk: 'SLUŽBA' }), path: '/#services', words });
-  }
-
-  for (const p of projects) {
-    const words = new Map<string, number>();
-    addWords(words, p.title, 3);
-    both(words, p.kind, 3);
-    for (const t of p.tags) addWords(words, t, 2.5);
-    addWords(words, en.projects.categories[p.category], 2.5);
-    addWords(words, hu.projects.categories[p.category], 2.5);
-    addWords(words, sk.projects.categories[p.category], 2.5);
-    const summary = PROJECT_SUMMARY_OVERRIDE[p.id] ?? p.summary;
-    both(words, summary, 1);
-    both(words, p.outcome, 0.6);
-    addWords(words, 'project projects projekt projektek case study esettanulmany reference referencia work munka projekty pripadova studia referencie praca prace', 1.2);
-    items.push({
-      id: `project:${p.id}`,
-      kind: 'project',
-      title: p.kind ? `${p.title} — ${L(p.kind)}` : p.title,
-      text: L(summary),
-      meta: `${tag({ en: 'CASE STUDY', hu: 'ESETTANULMÁNY', sk: 'PRÍPADOVÁ ŠTÚDIA' })} · ${dict.projects.categories[p.category].toUpperCase()}`,
-      path: `/project/${p.id}/`,
-      visual: p.visual,
-      words,
-    });
+    for (const l of LANGS) {
+      const same = SERVICES_PAGE[l].services.find((x) => x.id === s.id);
+      addWords(words, same?.title, 3);
+      addWords(words, same?.summary, 1);
+      addWords(words, same?.points.join(' '), 1);
+    }
+    addWords(words, SERVICE_WORDS[s.id], 2.5);
+    items.push({ id: `service:${s.id}`, kind: 'service', title: s.title, text: s.summary, meta: tag({ en: 'SERVICE', hu: 'SZOLGÁLTATÁS', sk: 'SLUŽBA' }), path: `/services/#service-${s.id}`, words });
   }
 
   for (const lab of labs) {

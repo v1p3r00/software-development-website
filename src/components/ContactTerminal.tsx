@@ -16,6 +16,12 @@ const CALL_HOURS = { from: '09:00', to: '17:00' };
 const PHONE = /^\+?[\d\s()\-/]{7,20}$/;
 type Errors = Partial<Record<Field, string>>;
 
+const PRESET = 'contact:preset-type';
+/** a "request a quote for this" button: preselects the project type on the form (and opens its details) */
+export function presetContactType(type: string) {
+  window.dispatchEvent(new CustomEvent(PRESET, { detail: type }));
+}
+
 /**
  * The contact form. Name, email and a short description are all it asks for; the
  * project type, budget, timeline, phone and company sit in an optional "more details"
@@ -36,6 +42,17 @@ export default function ContactTerminal() {
   const [origin, setOrigin] = useState<ContactOrigin | null>(null);
   const started = useRef(false);
   const boxRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const on = (e: Event) => {
+      const type = (e as CustomEvent<string>).detail;
+      if (!t.contact.types.includes(type)) return;
+      setChoices((c) => ({ ...c, type }));
+      setDetails(true);
+    };
+    window.addEventListener(PRESET, on);
+    return () => window.removeEventListener(PRESET, on);
+  }, [t.contact.types]);
 
   // an enquiry started from an article shows its topic (set by the article's button)
   useEffect(() => {
@@ -215,7 +232,7 @@ export default function ContactTerminal() {
   };
 
   return (
-    <Section id="contact">
+    <Section id="contact" className="!max-w-[1320px] lg:!px-8 lg:!py-24">
       <SectionHeader index="07" title={g.contact.title} subtitle={g.contact.subtitle} />
 
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
@@ -282,7 +299,7 @@ export default function ContactTerminal() {
                       +
                     </span>
                   </button>
-                  <div id="contact-details" hidden={!details} className="mt-5 grid gap-6">
+                  <div id="contact-details" hidden={!details} className={cx('mt-5 gap-6', details ? 'grid' : 'hidden')}>
                     {choice('type', t.contact.typeLabel, t.contact.types)}
                     {choice('budget', t.contact.budgetLabel, t.contact.budgets)}
                     {choice('timeline', t.contact.timelineLabel, t.contact.timelines)}
@@ -327,10 +344,7 @@ export default function ContactTerminal() {
                 <div role="status" aria-live="polite">
                   {status === 'error' && (
                     <p className="mt-4 border-l-[3px] border-[rgb(200_40_40)] bg-bg px-4 py-3 text-[14.5px] text-text">
-                      <strong className="font-semibold">{g.contact.errorTitle}</strong> {t.contact.error}{' '}
-                      <a href={`mailto:${site.email}`} className="font-medium text-accent underline underline-offset-2">
-                        {site.email}
-                      </a>
+                      <strong className="font-semibold">{g.contact.errorTitle}</strong> {t.contact.error}
                     </p>
                   )}
                 </div>
@@ -342,7 +356,6 @@ export default function ContactTerminal() {
         <aside className="lg:col-span-5">
           <dl className="border-t-[3px] border-text">
             {[
-              [g.contact.direct, site.email, `mailto:${site.email}`],
               [t.contact.responseLabel, t.contact.responseValue, null],
               [t.contact.basedLabel, t.meta.location.replace(' / ', ' · '), null],
             ].map(([k, v, href]) => (
@@ -360,13 +373,6 @@ export default function ContactTerminal() {
               </div>
             ))}
           </dl>
-          <div className="mt-6 flex flex-wrap gap-2">
-            {site.links.map((l) => (
-              <a key={l.label} href={l.href} target={l.href.startsWith('http') ? '_blank' : undefined} rel="noreferrer" className="nw-btn-ghost !min-h-[40px] !text-[14px]">
-                {l.label} ↗
-              </a>
-            ))}
-          </div>
           <button type="button" onClick={() => openSupport()} className="mt-6 text-[14.5px] font-medium text-accent hover:underline">
             {g.contact.chat} →
           </button>

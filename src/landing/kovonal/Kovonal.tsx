@@ -1128,7 +1128,7 @@ function Footer() {
         </p>
         <div className="ko-footer-base">
           <span>© {new Date().getFullYear()} Kővonal Stúdió</span>
-          <span>A Kővonal Stúdió kitalált márka — David Mészáros landing page koncepciója.</span>
+          <span>A Kővonal Stúdió kitalált márka — a SoftwareDevelopment.hu landing page koncepciója.</span>
         </div>
       </div>
     </footer>

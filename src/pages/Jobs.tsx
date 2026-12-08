@@ -4,7 +4,8 @@ import { JOB_CATS, JOB_COUNTRIES, VIA_URL, jobs, jobsUpdated } from '../data/job
 import type { JobCat, JobCountry } from '../data/jobs';
 import { JOBS_SEO } from '../data/jobsSeo';
 import { LOCALE } from '../data/articles';
-import { site } from '../data/site';
+import { SERVICES } from '../lib/routes';
+import { useGoToSection } from '../hooks/useGoToSection';
 import { useI18n } from '../i18n';
 import { useSeo } from '../hooks/useSeo';
 import { track } from '../lib/track';
@@ -111,7 +112,8 @@ const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCa
  * published elsewhere, and Remotive's terms rule out passing its jobs to Google Jobs.
  */
 export default function Jobs() {
-  const { lang } = useI18n();
+  const { lang, lp } = useI18n();
+  const goTo = useGoToSection();
   const l = L[lang];
   const [params, setParams] = useSearchParams();
   const q = params.get('q') ?? '';
@@ -305,7 +307,7 @@ export default function Jobs() {
           <div className="nw-box">
             <p className="nw-box-title">{l.hireTitle}</p>
             <p className="mt-3 text-[14.5px] leading-relaxed text-muted">{l.hire}</p>
-            <a href={`mailto:${site.email}?subject=${encodeURIComponent(l.hireTitle)}`} onClick={() => track('jobs_hire_click', {})} className="nw-btn mt-4 w-full">
+            <a href={`${lp(SERVICES)}#contact`} onClick={(e) => { track('jobs_hire_click', {}); goTo('contact')(e); }} className="nw-btn mt-4 w-full">
               {l.hireCta}
             </a>
           </div>

@@ -2295,7 +2295,7 @@ function Footer() {
         <div className="zs-footer-base">
           <span>© {new Date().getFullYear()} Zsarát</span>
           <span>
-            A Zsarát kitalált márka — David Mészáros landing page koncepciója.
+            A Zsarát kitalált márka — a SoftwareDevelopment.hu landing page koncepciója.
           </span>
         </div>
       </div>

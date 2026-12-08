@@ -1,6 +1,6 @@
 import { Suspense, lazy, useEffect, useState } from 'react';
 import { useI18n } from './i18n';
-import { Route, Routes, useLocation } from 'react-router-dom';
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import Navigation from './components/Navigation';
 import NewsHeader from './components/news/NewsHeader';
 import Footer from './components/Footer';
@@ -10,7 +10,7 @@ import BackToTop from './components/BackToTop';
 import SupportBot from './components/support/SupportBot';
 import FacebookFollow from './components/FacebookFollow';
 import NotFound from './pages/NotFound';
-import { NewsHomePage, HomePage, SearchPage, ProjectDetailPage, ArticlePage, ArticlesPage, JobsPage, CourseLessonPage, CoursePage, CvMakerPage, GarageDesignerPage, InterviewPage, InterviewTrackPage, LandingPagesPage, LandingStagePage, ModernizationPage, ShirtDesignerPage, CameraStudyPage, WebsiteCheckPage, IndustryPage, EffectsPage } from './pages/lazy';
+import { NewsHomePage, ServicesPage, SearchPage, ArticlePage, ArticlesPage, JobsPage, CourseLessonPage, CoursePage, CvMakerPage, GarageDesignerPage, InterviewPage, InterviewTrackPage, LandingPagesPage, LandingStagePage, ModernizationPage, ShirtDesignerPage, CameraStudyPage, WebsiteCheckPage, IndustryPage, EffectsPage } from './pages/lazy';
 import { stripLang } from './i18n/paths';
 import { labFor } from './data/labs';
 import { isLandingStage } from './data/landings';
@@ -92,8 +92,10 @@ export default function App() {
             {/* every route also exists under /hu and /sk for the Hungarian and Slovak versions */}
             {LANG_PREFIXES.flatMap((pre) => [
               <Route key={pre || '/'} path={pre || '/'} element={<NewsHomePage />} />,
-              <Route key={`${pre}/portfolio`} path={`${pre}/portfolio`} element={<HomePage />} />,
-              <Route key={`${pre}/project/:id`} path={`${pre}/project/:id`} element={<ProjectDetailPage />} />,
+              <Route key={`${pre}/services`} path={`${pre}/services`} element={<ServicesPage />} />,
+              // the old portfolio and its case studies now lead to the services page
+              <Route key={`${pre}/portfolio`} path={`${pre}/portfolio`} element={<ToServices pre={pre} />} />,
+              <Route key={`${pre}/project/:id`} path={`${pre}/project/:id`} element={<ToServices pre={pre} />} />,
               <Route key={`${pre}/articles`} path={`${pre}/articles`} element={<ArticlesPage />} />,
               <Route key={`${pre}/articles/page/:page`} path={`${pre}/articles/page/:page`} element={<ArticlesPage />} />,
               <Route key={`${pre}/section/:rubric`} path={`${pre}/section/:rubric`} element={<ArticlesPage />} />,
@@ -134,4 +136,10 @@ export default function App() {
       {!stage && <SupportBot />}
     </div>
   );
+}
+
+/** /portfolio/ and /project/<id>/ (old addresses): on to the services page, keeping a #section */
+function ToServices({ pre }: { pre: string }) {
+  const { hash } = useLocation();
+  return <Navigate to={`${pre}/services/${hash}`} replace />;
 }

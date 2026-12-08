@@ -12,77 +12,44 @@ export function clip(text: string, max = 155) {
   return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:.—–-]+$/, '')}…`;
 }
 
-/** who and what the site is about, for search engines (schema.org) */
+/** what the site offers, for search engines (schema.org): the brand and its services, no person */
 export function siteGraph() {
-  const linkedin = site.links.find((l) => l.href.includes('linkedin.com'))?.href;
   return {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'Person',
-        '@id': `${site.url}/#person`,
-        name: site.name,
-        alternateName: 'Mészáros Dávid',
-        jobTitle: 'Website & Web Application Developer',
-        url: `${site.url}/`,
-        email: `mailto:${site.email}`,
-        image: `${site.url}/portrait.jpg`,
-        address: { '@type': 'PostalAddress', addressLocality: 'Budapest', addressCountry: 'HU' },
-        sameAs: [linkedin, site.github, site.facebook].filter(Boolean),
-        knowsLanguage: ['en', 'hu'],
-        knowsAbout: [
-          'Website development',
-          'Web application development',
-          'Web design',
-          'Full-stack development',
-          'Search engine optimization',
-          'E-commerce',
-          'Enterprise software',
-          'Software architecture',
-          'Java',
-          'Spring Boot',
-          'Angular',
-          'React',
-          'TypeScript',
-          'PostgreSQL',
-        ],
-      },
-      {
         '@type': 'ProfessionalService',
         '@id': `${site.url}/#service`,
-        name: `${site.name} — Website & web application development`,
-        description:
-          'Website and web application development in Budapest: business websites, landing pages, webshops and custom web apps, designed and built end to end.',
-        url: `${site.url}/`,
-        email: site.email,
+        name: site.brand,
+        description: 'Websites, web applications, mobile apps and brand identity design: planned, designed and built end to end.',
+        url: `${site.url}/services/`,
         image: site.url + site.ogImage,
-        founder: { '@id': `${site.url}/#person` },
+        parentOrganization: { '@id': `${site.url}/#publisher` },
         address: { '@type': 'PostalAddress', addressLocality: 'Budapest', addressCountry: 'HU' },
         areaServed: [
           { '@type': 'Country', name: 'Hungary' },
+          { '@type': 'Country', name: 'Slovakia' },
           { '@type': 'Place', name: 'Europe' },
         ],
-        // schema.org: languages belong on a ContactPoint, service names in an OfferCatalog
+        // no email or phone: enquiries go through the form on the services page
         contactPoint: {
           '@type': 'ContactPoint',
           contactType: 'sales',
-          email: site.email,
-          availableLanguage: ['English', 'Hungarian'],
+          url: `${site.url}/services/#contact`,
+          availableLanguage: ['English', 'Hungarian', 'Slovak'],
         },
-        knowsAbout: ['Website development', 'Web application development', 'Web design', 'Webshop development', 'Technical SEO'],
+        knowsAbout: ['Website development', 'Web application development', 'Mobile app development', 'Brand identity design', 'Technical SEO'],
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
-          name: 'Website & web application development',
+          name: 'Services',
           itemListElement: [
-            ['Website development', 'Business websites and landing pages, designed and built from scratch: fast, mobile-first and search-friendly.'],
-            ['Web application development', 'Custom web apps: customer portals, booking and admin systems, dashboards and internal tools.'],
-            ['Webshop development', 'Online shops built around how the business sells.'],
-            ['UI/UX & web design', 'Interface and website design made with the front-end build in view.'],
-            ['Website modernization', 'Redesigning and rebuilding dated websites and legacy web systems.'],
-            ['System integration & APIs', 'Connecting websites and web apps with ERP, CRM, billing and other systems.'],
+            ['Website development', 'Company websites, landing pages and webshops: fast, mobile-first and easy to find.'],
+            ['Web application development', 'Customer portals, booking and admin systems, dashboards and internal tools.'],
+            ['Mobile app development', 'iOS and Android apps from one shared code base, with the back end and admin they need.'],
+            ['Brand identity design', 'Logo, colours, type and the rules for using them, on screen and in print.'],
           ].map(([name, description]) => ({
             '@type': 'Offer',
-            itemOffered: { '@type': 'Service', name, description, serviceType: name, provider: { '@id': `${site.url}/#person` } },
+            itemOffered: { '@type': 'Service', name, description, serviceType: name, provider: { '@id': `${site.url}/#service` } },
           })),
         },
       },
@@ -101,8 +68,6 @@ function publisherNode() {
     url: `${site.url}/`,
     logo: { '@type': 'ImageObject', url: `${site.url}/icon-512.png`, width: 512, height: 512 },
     sameAs: [site.facebook],
-    founder: { '@id': `${site.url}/#person` },
-    email: site.email,
   };
 }
 
@@ -120,7 +85,7 @@ function websiteNode() {
 
 /**
  * The structured data of the news pages (front page, rubrics, articles): the publisher and
- * the website only. The full graph (the person, the services) stays on the portfolio pages.
+ * the website only. The full graph (the services) is on the services page.
  */
 export function newsGraph() {
   return { '@context': 'https://schema.org', '@graph': [publisherNode(), websiteNode()] };
@@ -165,7 +130,7 @@ export function articleLd(a: ArticleLdInput) {
         mainEntityOfPage: { '@type': 'WebPage', '@id': a.url },
         image: images.length ? images : [site.url + site.ogImage],
         isAccessibleForFree: true,
-        author: { '@type': 'Person', '@id': `${site.url}/#person`, name: site.name, url: `${site.url}/portfolio/` },
+        author: { '@type': 'Organization', '@id': `${site.url}/#publisher`, name: site.brand, url: `${site.url}/` },
         publisher: { '@id': `${site.url}/#publisher` },
         isPartOf: { '@id': `${site.url}/#website` },
       },

@@ -787,7 +787,7 @@ function Footer() {
             <span key={l}>{l}</span>
           ))}
         </nav>
-        <p>© {new Date().getFullYear()} Echovane · a fictional brand — landing page concept by David Mészáros.</p>
+        <p>© {new Date().getFullYear()} Echovane · a fictional brand — landing page concept by SoftwareDevelopment.hu.</p>
       </div>
     </footer>
   );
