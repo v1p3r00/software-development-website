@@ -438,19 +438,6 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
 
           <LanguageSwitcher />
 
-          <a
-            href={`${lp(PORTFOLIO)}#contact`}
-            onClick={goTo('contact')}
-            data-cursor="follow"
-            className="hero-cta group hidden items-center gap-3 bg-accent px-5 py-2.5 font-mono text-[13.5px] font-semibold uppercase tracking-tech text-onaccent transition-[transform,background-color] duration-300 hover:-translate-y-px hover:bg-text sm:flex"
-          >
-            <span className="relative grid h-2 w-2 place-items-center" aria-hidden>
-              <span className="hero-cta-dot absolute h-2 w-2 rounded-full bg-onaccent" />
-              <span className="relative h-2 w-2 rounded-full bg-onaccent" />
-            </span>
-            {t.nav.talk}
-            <Arrow className="transition-transform duration-300 group-hover:translate-x-1" />
-          </a>
           </>)}
 
           {showcase && !stage && (<>

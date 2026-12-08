@@ -7,7 +7,6 @@ import Footer from './components/Footer';
 import ScrollProgress from './components/ScrollProgress';
 import TechnicalCursor from './components/TechnicalCursor';
 import BackToTop from './components/BackToTop';
-import MobileTalk from './components/MobileTalk';
 import SupportBot from './components/support/SupportBot';
 import FacebookFollow from './components/FacebookFollow';
 import NotFound from './pages/NotFound';
@@ -131,7 +130,6 @@ export default function App() {
       )}
       {!stage && <TechnicalCursor />}
       {!showcase && <BackToTop />}
-      {!showcase && <MobileTalk />}
       {!stage && <FacebookFollow />}
       {!stage && <SupportBot />}
     </div>
