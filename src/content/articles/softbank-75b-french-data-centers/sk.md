@@ -15,11 +15,11 @@ SoftBank Group plánuje investovať až 75 miliárd eur, približne 87 miliárd 
 
 Prvá fáza zahŕňa dátové centrá na troch miestach v regióne Hauts-de-France na severe krajiny: Dunkerque (pri Loon-Plage), Bosquel a Bouchain. Spolu majú do roku 2031 dodať kapacitu 3,1 GW. Zvyšná kapacita do celkových 5 GW by nasledovala neskôr.
 
-Pre porovnanie, 5 GW zodpovedá zhruba výkonu niekoľkých veľkých jadrových reaktorov. Dátové centrá na trénovanie a prevádzku modelov AI potrebujú obrovské množstvo energie a francúzska sieť, ktorá sa vo veľkej miere opiera o jadrovú energiu, sa stala argumentom krajiny pri získavaní takých projektov.
+Dátové centrá na trénovanie a prevádzku modelov AI potrebujú obrovské množstvo energie a francúzska sieť, ktorá sa vo veľkej miere opiera o jadrovú energiu, sa stala argumentom krajiny pri získavaní takých projektov.
 
 ## Politická podpora
 
-Francúzsky minister hospodárstva Roland Lescure plán privítal a podľa neho je dôkazom ambície prezidenta Emmanuela Macrona urobiť z Francúzska popredný cieľ v celom hodnotovom reťazci AI. Francúzsko v posledných rokoch aktívne láka zahraničné investície do infraštruktúry AI a prezentuje sa ako hlavná európska alternatíva k USA pre veľké projekty dátových centier.
+Francúzsky minister hospodárstva Roland Lescure plán privítal a podľa neho je dôkazom ambície prezidenta Emmanuela Macrona urobiť z Francúzska popredný cieľ v celom hodnotovom reťazci AI. Francúzsko v posledných rokoch aktívne láka zahraničné investície do infraštruktúry AI.
 
 ## Ofenzíva SoftBanku v AI
 

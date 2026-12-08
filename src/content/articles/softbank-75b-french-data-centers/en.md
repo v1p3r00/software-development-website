@@ -15,11 +15,11 @@ SoftBank Group plans to spend up to €75 billion, about $87 billion, on data ce
 
 The first phase covers data centres at three sites in the Hauts-de-France region in the north of the country: Dunkirk (at Loon-Plage), Bosquel and Bouchain. Together they are planned to deliver 3.1 GW of capacity by 2031. The remaining capacity, up to the 5 GW total, would follow later.
 
-For comparison, 5 GW is roughly the output of several large nuclear reactors. Data centres for training and running AI models need enormous amounts of power, and France's grid, which relies heavily on nuclear energy, has become a selling point for the country in attracting such projects.
+Data centres for training and running AI models need enormous amounts of power, and France's grid, which relies heavily on nuclear energy, has become a selling point for the country in attracting such projects.
 
 ## Political backing
 
-French economy minister Roland Lescure welcomed the plan, calling it a "testament to President Emmanuel Macron's ambition to position France as a leading destination all along the AI value chain." France has spent the past years courting foreign investment in AI infrastructure, presenting itself as Europe's main alternative to the United States for large data centre projects.
+French economy minister Roland Lescure welcomed the plan, calling it a "testament to President Emmanuel Macron's ambition to position France as a leading destination all along the AI value chain." France has spent the past years courting foreign investment in AI infrastructure.
 
 ## SoftBank's AI push
 

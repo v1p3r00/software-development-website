@@ -15,11 +15,11 @@ A SoftBank Group akár 75 milliárd eurót, nagyjából 87 milliárd dollárt k�
 
 Az első szakasz három helyszínt érint az ország északi részén, Hauts-de-France régióban: Dunkerque-et (Loon-Plage-nál), Bosquelt és Bouchaint. Ezek együtt 2031-ig 3,1 GW kapacitást adnának. A fennmaradó kapacitás az 5 GW-os összegig később következne.
 
-Összehasonlításként az 5 GW nagyjából több nagy atomreaktor teljesítménye. Az MI-modellek tanítására és futtatására szolgáló adatközpontoknak hatalmas mennyiségű energia kell, és Franciaország nagyrészt atomenergiára épülő villamosenergia-hálózata vonzerővé vált az ilyen projektek megszerzésében.
+Az MI-modellek tanítására és futtatására szolgáló adatközpontoknak hatalmas mennyiségű energia kell, és Franciaország nagyrészt atomenergiára épülő villamosenergia-hálózata vonzerővé vált az ilyen projektek megszerzésében.
 
 ## Politikai támogatás
 
-Roland Lescure francia gazdasági miniszter üdvözölte a tervet, és szerinte ez Emmanuel Macron elnök azon ambíciójának bizonyítéka, hogy Franciaország a teljes MI-értéklánc mentén vezető célpont legyen. Franciaország az elmúlt években aktívan csábította a külföldi befektetéseket az MI-infrastruktúrába, és az Egyesült Államok fő európai alternatívájaként mutatja be magát a nagy adatközpont-projektek számára.
+Roland Lescure francia gazdasági miniszter üdvözölte a tervet, és szerinte ez Emmanuel Macron elnök azon ambíciójának bizonyítéka, hogy Franciaország a teljes MI-értéklánc mentén vezető célpont legyen. Franciaország az elmúlt években aktívan csábította a külföldi befektetéseket az MI-infrastruktúrába.
 
 ## A SoftBank MI-offenzívája
 
