@@ -29,7 +29,7 @@ Tá istá aktualizácia prináša menšie zmeny pre snapy. Nainštalované snapy
 
 ## Priestor na zlepšenie
 
-Joey Sneddon z OMG! Ubuntu funkciu privítal, no kritizoval dizajn App Center. Aplikácia je postavená na Flutteri a Darte namiesto GTK, preto sa vizuálne líši od zvyšku prostredia GNOME a pri prichytení na polovicu obrazovky sa dobre neprispôsobuje. Podpora Flatpaku nie je súčasťou zmeny.
+OMG! Ubuntu (Joey Sneddon) funkciu privítal, no kritizoval dizajn App Center. Aplikácia je postavená na Flutteri a Darte namiesto GTK, preto sa vizuálne líši od zvyšku prostredia GNOME a pri prichytení na polovicu obrazovky sa dobre neprispôsobuje. Podpora Flatpaku nie je súčasťou zmeny.
 
 ## Prečo je to dôležité
 

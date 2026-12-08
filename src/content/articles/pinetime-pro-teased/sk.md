@@ -27,7 +27,7 @@ Pine64 tiež uvádza, že jednotlivé súčiastky nových hodiniek sa dajú vyp�
 
 Viacero dôležitých bodov zostáva otvorených. Pine64 neuviedol cenu ani termín dodania. Firma zvažuje, ako vývoj financovať, či malým príplatkom k cene zariadení, alebo platenou službou. Nie je ani jasné, či na modeli Pro pobeží InfiniTime, komunitný otvorený firmvér, ktorý používa väčšina majiteľov PineTime.
 
-Podľa Joeyho Sneddona z OMG! Ubuntu bude Pro drahší ako pôvodný model a pod 50 dolárov by bol výhodnou kúpou.
+Podľa OMG! Ubuntu (Joey Sneddon) bude Pro drahší ako pôvodný model a pod 50 dolárov by bol výhodnou kúpou.
 
 ## Pôvodný PineTime
 

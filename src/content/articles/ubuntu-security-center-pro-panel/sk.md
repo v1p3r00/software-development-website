@@ -19,7 +19,7 @@ Keďže Security Center sa dodáva ako snap, nový panel sa objaví vo všetkýc
 
 ## Zatiaľ nefunguje
 
-V čase správy panel ešte nefungoval. Vo vývojových zostaveniach 26.04 uvádzal, že Ubuntu Pro nie je pre túto verziu dostupné, pretože vyžaduje vydanie LTS. Na Ubuntu 24.04 LTS Joey Sneddon z OMG! Ubuntu zapol Ubuntu Pro z príkazového riadka, Security Center ho však nerozpoznal. Web očakáva, že funkcia bude fungovať po vydaní Ubuntu 26.04.
+V čase správy panel ešte nefungoval. Vo vývojových zostaveniach 26.04 uvádzal, že Ubuntu Pro nie je pre túto verziu dostupné, pretože vyžaduje vydanie LTS. Na Ubuntu 24.04 LTS redakcia OMG! Ubuntu zapla Ubuntu Pro z príkazového riadka, Security Center ho však nerozpoznal. Web očakáva, že funkcia bude fungovať po vydaní Ubuntu 26.04.
 
 ## Čo ponúka Ubuntu Pro
 
