@@ -13,7 +13,7 @@ RED Control runs on iPhone, iPad and Android devices and lets a camera operator 
 
 The ZR needs camera firmware 2.00, and the app must be RED Control 4.0.0 or later, or RED Control Pro. The phone can connect over USB-C or Wi-Fi. For USB, the camera's USB data setting has to be switched to MTP/PTP. For Wi-Fi, the camera can act as an access point or join a shared router. "RED recommends using a direct USB-C connection for the fastest live-view frame rate and to help eliminate wireless dropouts," the release notes say.
 
-In Allard's test, the cable worked, but he "couldn't get the WiFi connection to work." That is one reason the feature is still labelled beta.
+In Allard's test, the cable worked, but the Wi-Fi link did not. The review notes that Allard "couldn't get the WiFi connection to work." That is one reason the feature is still labelled beta.
 
 ## Other changes in 4.0.2
 

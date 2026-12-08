@@ -5,7 +5,7 @@ tags: [it-správy, linux, hry, open source]
 date: 2026-12-05 12:45
 ---
 
-Heroic Games Launcher 3.0 Beta 2 je pripravený na testovanie s prepracovanou stránkou hry, novými témami a dlhým zoznamom opráv. Majiteľ GamingOnLinux Liam Squires-Hand o vydaní písal 5. decembra 2026 a Heroic označil za jednu z najlepších a najužitočnejších herných aplikácií pre Linux.
+Heroic Games Launcher 3.0 Beta 2 je pripravený na testovanie s prepracovanou stránkou hry, novými témami a dlhým zoznamom opráv. GamingOnLinux o vydaní informoval 5. decembra 2026 v článku Liama Squires-Handa, ktorý Heroic označuje za jednu z najlepších a najužitočnejších herných aplikácií pre Linux.
 
 ## Čo Heroic robí
 

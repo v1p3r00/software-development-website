@@ -5,7 +5,7 @@ tags: [it-správy, kreatívne nástroje, video, kamery]
 date: 2026-12-05 12:15
 ---
 
-RED Digital Cinema vydala verziu 4.0.2 aplikácie RED Control a aktualizácia pridáva beta podporu pre Nikon ZR, kameru materskej spoločnosti RED. Redaktor Newsshooter Matthew Allard o vydaní písal 5. decembra 2026 a nový režim sám vyskúšal.
+RED Digital Cinema vydala verziu 4.0.2 aplikácie RED Control a aktualizácia pridáva beta podporu pre Nikon ZR, kameru materskej spoločnosti RED. Newsshooter o vydaní informoval 5. decembra 2026 v článku Matthewa Allarda, ktorý obsahuje aj vlastný test nového režimu.
 
 ## Čo aplikácia so ZR dokáže
 
@@ -13,7 +13,7 @@ RED Control beží na iPhone, iPade a zariadeniach s Androidom a umožňuje kame
 
 ZR potrebuje firmvér 2.00 a aplikáciu RED Control 4.0.0 alebo novšiu, prípadne RED Control Pro. Telefón sa môže pripojiť cez USB-C alebo Wi-Fi. Pre USB treba v kamere prepnúť dátové pripojenie USB na MTP/PTP. Cez Wi-Fi môže kamera fungovať ako prístupový bod alebo sa pripojiť k spoločnému routeru. Poznámky k vydaniu uvádzajú, že RED odporúča priame pripojenie USB-C pre najrýchlejší živý obraz a na odstránenie bezdrôtových výpadkov.
 
-V Allardovom teste kábel fungoval, pripojenie cez Wi-Fi sa mu však nepodarilo sprevádzkovať. Aj preto je funkcia stále označená ako beta.
+V Allardovom teste kábel fungoval, pripojenie cez Wi-Fi sa však sprevádzkovať nepodarilo. Aj preto je funkcia stále označená ako beta.
 
 ## Ďalšie zmeny vo verzii 4.0.2
 
