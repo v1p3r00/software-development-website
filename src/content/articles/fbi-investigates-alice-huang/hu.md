@@ -1,6 +1,10 @@
 ---
 title: "Az FBI Alice Huangot vizsgálja külföldi ügynöki szabálysértés gyanújával"
 description: "A hatóságok azt vizsgálják, hogy a Megaspeed volt vezetője egy külföldi kormány érdekében járt-e el."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Szilíciumszelet szivárványos tükröződéssel"
+coverCredit: "Fotó: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-09 12:00
 ---

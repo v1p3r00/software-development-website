@@ -1,6 +1,10 @@
 ---
 title: "Proxmox VE 9.3 supports snapshots for VMs on SAN storage"
 description: "Snapshots now work on shared LVM over iSCSI and Fibre Channel."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, open-source]
 date: 2026-11-26 08:45
 ---

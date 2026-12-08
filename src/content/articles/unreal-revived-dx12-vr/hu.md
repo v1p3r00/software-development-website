@@ -1,6 +1,10 @@
 ---
 title: "DX12-t, VR-t és szélesvásznú képet hoz az 1998-as Unrealhez az Unreal Revived"
 description: "A korábban Unreal VR néven futó projekttel már a teljes eredeti kampány végigjátszható."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasszikus 16 bites játékkonzol vezérlővel"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-hírek, játékok, modding, retró]
 date: 2026-09-12 20:45
 ---

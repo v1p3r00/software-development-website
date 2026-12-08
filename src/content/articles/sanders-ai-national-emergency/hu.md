@@ -1,6 +1,10 @@
 ---
 title: "Bernie Sanders nemzeti vészhelyzetnek nevezi az AI-t a szenátusban"
 description: "Sanders felszólalásában azonnali lépéseket sürget az AI ügyében."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "A Berlaymont-épület, az Európai Bizottság székhelye"
+coverCredit: "Fotó: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-18 12:00
 ---

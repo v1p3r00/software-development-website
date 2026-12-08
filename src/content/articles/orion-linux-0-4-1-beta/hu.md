@@ -1,6 +1,10 @@
 ---
 title: "Privát ablakokat kapott a Kagi Orion böngészőjének linuxos bétája"
 description: "A 0.4.1-es verzió letöltéskezelőt és hivatkozás-előnézetet is hoz."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, web, alkalmazások]
 date: 2026-08-09 06:15
 ---

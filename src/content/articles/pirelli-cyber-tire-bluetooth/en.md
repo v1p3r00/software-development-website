@@ -1,6 +1,10 @@
 ---
 title: "Pirelli's Cyber Tire puts Bluetooth sensors in car tyres"
 description: "Engadget took a first drive with the smart tyre, which Pirelli thinks drivers are ready for."
+cover: "/images/library/lib-hw-laptop-2/cover.webp"
+coverAlt: "Laptop opened up for servicing"
+coverCredit: "Photo: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-news, hardware, innovation, cars]
 date: 2026-12-06 05:15
 ---

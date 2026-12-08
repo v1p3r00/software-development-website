@@ -1,6 +1,10 @@
 ---
 title: "Framework spustil predobjednávky bezdrôtovej klávesnice s touchpadom za 99 dolárov"
 description: "Beží na open-source firmvéri ZMK a CAD súbory sú verejné kvôli opravám."
+cover: "/images/library/lib-hw-laptop-2/cover.webp"
+coverAlt: "Notebook otvorený na servis"
+coverCredit: "Foto: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-správy, hardvér, gadgety, open source]
 date: 2026-11-28 06:15
 ---

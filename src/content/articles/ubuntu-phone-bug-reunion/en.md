@@ -1,6 +1,10 @@
 ---
 title: "Closing a 2016 bug brings Ubuntu Phone engineers back together"
 description: "Launchpad bug 1589796 was marked invalid, and former team members gathered in the comments."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop screen with a terminal window running a Linux system update"
+coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux, history]
 date: 2026-08-24 00:45
 ---

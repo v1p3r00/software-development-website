@@ -1,6 +1,10 @@
 ---
 title: "Leaked Gigabyte Z990 board has seven M.2 slots and two DIMMs"
 description: "The AORUS Z990 ELITE DUO X is made for Intel's Nova Lake-S processors."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Collection of historical processors"
+coverCredit: "Photo: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-news, hardware, pc-components]
 date: 2026-12-06 21:45
 ---

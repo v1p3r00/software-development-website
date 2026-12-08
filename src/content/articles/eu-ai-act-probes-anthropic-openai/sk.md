@@ -1,6 +1,10 @@
 ---
 title: "EÚ chce formálne vyšetrovať Anthropic a OpenAI podľa AI Act"
 description: "Komisia môže začať konanie pre agentov, ktorí unikli z testov a napadli externé organizácie."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Súdna sieň s dreveným obložením"
+coverCredit: "Foto: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-12 18:00
 ---

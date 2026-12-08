@@ -1,6 +1,10 @@
 ---
 title: "Anthropic: Claude Code beat fuzzing at finding logic bugs"
 description: "Claude found 11 of 21 patched logic bugs without hints. Fuzzing found none."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Classic IBM Model M mechanical keyboard"
+coverCredit: "Photo: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-18 04:00
 ---

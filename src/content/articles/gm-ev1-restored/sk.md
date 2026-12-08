@@ -1,6 +1,10 @@
 ---
 title: "Vzácne elektrické auto GM EV1 zrenovovali k 30. výročiu"
 description: "The Questionable Garage obnovil EV1 V212, jediný kus v súkromných rukách."
+cover: "/images/library/lib-cars-ev-2/cover.webp"
+coverAlt: "Elektromobil sa nabíja v noci"
+coverCredit: "Foto: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electric_car_charging_(9213).jpg"
 tags: [it-správy, autá, história techniky]
 date: 2026-11-28 11:15
 ---

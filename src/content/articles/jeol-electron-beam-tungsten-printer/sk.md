@@ -1,6 +1,10 @@
 ---
 title: "JEOL uviedol tlačiareň na volfrám s elektrónovým lúčom"
 description: "JAM-5200EBMPlus má štyri stavebné jednotky a vie snímať každú vrstvu kvôli chybám."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Stolová 3D tlačiareň v knižničnej dielni"
+coverCredit: "Foto: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-správy, maker, 3D tlač]
 date: 2026-11-28 12:15
 ---

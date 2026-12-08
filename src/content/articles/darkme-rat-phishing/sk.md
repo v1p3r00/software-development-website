@@ -1,6 +1,10 @@
 ---
 title: "DarkMe RAT prešiel od zero-day chýb k obyčajným phishingovým e-mailom"
 description: "Trojan na vzdialený prístup bol predtým spájaný so skupinou, ktorá útočila na obchodníkov a používateľov kryptomien."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, malvér]
 date: 2026-09-23 16:45
 ---

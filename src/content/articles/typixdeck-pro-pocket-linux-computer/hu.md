@@ -1,6 +1,10 @@
 ---
 title: "Tenyérnyi, billentyűzetes Linux-gép a TypixDeck Pro"
 description: "A zsebgép Raspberry Pi-alapú, érintőképernyője és fizikai billentyűzete van."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Háttérvilágítású laptop-billentyűzet"
+coverCredit: "Fotó: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-hírek, hardver, kütyük, linux]
 date: 2026-12-04 17:15
 ---

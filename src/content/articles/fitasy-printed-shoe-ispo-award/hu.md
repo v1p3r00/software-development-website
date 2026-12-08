@@ -1,6 +1,10 @@
 ---
 title: "Az ISPO díjátadón nyert a FITASY 3D-nyomtatott Stride 2.0 cipője"
 description: "Az egyedi cipő első helyet szerzett a 2026-os ISPO Excellence Awardson."
+cover: "/images/library/lib-3dp-printer-3/cover.webp"
+coverAlt: "3D nyomtató egy fablabban"
+coverCredit: "Fotó: Adoscam / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Imprimante_3D.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-12-05 15:45
 ---

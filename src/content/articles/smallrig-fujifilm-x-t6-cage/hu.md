@@ -1,6 +1,10 @@
 ---
 title: "Ketrecet adott ki a SmallRig a Fujifilm X-T6-hoz"
 description: "Önmagában 69,99, alapkészletként 99,99, bővített készletként 198,99 dollár."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Forgatásra felszerelt zsebméretű filmkamera"
+coverCredit: "Fotó: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, kamerák]
 date: 2026-12-06 05:45
 ---

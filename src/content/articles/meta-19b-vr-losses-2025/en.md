@@ -1,6 +1,10 @@
 ---
 title: "Meta lost $19 billion on VR in 2025"
 description: "The losses follow layoffs at its VR unit."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Meeting pod in a business park"
+coverCredit: "Photo: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-news, vr, big-tech]
 date: 2026-01-29 03:45
 ---

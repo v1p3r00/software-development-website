@@ -1,6 +1,10 @@
 ---
 title: "YouTube plans to cut fully AI-made songs out of subscription royalties"
 description: "Fully AI tracks would leave the Premium royalty pool, and voice-clone detection is coming."
+cover: "/images/library/lib-mobile-smartphones-2/cover.webp"
+coverAlt: "Smartphones running different operating systems"
+coverCredit: "Photo: Carlos Varela / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg"
 tags: [ai-news, media]
 date: 2026-12-10 02:00
 ---

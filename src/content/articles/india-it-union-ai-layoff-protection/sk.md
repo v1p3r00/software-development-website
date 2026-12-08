@@ -1,6 +1,10 @@
 ---
 title: "Indické IT odbory žiadajú ochranu pred prepúšťaním kvôli AI"
 description: "NITES chce národné pravidlá s povinným oznámením a odstupným pri prepúšťaní kvôli AI."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-15 02:00
 ---

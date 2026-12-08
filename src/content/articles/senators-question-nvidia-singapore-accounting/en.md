@@ -1,6 +1,10 @@
 ---
 title: "Warren and Wyden ask whether Nvidia changed accounting to hide Singapore sales"
 description: "The senators want to know why Nvidia stopped reporting billions in Singapore billings separately."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-21 16:00
 ---

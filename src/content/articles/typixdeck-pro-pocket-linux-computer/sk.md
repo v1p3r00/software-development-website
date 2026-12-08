@@ -1,6 +1,10 @@
 ---
 title: "TypixDeck Pro je Linuxový počítač do dlane s klávesnicou"
 description: "Vreckové zariadenie beží na hardvéri Raspberry Pi a má dotykový displej aj fyzickú klávesnicu."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Podsvietená klávesnica notebooku"
+coverCredit: "Foto: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-správy, hardvér, gadgety, linux]
 date: 2026-12-04 17:15
 ---

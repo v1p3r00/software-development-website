@@ -1,6 +1,10 @@
 ---
 title: "Microsoft zverejnil systémové požiadavky Fable na PC"
 description: "Akčné RPG od Playground Games stavia na rozprávke, britskosti a voľbách."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-08-29 11:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Hivatalos képeken a Motorola Razr Flex 27 összehajtható telefon"
 description: "A készülék jövő év elején érkezhet, valószínűleg alacsonyabb áron."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Háttérvilágítású laptop-billentyűzet"
+coverCredit: "Fotó: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-hírek, hardver, kütyük, mobil]
 date: 2026-12-06 19:45
 ---

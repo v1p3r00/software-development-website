@@ -1,6 +1,10 @@
 ---
 title: "Az Ai2 kiadta a MolmoWeb 2 nyílt webes ágenseket"
 description: "Az ágensek 4 és 27 milliárd paraméter közötti méretben érhetők el, súlyokkal és tanítóadattal."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Klasszikus IBM Model M mechanikus billentyűzet"
+coverCredit: "Fotó: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-18 16:00
 ---

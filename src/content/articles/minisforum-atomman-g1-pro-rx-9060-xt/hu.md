@@ -1,6 +1,10 @@
 ---
 title: "Radeon RX 9060 XT kártyát kapott a Minisforum AtomMan G1 Pro"
 description: "Az 1759 dolláros mini PC-ben 140 wattra korlátozott 16 GB-os kártya és Ryzen 9 8945HX dolgozik."
+cover: "/images/library/lib-hw-minipc/cover.webp"
+coverAlt: "Egy kézben elférő mini PC"
+coverCredit: "Fotó: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:ZOTC_ZBOX_mini-PC_-_In_Hand_(5763974959).jpg"
 tags: [it-hírek, hardver, mini PC, grafika]
 date: 2026-09-30 18:15
 ---

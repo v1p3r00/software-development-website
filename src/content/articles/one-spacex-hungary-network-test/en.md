@@ -1,6 +1,10 @@
 ---
 title: "One and SpaceX get a Hungarian licence for joint network tests"
 description: "The NMHH granted an experimental radio licence for direct-to-phone satellite tests. A commercial service cannot start yet."
+cover: "/images/library/lib-co-spacex/cover.webp"
+coverAlt: "Falcon 9 rocket lifting off"
+coverCredit: "Photo: SpaceX / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_(33361035200).jpg"
 tags: [it-news, telecom, space]
 date: 2026-12-02 11:15
 ---

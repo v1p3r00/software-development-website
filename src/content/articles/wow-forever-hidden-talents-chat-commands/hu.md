@@ -1,6 +1,10 @@
 ---
 title: "Chatparancsokkal elérhetők a WoW: Forever eltávolított talentjei"
 description: "Dave the Dev videója szerint az eltávolított talentek, például az Improved Serpent Sting, 10 000 pixellel a képernyőn kívül vannak, és API-hívással megvehetők."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "E-sport versenyzők szimulátorokban egy élő eseményen"
+coverCredit: "Fotó: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-hírek, játékok]
 date: 2026-12-06 07:15
 ---

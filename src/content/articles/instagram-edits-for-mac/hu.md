@@ -1,6 +1,10 @@
 ---
 title: "Mac-re is megjelent az Instagram Edits, többsávos idővonallal"
 description: "Az ingyenes program Apple-chipes gépeken fut, LUT-ot importál, és vízjel nélkül exportál 4K-ban."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Vágószoba egy rádióállomáson"
+coverCredit: "Fotó: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, alkalmazások]
 date: 2026-11-10 15:15
 ---

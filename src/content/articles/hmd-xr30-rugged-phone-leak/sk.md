@@ -1,6 +1,10 @@
 ---
 title: "Unikli parametre odolného telefónu HMD XR30"
 description: "Má mať 120 Hz displej, Gorilla Glass Armor 2, čip Snapdragon a bezdrôtové nabíjanie."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Podsvietená klávesnica notebooku"
+coverCredit: "Foto: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-správy, hardvér, gadgety, mobil]
 date: 2026-12-07 13:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Gelly is a desktop music player for Jellyfin and Navidrome"
 description: "It is written in Rust with GTK4 and libadwaita and also works with Subsonic-compatible servers."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, open-source, audio]
 date: 2026-10-30 01:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Clayov inštitút ešte nerozhodol o cene 1 milión dolárov"
 description: "Inštitút čaká na formálne overenie dôkazu Riemannovej hypotézy."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Archívna fotografia laboratória zo zbierky Fortepan"
+coverCredit: "Foto: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-14 22:00
 ---

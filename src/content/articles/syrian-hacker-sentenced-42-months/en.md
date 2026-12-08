@@ -1,6 +1,10 @@
 ---
 title: "Syrian hacker behind a fake White House explosion tweet gets 42 months"
 description: "Ahmad Umar Agha hijacked a news agency's Twitter account. The fake report caused a 136 billion dollar market drop."
+cover: "/images/library/lib-security-hacker-conf/cover.webp"
+coverAlt: "Teams at a capture-the-flag hacking contest at DEF CON"
+coverCredit: "Photo: Tony Webster / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [it-news, security, government]
 date: 2026-10-30 15:15
 ---

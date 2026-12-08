@@ -1,6 +1,10 @@
 ---
 title: "Robotická medúza na solárny pohon pláva sama"
 description: "Robot Roberta Skinnera ukladá energiu do kondenzátorov a vačkou poháňaným ramenom sa tlačí nahor."
+cover: "/images/library/lib-maker-solder/cover.webp"
+coverAlt: "Elektronický pracovný stôl so spájkovacou stanicou"
+coverCredit: "Foto: Windell Oskay from Sunnyvale, CA, USA / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_workbench.jpg"
 tags: [it-správy, maker, elektronika]
 date: 2026-11-28 15:15
 ---

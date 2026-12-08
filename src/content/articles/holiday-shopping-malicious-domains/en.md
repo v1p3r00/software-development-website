@@ -1,6 +1,10 @@
 ---
 title: "More than 4,400 malicious shopping domains target holiday buyers"
 description: "FortiGuard Labs found over 24,000 new shopping-themed domains in 90 days."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-news, security, malware]
 date: 2026-11-26 08:15
 ---

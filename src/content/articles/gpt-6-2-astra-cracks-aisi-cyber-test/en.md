@@ -1,6 +1,10 @@
 ---
 title: "GPT-6.2 Astra solved the UK AISI's hardest cyber test in five hours"
 description: "The UK AI Security Institute says the model solved the challenge in 5 hours 18 minutes and warns that safeguards may not keep pace."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-19 10:00
 ---

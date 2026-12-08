@@ -1,6 +1,10 @@
 ---
 title: "Markforged FX10 industrial printer can now print copper"
 description: "Nano Dimension added copper to a machine that already handled composites and steels such as 17-4PH and 316L."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Several 3D printers running side by side"
+coverCredit: "Photo: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-news, maker, 3d-printing]
 date: 2026-12-06 11:45
 ---

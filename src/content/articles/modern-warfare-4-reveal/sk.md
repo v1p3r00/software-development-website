@@ -1,6 +1,10 @@
 ---
 title: "Call of Duty: Modern Warfare 4 vyjde 23. októbra"
 description: "Odhaľovací trailer sleduje juhokórejskú jednotku počas rozsiahlej invázie."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-05-28 18:45
 ---

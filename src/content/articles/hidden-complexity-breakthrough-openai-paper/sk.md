@@ -1,6 +1,10 @@
 ---
 title: "Vedci našli v článku OpenAI skrytý prielom v teórii zložitosti"
 description: "Článok o násobení matíc napísaný AI obsahuje možno prvé superlineárne dolné ohraničenie pre booleovské obvody."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Moderné biochemické laboratórium"
+coverCredit: "Foto: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-news, science]
 date: 2026-12-12 00:00
 ---

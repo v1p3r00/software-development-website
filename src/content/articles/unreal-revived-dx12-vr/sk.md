@@ -1,6 +1,10 @@
 ---
 title: "Unreal Revived prináša do klasiky z roku 1998 DX12, VR a širokouhlý obraz"
 description: "Projekt, predtým Unreal VR, už pokrýva celú pôvodnú kampaň."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasická 16-bitová herná konzola s ovládačom"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-správy, hry, modding, retro]
 date: 2026-09-12 20:45
 ---

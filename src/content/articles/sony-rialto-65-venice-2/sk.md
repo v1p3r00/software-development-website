@@ -1,6 +1,10 @@
 ---
 title: "Sony RIALTO 65 prináša na VENICE 2 snímač 65 mm"
 description: "Rozšírenie s hmotnosťou 1,5 kg nahráva 9,6K open gate a príde v prvom polroku 2027."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Vreckvá filmová kamera pripravená na natáčanie"
+coverCredit: "Foto: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-správy, kreatívne nástroje, kamery, video]
 date: 2026-10-29 16:15
 ---

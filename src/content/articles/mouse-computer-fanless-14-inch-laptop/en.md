@@ -1,6 +1,10 @@
 ---
 title: "Mouse Computer launches a fanless 14-inch Windows laptop"
 description: "The 1.27 kg A4-I5U01SR-C is passively cooled and has upgradeable memory and storage, up to 32 GB RAM."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Backlit laptop keyboard"
+coverCredit: "Photo: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-news, hardware, laptops]
 date: 2026-12-07 09:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "usb-rea turns captured USB traffic into a driver skeleton"
 description: "Emir Mrkaljević's tool records USB traffic with marked actions and outputs a report, a Python driver scaffold and a Wireshark dissector."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, reverse-engineering, open-source]
 date: 2026-11-15 17:15
 ---

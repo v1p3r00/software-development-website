@@ -1,6 +1,10 @@
 ---
 title: "EPFL vytlačilo drobné lietadlá poháňané zvukom"
 description: "Mikrolietadlá menia zvuk na ťah cez Helmholtzovu rezonanciu bez motorov a elektroniky."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D tlačiareň tlačí nylonový diel"
+coverCredit: "Foto: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-správy, maker, 3D tlač, veda]
 date: 2026-08-21 19:15
 ---

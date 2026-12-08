@@ -1,6 +1,10 @@
 ---
 title: "Open-source GPU Unlock lifts RTX 3090 Ti BF16 compute on Linux"
 description: "Zagitta's project reportedly raises BF16 throughput from 87.5 to 157 TFLOPS and vLLM inference by up to 36 percent."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, hardware, graphics, linux, reverse-engineering]
 date: 2026-10-24 18:15
 ---

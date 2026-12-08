@@ -1,6 +1,10 @@
 ---
 title: "Jeff Dean Discovery Loop nevű cége 1,2 milliárd dolláros magvető kört zárt"
 description: "A startup a tudományos és mérnöki kutatást automatizálná, a gépi tanulással kezdve."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "A New York-i tőzsde épülete a Wall Streeten"
+coverCredit: "Fotó: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-17 08:00
 ---

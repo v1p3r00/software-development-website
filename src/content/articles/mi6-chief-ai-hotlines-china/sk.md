@@ -1,6 +1,10 @@
 ---
 title: "Šéfka MI6 žiada krízové linky s Čínou kvôli AI"
 description: "Šéfka MI6 chce priame krízové linky s Čínou na riadenie rizík AI."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-09 16:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "World VFX Day vysiela 8. decembra zadarmo z Dublinu"
 description: "Online prenos začína o 9:00 GMT a trvá viac ako 18 hodín."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Inžinier pracuje na 3D modeli pri počítači"
+coverCredit: "Foto: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-správy, kreatívne nástroje, VFX, podujatia]
 date: 2026-12-03 11:45
 ---

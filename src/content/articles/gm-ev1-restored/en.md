@@ -1,6 +1,10 @@
 ---
 title: "A rare GM EV1 electric car is restored for its 30th anniversary"
 description: "The Questionable Garage restored EV1 V212, the only one in private hands."
+cover: "/images/library/lib-cars-ev-2/cover.webp"
+coverAlt: "Electric car charging at night"
+coverCredit: "Photo: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electric_car_charging_(9213).jpg"
 tags: [it-news, cars, history]
 date: 2026-11-28 11:15
 ---

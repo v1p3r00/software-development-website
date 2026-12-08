@@ -1,6 +1,10 @@
 ---
 title: "Export čipov z Južnej Kórey sa vďaka AI dátovým centrám viac než strojnásobil"
 description: "Novembrový export čipov vzrástol o 264,9 % na 62,98 miliardy dolárov a celkový export dosiahol mesačný rekord."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Detail kremíkového waferu so vzorom"
+coverCredit: "Foto: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [ai-news, chips]
 date: 2026-12-22 22:00
 ---

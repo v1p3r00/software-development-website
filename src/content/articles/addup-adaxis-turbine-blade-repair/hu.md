@@ -1,6 +1,10 @@
 ---
 title: "Fémfelrakással javítja a turbinalapátokat a Fives AddUp és az ADAXIS"
 description: "Az ADAXIS AdaOne szoftvere már az AddUp BeAM 400 és BeAM 800 gépeivel is működik."
+cover: "/images/library/lib-3dp-prints/cover.webp"
+coverAlt: "Kétszínű filamentből nyomtatott macskafigura"
+coverCredit: "Fotó: Sumanbargavr / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3d_printed_Cat.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-11-28 14:15
 ---

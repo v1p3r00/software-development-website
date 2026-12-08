@@ -1,6 +1,10 @@
 ---
 title: "Akár négy hétig is elérhetetlen maradhat az Archive of Our Own egy biztonsági incidens után"
 description: "A rajongói fikciós oldal állapotjelentéseit két óra alatt több millióan nézték meg."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-hírek, biztonság, web]
 date: 2026-10-29 23:15
 ---

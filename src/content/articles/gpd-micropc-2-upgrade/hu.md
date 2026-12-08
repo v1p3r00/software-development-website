@@ -1,6 +1,10 @@
 ---
 title: "Core 3 N350-es változatot kap a GPD MicroPC 2"
 description: "A 7 hüvelykes zseb-PC kialakítása nem változik. Az új chipes változat szerepel a boltban, de egyelőre nincs raktáron."
+cover: "/images/library/lib-hw-minipc/cover.webp"
+coverAlt: "Egy kézben elférő mini PC"
+coverCredit: "Fotó: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:ZOTC_ZBOX_mini-PC_-_In_Hand_(5763974959).jpg"
 tags: [it-hírek, hardver, mini PC]
 date: 2026-12-06 12:15
 ---

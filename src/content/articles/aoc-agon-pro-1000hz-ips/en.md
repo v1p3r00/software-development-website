@@ -1,6 +1,10 @@
 ---
 title: "AOC launches a native 1000 Hz IPS gaming monitor"
 description: "The 1080p AGON PRO AGP257FT can be overclocked to 1050 Hz."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Gaming monitor showing a test pattern"
+coverCredit: "Photo: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-news, hardware, monitors]
 date: 2026-09-30 17:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Az Európai Bizottság véleményt kér az AI Act alapjogi hatásvizsgálati sablonjáról"
 description: "A sablonról 2027. január 15-ig lehet visszajelzést küldeni."
+cover: "/images/library/lib-regulation-parliament/cover.webp"
+coverAlt: "Az Európai Parlament strasbourgi ülésterme"
+coverCredit: "Fotó: Diliff / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-23 02:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Vízre bocsátotta 9 méteres nyomtatott hajóját, a 3Dirigo X-et a Maine-i Egyetem"
 description: "A hajót az egyetem kompozitkutató központjában tervezték és építették."
+cover: "/images/library/lib-3dp-printer-3/cover.webp"
+coverAlt: "3D nyomtató egy fablabban"
+coverCredit: "Fotó: Adoscam / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Imprimante_3D.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-08-29 16:15
 ---

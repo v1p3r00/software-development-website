@@ -1,6 +1,10 @@
 ---
 title: "Embraer's automatic takeoff system is certified for an airliner"
 description: "Brazil's ANAC certified the Embraer Auto Takeoff System on a commercial aircraft for the first time."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Modern biochemistry laboratory"
+coverCredit: "Photo: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [it-news, innovation, aviation]
 date: 2026-12-05 11:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A NightCoop mod online kooperatív módot ad a Cyberpunk 2077-hez"
 description: "A rajongói mod első tesztváltozatában legfeljebb nyolc játékos játszhatja együtt az egyjátékos kampányt."
+cover: "/images/library/lib-modding-case/cover.webp"
+coverAlt: "Két casemodder egyedi számítógépet épít egy kiállításon"
+coverCredit: "Fotó: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
+coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-hírek, játékok, modding]
 date: 2026-10-24 23:15
 ---

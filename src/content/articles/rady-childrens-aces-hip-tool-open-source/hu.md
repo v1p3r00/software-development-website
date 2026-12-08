@@ -1,6 +1,10 @@
 ---
 title: "Nyílt forrásúvá tette STL-modelleken működő csípőelemző eszközét egy gyermekkórház"
 description: "A Rady Children's Health november 30-án tette közzé az ACES szoftvert, hogy más kórházak és kutatók is használhassák."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Egymás mellett dolgozó 3D nyomtatók"
+coverCredit: "Fotó: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, nyílt forráskód]
 date: 2026-12-06 08:45
 ---

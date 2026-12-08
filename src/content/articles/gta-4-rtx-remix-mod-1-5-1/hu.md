@@ -1,6 +1,10 @@
 ---
 title: "DLSS 5-öt kapott a GTA 4 RTX Remix útvonalkövetéses modja"
 description: "xoxor4d 1.5.1-es frissítése a DLSS 4.5 Ray Reconstructiont is támogatja."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, játékok, modding, grafika]
 date: 2026-08-31 01:15
 ---

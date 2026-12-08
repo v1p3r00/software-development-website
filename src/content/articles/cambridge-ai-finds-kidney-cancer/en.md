@@ -1,6 +1,10 @@
 ---
 title: "Cambridge AI tool found every kidney cancer in a trial of routine scans"
 description: "It found all 13 cases among 3,999 people without symptoms using ordinary CT scans."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Modern biochemistry laboratory"
+coverCredit: "Photo: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-news, science]
 date: 2026-12-13 00:00
 ---

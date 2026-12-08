@@ -1,6 +1,10 @@
 ---
 title: "Indian IT union seeks protection from AI-driven layoffs"
 description: "NITES wants a national framework that requires disclosure and severance for job cuts caused by AI."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-15 02:00
 ---

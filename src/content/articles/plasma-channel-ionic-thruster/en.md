@@ -1,6 +1,10 @@
 ---
 title: "Plasma Channel builds a silent ionic thruster with no moving parts"
 description: "It uses electroplated resin-printed conductors. It needs about 20 percent more thrust to lift an aircraft."
+cover: "/images/library/lib-maker-arduino-2/cover.webp"
+coverAlt: "Arduino board wired to a breadboard"
+coverCredit: "Photo: Valerio Bozzolan / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Linux_Day_Ivrea_2021_-_talk_FabLab_Arduino_sensore_qualit%C3%A0_aria.jpg"
 tags: [it-news, maker, electronics, innovation]
 date: 2026-11-28 20:15
 ---

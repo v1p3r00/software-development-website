@@ -1,6 +1,10 @@
 ---
 title: "Waymo vybral Toyotu bZ4X ako robotaxi pre Japonsko a Spojené kráľovstvo"
 description: "Testovanie samojazdiacich Toyot v Japonsku sa začne budúci rok v rámci širšej dohody s automobilkou."
+cover: "/images/library/lib-cars-ev/cover.webp"
+coverAlt: "Elektromobil sa nabíja na mestskej nabíjacej stanici"
+coverCredit: "Foto: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Close-up_of_an_electric_car_charging._Traffic_lights_in_a_blurry_background.jpg"
 tags: [it-správy, autá]
 date: 2026-10-30 09:15
 ---

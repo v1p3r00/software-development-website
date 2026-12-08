@@ -1,6 +1,10 @@
 ---
 title: "Előadókat is tilthat a High Tide 1.6 Tidal-kliens Linuxon"
 description: "A frissítés lejátszólista-szerkesztést hoz, és kiszűri az előadókat és számokat az automatikus lejátszásból."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, alkalmazások, hang]
 date: 2026-11-10 23:45
 ---

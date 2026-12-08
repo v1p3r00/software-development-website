@@ -1,6 +1,10 @@
 ---
 title: "Bazzite ships a quick update for Fortnite and Easy Anti-Cheat v2"
 description: "The gaming distribution improved support for the Fortnite Linux beta."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, gaming, distros]
 date: 2026-12-04 15:45
 ---

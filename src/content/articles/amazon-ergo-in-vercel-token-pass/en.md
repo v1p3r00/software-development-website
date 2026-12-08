@@ -1,6 +1,10 @@
 ---
 title: "Amazon Ergo 1.0 joins Vercel's paid Token Pass"
 description: "Developers on Vercel's Token Pass can now call Amazon's open-weight Ergo model."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-10 10:00
 ---

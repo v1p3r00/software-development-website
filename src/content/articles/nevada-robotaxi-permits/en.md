@@ -1,6 +1,10 @@
 ---
 title: "Nevada clears Tesla, Uber and Waymo to run thousands of robotaxis"
 description: "The permits together allow up to 7,000 vehicles within 12 months."
+cover: "/images/library/lib-cars-ev-2/cover.webp"
+coverAlt: "Electric car charging at night"
+coverCredit: "Photo: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electric_car_charging_(9213).jpg"
 tags: [it-news, cars, regulation]
 date: 2026-08-21 03:45
 ---

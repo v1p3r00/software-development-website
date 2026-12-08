@@ -1,6 +1,10 @@
 ---
 title: "Sýrsky hacker, ktorý tweetol falošný výbuch v Bielom dome, dostal 42 mesiacov"
 description: "Ahmad Umar Agha uniesol účet tlačovej agentúry. Falošná správa spôsobila pokles trhu o 136 miliárd dolárov."
+cover: "/images/library/lib-security-hacker-conf/cover.webp"
+coverAlt: "Tímy na hackerskej súťaži capture-the-flag na DEF CON"
+coverCredit: "Foto: Tony Webster / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [it-správy, bezpečnosť, verejný sektor]
 date: 2026-10-30 15:15
 ---

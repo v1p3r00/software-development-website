@@ -1,6 +1,10 @@
 ---
 title: "Výrobcovia 3D tlačiarní predávajú aj skenery"
 description: "Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo a Shining predávajú skenery zhruba od 200 do 10 000 dolárov, mnohé za 700 až 2 000 dolárov."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Stolová 3D tlačiareň v knižničnej dielni"
+coverCredit: "Foto: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-správy, maker, 3D tlač, 3D skenovanie]
 date: 2026-12-07 11:45
 ---

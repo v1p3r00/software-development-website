@@ -1,6 +1,10 @@
 ---
 title: "Otvorený model Qwen4-35B-A3B od Alibaby vedie rebríček Hugging Face"
 description: "Model s licenciou Apache 2.0 má asi 35 miliárd parametrov, z toho 3,8 miliardy aktívnych na token."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Klaster výpočtových uzlov s GPU prepojených káblami"
+coverCredit: "Foto: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-16 08:00
 ---

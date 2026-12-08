@@ -1,6 +1,10 @@
 ---
 title: "Első helyen nyitott a Billboard 200 listán a GTA VI zenei albuma"
 description: "Ez az első videojáték-album, amely a lista élére került. Népszerű előadók új dalai vannak rajta."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Két monitor, billentyűzet és egér egy gamer szoba asztalán"
+coverCredit: "Fotó: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-hírek, játékok]
 date: 2026-12-01 21:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Anthropic: a Claude Code jobban találja a logikai hibákat, mint a fuzzing"
 description: "A Claude 21 javított logikai hibából 11-et talált meg segítség nélkül, a fuzzing egyet sem."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Klasszikus IBM Model M mechanikus billentyűzet"
+coverCredit: "Fotó: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-18 04:00
 ---

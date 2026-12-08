@@ -1,6 +1,10 @@
 ---
 title: "Az uniós tagállamok AI-készségeket akarnak az oktatásban és a munkában"
 description: "A Tanács arra kérte a tagállamokat, hogy vigyék be az AI-t a tantervekbe, képezzék a tanárokat, és segítsék az otthon kevés eszközzel rendelkezőket."
+cover: "/images/library/lib-regulation-eu-2/cover.webp"
+coverAlt: "Az Európai Bizottság brüsszeli székháza"
+coverCredit: "Fotó: EmDee / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-22 16:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "2027-ben jön a Motive Studio Marvel's Iron Man játéka"
 description: "Az EA új előzetest mutatott, és megerősítette a PC-s változatot."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Fekete vezeték nélküli játékvezérlő"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-hírek, játékok]
 date: 2026-12-04 14:15
 ---

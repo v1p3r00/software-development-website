@@ -1,6 +1,10 @@
 ---
 title: "Nulladik napi hibák helyett egyszerű adathalász levelekkel terjed a DarkMe"
 description: "A távoli hozzáférést adó kártevőt korábban kereskedőket és kriptofelhasználókat támadó csoporthoz kötötték."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-hírek, biztonság, kártevők]
 date: 2026-09-23 16:45
 ---

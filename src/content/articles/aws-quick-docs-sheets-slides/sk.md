@@ -1,6 +1,10 @@
 ---
 title: "AWS prináša do Quick dokumenty, tabuľky a prezentácie"
 description: "Quick Docs príde v decembri, Sheets a Slides v januári 2027. AI agenti upravujú spolu s používateľom."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rady superpočítača v zariadení NASA"
+coverCredit: "Foto: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-24 12:00
 ---

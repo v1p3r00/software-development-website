@@ -1,6 +1,10 @@
 ---
 title: "Počítače Nvidia RTX Spark s čipom N1X prídu v októbri"
 description: "Najvyššia verzia má 20-jadrový procesor, GPU so 6 144 jadrami a až 128 GB pamäte."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hardvér, čipy, notebooky]
 date: 2026-09-03 19:15
 ---

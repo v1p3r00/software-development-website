@@ -1,6 +1,10 @@
 ---
 title: "R2M importuje scény z Blenderu do 3ds Max"
 description: "Plugin od Panoptikonu podporuje 3ds Max 2021 až 2027 a stojí 9 eur mesačne alebo 99 eur natrvalo."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Inžinier pracuje na 3D modeli pri počítači"
+coverCredit: "Foto: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-správy, kreatívne nástroje, 3D grafika, aplikácie]
 date: 2026-12-04 08:15
 ---

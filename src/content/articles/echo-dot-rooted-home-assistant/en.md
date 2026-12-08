@@ -1,6 +1,10 @@
 ---
 title: "Rooted Echo Dot becomes a local Home Assistant voice satellite"
 description: "Andy soldered USB to test pads on a 2018 Echo Dot 3 and ran hassmic on it."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, reverse-engineering]
 date: 2026-11-01 01:15
 ---

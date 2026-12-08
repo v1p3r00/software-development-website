@@ -1,6 +1,10 @@
 ---
 title: "New open-source linker Bald claims to be the fastest"
 description: "It competes with Mold, Wild, GNU ld and LLVM's LLD."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, dev, open-source]
 date: 2026-12-05 01:45
 ---

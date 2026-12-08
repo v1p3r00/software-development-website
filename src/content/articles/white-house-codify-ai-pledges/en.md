@@ -1,6 +1,10 @@
 ---
 title: "White House wants to turn AI labs' voluntary pledges into rules"
 description: "Scott Kupor says recommendations on codifying the September safety commitments are due in February."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "Berlaymont building, seat of the European Commission"
+coverCredit: "Photo: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-20 12:00
 ---

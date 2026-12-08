@@ -1,6 +1,10 @@
 ---
 title: "ASRock shows fanless iBox mini PCs with Intel Wildcat Lake"
 description: "The iBox-320 and iBox-304 take up to 64 GB of DDR5 RAM."
+cover: "/images/library/lib-hw-minipc/cover.webp"
+coverAlt: "Mini PC small enough to hold in one hand"
+coverCredit: "Photo: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:ZOTC_ZBOX_mini-PC_-_In_Hand_(5763974959).jpg"
 tags: [it-news, hardware, mini-pc]
 date: 2026-12-06 02:45
 ---

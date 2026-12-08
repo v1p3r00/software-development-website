@@ -1,6 +1,10 @@
 ---
 title: "Unreal Engine 6 vyjde bez Blueprints a Actor Gameplay Framework"
 description: "Epic najprv hovoril o postupnom odchode. Teraz ich vynecháva hneď od začiatku v prospech nástrojov s AI."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry, vývoj hier]
 date: 2026-11-23 22:15
 ---

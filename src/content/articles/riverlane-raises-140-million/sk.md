@@ -1,6 +1,10 @@
 ---
 title: "Riverlane získal 140 miliónov dolárov na kvantovú korekciu chýb"
 description: "Firma zameraná na korekciu chýb kvantových počítačov uzavrela kolo série D."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, business]
 date: 2026-12-09 20:00
 ---

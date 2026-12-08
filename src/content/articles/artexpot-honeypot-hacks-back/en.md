@@ -1,6 +1,10 @@
 ---
 title: "ArtexPot honeypot uses a flaw in an AI pentest tool to hack back"
 description: "The open-source honeypot exploits design weaknesses in the ARTEX AI pentesting tool to get into the attacker's own environment."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Work tables in the contest area of a hacker conference"
+coverCredit: "Photo: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-news, security, open-source]
 date: 2026-12-07 04:15
 ---

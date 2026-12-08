@@ -1,6 +1,10 @@
 ---
 title: "Wayland-javításokat és jelszókezelő oldalsávot hoz a Firefox 159"
 description: "A jelszókezelő mostantól alapból megjelenik az oldalsávban."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, nyílt forráskód, web]
 date: 2026-10-27 03:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Külön NFC-engedélyekkel véd a fizetési csalások ellen az Android 18 bétája"
 description: "Más engedély kell a kártyát olvasó appoknak és a kártyát emuláló szolgáltatásoknak. A grafikai rendszerbe Rust-alapú PNG-kodek került."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Térfigyelő kamera egy oszlopon"
+coverCredit: "Fotó: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-hírek, biztonság, mobil]
 date: 2026-12-05 22:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Researchers spot a hidden complexity breakthrough in an OpenAI paper"
 description: "An AI-written matrix multiplication paper contains what may be the first superlinear lower bound for Boolean circuits."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Modern biochemistry laboratory"
+coverCredit: "Photo: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-news, science]
 date: 2026-12-12 00:00
 ---

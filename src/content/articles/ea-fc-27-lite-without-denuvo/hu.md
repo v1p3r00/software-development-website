@@ -1,6 +1,10 @@
 ---
 title: "Denuvo nélkül jelent meg az EA FC 27 Lite"
 description: "Valószínűleg tévedés, mert a teljes FC 27-ben benne van. Ez az első EA FC vagy FIFA játék Denuvo nélkül."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Fekete vezeték nélküli játékvezérlő"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-hírek, játékok]
 date: 2026-11-12 11:15
 ---

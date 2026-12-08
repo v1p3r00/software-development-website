@@ -1,6 +1,10 @@
 ---
 title: "Kanada AI-t használó hackerek tevékenységét észlelte kormányzati rendszerekben"
 description: "A szövetségi kormány egyes szolgáltatásokat leállíthat."
+cover: "/images/library/lib-security-hacker-conf/cover.webp"
+coverAlt: "Csapatok egy capture-the-flag hackerversenyen a DEF CON-on"
+coverCredit: "Fotó: Tony Webster / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [ai-hírek, kiberbiztonság]
 date: 2026-12-19 22:00
 ---

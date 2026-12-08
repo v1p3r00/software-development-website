@@ -1,6 +1,10 @@
 ---
 title: "Convey is a GTK4 fork of the Geary email app"
 description: "It adds a libadwaita interface and support for Microsoft 365 accounts."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, open-source, apps]
 date: 2026-09-20 04:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A Google Workspace februártól csak MCP-n vagy CLI-n engedi be az AI-ágenseket"
 description: "2027. február 1-jétől az ágensek csak MCP-szervereken vagy a CLI-n keresztül érhetik el a Workspace-adatokat, a REST API-n nem."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Programozáshoz használt osztott, ergonomikus billentyűzet"
+coverCredit: "Fotó: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-24 04:00
 ---

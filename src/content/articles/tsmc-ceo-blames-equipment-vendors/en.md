@@ -1,6 +1,10 @@
 ---
 title: "TSMC's CEO blames equipment suppliers for the wafer shortage"
 description: "C.C. Wei said at the groundbreaking of TSMC's fifth Arizona plant on 4 December that vendors did not deliver enough tools."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Close-up of a patterned silicon wafer"
+coverCredit: "Photo: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [it-news, hardware, chips]
 date: 2026-12-06 01:45
 ---

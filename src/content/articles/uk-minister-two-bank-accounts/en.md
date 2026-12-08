@@ -1,6 +1,10 @@
 ---
 title: "UK AI minister suggests keeping two bank accounts in case of cyberattacks"
 description: "Kanishka Narayan suggested a backup account after the hack of the Department for Work and Pensions."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Work tables in the contest area of a hacker conference"
+coverCredit: "Photo: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-18 22:00
 ---

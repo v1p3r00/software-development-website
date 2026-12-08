@@ -1,6 +1,10 @@
 ---
 title: "Viviana Cloud 2 backs up and uploads set audio automatically"
 description: "It records, backs up, converts and uploads audio files and works with most pro recorders and wireless transmitters."
+cover: "/images/library/lib-creative-audio/cover.webp"
+coverAlt: "Faders of an audio mixing console"
+coverCredit: "Photo: Lchader / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg"
 tags: [it-news, creative-tools, audio, video-production]
 date: 2026-12-04 02:45
 ---

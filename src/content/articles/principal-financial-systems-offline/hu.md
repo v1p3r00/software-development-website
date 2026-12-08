@@ -1,6 +1,10 @@
 ---
 title: "Minden rendszerét lekapcsolta a Principal Financial Group egy kibertámadás után"
 description: "A weboldal, az alkalmazás és az ügyfélszolgálat napokig nem működött. A Principal szerint eddig nem talált hatást az ügyféladatokra."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-hírek, biztonság, zsarolóvírus]
 date: 2026-12-07 00:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "GNOME 51 adds passkey login and a Reduced Motion option"
 description: "Maps can now download areas for offline use, and Papers adds visual signatures."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop screen with a terminal window running a Linux system update"
+coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux, desktop, open-source]
 date: 2026-09-16 18:45
 ---

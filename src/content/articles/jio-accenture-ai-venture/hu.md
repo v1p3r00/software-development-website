@@ -1,6 +1,10 @@
 ---
 title: "A Jio és az Accenture 480 millió dolláros vállalati AI-céget alapít"
 description: "Mindkét fél 240 millió dollárt fektet be vállalati működést támogató AI-eszközökbe."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Tárgyalófülke egy irodaparkban"
+coverCredit: "Fotó: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-18 14:00
 ---

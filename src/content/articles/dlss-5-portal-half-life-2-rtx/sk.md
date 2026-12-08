@@ -1,6 +1,10 @@
 ---
 title: "DLSS 5 prichádza do Portal with RTX a dema Half-Life 2 RTX"
 description: "Nvidia pridáva neurálne renderovanie a až šesťnásobné generovanie snímok na kartách GeForce RTX 50."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hardvér, grafika, hry]
 date: 2026-10-24 18:45
 ---

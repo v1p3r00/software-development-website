@@ -1,6 +1,10 @@
 ---
 title: "Amaero files for a $52.6 million Nasdaq IPO"
 description: "The metal powder maker plans to list under the ticker AMRO."
+cover: "/images/library/lib-3dp-farm/cover.webp"
+coverAlt: "Row of 3D printers in a hackerspace print farm"
+coverCredit: "Photo: Majabojarska / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printer_farm_at_Hackerspace_Wroc%C5%82aw.jpg"
 tags: [it-news, maker, 3d-printing, business]
 date: 2026-09-23 12:45
 ---

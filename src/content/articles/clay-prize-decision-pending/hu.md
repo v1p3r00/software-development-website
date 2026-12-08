@@ -1,6 +1,10 @@
 ---
 title: "A Clay Intézet még nem döntött az 1 millió dolláros díjról"
 description: "Az intézet a formális ellenőrzéseket várja, mielőtt dönt a Riemann-bizonyításról."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Archív fotó egy laboratóriumról a Fortepan gyűjteményéből"
+coverCredit: "Fotó: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-hírek, tudomány]
 date: 2026-12-14 22:00
 ---

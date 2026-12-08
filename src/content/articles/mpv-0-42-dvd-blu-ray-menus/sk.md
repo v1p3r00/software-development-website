@@ -1,6 +1,10 @@
 ---
 title: "mpv 0.42 prehrá menu DVD aj Blu-ray"
 description: "Prehrávač pridáva navigáciu v menu DVD, Blu-ray menu HDMV a BD-J, DVD-Audio a HDR na Waylande."
+cover: "/images/library/lib-linux-stickers/cover.webp"
+coverAlt: "Nálepky a odznaky o Linuxe a slobodnom softvéri na stole"
+coverCredit: "Foto: User:Kowalski7cc / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-správy, linux, open source, video]
 date: 2026-11-05 18:45
 ---

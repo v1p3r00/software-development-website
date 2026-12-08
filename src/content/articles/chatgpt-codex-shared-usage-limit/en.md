@@ -1,6 +1,10 @@
 ---
 title: "ChatGPT and Codex share one usage limit from December"
 description: "Plus, Pro and Business plans get one token-based allowance, and GPT-6.2 counts more heavily."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Classic IBM Model M mechanical keyboard"
+coverCredit: "Photo: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-23 16:00
 ---

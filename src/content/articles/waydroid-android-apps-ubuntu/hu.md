@@ -1,6 +1,10 @@
 ---
 title: "Apt-tal telepíthető a Waydroid az Ubuntu 26.10-től"
 description: "Egyetlen csomag kell ahhoz, hogy Android-alkalmazások fussanak Ubuntun. A Waydroid ablakos módban is működik."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, alkalmazások]
 date: 2026-11-13 00:45
 ---

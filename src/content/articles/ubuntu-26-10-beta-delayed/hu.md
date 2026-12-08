@@ -1,6 +1,10 @@
 ---
 title: "Egy hetet csúszik az Ubuntu 26.10 bétája"
 description: "Infrastrukturális gondok miatt a béta október 1-jén jön, a végleges kiadás október 15-i dátuma nem változik."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, disztribúciók]
 date: 2026-09-24 20:15
 ---

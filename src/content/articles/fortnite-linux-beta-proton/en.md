@@ -1,6 +1,10 @@
 ---
 title: "Fortnite is playable on Linux in beta"
 description: "The Windows version runs through Proton, made possible by Easy Anti-Cheat for Linux v2. SteamOS is not supported yet."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Classic 16-bit video game console with controller"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-news, gaming, linux]
 date: 2026-12-02 18:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A VKD3D-Proton 3.2 átírja a DXIL-ből SPIR-V-be történő fordítást, így több új játék fut"
 description: "A Valve Protonja mögötti Direct3D 12 réteg shaderfordítója jelentős átalakításon esett át."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, játékok, nyílt forráskód]
 date: 2026-12-05 01:15
 ---

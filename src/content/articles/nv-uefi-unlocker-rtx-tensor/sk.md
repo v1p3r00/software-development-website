@@ -1,6 +1,10 @@
 ---
 title: "Open-source NV UEFI Unlocker zvyšuje AI výkon kariet GeForce RTX"
 description: "Nástroj používateľa physicsdolphin z GitHubu odomyká Tensor jadrá na RTX 20, 30 a 40 bez prepisovania VBIOS."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hardvér, grafika, reverzné inžinierstvo]
 date: 2026-10-31 17:15
 ---

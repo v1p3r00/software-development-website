@@ -1,6 +1,10 @@
 ---
 title: "Kibertámadást vizsgálnak a texasi környezetvédelmi hivatalnál"
 description: "A Texas Commission on Environmental Quality elleni támadás miatt leálltak a rendszerek az irodáiban."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "Térfigyelő kamerák egy tető szélén"
+coverCredit: "Fotó: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-hírek, biztonság, közszféra]
 date: 2026-12-05 00:15
 ---

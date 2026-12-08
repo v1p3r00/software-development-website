@@ -1,6 +1,10 @@
 ---
 title: "Používatelia kritizujú Canonical za pomalú bezpečnostnú opravu jadra"
 description: "K 3. novembru boli opravené jadrá pre CVE-2026-98432 v LTS vydaniach stále v testovaní."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, bezpečnosť, jadro]
 date: 2026-11-05 02:15
 ---

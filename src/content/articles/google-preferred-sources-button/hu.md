@@ -1,6 +1,10 @@
 ---
 title: "Kedvelt forrásként jelölhetik meg a kiadókat az olvasók a Google-ben"
 description: "A gomb a Keresőben, a Discoverben és a Google Hírekben is működik, ahogy az AI-válaszok csökkentik a forgalmat."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programkód egy számítógép-monitoron"
+coverCredit: "Fotó: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [it-hírek, web]
 date: 2026-08-20 22:45
 ---

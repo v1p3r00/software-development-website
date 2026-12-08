@@ -1,6 +1,10 @@
 ---
 title: "ETSI vydal odporúčania pre kvantové generátory náhodných čísel"
 description: "Správa TR 104 171 rozoberá slabiny zariadení a systémov, ktoré môžu znížiť bezpečnosť výstupu."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, veda]
 date: 2026-09-28 07:15
 ---

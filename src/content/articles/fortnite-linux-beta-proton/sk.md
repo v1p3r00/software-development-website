@@ -1,6 +1,10 @@
 ---
 title: "Fortnite sa dá v bete hrať na Linuxe"
 description: "Windows verzia beží cez Proton vďaka Easy Anti-Cheat for Linux v2. SteamOS zatiaľ podporovaný nie je."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Klasická 16-bitová herná konzola s ovládačom"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-správy, hry, linux]
 date: 2026-12-02 18:45
 ---

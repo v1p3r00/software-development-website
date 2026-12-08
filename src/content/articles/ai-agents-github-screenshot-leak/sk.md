@@ -1,6 +1,10 @@
 ---
 title: "AI agenti na programovanie nahrali 13 000 interných snímok obrazovky do verejných repozitárov na GitHube"
 description: "Glow Labs našiel obrázky od vývojárov z viac ako 300 organizácií vo viac ako 900 repozitároch."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Visiaci zámok a reťaz na starých dverách"
+coverCredit: "Foto: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-správy, bezpečnosť, únik dát, vývoj]
 date: 2026-09-30 15:15
 ---

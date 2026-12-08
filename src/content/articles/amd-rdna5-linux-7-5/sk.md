@@ -1,6 +1,10 @@
 ---
 title: "AMD pripravuje ďalšiu podporu RDNA5 pre Linux 7.5"
 description: "Posledná dávka funkcií AMDGPU pred oknom zlúčenia sa sústreďuje na GFX13 a displeje."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, jadro, hardvér]
 date: 2026-12-05 15:15
 ---

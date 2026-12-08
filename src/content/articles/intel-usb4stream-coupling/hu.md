@@ -1,6 +1,10 @@
 ---
 title: "Bővíti az Intel a USB4STREAM gépek közötti átvitelét a Linux 7.5-ben"
 description: "Egy új összekapcsolási funkció kettőnél több, USB4-en összekötött gépet is támogat."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, kernel]
 date: 2026-12-07 02:15
 ---

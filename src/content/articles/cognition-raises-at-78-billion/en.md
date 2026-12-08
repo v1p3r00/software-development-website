@@ -1,6 +1,10 @@
 ---
 title: "Cognition raises over 3 billion dollars at a 78 billion valuation"
 description: "The maker of the Devin coding agent reports a revenue run rate of 1.4 billion dollars."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Classic IBM Model M mechanical keyboard"
+coverCredit: "Photo: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-15 06:00
 ---

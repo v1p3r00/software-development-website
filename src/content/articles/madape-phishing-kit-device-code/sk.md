@@ -1,6 +1,10 @@
 ---
 title: "Phishingová sada MadApe získa prístup k Microsoft 365 bez hesla"
 description: "Podľa Group-IB zneužíva prihlásenie cez kód zariadenia a získa prístupové tokeny."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, malvér]
 date: 2026-11-30 12:15
 ---

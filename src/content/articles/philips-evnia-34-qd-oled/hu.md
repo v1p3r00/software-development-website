@@ -1,6 +1,10 @@
 ---
 title: "Ötödik generációs QD-OLED panelt kapott a Philips Evnia 34M2C8600P"
 description: "A 34 colos, 1800R ívű monitor 280 Hz-en fut."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Gamer monitor tesztábrával"
+coverCredit: "Fotó: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-hírek, hardver, monitorok]
 date: 2026-09-17 18:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Debian odmietol zákaz LLM a uvádzanie ich použitia ostáva dobrovoľné"
 description: "Vývojári hlasovali do 28. augusta o pravidle, ktoré k tomu nabáda, ale nevyžaduje to."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Vývojári pracujú na notebookoch na hackathone"
+coverCredit: "Foto: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-správy, linux, open source, AI]
 date: 2026-08-31 11:15
 ---

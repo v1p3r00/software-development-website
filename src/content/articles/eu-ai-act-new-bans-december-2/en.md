@@ -1,6 +1,10 @@
 ---
 title: "New EU AI Act bans apply from 2 December"
 description: "AI that creates intimate images of real people without consent is now banned. Generative systems must mark their output in a machine-readable way."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Wood-panelled courtroom"
+coverCredit: "Photo: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-20 00:00
 ---

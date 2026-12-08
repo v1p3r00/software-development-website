@@ -1,6 +1,10 @@
 ---
 title: "59 dolláros, érintőképernyős fejlesztőkészlet az M5Stack CoreP4X"
 description: "A panel okosotthon- és IoT-projektekhez készült."
+cover: "/images/library/lib-maker-solder/cover.webp"
+coverAlt: "Elektronikai munkapad forrasztóállomással"
+coverCredit: "Fotó: Windell Oskay from Sunnyvale, CA, USA / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_workbench.jpg"
 tags: [it-hírek, maker, elektronika]
 date: 2026-12-07 08:45
 ---

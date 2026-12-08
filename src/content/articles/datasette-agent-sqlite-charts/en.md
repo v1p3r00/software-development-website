@@ -1,6 +1,10 @@
 ---
 title: "Datasette Agent demo shows AI-made charts from SQLite data"
 description: "A demo shows an AI agent analysing SQLite data in Datasette and drawing charts."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Split ergonomic keyboard used for programming"
+coverCredit: "Photo: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-09 10:00
 ---

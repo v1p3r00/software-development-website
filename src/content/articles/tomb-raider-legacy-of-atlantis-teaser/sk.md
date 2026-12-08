@@ -1,6 +1,10 @@
 ---
 title: "Tomb Raider: Legacy of Atlantis dostal ukážku k 30. výročiu"
 description: "Video ukazuje minútu hrania z nového spracovania prvého Tomb Raidera."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profesionálny herný ovládač spredu"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-10-25 22:45
 ---

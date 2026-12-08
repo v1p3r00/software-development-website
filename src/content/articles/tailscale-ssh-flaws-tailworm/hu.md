@@ -1,6 +1,10 @@
 ---
 title: "Hálózaton belüli továbblépést lehetővé tevő SSH-hibákat javított a Tailscale"
 description: "Egy eszköz megszerzése után a támadó a hálózat más gépein is nagyobb jogosultságot szerezhetett volna."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-hírek, biztonság, sérülékenységek, hálózat]
 date: 2026-10-28 15:15
 ---

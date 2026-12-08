@@ -1,6 +1,10 @@
 ---
 title: "Linux 7.3 pridáva skorú podporu AMD Zen 6"
 description: "Jadro prináša aj natívne ovládanie RGB pre Ryzen AI Halo a opravy pre notebooky."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Dobrovoľník opravuje počítač na podujatí Linux Day"
+coverCredit: "Foto: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-správy, linux, jadro, čipy]
 date: 2026-08-31 16:15
 ---

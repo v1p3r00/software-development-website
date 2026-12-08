@@ -1,6 +1,10 @@
 ---
 title: "Autonóm AI-támadó próbálta átvenni a Perplexity felhőfiókját"
 description: "A támadó többször próbált jogosultságot emelni, hogy átvegye a Perplexity Amazon Bedrock-fiókját."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [ai-hírek, kiberbiztonság]
 date: 2026-12-18 10:00
 ---

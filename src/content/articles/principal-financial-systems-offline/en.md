@@ -1,6 +1,10 @@
 ---
 title: "Principal Financial Group takes all systems offline after a cyberattack"
 description: "Its website, app and call centres were down for several days. Principal says it has found no impact on customer data so far."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-news, security, ransomware]
 date: 2026-12-07 00:45
 ---

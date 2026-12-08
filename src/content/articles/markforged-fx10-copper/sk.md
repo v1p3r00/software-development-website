@@ -1,6 +1,10 @@
 ---
 title: "Priemyselná tlačiareň Markforged FX10 už tlačí aj meď"
 description: "Nano Dimension pridala meď do stroja, ktorý doteraz zvládal kompozity a ocele ako 17-4PH a 316L."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Viacero 3D tlačiarní pracujúcich vedľa seba"
+coverCredit: "Foto: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-správy, maker, 3D tlač]
 date: 2026-12-06 11:45
 ---

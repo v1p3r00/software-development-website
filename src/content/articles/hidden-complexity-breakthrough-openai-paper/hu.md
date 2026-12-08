@@ -1,6 +1,10 @@
 ---
 title: "Rejtett bonyolultságelméleti áttörést találtak egy OpenAI-tanulmányban"
 description: "Egy AI által írt mátrixszorzásos tanulmányban talán az első szuperlineáris alsó korlát szerepel Boole-áramkörökre."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Modern biokémiai laboratórium"
+coverCredit: "Fotó: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-hírek, tudomány]
 date: 2026-12-12 00:00
 ---

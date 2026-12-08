@@ -1,6 +1,10 @@
 ---
 title: "Smart TVs make up 22.7 percent of home vulnerability findings"
 description: "Bitdefender's report covers about 10.4 million home routers from January to September."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "CCTV cameras on the edge of a roof"
+coverCredit: "Photo: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-news, security, privacy, gadgets]
 date: 2026-10-30 07:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Business Insider prepustí asi 25 % zamestnancov, AI mu berie návštevnosť"
 description: "Ide o tretie tohtoročné prepúšťanie po poklese návštevnosti a zmene spôsobu hľadania správ."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Päť smartfónov vedľa seba"
+coverCredit: "Foto: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-news, media]
 date: 2026-12-14 02:00
 ---

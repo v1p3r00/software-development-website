@@ -1,6 +1,10 @@
 ---
 title: "England's NHS to offer an AI test that predicts heart attacks a decade ahead"
 description: "NICE recommends CaRi-Heart for patients who get a cardiac CT scan after chest pain."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Modern biochemistry laboratory"
+coverCredit: "Photo: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-news, science]
 date: 2026-12-16 18:00
 ---

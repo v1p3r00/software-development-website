@@ -1,6 +1,10 @@
 ---
 title: "McKesson priznal únik dát, ShinyHunters tvrdí, že má 284 miliónov záznamov pacientov"
 description: "Zdravotnícka firma zistila prienik 25. augusta."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Visiaci zámok a reťaz na starých dverách"
+coverCredit: "Foto: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-správy, bezpečnosť, únik dát, medicína]
 date: 2026-08-31 15:15
 ---

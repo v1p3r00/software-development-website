@@ -1,6 +1,10 @@
 ---
 title: "Ventilátor nélküli, Intel Wildcat Lake-es iBox mini PC-ket mutatott az ASRock"
 description: "Az iBox-320 és az iBox-304 legfeljebb 64 GB DDR5 memóriát fogad."
+cover: "/images/library/lib-hw-minipc/cover.webp"
+coverAlt: "Egy kézben elférő mini PC"
+coverCredit: "Fotó: VIA Gallery from Hsintien, Taiwan / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:ZOTC_ZBOX_mini-PC_-_In_Hand_(5763974959).jpg"
 tags: [it-hírek, hardver, mini PC]
 date: 2026-12-06 02:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Magas hőmérsékletű hotendet adott ki a Prusa a Core One-hoz"
 description: "A 199,99 dolláros HT Hotend Upgrade az új, jobb szűrésű Core One L+ gépben gyárilag is benne van."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D nyomtató nejlon alkatrészt nyomtat"
+coverCredit: "Fotó: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-09-30 12:45
 ---

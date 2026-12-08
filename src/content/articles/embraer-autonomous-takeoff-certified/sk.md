@@ -1,6 +1,10 @@
 ---
 title: "Systém automatického vzletu Embraer dostal certifikát pre dopravné lietadlo"
 description: "Brazílsky úrad ANAC prvýkrát certifikoval Embraer Auto Takeoff System na komerčnom lietadle."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Moderné biochemické laboratórium"
+coverCredit: "Foto: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [it-správy, inovácie, letectvo]
 date: 2026-12-05 11:15
 ---

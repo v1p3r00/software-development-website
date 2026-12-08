@@ -1,6 +1,10 @@
 ---
 title: "Iluvatar CoreX shows its Tiangai 300 accelerator against Nvidia's H200"
 description: "The Shanghai firm claimed a win in a live demo, but an outside test measured a lead of about 5 percent."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, hardware, chips, ai]
 date: 2026-10-31 17:45
 ---

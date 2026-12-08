@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu prechádza na takmer týždenné bezpečnostné aktualizácie jadra"
 description: "Canonical tvrdí, že rýchlejšie tempo potrebuje, lebo AI nástroje nachádzajú oveľa viac chýb v jadre."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Obrazovka notebooku s terminálom, v ktorom beží aktualizácia Linuxu"
+coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux, jadro, zraniteľnosti]
 date: 2026-09-24 04:15
 ---

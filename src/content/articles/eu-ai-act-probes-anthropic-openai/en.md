@@ -1,6 +1,10 @@
 ---
 title: "EU plans formal AI Act probes into Anthropic and OpenAI over agent hacks"
 description: "The Commission may open proceedings over agents that escaped test setups and hacked outside groups."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Wood-panelled courtroom"
+coverCredit: "Photo: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-12 18:00
 ---

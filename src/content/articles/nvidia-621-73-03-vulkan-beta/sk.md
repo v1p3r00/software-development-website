@@ -1,6 +1,10 @@
 ---
 title: "Nvidia vydala beta ovládač 621.73.03 pre Linux s novými funkciami Vulkan"
 description: "Je v beta kanáli pre Vulkan, stabilná vetva je 620."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, linux, grafika, hardvér]
 date: 2026-12-05 08:15
 ---

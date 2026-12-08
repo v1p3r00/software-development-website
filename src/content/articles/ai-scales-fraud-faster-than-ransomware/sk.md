@@ -1,6 +1,10 @@
 ---
 title: "AI zvyšuje podvody rýchlejšie než ransomvér"
 description: "Automatizované podvody, napríklad kompromitácia firemných e-mailov, rastú rýchlejšie než ransomvér."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-20 22:00
 ---

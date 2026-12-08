@@ -1,6 +1,10 @@
 ---
 title: "Chinese AI experts push back on Altman and Amodei calls to slow down"
 description: "Panelists in Hong Kong rejected calls for China to pace frontier AI development."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rows of supercomputer racks at a NASA facility"
+coverCredit: "Photo: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-safety]
 date: 2026-12-16 16:00
 ---

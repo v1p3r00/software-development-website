@@ -1,6 +1,10 @@
 ---
 title: "Google lets readers mark publishers as preferred sources"
 description: "The button works across Search, Discover and Google News as AI answers cut traffic."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [it-news, web]
 date: 2026-08-20 22:45
 ---

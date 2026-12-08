@@ -1,6 +1,10 @@
 ---
 title: "Beta Ubuntu 26.10 mešká o týždeň"
 description: "Pre problémy s infraštruktúrou vyjde 1. októbra, termín finálnej verzie 15. októbra platí."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, distribúcie]
 date: 2026-09-24 20:15
 ---

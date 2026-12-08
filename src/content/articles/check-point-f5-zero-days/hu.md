@@ -1,6 +1,10 @@
 ---
 title: "Check Point felügyeleti szervereit és F5 BIG-IP APM eszközöket támadnak"
 description: "A Check Point sürgősségi javítást adott ki a július 23. óta kihasznált CVE-2026-93616 hibára."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Munkaasztalok egy hackerkonferencia versenyterében"
+coverCredit: "Fotó: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-hírek, biztonság, sérülékenységek]
 date: 2026-09-23 13:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "UK prime minister proposes four guardrails to keep humans in control of AI"
 description: "The 'Manchester Compact' will be pushed at the G20."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Wood-panelled courtroom"
+coverCredit: "Photo: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-21 10:00
 ---

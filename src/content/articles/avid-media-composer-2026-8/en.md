@@ -1,6 +1,10 @@
 ---
 title: "Avid Media Composer 2026.8 adds automatic multicam cutting"
 description: "PhraseFindAI picks angles from the transcript, and the free tier loses its cap."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Video editing room at a radio station"
+coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, creative-tools, video-production]
 date: 2026-08-31 17:45
 ---

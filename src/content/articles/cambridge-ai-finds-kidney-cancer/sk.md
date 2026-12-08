@@ -1,6 +1,10 @@
 ---
 title: "AI z Cambridge našla v štúdii všetky prípady rakoviny obličiek"
 description: "Na bežných CT snímkach našla všetkých 13 prípadov medzi 3 999 ľuďmi bez príznakov."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Moderné biochemické laboratórium"
+coverCredit: "Foto: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-news, science]
 date: 2026-12-13 00:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Nvidia-chipekkel tanították egy később Iránhoz került kínai műhold AI-ját"
 description: "A CNBC szerint A800-as chipekkel tanították a célfelismerő AI-t egy műholdon, amelyet később az iráni Forradalmi Gárda kapott meg."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-19 18:00
 ---

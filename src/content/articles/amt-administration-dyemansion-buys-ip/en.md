@@ -1,6 +1,10 @@
 ---
 title: "Post-processing firm AMT enters administration and DyeMansion buys its IP"
 description: "AMT had more than 900 systems in 40 countries. DyeMansion took its patents and vapor smoothing technology two days later."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Desktop 3D printer in a library makerspace"
+coverCredit: "Photo: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-news, maker, 3d-printing, business]
 date: 2026-12-04 10:15
 ---

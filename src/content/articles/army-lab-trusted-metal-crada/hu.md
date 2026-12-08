@@ -1,6 +1,10 @@
 ---
 title: "Az amerikai hadsereg laborja a Trusted Metallal dolgozik fém 3D-nyomtatáson"
 description: "A DEVCOM Army Research Laboratory és a startup közösen határozná meg a lézeres porágyas fémnyomtatók műszaki előírásait."
+cover: "/images/library/lib-3dp-printer/cover.webp"
+coverAlt: "Működő 3D nyomtató egy hackerkongresszuson"
+coverCredit: "Fotó: Leonhard Lenz / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printer_at_35c3_01.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-12-06 10:45
 ---

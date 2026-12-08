@@ -1,6 +1,10 @@
 ---
 title: "Hlasovanie o odboroch v Google DeepMind v Londýne"
 description: "Hlasovanie môže otvoriť kolektívne vyjednávanie pre 1 200 zamestnancov o vojenskej AI."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Pracovník pri stole v tichej kancelárii"
+coverCredit: "Foto: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [ai-news, work]
 date: 2026-12-16 00:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Újabb, ügyfeleket is érintő incidenst jelentett a Mixpanel"
 description: "A támadók egy külső szoftver hibáján keresztül jutottak be az analitikai platformra."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Lakat és lánc egy régi ajtón"
+coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-hírek, biztonság, adatszivárgás]
 date: 2026-12-05 22:45
 ---

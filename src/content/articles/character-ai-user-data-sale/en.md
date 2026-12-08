@@ -1,6 +1,10 @@
 ---
 title: "Bankrupt Character.AI lines up a 10 million dollar sale of user data"
 description: "The sale covers data from 21 million US accounts. 42 state attorneys general object."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "New York Stock Exchange building on Wall Street"
+coverCredit: "Photo: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-22 08:00
 ---

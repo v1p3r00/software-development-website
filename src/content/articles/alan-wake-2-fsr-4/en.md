@@ -1,6 +1,10 @@
 ---
 title: "Alan Wake 2 adds official FSR 4 support"
 description: "Update 1.2.10 turns it on automatically on supported GPUs."
+cover: "/images/library/lib-gaming-pc/cover.webp"
+coverAlt: "Gaming PC setup with monitor, keyboard and speakers"
+coverCredit: "Photo: Brian Wong / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg"
 tags: [it-news, gaming, graphics]
 date: 2026-08-18 20:45
 ---

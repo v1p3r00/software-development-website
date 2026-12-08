@@ -1,6 +1,10 @@
 ---
 title: "OpenAI's 3 billion dollar ad run rate came from a single day"
 description: "CFO Sarah Friar said the figure was calculated from ChatGPT ad spending on Cyber Monday."
+cover: "/images/library/lib-business-stock-2/cover.webp"
+coverAlt: "Trading floor of the Frankfurt Stock Exchange"
+coverCredit: "Photo: Ank Kumar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar,_Infosys)_01.jpg"
 tags: [ai-news, business]
 date: 2026-12-08 20:00
 ---

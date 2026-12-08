@@ -1,6 +1,10 @@
 ---
 title: "Monitor AOC za 321 dolárov dosahuje v najnižšom rozlíšení 500 Hz"
 description: "31,5-palcový CQ32G4ZA beží v QHD pri 260 Hz, vo FHD pri 360 Hz a v HD pri 500 Hz."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Herný monitor zobrazujúci testovací obrazec"
+coverCredit: "Foto: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-správy, hardvér, monitory]
 date: 2026-08-06 14:45
 ---

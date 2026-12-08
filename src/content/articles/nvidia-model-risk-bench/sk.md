@@ -1,6 +1,10 @@
 ---
 title: "Nvidia spustila Model Risk Bench na kontrolu bezpečnostných rizík modelov"
 description: "Súbor spoločných definícií rizík a testov vznikol s Microsoftom."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, ai-safety]
 date: 2026-12-18 02:00
 ---

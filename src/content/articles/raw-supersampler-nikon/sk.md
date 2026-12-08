@@ -1,6 +1,10 @@
 ---
 title: "RAW Supersampler zmenšuje raw videá z Nikonu"
 description: "Aplikácia pre macOS za 149 dolárov prekomprimuje záznamy N-RAW a R3D NE a v teste so ZR ušetrila 75 percent."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Študenti filmu strihajú na svojich pracoviskách"
+coverCredit: "Foto: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-správy, kreatívne nástroje, video, aplikácie]
 date: 2026-09-30 16:15
 ---

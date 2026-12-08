@@ -1,6 +1,10 @@
 ---
 title: "British cloud firm Nscale raises $3.36 billion before a US IPO"
 description: "Third Point and Nvidia are among the backers funding its AI data center buildout."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Aisle between server racks in a data center"
+coverCredit: "Photo: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [it-news, data-centers, business]
 date: 2026-09-25 21:45
 ---

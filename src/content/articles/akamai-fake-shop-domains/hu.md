@@ -1,6 +1,10 @@
 ---
 title: "Órákon belül újraépítik a csalók a lekapcsolt hamis webshopokat"
 description: "Az Akamai egy olyan csalást ír le, amely több mint 1200 hasonmás .shop domaint használt egyetlen IP-címen."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Hálózati switchek patchkábelekkel"
+coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-hírek, biztonság, kártevők]
 date: 2026-10-30 07:45
 ---

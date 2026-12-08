@@ -1,6 +1,10 @@
 ---
 title: "Megjelent az Apple Crumble, a Duck Detective készítőinek krimije"
 description: "A játék egy nagymama 84. születésnapján játszódik, ahol az egyik vendég meg akarja támadni."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profi játékvezérlő elölről"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-hírek, játékok]
 date: 2026-12-03 11:15
 ---

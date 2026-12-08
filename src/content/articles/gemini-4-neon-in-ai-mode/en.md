@@ -1,6 +1,10 @@
 ---
 title: "Google adds Gemini 4 Neon to AI Mode in Search"
 description: "AI Pro and Ultra subscribers can choose Gemini 4 Neon or Carbon for AI Mode."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Cluster of GPU computing nodes linked by cables"
+coverCredit: "Photo: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-11 14:00
 ---

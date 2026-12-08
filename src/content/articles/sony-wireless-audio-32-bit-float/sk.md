@@ -1,6 +1,10 @@
 ---
 title: "Sony Europe vysvetľuje, prečo pravý 32-bit float potrebuje dva prevodníky"
 description: "Markus Warlich hovorí, že 32-bitový A/D prevodník neexistuje a pásmo UHF pre mikrofóny sa od roku 2012 takmer zmenšilo na polovicu."
+cover: "/images/library/lib-creative-audio/cover.webp"
+coverAlt: "Posuvné regulátory zvukového mixážneho pultu"
+coverCredit: "Foto: Lchader / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg"
 tags: [it-správy, kreatívne nástroje, zvuk]
 date: 2026-10-29 17:15
 ---

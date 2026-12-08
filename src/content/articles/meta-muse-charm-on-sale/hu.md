@@ -1,6 +1,10 @@
 ---
 title: "Kapható a Meta 299 dolláros Muse Charm AI-eszköze"
 description: "A kis kijelzős eszközzel a Meta Muse nevű AI-ágensével lehet beszélgetni."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Szuperszámítógép-szekrények egy számítóközpontban"
+coverCredit: "Fotó: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-23 18:00
 ---

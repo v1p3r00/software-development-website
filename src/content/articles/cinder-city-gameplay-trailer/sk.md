@@ -1,6 +1,10 @@
 ---
 title: "NCSoft ukázal taktické systémy Cinder City v novom traileri"
 description: "Video k MMO taktickej strieľačke predstavuje výbavu, vozidlá a spôsoby pohybu po meste."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Výstavná hala na veľtrhu Gamescom"
+coverCredit: "Foto: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-10-19 21:45
 ---

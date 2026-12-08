@@ -1,6 +1,10 @@
 ---
 title: "Vimeo doubles its short film grant to $300,000"
 description: "Five filmmakers get $60,000 each, and entries close on 16 October 2026."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digital cinema camera with a lens"
+coverCredit: "Photo: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-news, creative-tools, film]
 date: 2026-09-29 12:45
 ---

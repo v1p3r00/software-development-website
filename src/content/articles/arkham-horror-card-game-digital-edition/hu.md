@@ -1,6 +1,10 @@
 ---
 title: "Teljes digitális kiadást kap 2027-ben az Arkham Horror kártyajáték"
 description: "A Tree Fort Games a Fantasy Flight Games-szel közösen készíti. Induláskor a Revised Core Set és a The Dunwich Legacy lesz benne."
+cover: "/images/library/lib-gaming-handheld/cover.webp"
+coverAlt: "Nagy kijelzős kézi játékkonzol"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.jpg"
 tags: [it-hírek, játékok]
 date: 2026-12-07 07:45
 ---

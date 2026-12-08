@@ -1,6 +1,10 @@
 ---
 title: "Vyšiel Linux 7.4-rc6, finálna verzia sa čaká pred Vianocami"
 description: "Linus Torvalds vydal šiesty kandidát na vydanie. Stabilné jadro má vyjsť koncom decembra."
+cover: "/images/library/lib-linux-stickers/cover.webp"
+coverAlt: "Nálepky a odznaky o Linuxe a slobodnom softvéri na stole"
+coverCredit: "Foto: User:Kowalski7cc / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-správy, linux, jadro]
 date: 2026-12-07 06:15
 ---

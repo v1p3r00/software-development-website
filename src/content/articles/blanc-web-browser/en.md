@@ -1,6 +1,10 @@
 ---
 title: "New open-source browser Blanc drops the tab strip"
 description: "A floating top bar shows the site address and security details instead of a toolbar."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, open-source, apps]
 date: 2026-09-30 19:15
 ---

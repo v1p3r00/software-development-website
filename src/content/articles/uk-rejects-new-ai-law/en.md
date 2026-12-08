@@ -1,6 +1,10 @@
 ---
 title: "UK business secretary rejects calls for a new AI law"
 description: "Jonathan Reynolds said a dedicated law could cost the UK access to foreign frontier models."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "Berlaymont building, seat of the European Commission"
+coverCredit: "Photo: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-09 18:00
 ---

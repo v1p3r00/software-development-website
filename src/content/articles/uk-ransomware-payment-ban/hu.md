@@ -1,6 +1,10 @@
 ---
 title: "Halad a brit tilalom a váltságdíjak kifizetésére a közszférában"
 description: "Közintézmények és kritikus infrastruktúrák nem fizethetnének váltságdíjat, a nagyobb cégeknek pedig jelenteniük kellene a támadásokat."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "Térfigyelő kamerák egy tető szélén"
+coverCredit: "Fotó: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-hírek, biztonság, szabályozás]
 date: 2026-12-04 16:15
 ---

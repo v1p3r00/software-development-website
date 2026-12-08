@@ -1,6 +1,10 @@
 ---
 title: "Thrive Holdings kupuje ADT za 15,3 miliardy dolárov"
 description: "Firma podporovaná OpenAI chce priniesť AI do domácich zabezpečovacích služieb ADT."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Rokovacia kabína v biznis parku"
+coverCredit: "Foto: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-správy, biznis, bezpečnosť]
 date: 2026-10-29 22:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Bots used a leaked AWS key from a Docker image in under 8 seconds"
 description: "Stony Brook researchers planted 300 decoy images on public registries to measure it."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, devops]
 date: 2026-11-25 13:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Thomas Riedel dostal na Camerimage cenu za kúpu ARRI"
 description: "Ocenenie za zachovanie európskeho filmového priemyslu prevzal 7. novembra na otváracom galavečere."
+cover: "/images/library/lib-creative-photographer-2/cover.webp"
+coverAlt: "Fotograf drží fotoaparát"
+coverCredit: "Foto: CCØ BAY / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer-camera.jpg"
 tags: [it-správy, kreatívne nástroje, kamery, biznis]
 date: 2026-11-09 18:15
 ---

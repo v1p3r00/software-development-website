@@ -1,6 +1,10 @@
 ---
 title: "td_Glare adds physical starburst glare to Blackmagic Fusion"
 description: "The GPU Fuse builds diffraction stars from aperture shape and samples 16 wavelengths from 400 to 700 nm."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Video editing room at a radio station"
+coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, creative-tools, video-production, vfx]
 date: 2026-12-05 00:45
 ---

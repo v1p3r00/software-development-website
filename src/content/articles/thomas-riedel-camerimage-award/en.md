@@ -1,6 +1,10 @@
 ---
 title: "Thomas Riedel honoured at Camerimage for buying ARRI"
 description: "He received a European Film Industry Preservation Award at the opening gala on 7 November."
+cover: "/images/library/lib-creative-photographer-2/cover.webp"
+coverAlt: "Photographer holding a camera"
+coverCredit: "Photo: CCØ BAY / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer-camera.jpg"
 tags: [it-news, creative-tools, cameras, business]
 date: 2026-11-09 18:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "AOC's $321 monitor reaches 500 Hz in its lowest resolution mode"
 description: "The 31.5-inch CQ32G4ZA runs QHD at 260 Hz, FHD at 360 Hz and HD at 500 Hz."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Gaming monitor showing a test pattern"
+coverCredit: "Photo: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-news, hardware, monitors]
 date: 2026-08-06 14:45
 ---

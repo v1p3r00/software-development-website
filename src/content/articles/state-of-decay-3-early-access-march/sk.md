@@ -1,6 +1,10 @@
 ---
 title: "State of Decay 3 vstúpi do predbežného prístupu 2. marca 2027"
 description: "Undead Labs našlo nového vydavateľa v Secret Mode po odchode hry z Xbox Game Studios."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "Hráči pretekárskeho e-športu pri simulátoroch počas podujatia"
+coverCredit: "Foto: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-správy, hry]
 date: 2026-12-02 21:15
 ---

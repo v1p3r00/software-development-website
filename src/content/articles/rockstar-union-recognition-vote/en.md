@@ -1,6 +1,10 @@
 ---
 title: "Rockstar staff vote against recognising the IWGB union"
 description: "Some employees who voted no said they were unhappy with the union's statements about the company."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Pro game controller seen from the front"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-news, gaming, game-industry]
 date: 2026-11-30 19:15
 ---

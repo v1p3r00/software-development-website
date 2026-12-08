@@ -1,6 +1,10 @@
 ---
 title: "Több mint 800 beállítást mutat a Call of Duty: Modern Warfare 4 PC-s előzetese"
 description: "Az Activision videója a sugárkövetés támogatását is megerősíti PC-n."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profi játékvezérlő elölről"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-09-30 13:15
 ---

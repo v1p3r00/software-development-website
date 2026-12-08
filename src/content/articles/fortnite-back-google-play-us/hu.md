@@ -1,6 +1,10 @@
 ---
 title: "Visszatért az amerikai Google Playre a Fortnite"
 description: "Egy másik ítélet visszavesz az Epic által kiharcolt iOS-változásokból."
+cover: "/images/library/lib-gaming-arcade/cover.webp"
+coverAlt: "Játéktermi gépek sora egy árkádteremben"
+coverCredit: "Fotó: Arcade Perfect / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Retrovolt_Arcade_2017_-_Arcade_Machines_1.jpg"
 tags: [it-hírek, játékok, mobil, szabályozás]
 date: 2025-12-11 21:15
 ---

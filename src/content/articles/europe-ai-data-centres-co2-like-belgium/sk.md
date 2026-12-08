@@ -1,6 +1,10 @@
 ---
 title: "Plánované európske AI dátové centrá môžu vypúšťať toľko CO2 ako Belgicko"
 description: "Ak sa postavia všetky projekty, emisie môžu dosiahnuť 130 miliónov ton ročne."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rady serverov v univerzitnom dátovom centre"
+coverCredit: "Foto: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-12 06:00
 ---

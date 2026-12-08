@@ -1,6 +1,10 @@
 ---
 title: "Linuxový klient Tidalu High Tide 1.6 vie blokovať interpretov"
 description: "Aktualizácia pridáva úpravu playlistov a blokovanie interpretov a skladieb v automatickom prehrávaní."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, aplikácie, zvuk]
 date: 2026-11-10 23:45
 ---

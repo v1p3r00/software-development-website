@@ -1,6 +1,10 @@
 ---
 title: "A Fehér Ház szabállyá tenné az AI-laborok önkéntes vállalásait"
 description: "Scott Kupor szerint a szeptemberi biztonsági vállalások szabályozására vonatkozó ajánlások februárra várhatók."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "A Berlaymont-épület, az Európai Bizottság székhelye"
+coverCredit: "Fotó: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-20 12:00
 ---

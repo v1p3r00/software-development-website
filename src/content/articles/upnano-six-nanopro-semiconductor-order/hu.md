@@ -1,6 +1,10 @@
 ---
 title: "Hat NanoPro mikro 3D-nyomtatót ad el egy chipgyártónak az UpNano"
 description: "Az osztrák cég 2027-ben szállítja a kétfoton-polimerizációs gépeket egy ázsiai félvezetőcégnek."
+cover: "/images/library/lib-3dp-prints/cover.webp"
+coverAlt: "Kétszínű filamentből nyomtatott macskafigura"
+coverCredit: "Fotó: Sumanbargavr / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3d_printed_Cat.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, chipek]
 date: 2026-12-06 11:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Waymo picks the Toyota bZ4X as a robotaxi for Japan and the UK"
 description: "Testing of the self-driving Toyotas in Japan starts next year under a wider deal with the carmaker."
+cover: "/images/library/lib-cars-ev/cover.webp"
+coverAlt: "Electric car charging at a city charging point"
+coverCredit: "Photo: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Close-up_of_an_electric_car_charging._Traffic_lights_in_a_blurry_background.jpg"
 tags: [it-news, cars]
 date: 2026-10-30 09:15
 ---

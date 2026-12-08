@@ -1,6 +1,10 @@
 ---
 title: "Nvidia ships a 621.73.03 Linux beta driver for new Vulkan features"
 description: "It is in the Vulkan beta channel while the stable branch is 620."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, linux, graphics, hardware]
 date: 2026-12-05 08:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Purism's next Linux phone switches to the SpacemiT K3 chip"
 description: "The Librem 5 V2 moves from the K1 announced in November to the K3, which supports the RVA23 RISC-V profile."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, hardware, mobile]
 date: 2026-12-06 23:15
 ---

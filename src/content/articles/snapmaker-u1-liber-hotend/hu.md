@@ -1,6 +1,10 @@
 ---
 title: "Nagy anyagáramú hotendet adott ki a Snapmaker és a Phaetus a U1-hez"
 description: "A 34,99 dolláros Liber a tesztekben legfeljebb 87 százalékkal több anyagot vitt át, mint a gyári darab."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Egymás mellett dolgozó 3D nyomtatók"
+coverCredit: "Fotó: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-hírek, maker, 3D-nyomtatás]
 date: 2026-09-23 13:15
 ---

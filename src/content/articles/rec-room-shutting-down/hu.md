@@ -1,6 +1,10 @@
 ---
 title: "Június 1-jén bezár a Rec Room"
 description: "A közösségi VR-játékplatformot egykor 3,5 milliárd dollárra értékelték."
+cover: "/images/library/lib-gaming-handheld/cover.webp"
+coverAlt: "Nagy kijelzős kézi játékkonzol"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.jpg"
 tags: [it-hírek, játékok, VR]
 date: 2026-04-01 00:45
 ---

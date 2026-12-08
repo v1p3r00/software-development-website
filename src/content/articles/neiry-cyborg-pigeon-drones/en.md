@@ -1,6 +1,10 @@
 ---
 title: "Russian startup Neiry offers pigeons with brain implants as survey drones"
 description: "The company sells the birds for aerial surveys of large areas."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Historic photo of a laboratory from the Fortepan archive"
+coverCredit: "Photo: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [it-news, innovation]
 date: 2026-12-03 22:15
 ---

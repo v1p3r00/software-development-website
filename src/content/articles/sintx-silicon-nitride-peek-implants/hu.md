@@ -1,6 +1,10 @@
 ---
 title: "Személyre szabott nyomtatott implantátumokhoz nyitott üzemet a SINTX"
 description: "Orvosi minőségű nyomtatókon szilícium-nitrid és PEEK ortopédiai implantátumokat gyárt."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Bionyomtató labor, ahol emberi szövetek modelljeit nyomtatják"
+coverCredit: "Fotó: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, orvostudomány]
 date: 2026-11-27 10:15
 ---

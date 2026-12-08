@@ -1,6 +1,10 @@
 ---
 title: "Štúdia Anthropicu: dôležitejšie než koľko je, ako ľudia Claude používajú"
 description: "Zámerné používanie súviselo s vyššou pohodou. Pozorovacia štúdia ukazuje súvislosti, nie príčiny."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-13 04:00
 ---

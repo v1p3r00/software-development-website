@@ -1,6 +1,10 @@
 ---
 title: "Hét QD-OLED referenciamonitort mutatott be a Flanders Scientific"
 description: "Akár 4000 nitig világítanak. A VP551 15 995, a VP651 17 495 dollár."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Filmes hallgatók vágnak a munkaállomásaikon"
+coverCredit: "Fotó: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, monitorok]
 date: 2026-11-10 13:15
 ---

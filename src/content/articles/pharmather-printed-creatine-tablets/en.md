@@ -1,6 +1,10 @@
 ---
 title: "PharmaTher seeks FDA designations for 3D printed creatine tablets"
 description: "The tablets would treat GAMT deficiency, and the company applied for Orphan Drug and Rare Pediatric Disease status."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Inside a bioprinting lab that prints models of human tissue"
+coverCredit: "Photo: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-news, maker, 3d-printing, medicine]
 date: 2026-10-30 12:45
 ---

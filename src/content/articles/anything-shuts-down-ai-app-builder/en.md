@@ -1,6 +1,10 @@
 ---
 title: "Vibe-coding startup Anything shuts down its AI app builder"
 description: "The editor closes on 11 December and users can export their projects until 4 March."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-13 10:00
 ---

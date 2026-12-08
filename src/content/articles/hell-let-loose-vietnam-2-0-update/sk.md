@@ -1,6 +1,10 @@
 ---
 title: "Hell Let Loose: Vietnam 2.0 prináša mapu Khe Sanh a nové počasie"
 description: "Mapa vychádza zo 77-dňového obliehania americkej základne v roku 1968. Zdravotníci môžu oživovať hráčov aj počas ťahania."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Čierny bezdrôtový herný ovládač"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-správy, hry]
 date: 2026-12-06 00:15
 ---

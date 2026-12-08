@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu tests Myna, a local speech-to-text tool"
 description: "The experimental dictation tool ships as Snaps for the engine and models plus a settings app from a PPA."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, distros, ai]
 date: 2026-09-24 06:45
 ---

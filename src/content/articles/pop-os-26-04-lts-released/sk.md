@@ -1,6 +1,10 @@
 ---
 title: "Vyšiel Pop!_OS 26.04 LTS s balíkmi tém pre COSMIC"
 description: "System76 pridáva Constellations, ktoré naraz nastavia tapetu, ikony a písma."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Obrazovka notebooku s terminálom, v ktorom beží aktualizácia Linuxu"
+coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux, distribúcie]
 date: 2026-11-25 00:45
 ---

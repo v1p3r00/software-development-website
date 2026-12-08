@@ -1,6 +1,10 @@
 ---
 title: "systemd 263-rc2 brings a change for Thunderbolt and USB4 devices"
 description: "The 263 cycle also adds first Rust programs, a pseudo TTY broker and the systemd-manifest tool."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, open-source]
 date: 2026-12-05 06:15
 ---

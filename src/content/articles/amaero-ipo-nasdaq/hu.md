@@ -1,6 +1,10 @@
 ---
 title: "52,6 millió dolláros tőzsdei bevezetésre készül az Amaero"
 description: "A fémporgyártó AMRO jelöléssel kerülne a Nasdaqra."
+cover: "/images/library/lib-3dp-farm/cover.webp"
+coverAlt: "3D nyomtatók sora egy hackerspace nyomtatófarmján"
+coverCredit: "Fotó: Majabojarska / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printer_farm_at_Hackerspace_Wroc%C5%82aw.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, üzlet]
 date: 2026-09-23 12:45
 ---

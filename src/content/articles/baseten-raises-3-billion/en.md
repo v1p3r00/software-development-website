@@ -1,6 +1,10 @@
 ---
 title: "Baseten raises 3 billion dollars as AI inference booms"
 description: "The Series G values the inference startup at up to 30 billion dollars."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Meeting pod in a business park"
+coverCredit: "Photo: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-news, business]
 date: 2026-12-15 16:00
 ---

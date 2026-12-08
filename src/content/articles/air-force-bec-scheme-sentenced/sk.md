@@ -1,6 +1,10 @@
 ---
 title: "Dvaja bývalí príslušníci amerického letectva idú do väzenia za podvody s firemnými e-mailmi"
 description: "Chijioke Timothy Odimegwu a Harafat Mogaji dostali spolu 189 mesiacov za phishing na americké firmy."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, malvér]
 date: 2026-09-30 10:45
 ---

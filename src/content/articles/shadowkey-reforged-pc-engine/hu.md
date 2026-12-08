@@ -1,6 +1,10 @@
 ---
 title: "PC-re hozták a rajongók az N-Gage-es Elder Scrolls: Shadowkeyt"
 description: "A Shadowkey Reforged új motoron futtatja a 2004-es Nokia N-Gage játékot."
+cover: "/images/library/lib-gaming-arcade/cover.webp"
+coverAlt: "Játéktermi gépek sora egy árkádteremben"
+coverCredit: "Fotó: Arcade Perfect / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Retrovolt_Arcade_2017_-_Arcade_Machines_1.jpg"
 tags: [it-hírek, játékok, modding, retró]
 date: 2026-11-11 21:45
 ---

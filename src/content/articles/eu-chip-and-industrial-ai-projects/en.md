@@ -1,6 +1,10 @@
 ---
 title: "EU and eight big companies back chip and industrial AI projects"
 description: "The push aims to catch up with the US and China. Funding amounts were not disclosed."
+cover: "/images/library/lib-regulation-eu/cover.webp"
+coverAlt: "Berlaymont building, seat of the European Commission"
+coverCredit: "Photo: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-13 18:00
 ---

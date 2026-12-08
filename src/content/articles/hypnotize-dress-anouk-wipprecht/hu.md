@@ -1,6 +1,10 @@
 ---
 title: "Agyhullámokkal vezérelt ruhát készített Anouk Wipprecht"
 description: "A holland tervező Hypnotize Dress darabja olyan korábbi munkákat követ, mint a 2017-es SpeakerDress."
+cover: "/images/library/lib-maker-solder/cover.webp"
+coverAlt: "Elektronikai munkapad forrasztóállomással"
+coverCredit: "Fotó: Windell Oskay from Sunnyvale, CA, USA / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_workbench.jpg"
 tags: [it-hírek, maker, 3D-nyomtatás, elektronika]
 date: 2026-09-29 18:15
 ---

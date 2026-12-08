@@ -1,6 +1,10 @@
 ---
 title: "Új 16–50 mm f/2,8 objektívvel is kapható a Nikon Z70"
 description: "A váz 2196 dollár. A NIKKOR Z DX 16–50 mm f/2,8 VR 330 grammot nyom."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitális filmkamera objektívvel"
+coverCredit: "Fotó: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-hírek, kreatív eszközök, kamerák, videókészítés]
 date: 2026-12-05 04:45
 ---

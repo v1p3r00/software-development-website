@@ -1,6 +1,10 @@
 ---
 title: "A kínai rendőrség szerint az ellenőrzött cégek több mint 60 százalékánál gond volt az AI-adatokkal"
 description: "A tanítóadatok beszerzésével, címkézésével vagy felhasználásával volt probléma, és több mint 200 AI-szolgáltatás bukott meg a biztonsági előírásokon."
+cover: "/images/library/lib-regulation-court-2/cover.webp"
+coverAlt: "Faburkolatos tárgyalóterem"
+coverCredit: "Fotó: Brandonrush / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_Courtroom.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-08 18:00
 ---

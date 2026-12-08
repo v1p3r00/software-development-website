@@ -1,6 +1,10 @@
 ---
 title: "Mir 2.32 lets shells customise server-side window decorations"
 description: "Canonical's library for building Wayland shells came out on Thursday."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop screen with a terminal window running a Linux system update"
+coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux, desktop]
 date: 2026-12-04 17:45
 ---

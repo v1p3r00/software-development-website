@@ -1,6 +1,10 @@
 ---
 title: "A bíróság elutasította, hogy az OpenAI titokban tartsa egy lövöldöző ChatGPT-naplóit"
 description: "A Tumbler Ridge-i lövöldöző naplóinak nagy része nyilvános lesz, kivéve a működési útmutatókat és harmadik felek azonosító adatait."
+cover: "/images/library/lib-regulation-parliament/cover.webp"
+coverAlt: "Az Európai Parlament strasbourgi ülésterme"
+coverCredit: "Fotó: Diliff / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-11 18:00
 ---

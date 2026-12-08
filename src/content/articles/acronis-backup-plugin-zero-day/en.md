@@ -1,6 +1,10 @@
 ---
 title: "Another Acronis backup plugin zero-day is exploited"
 description: "The high-severity authorisation flaw can expose sensitive information."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Work tables in the contest area of a hacker conference"
+coverCredit: "Photo: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-news, security, vulnerabilities]
 date: 2026-12-04 11:15
 ---

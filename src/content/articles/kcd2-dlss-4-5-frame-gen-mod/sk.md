@@ -1,6 +1,10 @@
 ---
 title: "Mód pridáva do Kingdom Come: Deliverance 2 generovanie snímok DLSS 4.5"
 description: "Hra vyšla s DLSS Super Resolution, ale bez generovania snímok."
+cover: "/images/library/lib-modding-case/cover.webp"
+coverAlt: "Dvaja moderi stavajú vlastnú skriňu PC na výstave"
+coverCredit: "Foto: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
+coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-správy, hry, modding]
 date: 2026-10-30 13:15
 ---

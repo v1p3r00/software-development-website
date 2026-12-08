@@ -1,6 +1,10 @@
 ---
 title: "Waydroid installs with apt on Ubuntu 26.10 and later"
 description: "Running Android apps on Ubuntu now takes one package. Waydroid also has a windowed mode."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, apps]
 date: 2026-11-13 00:45
 ---

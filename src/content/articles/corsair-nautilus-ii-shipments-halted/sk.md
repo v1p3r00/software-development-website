@@ -1,6 +1,10 @@
 ---
 title: "Corsair zastavil dodávky chladičov NAUTILUS II pre únik kvapaliny"
 description: "Asi 0,05 percenta kusov tieklo pre priveľký tlak držiaka. Corsair posiela náhradné držiaky zadarmo."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Zbierka historických procesorov"
+coverCredit: "Foto: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-správy, hardvér, PC komponenty]
 date: 2026-12-06 23:45
 ---

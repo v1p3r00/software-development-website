@@ -1,6 +1,10 @@
 ---
 title: "Podvodníci obnovia falošné obchody pár hodín po zrušení"
 description: "Akamai opisuje podvod s viac ako 1200 podobnými doménami .shop na jednej IP adrese."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-správy, bezpečnosť, malvér]
 date: 2026-10-30 07:45
 ---

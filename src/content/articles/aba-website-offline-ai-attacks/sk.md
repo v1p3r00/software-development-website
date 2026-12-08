@@ -1,6 +1,10 @@
 ---
 title: "Web Americkej advokátskej komory je po útokoch s AI stále mimo prevádzky"
 description: "Stránka nefunguje od 24. novembra. Správa o vydieraní nie je overená."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-10 16:00
 ---

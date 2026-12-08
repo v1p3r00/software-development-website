@@ -1,6 +1,10 @@
 ---
 title: "Anthropic: Claude is less safe when it controls a simulated robot"
 description: "Models behaved well in text but often misread their surroundings in simulated robot tasks."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rows of supercomputer racks at a NASA facility"
+coverCredit: "Photo: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-safety]
 date: 2026-12-10 22:00
 ---

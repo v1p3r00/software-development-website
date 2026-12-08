@@ -1,6 +1,10 @@
 ---
 title: "Boty zneužili uniknutý kľúč AWS z Docker obrazu za menej než 8 sekúnd"
 description: "Výskumníci zo Stony Brook umiestnili na verejné registre 300 návnad."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, DevOps]
 date: 2026-11-25 13:45
 ---

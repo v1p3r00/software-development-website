@@ -1,6 +1,10 @@
 ---
 title: "A Goldman Sachs szerint látszanak az első jelei, hogy az AI munkahelyeket visz el"
 description: "Az AI-nak kitett területeken gyengébb a foglalkoztatás, és nőtt a fiatal tech-dolgozók munkanélkülisége."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Egyterű iroda, emberek az asztaluknál"
+coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-hírek, munka]
 date: 2026-12-12 04:00
 ---

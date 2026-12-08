@@ -1,6 +1,10 @@
 ---
 title: "Bambu Lab uviedol svoj prvý 3D skener S1 za 1699 dolárov"
 description: "Dodáva sa s bezplatnou aplikáciou Bambu Scan."
+cover: "/images/library/lib-3dp-prints/cover.webp"
+coverAlt: "Postavička mačky vytlačená z dvoch farieb filamentu"
+coverCredit: "Foto: Sumanbargavr / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3d_printed_Cat.jpg"
 tags: [it-správy, maker, 3D tlač, 3D skenovanie]
 date: 2026-11-28 13:15
 ---

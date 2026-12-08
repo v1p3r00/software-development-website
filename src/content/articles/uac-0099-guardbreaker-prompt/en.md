@@ -1,6 +1,10 @@
 ---
 title: "Russian hackers hide a prompt in malware to trip AI analysis tools"
 description: "ESET says UAC-0099 put text in a VBS script meant to trigger AI safety filters."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Network switches with patch cables"
+coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-news, security, malware, ai]
 date: 2026-08-31 13:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Bitcoin falls to a two-year low on fears AI could crack encryption"
 description: "Bitcoin dropped more than 14% and traded near 50,700 dollars."
+cover: "/images/library/lib-crypto/cover.webp"
+coverAlt: "Bitcoin coin on a laptop keyboard"
+coverCredit: "Photo: Satheesh Sankaran / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg"
 tags: [ai-news, encryption]
 date: 2026-12-12 08:00
 ---

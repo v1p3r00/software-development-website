@@ -1,6 +1,10 @@
 ---
 title: "Útok s pomocou AI prenikol k poskytovateľovi internetu za pár minút"
 description: "Útočníci spojení s CyberStrikeAI sa dostali k údajom predplatiteľov asi sedem minút po prvom príkaze."
+cover: "/images/library/lib-security-hacker-conf/cover.webp"
+coverAlt: "Tímy na hackerskej súťaži capture-the-flag na DEF CON"
+coverCredit: "Foto: Tony Webster / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-17 20:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Anthropic launches a Claude app for Apple Watch"
 description: "The voice-first app works on all plans, including the free one."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rows of servers in a university data center"
+coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-23 10:00
 ---

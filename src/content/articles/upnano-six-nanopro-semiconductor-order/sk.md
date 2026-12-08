@@ -1,6 +1,10 @@
 ---
 title: "UpNano predá šesť mikro 3D tlačiarní NanoPro výrobcovi čipov"
 description: "Rakúska firma dodá systémy na dvojfotónovú polymerizáciu ázijskému polovodičovému zákazníkovi v roku 2027."
+cover: "/images/library/lib-3dp-prints/cover.webp"
+coverAlt: "Postavička mačky vytlačená z dvoch farieb filamentu"
+coverCredit: "Foto: Sumanbargavr / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3d_printed_Cat.jpg"
 tags: [it-správy, maker, 3D tlač, čipy]
 date: 2026-12-06 11:15
 ---

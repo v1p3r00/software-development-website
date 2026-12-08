@@ -1,6 +1,10 @@
 ---
 title: "Google Workspace will let AI agents in only through MCP or the CLI"
 description: "From 1 February 2027 agents must reach Workspace data through MCP servers or the CLI. The REST APIs will be closed to them."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Split ergonomic keyboard used for programming"
+coverCredit: "Photo: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-24 04:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Automattic gets a new board after a failed move against Matt Mullenweg"
 description: "The WordPress.com owner reshuffled its board after days of upheaval over its CEO."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Office worker at a desk in a quiet office"
+coverCredit: "Photo: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [it-news, business, web]
 date: 2026-09-26 02:15
 ---

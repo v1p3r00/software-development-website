@@ -1,6 +1,10 @@
 ---
 title: "YouTube chce vyradiť skladby úplne od AI z poplatkov z predplatného"
 description: "Skladby úplne od AI by vypadli z fondu odmien Premium a príde aj detekcia klonovaných hlasov."
+cover: "/images/library/lib-mobile-smartphones-2/cover.webp"
+coverAlt: "Smartfóny s rôznymi operačnými systémami"
+coverCredit: "Foto: Carlos Varela / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg"
 tags: [ai-news, media]
 date: 2026-12-10 02:00
 ---

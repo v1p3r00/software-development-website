@@ -1,6 +1,10 @@
 ---
 title: "Claude artifacts can be installed as apps on Mac and Windows"
 description: "Installed artifacts get their own window and icon, with permission levels up to full file access."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Split ergonomic keyboard used for programming"
+coverCredit: "Photo: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-24 00:00
 ---

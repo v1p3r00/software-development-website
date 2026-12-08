@@ -1,6 +1,10 @@
 ---
 title: "Bejelentette a Diablo V-öt a Blizzard, 2029-ben jön"
 description: "Az előzetes csak a logót mutatja, más részlet nem hangzott el."
+cover: "/images/library/lib-gaming-convention/cover.webp"
+coverAlt: "Látogatók verekedős játékot próbálnak a Gamescomon"
+coverCredit: "Fotó: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-09-12 22:15
 ---

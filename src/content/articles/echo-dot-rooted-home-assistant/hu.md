@@ -1,6 +1,10 @@
 ---
 title: "Helyi Home Assistant hangvezérlő lett egy rootolt Echo Dotból"
 description: "Andy USB-t forrasztott egy 2018-as Echo Dot 3 tesztpontjaira, és hassmicet futtatott rajta."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Elektronikus áramköri lap közelről"
+coverCredit: "Fotó: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-hírek, biztonság, visszafejtés]
 date: 2026-11-01 01:15
 ---

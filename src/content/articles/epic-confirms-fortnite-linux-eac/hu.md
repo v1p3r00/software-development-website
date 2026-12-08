@@ -1,6 +1,10 @@
 ---
 title: "Megerősítette az Epic: Linuxra jön a Fortnite"
 description: "Az átírt Easy Anti-Cheat v2 aláírt kernelt és TPM 2.0-t kér."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Fekete vezeték nélküli játékvezérlő"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-hírek, játékok, linux]
 date: 2026-10-23 02:15
 ---

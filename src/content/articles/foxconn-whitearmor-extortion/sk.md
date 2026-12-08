@@ -1,6 +1,10 @@
 ---
 title: "Foxconn potvrdil prienik do serverov, útočníci chcú 15 miliónov dolárov"
 description: "Ransomvérová skupina WhiteArmor tvrdí, že ukradla údaje o náboroch a zamestnancoch."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Sieťové káble zapojené do prepínača"
+coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť, ransomvér]
 date: 2026-12-03 19:15
 ---

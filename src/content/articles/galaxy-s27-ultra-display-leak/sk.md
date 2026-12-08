@@ -1,6 +1,10 @@
 ---
 title: "Únik naznačuje, že Galaxy S27 Ultra bude mať displej s 3000 nitmi"
 description: "Telefón môže prísť o 3x teleobjektív a 3x zábery robiť výrezom z nového 200 MP hlavného snímača."
+cover: "/images/library/lib-hw-laptop/cover.webp"
+coverAlt: "Podsvietená klávesnica notebooku"
+coverCredit: "Foto: Gre123gr / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Backlit_Laptop_Keyboard.jpg"
 tags: [it-správy, hardvér, gadgety, mobil]
 date: 2026-12-06 21:15
 ---

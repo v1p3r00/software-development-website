@@ -1,6 +1,10 @@
 ---
 title: "GIMP pracuje na nástupcovi formátu XCF"
 description: "Binárny formát používaný od roku 1997 naráža na čoraz viac obmedzení."
+cover: "/images/library/lib-creative-drawing-tablet-2/cover.webp"
+coverAlt: "Grafický tablet s perom"
+coverCredit: "Foto: Joe Ravi / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Wacom_Intuos4_Pen_Tablet.jpg"
 tags: [it-správy, kreatívne nástroje, open source, grafika]
 date: 2026-08-21 00:15
 ---

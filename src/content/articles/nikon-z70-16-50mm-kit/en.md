@@ -1,6 +1,10 @@
 ---
 title: "Nikon Z70 comes in a kit with a new 16-50mm f/2.8 lens"
 description: "The body costs 2,196 dollars. The NIKKOR Z DX 16-50mm f/2.8 VR weighs 330 grams."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digital cinema camera with a lens"
+coverCredit: "Photo: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-news, creative-tools, cameras, video-production]
 date: 2026-12-05 04:45
 ---

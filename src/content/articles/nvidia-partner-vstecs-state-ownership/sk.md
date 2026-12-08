@@ -1,6 +1,10 @@
 ---
 title: "Kľúčový partner Nvidia je čiastočne vo vlastníctve čínskeho štátu"
 description: "VSTECS má vlastníkov napojených na štát a členov rady s väzbami na armádu. Z porušenia pravidiel ho neobviňujú."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-18 06:00
 ---

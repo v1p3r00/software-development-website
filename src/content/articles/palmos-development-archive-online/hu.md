@@ -1,6 +1,10 @@
 ---
 title: "Nyilvános lett egy nagy Palm OS fejlesztői archívum"
 description: "Aaron Ardiri a GitHubra töltötte fel eszközeit, forráskódjait és dokumentációit."
+cover: "/images/library/lib-3dp-bioprint/cover.webp"
+coverAlt: "Bionyomtató labor, ahol emberi szövetek modelljeit nyomtatják"
+coverCredit: "Fotó: National Center for Advancing Translational Sciences / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
 tags: [it-hírek, maker, retró, nyílt forráskód]
 date: 2026-11-01 07:15
 ---

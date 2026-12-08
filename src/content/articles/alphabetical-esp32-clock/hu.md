@@ -1,6 +1,10 @@
 ---
 title: "ESP32 hajt egy órát, amelyen ábécérendben állnak a számok"
 description: "Az átalakított IKEA-óra léptetőmotorokkal, Hall-szenzoros nullázással és NTP-időszinkronnal működik."
+cover: "/images/library/lib-maker-arduino/cover.webp"
+coverAlt: "Arduino lapra rakott bővítőpanelek"
+coverCredit: "Fotó: Kushagra Keshari / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Multiple_shields_stacked_on_an_Arduino_board.jpg"
 tags: [it-hírek, maker, elektronika]
 date: 2026-12-07 03:15
 ---

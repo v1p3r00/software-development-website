@@ -1,6 +1,10 @@
 ---
 title: "Linux 7.5 enables Intel Nova Lake P graphics by default"
 description: "Xe3P graphics will no longer need the force_probe option, as Nova Lake S already did in Linux 7.3."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop screen with a terminal window running a Linux system update"
+coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux, kernel, hardware]
 date: 2026-12-04 20:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A Cursorból Grok Build lett"
 description: "A Cursor a Grok Build asztali alkalmazása lesz. December 7-től a @Cursor említés @Build lesz a Slackben, a GitHubon és a Jirában."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Programozáshoz használt osztott, ergonomikus billentyűzet"
+coverCredit: "Fotó: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-23 12:00
 ---

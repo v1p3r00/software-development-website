@@ -1,6 +1,10 @@
 ---
 title: "Csak a kijelölt objektumok változásait vonja vissza a SmartUndo+ Blender-bővítmény"
 description: "A kiegészítő a Blender lineáris visszavonási listáján kívül működik."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Mérnök 3D modellen dolgozik a számítógépnél"
+coverCredit: "Fotó: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-hírek, kreatív eszközök, 3D-grafika, Blender]
 date: 2026-12-06 00:45
 ---

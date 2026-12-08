@@ -1,6 +1,10 @@
 ---
 title: "Több mint 100 korábban eltávolított gyenge alkalmazás került vissza a Snap Store-ba"
 description: "Az appok nyolc új kiadói néven tértek vissza, ugyanazzal a sablonnal és adománylinkkel."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, biztonság, disztribúciók]
 date: 2026-12-03 19:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Google's Pillowfort lets people build 2D and 3D games with Gemini"
 description: "The experimental tool helps users build and publish games using Gemini 4."
+cover: "/images/library/lib-ai-gpu-2/cover.webp"
+coverAlt: "Cluster of GPU computing nodes linked by cables"
+coverCredit: "Photo: ChrisDag / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-19 08:00
 ---

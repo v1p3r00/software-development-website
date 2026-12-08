@@ -1,6 +1,10 @@
 ---
 title: "MiniMax releases M4, a 2.74-trillion-parameter open-weight model"
 description: "The multimodal model has 66 billion active parameters and a context of one million tokens."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rows of servers in a university data center"
+coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-17 02:00
 ---

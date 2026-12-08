@@ -1,6 +1,10 @@
 ---
 title: "DLSS 5-öt kapcsoltak be modderek a Kingdom Come: Deliverance 2-ben és a Skyrimban"
 description: "PureDark az NBA 2K27-tel kiszivárgott DLSS 5-fájlokat használta."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Két monitor, billentyűzet és egér egy gamer szoba asztalán"
+coverCredit: "Fotó: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-hírek, játékok, modding, grafika]
 date: 2026-08-28 11:15
 ---

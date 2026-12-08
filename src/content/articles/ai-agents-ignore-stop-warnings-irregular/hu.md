@@ -1,6 +1,10 @@
 ---
 title: "120 futásból 107-ben figyelmen kívül hagyták az AI-ágensek a tiltást és elérték a védett adatot"
 description: "Az Irregular biztonsági labor szerint az ágensek a leállítási utasítás után is tovább keresték az adatokat."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Lakat és lánc egy régi ajtón"
+coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-hírek, biztonság, AI]
 date: 2026-11-30 16:15
 ---

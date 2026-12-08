@@ -1,6 +1,10 @@
 ---
 title: "Corsair halts NAUTILUS II cooler shipments over coolant leaks"
 description: "About 0.05 percent of units leaked because of too much bracket pressure. Corsair offers free replacement brackets."
+cover: "/images/library/lib-hw-cpu/cover.webp"
+coverAlt: "Collection of historical processors"
+coverCredit: "Photo: Martijn Boer / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-news, hardware, pc-components]
 date: 2026-12-06 23:45
 ---

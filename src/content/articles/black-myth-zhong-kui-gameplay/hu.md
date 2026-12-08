@@ -1,6 +1,10 @@
 ---
 title: "15 perces játékmenetvideót kapott a Black Myth: Zhong Kui"
 description: "A Game Science második Black Myth-játéka harc közben mutatja a főhőst."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Kiállítócsarnok a Gamescomon"
+coverCredit: "Fotó: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-08-20 05:45
 ---

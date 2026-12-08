@@ -1,6 +1,10 @@
 ---
 title: "Kapcsolatok igazolhatják a munkatapasztalatot a LinkedIn tesztjében"
 description: "Ha elég ellenőrzött tag megerősít egy közös munkahelyet vagy iskolát, a profil jelvényt kap."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "Térfigyelő kamerák egy tető szélén"
+coverCredit: "Fotó: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-hírek, biztonság, adatvédelem, web]
 date: 2026-09-28 11:45
 ---

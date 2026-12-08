@@ -1,6 +1,10 @@
 ---
 title: "LinkedIn testuje overovanie pracovnej histórie cez kontakty"
 description: "Keď dosť overených členov potvrdí spoločnú prácu alebo školu, profil dostane odznak."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "Kamery CCTV na okraji strechy"
+coverCredit: "Foto: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-správy, bezpečnosť, súkromie, web]
 date: 2026-09-28 11:45
 ---

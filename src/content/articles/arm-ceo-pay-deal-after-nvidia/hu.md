@@ -1,6 +1,10 @@
 ---
 title: "Óriási javadalmazást kap az Arm vezetője, miután nemet mondott az Nvidiának"
 description: "Rene Haas több száz millió dolláros csomagját még a részvényeseknek jóvá kell hagyniuk."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-20 18:00
 ---

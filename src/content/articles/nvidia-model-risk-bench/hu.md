@@ -1,6 +1,10 @@
 ---
 title: "Az Nvidia Model Risk Bench néven biztonsági tesztcsomagot indított"
 description: "A közös kockázati definíciókat és teszteket a Microsofttal együtt készítették."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-hírek, ai-biztonság]
 date: 2026-12-18 02:00
 ---

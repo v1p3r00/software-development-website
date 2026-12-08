@@ -1,6 +1,10 @@
 ---
 title: "Tuba 0.11 adds Mastodon quotes and Collections"
 description: "The Linux client also gains UnifiedPush and an experimental Android build."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, open-source, apps]
 date: 2026-08-20 05:15
 ---

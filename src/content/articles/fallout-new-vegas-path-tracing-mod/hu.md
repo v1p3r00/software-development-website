@@ -1,6 +1,10 @@
 ---
 title: "Valós idejű útvonalkövetést ad a Fallout: New Vegashez egy mod"
 description: "Kim2091 modja egyedi volumetrikus felhőket és PBR anyagokat is hoz."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Két monitor, billentyűzet és egér egy gamer szoba asztalán"
+coverCredit: "Fotó: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-hírek, játékok, modding, grafika]
 date: 2026-10-20 14:15
 ---

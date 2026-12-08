@@ -1,6 +1,10 @@
 ---
 title: "US watchdog cites a 300 billion dollar estimate for the lunar economy"
 description: "A GAO report quotes Deloitte's figure for 2050. NASA's PRIME-1 drill mission ended after about 10 hours."
+cover: "/images/library/lib-space-rocket-2/cover.webp"
+coverAlt: "Long exposure of a rocket launch and landing at night"
+coverCredit: "Photo: SpaceX / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg"
 tags: [it-news, space]
 date: 2026-12-04 21:15
 ---

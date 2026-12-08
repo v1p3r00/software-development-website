@@ -1,6 +1,10 @@
 ---
 title: "A php2shell hiba miatt lekapcsolta online szerverét a SuperTuxKart"
 description: "Október 17-től támadási kísérleteket láttak, ezért óvatosságból leálltak."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Laptop képernyője, terminálablakban Linux rendszerfrissítés fut"
+coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, linux, biztonság, játékok]
 date: 2026-10-25 07:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A Google kiadta a Gemini 4 Neont"
 description: "Az új modell a Carbon és a Hydrogen között helyezkedik el, egymillió tokenes kontextusablakkal."
+cover: "/images/library/lib-ai-gpu/cover.webp"
+coverAlt: "Grafikus processzor egy videokártyán"
+coverCredit: "Fotó: Marco123456789~enwiki / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_G94_GPU_9600_GT.jpg"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-24 18:00
 ---

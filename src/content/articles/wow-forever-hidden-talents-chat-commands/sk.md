@@ -1,6 +1,10 @@
 ---
 title: "Odstránené talenty vo WoW: Forever fungujú cez príkazy v chate"
 description: "Vývojár Dave the Dev ukázal, že talenty ako Improved Serpent Sting ležia 10 000 pixelov mimo obrazovky a dajú sa kúpiť cez API príkazy."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "Hráči pretekárskeho e-športu pri simulátoroch počas podujatia"
+coverCredit: "Foto: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-správy, hry]
 date: 2026-12-06 07:15
 ---

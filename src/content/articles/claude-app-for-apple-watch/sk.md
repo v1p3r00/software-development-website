@@ -1,6 +1,10 @@
 ---
 title: "Anthropic vydal aplikáciu Claude pre Apple Watch"
 description: "Hlasová aplikácia funguje vo všetkých plánoch, aj v bezplatnom."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rady serverov v univerzitnom dátovom centre"
+coverCredit: "Foto: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-23 10:00
 ---

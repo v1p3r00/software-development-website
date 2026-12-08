@@ -1,6 +1,10 @@
 ---
 title: "Vimeo zdvojnásobil grant na krátke filmy na 300 000 dolárov"
 description: "Päť filmárov dostane po 60 000 dolárov a prihlášky sa uzatvárajú 16. októbra 2026."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitálna filmová kamera s objektívom"
+coverCredit: "Foto: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-správy, kreatívne nástroje, film]
 date: 2026-09-29 12:45
 ---

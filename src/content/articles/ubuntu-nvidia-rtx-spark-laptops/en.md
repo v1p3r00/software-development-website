@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu runs experimentally on Nvidia RTX Spark Arm laptops"
 description: "Canonical released a concept image based on Ubuntu 26.04 that is not ready for production and has issues such as unreliable suspend."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, linux, distros, hardware]
 date: 2026-12-01 23:45
 ---

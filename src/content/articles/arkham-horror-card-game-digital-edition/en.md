@@ -1,6 +1,10 @@
 ---
 title: "Arkham Horror: The Card Game gets a full digital edition in 2027"
 description: "Tree Fort Games builds it with Fantasy Flight Games. The Revised Core Set and The Dunwich Legacy will be in it at launch."
+cover: "/images/library/lib-gaming-handheld/cover.webp"
+coverAlt: "Handheld game console with a large screen"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-07 07:45
 ---

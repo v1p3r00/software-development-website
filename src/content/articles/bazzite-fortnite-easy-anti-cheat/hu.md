@@ -1,6 +1,10 @@
 ---
 title: "Gyorsfrissítést adott ki a Bazzite a Fortnite és az Easy Anti-Cheat v2 miatt"
 description: "A játékra szabott disztribúció javította a Fortnite Linux-bétájának támogatását."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Vékony laptop Linux Mint asztallal"
+coverCredit: "Fotó: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-hírek, linux, játékok, disztribúciók]
 date: 2026-12-04 15:45
 ---

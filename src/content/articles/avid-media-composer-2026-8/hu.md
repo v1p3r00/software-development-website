@@ -1,6 +1,10 @@
 ---
 title: "Automatikus többkamerás vágást kapott az Avid Media Composer 2026.8"
 description: "A PhraseFindAI az átirat alapján választ nézetet, az ingyenes változat korlátja pedig megszűnik."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Vágószoba egy rádióállomáson"
+coverCredit: "Fotó: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés]
 date: 2026-08-31 17:45
 ---

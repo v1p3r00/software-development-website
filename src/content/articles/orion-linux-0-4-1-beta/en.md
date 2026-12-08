@@ -1,6 +1,10 @@
 ---
 title: "Kagi's Orion browser beta for Linux adds private windows"
 description: "Version 0.4.1 also brings a download manager and link previews."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Volunteer repairing a computer at a Linux Day event"
+coverCredit: "Photo: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-news, linux, web, apps]
 date: 2026-08-09 06:15
 ---

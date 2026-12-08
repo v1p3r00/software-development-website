@@ -1,6 +1,10 @@
 ---
 title: "McKesson discloses a breach as ShinyHunters claims 284 million patient records"
 description: "The healthcare company detected the intrusion on 25 August."
+cover: "/images/library/lib-security-padlock/cover.webp"
+coverAlt: "Padlock and chain on an old door"
+coverCredit: "Photo: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-news, security, data-breach, medicine]
 date: 2026-08-31 15:15
 ---

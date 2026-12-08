@@ -1,6 +1,10 @@
 ---
 title: "3D tlačená topánka FITASY Stride 2.0 vyhrala na ISPO Awards"
 description: "Topánka na mieru získala prvé miesto na ISPO Excellence Awards 2026."
+cover: "/images/library/lib-3dp-printer-3/cover.webp"
+coverAlt: "3D tlačiareň vo fablabe"
+coverCredit: "Foto: Adoscam / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Imprimante_3D.jpg"
 tags: [it-správy, maker, 3D tlač]
 date: 2026-12-05 15:45
 ---

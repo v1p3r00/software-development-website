@@ -1,6 +1,10 @@
 ---
 title: "Android 18 beta adds separate NFC permissions against payment fraud"
 description: "Apps that read cards and services that emulate them need different permissions. A Rust PNG codec joins the graphics stack."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Surveillance camera on a pole"
+coverCredit: "Photo: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-news, security, mobile]
 date: 2026-12-05 22:15
 ---

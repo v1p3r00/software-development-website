@@ -1,6 +1,10 @@
 ---
 title: "Crusoe drops a $1.25 billion plan to power data centers with Boom turbines"
 description: "Boom Supersonic says its stationary power plants are no longer in Crusoe's near-term plans."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rows of servers in a university data center"
+coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [it-news, data-centers, energy]
 date: 2026-09-26 02:45
 ---

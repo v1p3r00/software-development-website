@@ -1,6 +1,10 @@
 ---
 title: "Goldman Sachs sees early signs of AI hurting US jobs"
 description: "Employment is weaker in AI-exposed fields, and unemployment among young tech workers has risen."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-12 04:00
 ---

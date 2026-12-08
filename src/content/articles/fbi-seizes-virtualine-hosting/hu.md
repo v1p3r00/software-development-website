@@ -1,6 +1,10 @@
 ---
 title: "Lefoglalta az FBI a Virtualine golyóálló tárhelyszolgáltatót"
 description: "Az Omegaline-művelet során Németország, Hollandia és az Egyesült Királyság segítségével foglalták le a virtualine.net domént."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Switchbe dugott hálózati kábelek"
+coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-hírek, biztonság, kártevők]
 date: 2026-10-28 13:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Microsoft vyradil phishingovú službu EvilTokens"
 description: "Služba prenikla do viac ako 12 000 schránok vo viac ako 10 000 organizáciách."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-správy, bezpečnosť, malvér]
 date: 2026-09-23 11:45
 ---

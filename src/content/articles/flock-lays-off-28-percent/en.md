@@ -1,6 +1,10 @@
 ---
 title: "Licence plate camera firm Flock cuts 28 percent of staff"
 description: "CEO Garrett Langley's internal email calls this the company's most challenging year."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Office worker at a desk in a quiet office"
+coverCredit: "Photo: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [it-news, business, privacy]
 date: 2026-12-02 20:45
 ---

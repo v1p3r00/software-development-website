@@ -1,6 +1,10 @@
 ---
 title: "Atari a Nightdive ohlásili Alien Trilogy: Definitive Edition"
 description: "Strieľačka z roku 1996 sa vracia v novej verzii od štúdia Nightdive."
+cover: "/images/library/lib-gaming-handheld/cover.webp"
+coverAlt: "Prenosná herná konzola s veľkým displejom"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.jpg"
 tags: [it-správy, hry]
 date: 2026-12-04 13:15
 ---

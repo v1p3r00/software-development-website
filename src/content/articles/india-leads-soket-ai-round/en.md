@@ -1,6 +1,10 @@
 ---
 title: "Indian government leads a 27 million dollar round for Soket AI"
 description: "The startup built the open-weight Eka-1 model."
+cover: "/images/library/lib-business-stock-2/cover.webp"
+coverAlt: "Trading floor of the Frankfurt Stock Exchange"
+coverCredit: "Photo: Ank Kumar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar,_Infosys)_01.jpg"
 tags: [ai-news, business]
 date: 2026-12-21 02:00
 ---

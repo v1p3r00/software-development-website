@@ -1,6 +1,10 @@
 ---
 title: "Legalább 108 millió dollár értékű Nvidia-alkatrész jutott Oroszországba a szankciók ellenére"
 description: "Öt ország mintegy 300 cége szállította az alkatrészeket a finn Yle által támogatott vizsgálat szerint."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-11 12:00
 ---

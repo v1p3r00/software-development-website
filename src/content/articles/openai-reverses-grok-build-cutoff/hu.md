@@ -1,6 +1,10 @@
 ---
 title: "Az OpenAI visszavonta a Grok Build tiltását a SpaceX-szel kötött új megállapodás után"
 description: "A megállapodás szerint az OpenAI modelljei elérhetők maradnak a Grok Buildben, a korábbi Cursorban."
+cover: "/images/library/lib-co-spacex/cover.webp"
+coverAlt: "Felszálló Falcon 9 rakéta"
+coverCredit: "Fotó: SpaceX / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_(33361035200).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-17 14:00
 ---

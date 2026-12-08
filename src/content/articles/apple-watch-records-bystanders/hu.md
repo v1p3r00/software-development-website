@@ -1,6 +1,10 @@
 ---
 title: "Egy teszt szerint idegenek beszélgetését is rögzítette az Apple Watch"
 description: "A 404 Media tapasztalata szerint a Siri Recap és a Live Rewind egy kávézóban a mellette ülők beszédét is felvette és összefoglalta."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Térfigyelő kamera egy oszlopon"
+coverCredit: "Fotó: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-hírek, biztonság, adatvédelem, kütyük]
 date: 2026-12-02 16:15
 ---

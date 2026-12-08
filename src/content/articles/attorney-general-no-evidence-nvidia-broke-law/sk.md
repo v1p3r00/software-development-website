@@ -1,6 +1,10 @@
 ---
 title: "Americký generálny prokurátor nevidí dôkazy, že Nvidia porušila zákon"
 description: "Todd Blanche označil Nvidiu za dobrého korporátneho občana a podľa neho nemá informácie, že by tam niekto spáchal trestný čin."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-08 12:00
 ---

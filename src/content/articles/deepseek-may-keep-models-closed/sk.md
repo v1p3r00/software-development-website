@@ -1,6 +1,10 @@
 ---
 title: "DeepSeek tvrdí, že najsilnejšie budúce modely môžu zostať uzavreté"
 description: "Nový rámec rizík mu umožňuje nezverejniť váhy modelov blízko špičky."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rady superpočítača v zariadení NASA"
+coverCredit: "Foto: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-13 14:00
 ---

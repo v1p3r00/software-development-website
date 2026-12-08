@@ -1,6 +1,10 @@
 ---
 title: "Texas investigates a cyberattack on its environmental agency"
 description: "The attack on the Texas Commission on Environmental Quality caused outages at its offices."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "CCTV cameras on the edge of a roof"
+coverCredit: "Photo: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-news, security, government]
 date: 2026-12-05 00:15
 ---

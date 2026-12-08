@@ -1,6 +1,10 @@
 ---
 title: "Open gate 3K raw felvételt ad a Sigma fp-nek egy firmware-módosítás"
 description: "Az ingyenes, kísérleti mod 3000 x 2000-es, 12 bites CinemaDNG-t rögzít 24 fps-sel külső SSD-re."
+cover: "/images/library/lib-creative-camera/cover.webp"
+coverAlt: "Full-frame tükör nélküli fényképezőgép váza"
+coverCredit: "Fotó: Franz van Duns / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sony_Alpha_7R_IV_elevated_front_view_of_camera_body_with_exposed_sensor.jpg"
 tags: [it-hírek, kreatív eszközök, kamerák, visszafejtés]
 date: 2026-09-30 13:45
 ---

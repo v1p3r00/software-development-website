@@ -1,6 +1,10 @@
 ---
 title: "Négy év fejlesztés után alfába lépett a Ladybird böngésző"
 description: "Linuxra és macOS-re vannak tesztverziók. Egyes oldalak még nem működnek, és a csapat biztonsági ígéretet sem tesz."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, nyílt forráskód, web]
 date: 2026-11-24 02:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "First gameplay look at The Witcher 3 fan expansion Revenge of Ofir"
 description: "The modding team released a video of the project."
+cover: "/images/library/lib-modding-case/cover.webp"
+coverAlt: "Two case modders building a custom PC at a show"
+coverCredit: "Photo: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
+coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-news, gaming, modding]
 date: 2026-08-18 12:15
 ---

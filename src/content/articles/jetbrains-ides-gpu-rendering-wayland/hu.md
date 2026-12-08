@@ -1,6 +1,10 @@
 ---
 title: "Alapból GPU-val rajzolnak a JetBrains IDE-k Waylanden"
 description: "A 2026.3-as verzió Vulkan-renderelést kapcsol be az IntelliJ IDEA-ban, a PyCharmban és a többi IDE-ben natív Wayland alatt."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, fejlesztés, asztali környezet]
 date: 2026-11-30 06:45
 ---

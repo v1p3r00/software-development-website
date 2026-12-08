@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu experimentálne beží na notebookoch Nvidia RTX Spark s Arm"
 description: "Canonical vydal koncepčný obraz na základe Ubuntu 26.04, ktorý nie je na ostré použitie a má problémy napríklad s uspávaním."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, linux, distribúcie, hardvér]
 date: 2026-12-01 23:45
 ---

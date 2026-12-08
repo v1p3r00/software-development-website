@@ -1,6 +1,10 @@
 ---
 title: "Microsoft researchers' Freehand harness beats Codex and Claude Code in tests"
 description: "The preprint reports better results than each model's own harness at 49% lower cost. It is not peer reviewed."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Program code on a computer monitor"
+coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-19 04:00
 ---

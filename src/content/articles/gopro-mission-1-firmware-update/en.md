@@ -1,6 +1,10 @@
 ---
 title: "GoPro Mission 1 firmware adds zero-lag shutter and anamorphic support"
 description: "The free update brings bursts of more than 20 RAW frames at 50 MP and squeeze ratios from 1.33x to 2.0x."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digital cinema camera with a lens"
+coverCredit: "Photo: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-news, creative-tools, cameras, video-production]
 date: 2026-10-13 18:15
 ---

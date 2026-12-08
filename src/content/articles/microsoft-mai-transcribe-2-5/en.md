@@ -1,6 +1,10 @@
 ---
 title: "Microsoft releases MAI Transcribe 2.5 speech model"
 description: "The speech-to-text model costs 0.10 dollars per hour of audio."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rows of supercomputer racks at a NASA facility"
+coverCredit: "Photo: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-15 10:00
 ---

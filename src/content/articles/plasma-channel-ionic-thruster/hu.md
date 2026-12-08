@@ -1,6 +1,10 @@
 ---
 title: "Mozgó alkatrész nélküli, csendes ionhajtóművet épített a Plasma Channel"
 description: "Galvanizált, gyantából nyomtatott vezetőket használ. Repülőgép emeléséhez kb. 20 százalékkal több tolóerő kellene."
+cover: "/images/library/lib-maker-arduino-2/cover.webp"
+coverAlt: "Próbapanelhez kötött Arduino lap"
+coverCredit: "Fotó: Valerio Bozzolan / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Linux_Day_Ivrea_2021_-_talk_FabLab_Arduino_sensore_qualit%C3%A0_aria.jpg"
 tags: [it-hírek, maker, elektronika, innováció]
 date: 2026-11-28 20:15
 ---

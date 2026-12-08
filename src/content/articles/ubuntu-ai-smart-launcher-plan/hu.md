@@ -1,6 +1,10 @@
 ---
 title: "Opcionális helyi AI-s indítóval váltaná le az alkalmazásrácsot az Ubuntu"
 description: "A Canonicalnál dolgozó Didier Roche egyetlen indítót írt le alkalmazásokhoz, fájlokhoz és választható, szöveges és hangalapú AI-funkciókhoz."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, disztribúciók, AI]
 date: 2026-11-25 06:45
 ---

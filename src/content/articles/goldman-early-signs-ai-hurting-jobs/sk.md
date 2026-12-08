@@ -1,6 +1,10 @@
 ---
 title: "Goldman Sachs vidí prvé znaky, že AI berie prácu v USA"
 description: "Zamestnanosť v oblastiach vystavených AI je slabšia a nezamestnanosť mladých technikov vzrástla."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-12 04:00
 ---

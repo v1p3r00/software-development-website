@@ -1,6 +1,10 @@
 ---
 title: "Google umožní čitateľom označiť vydavateľov ako preferovaný zdroj"
 description: "Tlačidlo funguje vo Vyhľadávaní, Discover aj Google News, keďže AI odpovede znižujú návštevnosť."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programový kód na monitore počítača"
+coverCredit: "Foto: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [it-správy, web]
 date: 2026-08-20 22:45
 ---

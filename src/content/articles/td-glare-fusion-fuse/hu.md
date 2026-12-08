@@ -1,6 +1,10 @@
 ---
 title: "Fizikai alapú csillagfényt ad a Blackmagic Fusionhöz a td_Glare"
 description: "A GPU-s Fuse a rekesz alakjából számolja a diffrakciós csillagot, 400 és 700 nm között 16 hullámhosszon."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Vágószoba egy rádióállomáson"
+coverCredit: "Fotó: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, VFX]
 date: 2026-12-05 00:45
 ---

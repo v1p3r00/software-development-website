@@ -1,6 +1,10 @@
 ---
 title: "Claude Ship kontroluje a schvaľuje pull requesty"
 description: "Spája Code Review s dvoma beta agentmi, ktorí môžu schváliť zmeny podľa súboru s pravidlami."
+cover: "/images/library/lib-keyboard-programmer/cover.webp"
+coverAlt: "Klasická mechanická klávesnica IBM Model M"
+coverCredit: "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-24 08:00
 ---

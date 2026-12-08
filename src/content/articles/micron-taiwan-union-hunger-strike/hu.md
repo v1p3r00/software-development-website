@@ -1,6 +1,10 @@
 ---
 title: "Határozatlan idejű éhségsztrájkba kezdtek a tajvani Micron szakszervezeti vezetői"
 description: "Azt sérelmezik, hogy Taoyuan városa nem ismerte el az október 27-én bejegyzett szakszervezetet. December 18-ra közvetítést tűztek ki."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Szilíciumszelet szivárványos tükröződéssel"
+coverCredit: "Fotó: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-hírek, hardver, chipek]
 date: 2026-12-06 01:15
 ---

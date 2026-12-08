@@ -1,6 +1,10 @@
 ---
 title: "OpenAI struggles to close a smaller 20 billion dollar round"
 description: "The round is now up to 20 billion dollars at a 1.25 trillion valuation. Investors are wary of the losses."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Open-plan office with people at their desks"
+coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, business]
 date: 2026-12-20 02:00
 ---

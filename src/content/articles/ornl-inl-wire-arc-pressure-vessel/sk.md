@@ -1,6 +1,10 @@
 ---
 title: "Laboratóriá Oak Ridge a Idaho vytlačili tlakovú nádobu z jadrovej ocele"
 description: "Diel vznikol na trojramennej platforme MedUSA v ORNL."
+cover: "/images/library/lib-3dp-farm/cover.webp"
+coverAlt: "Rad 3D tlačiarní v tlačovej farme hackerspace"
+coverCredit: "Foto: Majabojarska / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printer_farm_at_Hackerspace_Wroc%C5%82aw.jpg"
 tags: [it-správy, maker, 3D tlač, energetika]
 date: 2026-08-23 16:15
 ---

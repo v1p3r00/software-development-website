@@ -1,6 +1,10 @@
 ---
 title: "Hivatalos DLSS 5 frissítést kapott a Where Winds Meet"
 description: "A NetEase feloldotta a frissítés hírzárlatát, a DSOGaming előre kipróbálhatta."
+cover: "/images/library/lib-modding-case/cover.webp"
+coverAlt: "Két casemodder egyedi számítógépet épít egy kiállításon"
+coverCredit: "Fotó: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
+coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-hírek, játékok, hardver]
 date: 2026-11-23 16:15
 ---

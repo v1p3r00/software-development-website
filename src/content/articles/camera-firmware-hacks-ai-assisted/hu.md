@@ -1,6 +1,10 @@
 ---
 title: "AI segítségével készült firmware-hackek hoznak open gate RAW-t és záridőszöget"
 description: "A közösségi modok Sony, SIGMA, Nikon, Canon, Ricoh és Hasselblad gépekre készülnek. Nem hivatalosak, és adott firmware-verzióhoz kötöttek."
+cover: "/images/library/lib-creative-photographer-2/cover.webp"
+coverAlt: "Fényképezőgépet tartó fotós"
+coverCredit: "Fotó: CCØ BAY / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer-camera.jpg"
 tags: [it-hírek, kreatív eszközök, kamerák, visszafejtés]
 date: 2026-11-09 22:15
 ---

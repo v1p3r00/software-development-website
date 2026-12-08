@@ -1,6 +1,10 @@
 ---
 title: "EA looks at bringing its Javelin anti-cheat to SteamOS"
 description: "An EA job listing for a senior anti-cheat engineering manager mentions work related to SteamOS on Linux."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Exhibition hall at Gamescom"
+coverCredit: "Photo: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-news, gaming, linux]
 date: 2026-12-07 14:45
 ---

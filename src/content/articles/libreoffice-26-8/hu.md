@@ -1,6 +1,10 @@
 ---
 title: "Több soron át egyenlíti ki a sorkizárt szöveget a LibreOffice 26.8"
 description: "A Writer új Paragraph Composer funkciója egyszerre több sor térközét igazítja."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, nyílt forráskód, alkalmazások]
 date: 2026-08-26 19:15
 ---

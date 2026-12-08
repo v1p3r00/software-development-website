@@ -1,6 +1,10 @@
 ---
 title: "Gears of War: E-Day beta tops 60 fps at 4K on an RTX 5090"
 description: "Open beta testers report the result with DLSS 4.5 Quality, a day before early access."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-news, gaming, graphics]
 date: 2026-08-05 23:45
 ---

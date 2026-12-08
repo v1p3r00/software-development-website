@@ -1,6 +1,10 @@
 ---
 title: "Microsoft predáva Copilot firmám aj bez Microsoft 365"
 description: "Copilot Business stojí 18 dolárov na používateľa mesačne pri ročných objednávkach do 31. decembra."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Skrine superpočítača vo výpočtovom centre"
+coverCredit: "Foto: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-news, ai-models]
 date: 2026-12-22 04:00
 ---

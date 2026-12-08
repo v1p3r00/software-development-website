@@ -1,6 +1,10 @@
 ---
 title: "Creality varuje pred stratou za prvý polrok po IPO v Hongkongu"
 description: "Očakáva stratu 53 až 63 miliónov jüanov oproti zisku 107 miliónov pred rokom."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Stolová 3D tlačiareň v knižničnej dielni"
+coverCredit: "Foto: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-správy, maker, 3D tlač, biznis]
 date: 2026-08-21 21:15
 ---

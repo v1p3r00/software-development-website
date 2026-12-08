@@ -1,6 +1,10 @@
 ---
 title: "Leállítja linuxos eszközei gyártását a Pine64 a dráguló alkatrészek miatt"
 description: "A PineNote és a PineTab 2 készlete három hónapon belül elfogyhat."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, hardver, nyílt forráskód]
 date: 2026-08-19 19:15
 ---

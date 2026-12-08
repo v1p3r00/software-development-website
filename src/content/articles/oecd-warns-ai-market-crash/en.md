@@ -1,6 +1,10 @@
 ---
 title: "OECD warns an AI-driven market crash could hit global growth"
 description: "The OECD raised its 2026 growth forecast but flagged AI-related downside risks."
+cover: "/images/library/lib-business-stock/cover.webp"
+coverAlt: "New York Stock Exchange building on Wall Street"
+coverCredit: "Photo: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-13 20:00
 ---

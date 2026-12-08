@@ -1,6 +1,10 @@
 ---
 title: "Senátor Wyden žiada preskúmať, ako federálne úrady používajú hackerské nástroje"
 description: "Žiadosť sa týka spywaru v FBI, DEA, HSI pri ICE a Tajnej službe."
+cover: "/images/library/lib-security-cctv-2/cover.webp"
+coverAlt: "Kamery CCTV na okraji strechy"
+coverCredit: "Foto: Fourhazzy / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-správy, bezpečnosť, verejný sektor, súkromie]
 date: 2026-08-21 16:15
 ---

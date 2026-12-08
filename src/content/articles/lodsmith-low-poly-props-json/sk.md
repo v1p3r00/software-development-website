@@ -1,6 +1,10 @@
 ---
 title: "lodsmith vytvára v Blenderi low-poly herné rekvizity z JSON receptov"
 description: "Bezplatný doplnok pod licenciou Apache-2.0 beží lokálne."
+cover: "/images/library/lib-creative-3d-render/cover.webp"
+coverAlt: "Inžinier pracuje na 3D modeli pri počítači"
+coverCredit: "Foto: Digitalboyare / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg"
 tags: [it-správy, kreatívne nástroje, 3D grafika, vývoj hier]
 date: 2026-12-06 10:15
 ---

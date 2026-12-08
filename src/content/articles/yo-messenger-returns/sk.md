@@ -1,6 +1,10 @@
 ---
 title: "Vrátil sa Yo, jednoslovný messenger z roku 2014"
 description: "Nová verzia pridáva šifrovanie end-to-end a widgety."
+cover: "/images/library/lib-mobile-android/cover.webp"
+coverAlt: "Tri smartfóny s Androidom"
+coverCredit: "Foto: Samsung Galaxy Note 10 & Google / Wikimedia Commons, CC BY 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Android_phones.jpg"
 tags: [it-správy, aplikácie]
 date: 2026-12-05 07:45
 ---

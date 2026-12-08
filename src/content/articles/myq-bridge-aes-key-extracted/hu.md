@@ -1,6 +1,10 @@
 ---
 title: "Kiolvasták az AES-kulcsot egy MyQ garázskapu-hídból"
 description: "Kusha az SWD debug lábakon olvasta ki a kulcsot, majd helyi MQTT-brókerrel elérte, hogy az eszköz offline állapotban ne induljon újra."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Elektronikus áramköri lap közelről"
+coverCredit: "Fotó: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-hírek, biztonság, visszafejtés]
 date: 2026-11-19 17:15
 ---

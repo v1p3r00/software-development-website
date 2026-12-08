@@ -1,6 +1,10 @@
 ---
 title: "GM settles for $220 million over selling driver data"
 description: "GM must now get drivers' express consent before collecting or sharing driving and location data."
+cover: "/images/library/lib-security-cctv/cover.webp"
+coverAlt: "Surveillance camera on a pole"
+coverCredit: "Photo: Holzklöppel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Surveillance_camera_in_K%C3%B6nigsdorf.jpg"
 tags: [it-news, security, privacy, cars]
 date: 2026-10-29 23:45
 ---

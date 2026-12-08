@@ -1,6 +1,10 @@
 ---
 title: "Yo, the one-word messenger from 2014, is back"
 description: "The new version adds end-to-end encryption and widgets."
+cover: "/images/library/lib-mobile-android/cover.webp"
+coverAlt: "Three Android smartphones"
+coverCredit: "Photo: Samsung Galaxy Note 10 & Google / Wikimedia Commons, CC BY 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Android_phones.jpg"
 tags: [it-news, apps]
 date: 2026-12-05 07:45
 ---

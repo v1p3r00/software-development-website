@@ -1,6 +1,10 @@
 ---
 title: "Epic's Linux launcher preview moves to GE-Proton 11-14"
 description: "Epic keeps fixing bugs in the preview of its Games Launcher for Linux."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Developers working on laptops at a hackathon"
+coverCredit: "Photo: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-news, linux, gaming]
 date: 2026-12-05 11:45
 ---

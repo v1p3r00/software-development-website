@@ -1,6 +1,10 @@
 ---
 title: "Tencent says its open Hy4 model solved a decades-old geometry problem"
 description: "Hy4 reportedly proved the last open case of a 1961 question from X-ray research."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Historic photo of a laboratory from the Fortepan archive"
+coverCredit: "Photo: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-15 20:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Közösségi alkalmazások hoznak kameravezérlést az Accsoon CineView M7 monitorokra"
 description: "A 19,99 dolláros Parallax Monitor Nikon és RED kamerákat vezérel, a RigCtrl a Panasonic Lumix S gépeket célozza."
+cover: "/images/library/lib-creative-camera-2/cover.webp"
+coverAlt: "Kompakt tükör nélküli fényképezőgép zoomobjektívvel"
+coverCredit: "Fotó: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-G80.jpg"
 tags: [it-hírek, kreatív eszközök, kamerák, alkalmazások]
 date: 2026-10-14 14:15
 ---

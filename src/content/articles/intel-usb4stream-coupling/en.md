@@ -1,6 +1,10 @@
 ---
 title: "Intel extends USB4STREAM PC-to-PC transfers in Linux 7.5"
 description: "A new coupling feature supports setups where more than two computers connect over USB4."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, kernel]
 date: 2026-12-07 02:15
 ---

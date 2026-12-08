@@ -1,6 +1,10 @@
 ---
 title: "Több mint 200 javítást hoz a S.T.A.L.K.E.R. 2 2.0.5-ös foltja"
 description: "A GSC Game World az Uninvited Guests küldetés teljesítményén is javított."
+cover: "/images/library/lib-gaming-controller-2/cover.webp"
+coverAlt: "Profi játékvezérlő elölről"
+coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-09-11 13:45
 ---

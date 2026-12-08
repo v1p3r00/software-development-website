@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu odkladá upgrade z 24.04 na 26.04 na september"
 description: "Canonical chce najprv opraviť chyby v rust-coreutils."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, distribúcie]
 date: 2026-08-31 18:15
 ---

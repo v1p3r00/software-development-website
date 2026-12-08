@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu plánuje samostatný balík firmvéru pre novšie jadrá"
 description: "linux-firmware-hwe má zabrániť, aby nový firmvér pokazil stroje so starším jadrom GA."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Tenký notebook s pracovnou plochou Linux Mint"
+coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, distribúcie, jadro]
 date: 2026-10-28 01:15
 ---

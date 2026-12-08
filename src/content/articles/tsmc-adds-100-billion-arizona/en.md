@@ -1,6 +1,10 @@
 ---
 title: "TSMC adds 100 billion dollars to its Arizona chipmaking campus"
 description: "TSMC's total Arizona commitment is now 265 billion dollars."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Silicon wafer with rainbow reflections"
+coverCredit: "Photo: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [ai-news, chips]
 date: 2026-12-18 18:00
 ---

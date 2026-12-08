@@ -1,6 +1,10 @@
 ---
 title: "At least 108 million dollars of Nvidia parts reached Russia despite sanctions"
 description: "About 300 firms in five countries shipped the parts, according to an investigation backed by Finland's Yle."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Nvidia headquarters in Santa Clara, California"
+coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-11 12:00
 ---

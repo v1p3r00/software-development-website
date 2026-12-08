@@ -1,6 +1,10 @@
 ---
 title: "Eagle X is a remote-controlled ornithopter that flaps and soars"
 description: "The flapping-wing drone is on Kickstarter."
+cover: "/images/library/lib-maker-solder-2/cover.webp"
+coverAlt: "Home electronics workbench with tools and parts"
+coverCredit: "Photo: James Bastow / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg"
 tags: [it-news, maker, drones]
 date: 2026-12-02 19:15
 ---

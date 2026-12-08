@@ -1,6 +1,10 @@
 ---
 title: "Nvidia a LG podpísali tri dohody vrátane humanoidných robotov"
 description: "Jensen Huang a šéf LG podpísali v Santa Clare memorandum o humanoidoch novej generácie."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hardvér, AI, elektronika]
 date: 2026-08-14 16:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Isar Aerospace plánuje 50-tonovú raketu Spectrum Super Heavy"
 description: "Čiastočne opakovane použiteľná raketa nemeckého startupu mieri na trh, z ktorého odchádza SpaceX."
+cover: "/images/library/lib-space-rocket-2/cover.webp"
+coverAlt: "Dlhá expozícia štartu a pristátia rakety v noci"
+coverCredit: "Foto: SpaceX / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg"
 tags: [it-správy, vesmír]
 date: 2026-12-04 11:45
 ---

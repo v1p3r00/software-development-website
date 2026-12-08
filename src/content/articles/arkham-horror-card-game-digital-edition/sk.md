@@ -1,6 +1,10 @@
 ---
 title: "Kartová hra Arkham Horror dostane v roku 2027 plnú digitálnu verziu"
 description: "Vyvíja ju Tree Fort Games s Fantasy Flight Games. Pri vydaní bude obsahovať Revised Core Set a The Dunwich Legacy."
+cover: "/images/library/lib-gaming-handheld/cover.webp"
+coverAlt: "Prenosná herná konzola s veľkým displejom"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.jpg"
 tags: [it-správy, hry]
 date: 2026-12-07 07:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Maker Faire Rome 2026 fills the Gazometro Ostiense"
 description: "Berlin artist Kolja Kugler's robot band played at the 23 October event."
+cover: "/images/library/lib-maker-space-2/cover.webp"
+coverAlt: "Soldering stations set up for a hackerspace workshop"
+coverCredit: "Photo: Dbrgn / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Soldering_stations_at_Coredump_Hackerspace.jpg"
 tags: [it-news, maker, events]
 date: 2026-10-29 17:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Európska komisia žiada pripomienky k šablóne posúdenia vplyvu na základné práva"
 description: "Pripomienky k šablóne sa dajú posielať do 15. januára 2027."
+cover: "/images/library/lib-regulation-parliament/cover.webp"
+coverAlt: "Rokovacia sála Európskeho parlamentu v Štrasburgu"
+coverCredit: "Foto: Diliff / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-23 02:00
 ---

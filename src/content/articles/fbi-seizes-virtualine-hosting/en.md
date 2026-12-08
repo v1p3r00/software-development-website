@@ -1,6 +1,10 @@
 ---
 title: "FBI seizes bulletproof hosting provider Virtualine"
 description: "Operation Omegaline took the virtualine.net domain with help from Germany, the Netherlands and the UK."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, malware]
 date: 2026-10-28 13:45
 ---

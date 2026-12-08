@@ -1,6 +1,10 @@
 ---
 title: "Gyorsabban konvertál és JPEG XL-t is olvas a Calibre 9.17"
 description: "A MOBI, AZW3 és PDB kimenet tömörítése gyorsabb lett."
+cover: "/images/library/lib-linux-conference/cover.webp"
+coverAlt: "Önkéntes számítógépet javít egy Linux-napi rendezvényen"
+coverCredit: "Fotó: EnricoCastelli / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg"
 tags: [it-hírek, linux, nyílt forráskód, alkalmazások]
 date: 2026-10-23 18:45
 ---

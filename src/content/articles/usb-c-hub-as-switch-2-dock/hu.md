@@ -1,6 +1,10 @@
 ---
 title: "Átflashelt USB-C hub működik Nintendo Switch 2 dokkolóként"
 description: "Nozomi elérte, hogy a hub elvégezze a dokkoló DisplayPort-kézfogását a TV-módhoz. A HDR fakó lett, a VRR nem működött."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Elektronikus áramköri lap közelről"
+coverCredit: "Fotó: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-hírek, biztonság, visszafejtés, játékok]
 date: 2026-11-12 17:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Beépített felskálázó chipet kapott a TCL új QD-Mini LED monitora"
 description: "A 31,5 hüvelykes Thunderbird 32U8B 4K 160 Hz és 1080p 320 Hz között vált, a 1080p módot NPU élesíti."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Gamer monitor tesztábrával"
+coverCredit: "Fotó: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-hírek, hardver, monitorok]
 date: 2026-12-06 13:45
 ---

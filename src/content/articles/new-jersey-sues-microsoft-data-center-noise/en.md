@@ -1,6 +1,10 @@
 ---
 title: "New Jersey residents sue Microsoft over AI data centre noise"
 description: "The federal suit names Microsoft and Nebius over a data centre in Vineland."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Rows of servers in a university data center"
+coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-13 06:00
 ---

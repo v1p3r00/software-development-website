@@ -1,6 +1,10 @@
 ---
 title: "Beta Tabletop Simulator 2.0 podporuje Steam Deck, Steam Machine aj Steam Frame"
 description: "Beta prerába systémy hry a prináša ju na viac platforiem."
+cover: "/images/library/lib-gaming-pc/cover.webp"
+coverAlt: "Herná zostava PC s monitorom, klávesnicou a reproduktormi"
+coverCredit: "Foto: Brian Wong / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming_PC-Setup_-_Astaroth-_The_Completed_System.jpg"
 tags: [it-správy, hry]
 date: 2026-12-03 14:45
 ---

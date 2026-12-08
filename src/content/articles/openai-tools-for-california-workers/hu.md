@@ -1,6 +1,10 @@
 ---
 title: "Az OpenAI eszközeit Kalifornia közszolgái is megkapják"
 description: "A kaliforniai állami és helyi kormányzati dolgozók hozzáférést kapnak az OpenAI eszközeihez."
+cover: "/images/library/lib-business-meeting/cover.webp"
+coverAlt: "Tárgyalófülke egy irodaparkban"
+coverCredit: "Fotó: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-12 20:00
 ---

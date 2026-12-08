@@ -1,6 +1,10 @@
 ---
 title: "LEST brings a first-person 3D puzzle game to the Commodore 64"
 description: "It renders its view with optimised character cells and caching. Claude Code helped with development."
+cover: "/images/library/lib-gaming-retro/cover.webp"
+coverAlt: "Classic 16-bit video game console with controller"
+coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-news, gaming, retro]
 date: 2026-12-06 20:15
 ---

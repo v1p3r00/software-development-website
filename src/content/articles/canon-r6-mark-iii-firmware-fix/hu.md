@@ -1,6 +1,10 @@
 ---
 title: "Javítja a kártyára írás hibáját a Canon R6 Mark III új firmware-e"
 description: "Az R6 Mark III és R6 V 1.1.2-es firmware-e javítja a hibát, az R50 V pedig DM-E10D mikrofontámogatást kap."
+cover: "/images/library/lib-creative-cinema-camera-2/cover.webp"
+coverAlt: "Forgatásra felszerelt zsebméretű filmkamera"
+coverCredit: "Fotó: Dennis Dudda / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140283266).jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, kamerák]
 date: 2026-12-07 16:15
 ---

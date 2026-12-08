@@ -1,6 +1,10 @@
 ---
 title: "Sony v USA prijíma na repasované PS5 už len predobjednávky"
 description: "Zásoby PS5 v USA sa minuli, hoci Sony v lete počítalo s dostatkom kusov do konca roka."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "Hráči pretekárskeho e-športu pri simulátoroch počas podujatia"
+coverCredit: "Foto: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-správy, hry, konzoly]
 date: 2026-12-04 20:15
 ---

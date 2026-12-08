@@ -1,6 +1,10 @@
 ---
 title: "NFC chip in a toothbrush head used to unlock a MacBook"
 description: "Circuit Helper read and rewrote the chip in a Philips Sonicare head with a PN532 reader and an ESP32-S3."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, reverse-engineering]
 date: 2026-11-13 20:15
 ---

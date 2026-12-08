@@ -1,6 +1,10 @@
 ---
 title: "Google DeepMind open-sources CellGemma to predict how cells react to drugs"
 description: "The model is built on Gemma 4 E4B and runs on a single workstation GPU."
+cover: "/images/library/lib-science-lab/cover.webp"
+coverAlt: "Modern biochemistry laboratory"
+coverCredit: "Photo: Masur / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Biochemistry_laboratory_MPI-CBG-panorama.JPG"
 tags: [ai-news, science]
 date: 2026-12-17 12:00
 ---

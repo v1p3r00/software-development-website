@@ -1,6 +1,10 @@
 ---
 title: "Három megállapodást kötött az Nvidia és az LG, köztük humanoid robotokról"
 description: "Jensen Huang és az LG vezérigazgatója Santa Clarában írt alá szándéknyilatkozatot a következő generációs humanoidokról."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, hardver, AI, elektronika]
 date: 2026-08-14 16:45
 ---

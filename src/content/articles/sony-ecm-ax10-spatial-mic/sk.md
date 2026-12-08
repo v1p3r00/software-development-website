@@ -1,6 +1,10 @@
 ---
 title: "Sony ECM-AX10 nahráva priestorový zvuk na smartfóne"
 description: "Mikrofón s USB-C váži 24 g, má štyri kapsuly pre Ambisonics, binaurálny alebo stereo zvuk a v USA stojí 249,99 dolára."
+cover: "/images/library/lib-creative-studio/cover.webp"
+coverAlt: "Réžia nahrávacieho štúdia"
+coverCredit: "Foto: Iconicarecordings / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Iconica_Vegas_Recording_Studio,_Control_Room.jpg"
 tags: [it-správy, kreatívne nástroje, zvuk, mobil]
 date: 2026-10-14 16:45
 ---

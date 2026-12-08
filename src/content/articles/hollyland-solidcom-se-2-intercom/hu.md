@@ -1,6 +1,10 @@
 ---
 title: "Forgatásokra szánt vezeték nélküli kaputelefon a Hollyland Solidcom SE 2"
 description: "Kettő és nyolc közötti készletekben kapható, kb. 280 méterig ér el, és akár 20 dB-lel csökkenti a zajt."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Vágószoba egy rádióállomáson"
+coverCredit: "Fotó: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés]
 date: 2026-12-05 03:15
 ---

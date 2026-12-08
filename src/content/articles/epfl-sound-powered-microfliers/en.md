@@ -1,6 +1,10 @@
 ---
 title: "EPFL nanoprints tiny fliers powered by sound"
 description: "The microfliers turn sound into thrust through Helmholtz resonance, with no motors or electronics."
+cover: "/images/library/lib-3dp-nozzle/cover.webp"
+coverAlt: "3D printer printing a nylon part"
+coverCredit: "Photo: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-news, maker, 3d-printing, science]
 date: 2026-08-21 19:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "NiSi vydal adaptéry ATHENA pre PL objektívy so zadným slotom na filter"
 description: "Adaptéry pre bajonety E, RF a Z stoja po 269 dolárov a VND s rozsahom 1 až 5 EV má samostatný polarizátor."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitálna filmová kamera s objektívom"
+coverCredit: "Foto: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-správy, kreatívne nástroje, kamery, film]
 date: 2026-10-15 10:45
 ---

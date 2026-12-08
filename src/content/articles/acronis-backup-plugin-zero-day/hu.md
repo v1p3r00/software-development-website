@@ -1,6 +1,10 @@
 ---
 title: "Újabb nulladik napi hibát használnak ki az Acronis mentési bővítményében"
 description: "A súlyos jogosultsági hiba érzékeny adatokat tehet elérhetővé."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Munkaasztalok egy hackerkonferencia versenyterében"
+coverCredit: "Fotó: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-hírek, biztonság, sérülékenységek]
 date: 2026-12-04 11:15
 ---

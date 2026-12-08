@@ -1,6 +1,10 @@
 ---
 title: "A Valve lemondta a februári Steam Next Festet a beküldött játékok áradata miatt"
 description: "A beküldött játékok tömege túlterhelte a Valve ellenőrzési folyamatát. A júniusi fesztivál megmarad."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Öt okostelefon egymás mellett"
+coverCredit: "Fotó: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-hírek, média]
 date: 2026-12-15 22:00
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A GitHub december 30-tól a szervezetnek számlázza a Copilot kódellenőrzést"
 description: "Ahol nem választottak számlázási módot, ott AI-kreditből fizetnek, hacsak nem a Member opciót választják."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Programozáshoz használt osztott, ergonomikus billentyűzet"
+coverCredit: "Fotó: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-23 20:00
 ---

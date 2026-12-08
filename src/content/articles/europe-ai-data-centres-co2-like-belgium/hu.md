@@ -1,6 +1,10 @@
 ---
 title: "A tervezett európai AI-adatközpontok annyi CO2-t bocsáthatnak ki, mint Belgium"
 description: "Ha minden tervezett projekt megépül, a kibocsátás évi 130 millió tonnára nőhet."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Szerversorok egy egyetemi adatközpontban"
+coverCredit: "Fotó: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-hírek, adatközpontok]
 date: 2026-12-12 06:00
 ---

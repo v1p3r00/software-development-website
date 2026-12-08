@@ -1,6 +1,10 @@
 ---
 title: "Mód pre Doom pridáva úplne zničiteľné steny a dvere"
 description: "Tuin-Doom-Enhanced stavia na Duct-Tape DOOM a pridáva ničenie v štýle Red Faction."
+cover: "/images/library/lib-gaming-pc-2/cover.webp"
+coverAlt: "Herné PC so svietiacimi komponentmi za skleneným bokom"
+coverCredit: "Foto: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2496-HDR_RAW-Export.png"
 tags: [it-správy, hry, modding]
 date: 2026-10-21 12:45
 ---

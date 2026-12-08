@@ -1,6 +1,10 @@
 ---
 title: "Linux Mint 27 brings hibernation back to laptops"
 description: "A new Sleep Modes page in System Administration lets users turn it on."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, distros]
 date: 2026-11-03 02:15
 ---

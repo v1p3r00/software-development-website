@@ -1,6 +1,10 @@
 ---
 title: "Sony engineer explains why true 32-bit float needs two converters"
 description: "Markus Warlich says no 32-bit A/D converter exists and the UHF band for wireless mics has nearly halved since 2012."
+cover: "/images/library/lib-creative-audio/cover.webp"
+coverAlt: "Faders of an audio mixing console"
+coverCredit: "Photo: Lchader / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg"
 tags: [it-news, creative-tools, audio]
 date: 2026-10-29 17:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "NiSi releases ATHENA drop-in PL adapters with a rear filter slot"
 description: "The adapters for E, RF and Z mounts cost $269 each, with a 1 to 5 stop VND that has its own polarizer control."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digital cinema camera with a lens"
+coverCredit: "Photo: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-news, creative-tools, cameras, film]
 date: 2026-10-15 10:45
 ---

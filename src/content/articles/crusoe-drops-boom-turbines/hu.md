@@ -1,6 +1,10 @@
 ---
 title: "Elállt a Crusoe a Boom turbináira épülő 1,25 milliárd dolláros tervétől"
 description: "A Boom Supersonic szerint helyhez kötött erőműveik már nem szerepelnek a Crusoe közeli terveiben."
+cover: "/images/library/lib-ai-datacenter-2/cover.webp"
+coverAlt: "Szerversorok egy egyetemi adatközpontban"
+coverCredit: "Fotó: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [it-hírek, adatközpontok, energia]
 date: 2026-09-26 02:45
 ---

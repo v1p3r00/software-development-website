@@ -1,6 +1,10 @@
 ---
 title: "Scale AI hires former Spotify CFO Paul Vogel"
 description: "Vogel becomes Scale AI's finance chief at the start of 2027."
+cover: "/images/library/lib-business-office-2/cover.webp"
+coverAlt: "Office worker at a desk in a quiet office"
+coverCredit: "Photo: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [ai-news, business]
 date: 2026-12-21 22:00
 ---

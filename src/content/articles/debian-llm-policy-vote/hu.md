@@ -1,6 +1,10 @@
 ---
 title: "Elvetette az LLM-tilalmat a Debian, a jelzés önkéntes marad"
 description: "A fejlesztők augusztus 28-ig szavaztak a szabályról, amely ösztönzi, de nem írja elő az AI-segítség jelzését."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Fejlesztők laptopokon dolgoznak egy hackathonon"
+coverCredit: "Fotó: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-hírek, linux, nyílt forráskód, AI]
 date: 2026-08-31 11:15
 ---

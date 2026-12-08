@@ -1,6 +1,10 @@
 ---
 title: "Úprava firmvéru dáva Sigma fp nahrávanie 3K raw v režime open gate"
 description: "Bezplatný experimentálny mód nahráva 3000 x 2000 CinemaDNG pri 24 fps v 12 bitoch na externý SSD."
+cover: "/images/library/lib-creative-camera/cover.webp"
+coverAlt: "Telo bezzrkadlového fotoaparátu s plnoformátovým snímačom"
+coverCredit: "Foto: Franz van Duns / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Sony_Alpha_7R_IV_elevated_front_view_of_camera_body_with_exposed_sensor.jpg"
 tags: [it-správy, kreatívne nástroje, kamery, reverzné inžinierstvo]
 date: 2026-09-30 13:45
 ---

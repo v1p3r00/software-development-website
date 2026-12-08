@@ -1,6 +1,10 @@
 ---
 title: "Hároméves szakszervezeti szerződést fogadtak el az Activision tesztelői"
 description: "A szerződés emeli a QA-tesztelők bérét és javítja a munkakörülményeiket."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Kiállítócsarnok a Gamescomon"
+coverCredit: "Fotó: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-12-03 21:45
 ---

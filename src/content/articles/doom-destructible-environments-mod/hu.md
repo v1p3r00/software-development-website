@@ -1,6 +1,10 @@
 ---
 title: "Teljesen rombolható falakat és ajtókat hoz egy Doom-mod"
 description: "A Tuin-Doom-Enhanced a Duct-Tape DOOM-ra épül, és Red Faction-stílusú rombolást ad a játékhoz."
+cover: "/images/library/lib-gaming-pc-2/cover.webp"
+coverAlt: "Gamer PC világító alkatrészekkel, üveg oldallap mögött"
+coverCredit: "Fotó: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2496-HDR_RAW-Export.png"
 tags: [it-hírek, játékok, modding]
 date: 2026-10-21 12:45
 ---

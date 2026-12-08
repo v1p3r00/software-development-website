@@ -1,6 +1,10 @@
 ---
 title: "Nikon dokončil NIKKOR Z 120-300 mm f/2.8 so vstavaným telekonvertorom"
 description: "S konvertorom 1,4x z neho bude 168-420 mm f/4. V USA stojí 13 999,95 dolára."
+cover: "/images/library/lib-creative-camera-2/cover.webp"
+coverAlt: "Kompaktný bezzrkadlový fotoaparát so zoomovým objektívom"
+coverCredit: "Foto: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-G80.jpg"
 tags: [it-správy, kreatívne nástroje, kamery]
 date: 2026-10-30 10:45
 ---

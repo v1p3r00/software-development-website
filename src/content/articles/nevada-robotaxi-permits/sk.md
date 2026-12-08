@@ -1,6 +1,10 @@
 ---
 title: "Nevada povolila Tesle, Uberu a Waymu tisíce robotaxíkov"
 description: "Povolenia spolu umožňujú do 12 mesiacov až 7 000 vozidiel."
+cover: "/images/library/lib-cars-ev-2/cover.webp"
+coverAlt: "Elektromobil sa nabíja v noci"
+coverCredit: "Foto: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electric_car_charging_(9213).jpg"
 tags: [it-správy, autá, regulácia]
 date: 2026-08-21 03:45
 ---

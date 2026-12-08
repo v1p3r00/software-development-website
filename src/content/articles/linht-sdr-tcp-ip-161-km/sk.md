@@ -1,6 +1,10 @@
 ---
 title: "Ručné SDR poslalo TCP/IP 161,7 km cez hory"
 description: "Protokol FART od Vlastimila Slintáka bežal na rádiu LinHT s výkonom 2 W a anténami Yagi."
+cover: "/images/library/lib-maker-arduino-2/cover.webp"
+coverAlt: "Doska Arduino prepojená s nepájivým poľom"
+coverCredit: "Foto: Valerio Bozzolan / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Linux_Day_Ivrea_2021_-_talk_FabLab_Arduino_sensore_qualit%C3%A0_aria.jpg"
 tags: [it-správy, maker, elektronika]
 date: 2026-11-28 23:15
 ---

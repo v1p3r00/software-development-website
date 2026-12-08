@@ -1,6 +1,10 @@
 ---
 title: "40 százalékkal gyorsította az Oblivion Remasteredet egy modder"
 description: "LTSharpe AI-eszközökkel készítette a javítást, mivel a játék 2025 júliusa óta nem kapott hivatalos frissítést."
+cover: "/images/library/lib-gaming-setup/cover.webp"
+coverAlt: "Két monitor, billentyűzet és egér egy gamer szoba asztalán"
+coverCredit: "Fotó: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
 tags: [it-hírek, játékok, modding]
 date: 2026-10-20 13:45
 ---

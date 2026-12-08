@@ -1,6 +1,10 @@
 ---
 title: "DeepSeek open-sources code to run its models on Huawei chips"
 description: "The DeepInfer engine runs DeepSeek's V4.1 Flash model on Huawei Ascend chips."
+cover: "/images/library/lib-ai-neural/cover.webp"
+coverAlt: "Supercomputer cabinets in a computing centre"
+coverCredit: "Photo: Daderot / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [ai-news, ai-models]
 date: 2026-12-23 14:00
 ---

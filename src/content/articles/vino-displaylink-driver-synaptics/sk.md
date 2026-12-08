@@ -1,6 +1,10 @@
 ---
 title: "Spätne analyzovaný ovládač DisplayLink je späť napriek hrozbám Synaptics"
 description: "Ovládač Vino v jazyku Rust je opäť online s časťou kódu odstránenou. Autor spochybňuje patentové nároky Synaptics."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Detail elektronickej dosky plošných spojov"
+coverCredit: "Foto: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-správy, bezpečnosť, reverzné inžinierstvo, linux]
 date: 2026-12-05 23:15
 ---

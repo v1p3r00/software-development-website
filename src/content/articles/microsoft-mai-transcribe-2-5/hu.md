@@ -1,6 +1,10 @@
 ---
 title: "A Microsoft kiadta a MAI Transcribe 2.5 beszédfelismerő modellt"
 description: "A beszédből szöveget készítő modell ára hanganyag-óránként 0,10 dollár."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Szuperszámítógép-sorok egy NASA-létesítményben"
+coverCredit: "Fotó: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-hírek, ai-modellek]
 date: 2026-12-15 10:00
 ---

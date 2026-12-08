@@ -1,6 +1,10 @@
 ---
 title: "Linuxon növeli az RTX 3090 Ti BF16-teljesítményét a nyílt forrású GPU Unlock"
 description: "Zagitta projektje a beszámolók szerint 87,5-ről 157 TFLOPS-ra emeli a BF16 számítási teljesítményt, a vLLM-következtetést pedig legfeljebb 36 százalékkal gyorsítja."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, hardver, grafika, linux, visszafejtés]
 date: 2026-10-24 18:15
 ---

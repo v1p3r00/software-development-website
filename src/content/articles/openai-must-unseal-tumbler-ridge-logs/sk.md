@@ -1,6 +1,10 @@
 ---
 title: "Súd zamietol snahu OpenAI utajiť záznamy strelca z ChatGPT"
 description: "Väčšina záznamov strelca z Tumbler Ridge bude zverejnená, okrem prevádzkových pokynov a údajov o tretích osobách."
+cover: "/images/library/lib-regulation-parliament/cover.webp"
+coverAlt: "Rokovacia sála Európskeho parlamentu v Štrasburgu"
+coverCredit: "Foto: Diliff / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-11 18:00
 ---

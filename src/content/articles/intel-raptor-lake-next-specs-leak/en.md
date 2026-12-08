@@ -1,6 +1,10 @@
 ---
 title: "Intel Raptor Lake Next desktop chips leak with up to 20 cores"
 description: "The leak lists four processors with modest upgrades that keep DDR4 support."
+cover: "/images/library/lib-hw-wafer-2/cover.webp"
+coverAlt: "Close-up of a patterned silicon wafer"
+coverCredit: "Photo: Rob Bulmahn / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg"
 tags: [it-news, hardware, chips]
 date: 2026-12-07 10:15
 ---

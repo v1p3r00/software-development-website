@@ -1,6 +1,10 @@
 ---
 title: "Előfizetés helyett krediteket árul az Eddie AI vágóeszköz"
 description: "A csomagok 1000 kreditért 10 dollártól indulnak, és nagyjából 100 MCP-eszközzel csevegőasszisztensből is lehet vágni."
+cover: "/images/library/lib-creative-video-edit/cover.webp"
+coverAlt: "Vágószoba egy rádióállomáson"
+coverCredit: "Fotó: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-hírek, kreatív eszközök, videókészítés, AI]
 date: 2026-08-28 12:15
 ---

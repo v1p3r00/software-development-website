@@ -1,6 +1,10 @@
 ---
 title: "Több mint egy napig hallgatott a Voyager 1"
 description: "Október 18-án és 19-én megszakadt a kapcsolat, amikor kiesett egy hajtóműcsoport és a tartalékok vették át a szerepét."
+cover: "/images/library/lib-space-rocket-2/cover.webp"
+coverAlt: "Rakéta indítása és leszállása éjszaka, hosszú expozícióval"
+coverCredit: "Fotó: SpaceX / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg"
 tags: [it-hírek, űrkutatás]
 date: 2026-10-31 22:15
 ---

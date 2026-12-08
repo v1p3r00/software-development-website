@@ -1,6 +1,10 @@
 ---
 title: "Hatótávrekordot állított fel a Lucid Gravity elektromos SUV"
 description: "Egy töltéssel 1002,98 km-t tett meg, ez Guinness-rekord a sorozatgyártású elektromos SUV-k között."
+cover: "/images/library/lib-cars-ev-2/cover.webp"
+coverAlt: "Éjszaka töltődő elektromos autó"
+coverCredit: "Fotó: Ivan Radic / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electric_car_charging_(9213).jpg"
 tags: [it-hírek, autók, innováció]
 date: 2026-12-07 04:45
 ---

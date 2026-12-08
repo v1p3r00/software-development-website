@@ -1,6 +1,10 @@
 ---
 title: "Datasette Agent: AI-ágens készít diagramot SQLite-adatokból"
 description: "Egy bemutató szerint az AI-ágens a Datasette-ben elemzi az SQLite-adatokat és diagramot rajzol."
+cover: "/images/library/lib-keyboard-programmer-2/cover.webp"
+coverAlt: "Programozáshoz használt osztott, ergonomikus billentyűzet"
+coverCredit: "Fotó: Trougnouf / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Split_keyboard_(IMG_20210503_145935).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-09 10:00
 ---

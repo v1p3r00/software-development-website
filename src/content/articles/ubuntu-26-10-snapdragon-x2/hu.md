@@ -1,6 +1,10 @@
 ---
 title: "Korai Snapdragon X2-támogatást kap az Ubuntu 26.10"
 description: "A Canonical előzetes ISO-t adott ki többek között a Lenovo Yoga Slim 7 (11. generáció) géphez."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, disztribúciók, laptopok]
 date: 2026-09-30 23:45
 ---

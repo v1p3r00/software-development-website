@@ -1,6 +1,10 @@
 ---
 title: "Teljesen offline fut egy kódolási asszisztens a Raspberry Pi 5-ön"
 description: "Martin Woodward leírása a qwen2.5-coder 1.5B modellt futtatja AI HAT+ 2-n, a LiteLLM-en át OpenAI-kompatibilis API-val."
+cover: "/images/library/lib-maker-raspberry/cover.webp"
+coverAlt: "Raspberry Pi 4 egylapos számítógép"
+coverCredit: "Fotó: Laserlicht / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Side.jpg"
 tags: [it-hírek, maker, elektronika, AI]
 date: 2026-11-29 05:15
 ---

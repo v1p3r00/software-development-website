@@ -1,6 +1,10 @@
 ---
 title: "Hedge Canopy finds footage by description, even on unplugged drives"
 description: "The macOS and Windows app uses a local vision model of about 2 GB and costs 179 dollars per activation."
+cover: "/images/library/lib-creative-video-edit-2/cover.webp"
+coverAlt: "Film students editing at their workstations"
+coverCredit: "Photo: Faculty of Dramatic Arts in Belgrade / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Editing_Department_of_Faculty_of_Dramatic_Arts_in_Belgrade,_students_work_(1).jpg"
 tags: [it-news, creative-tools, video-production, apps]
 date: 2026-12-07 17:15
 ---

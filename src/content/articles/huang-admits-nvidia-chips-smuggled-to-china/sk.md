@@ -1,6 +1,10 @@
 ---
 title: "Jensen Huang priznal senátorom, že čipy Nvidia prepašovali do Číny"
 description: "Huang obvinil zákazníkov. Senátorka Elizabeth Warrenová tvrdí, že klamal Kongresu."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-19 06:00
 ---

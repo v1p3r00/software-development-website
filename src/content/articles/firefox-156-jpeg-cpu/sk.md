@@ -1,6 +1,10 @@
 ---
 title: "Firefox 156 menej zaťažuje procesor pri veľkých JPEG"
 description: "Obrázky zmenšuje už pri dekódovaní cez libjpeg-turbo a rýchlejšie spúšťa prehliadač PDF."
+cover: "/images/library/lib-linux-terminal/cover.webp"
+coverAlt: "Obrazovka notebooku s terminálom, v ktorom beží aktualizácia Linuxu"
+coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux, open source, web]
 date: 2026-09-15 01:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Children's hospital open-sources a hip analysis tool for STL models"
 description: "Rady Children's Health released its ACES software on 30 November so other hospitals and researchers can use it."
+cover: "/images/library/lib-3dp-farm-2/cover.webp"
+coverAlt: "Several 3D printers running side by side"
+coverCredit: "Photo: syvwlch / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Bot_Farm!_(5820500487).jpg"
 tags: [it-news, maker, 3d-printing, open-source]
 date: 2026-12-06 08:45
 ---

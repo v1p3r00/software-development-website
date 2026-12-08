@@ -1,6 +1,10 @@
 ---
 title: "140 plánovaných dátových centier v Británii by spotrebovalo polovicu elektriny z roku 2025"
 description: "Ak sa postavia všetky, spotrebujú ekvivalent 51 % britskej elektriny z roku 2025."
+cover: "/images/library/lib-ai-datacenter/cover.webp"
+coverAlt: "Ulička medzi serverovými rackmi v dátovom centre"
+coverCredit: "Foto: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-10 06:00
 ---

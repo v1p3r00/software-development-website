@@ -1,6 +1,10 @@
 ---
 title: "Removed WoW: Forever talents still work through chat commands"
 description: "Developer Dave the Dev showed that talents such as Improved Serpent Sting sit 10,000 pixels off screen and can still be bought through API calls."
+cover: "/images/library/lib-gaming-esports/cover.webp"
+coverAlt: "Racing esports players at simulator rigs during a live event"
+coverCredit: "Photo: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-news, gaming, games]
 date: 2026-12-06 07:15
 ---

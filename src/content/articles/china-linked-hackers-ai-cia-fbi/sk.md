@@ -1,6 +1,10 @@
 ---
 title: "Hackeri napojení na Čínu asi použili AI nástroj na prienik do sietí CIA a FBI"
 description: "Americkí úradníci si myslia, že išlo o nástroj Artex. Závažnosť prienikov zatiaľ nie je jasná."
+cover: "/images/library/lib-security-hacker-conf-2/cover.webp"
+coverAlt: "Pracovné stoly v súťažnej zóne hackerskej konferencie"
+coverCredit: "Foto: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-12 16:00
 ---

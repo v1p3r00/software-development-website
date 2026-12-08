@@ -1,6 +1,10 @@
 ---
 title: "OpenAI má problém uzavrieť menšie kolo za 20 miliárd dolárov"
 description: "Kolo je teraz do 20 miliárd dolárov pri ocenení 1,25 bilióna. Investorov znepokojujú straty."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Otvorená kancelária s ľuďmi pri stoloch"
+coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, business]
 date: 2026-12-20 02:00
 ---

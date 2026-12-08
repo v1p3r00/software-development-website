@@ -1,6 +1,10 @@
 ---
 title: "Firma AMT skončila v nútenej správe, jej IP kúpil DyeMansion"
 description: "AMT mala vyše 900 systémov v 40 krajinách. DyeMansion o dva dni neskôr získal jej patenty a technológiu vyhladzovania parou."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Stolová 3D tlačiareň v knižničnej dielni"
+coverCredit: "Foto: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-správy, maker, 3D tlač, biznis]
 date: 2026-12-04 10:15
 ---

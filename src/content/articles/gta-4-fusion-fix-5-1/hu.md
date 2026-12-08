@@ -1,6 +1,10 @@
 ---
 title: "Megjelent a GTA 4 Fusion Fix 5.1.0"
 description: "A nyílt forrású mod a Grand Theft Auto 4 technikai hibáinak széles körét javítja."
+cover: "/images/library/lib-modding-case/cover.webp"
+coverAlt: "Két casemodder egyedi számítógépet épít egy kiállításon"
+coverCredit: "Fotó: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
+coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-hírek, játékok, modding, nyílt forráskód]
 date: 2026-09-30 21:45
 ---

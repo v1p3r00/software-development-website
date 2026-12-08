@@ -1,6 +1,10 @@
 ---
 title: "Késleltetés nélküli exponálást és anamorf támogatást kapott a GoPro Mission 1"
 description: "Az ingyenes frissítés több mint 20 RAW képből álló 50 MP-es sorozatot és 1,33x-től 2,0x-ig terjedő anamorf arányokat hoz."
+cover: "/images/library/lib-creative-cinema-camera/cover.webp"
+coverAlt: "Digitális filmkamera objektívvel"
+coverCredit: "Fotó: MMuzammils / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Blackmagic_Cinema_Camera_with_lens.JPG"
 tags: [it-hírek, kreatív eszközök, kamerák, videókészítés]
 date: 2026-10-13 18:15
 ---

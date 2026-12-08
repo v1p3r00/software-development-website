@@ -1,6 +1,10 @@
 ---
 title: "Arm64-re is kiadta neurális textúratömörítő SDK-ját az Nvidia"
 description: "Az Nvidia akár 85 százalékkal kisebb videomemória-használatot ígér, még az RTX Spark laptopok előtt."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Az Nvidia székháza a kaliforniai Santa Clarában"
+coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-hírek, hardver, grafika, játékfejlesztés]
 date: 2026-08-06 13:45
 ---

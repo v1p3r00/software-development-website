@@ -1,6 +1,10 @@
 ---
 title: "Beta Gears of War: E-Day beží v 4K na RTX 5090 nad 60 fps"
 description: "Testeri otvorenej bety to namerali s DLSS 4.5 Quality deň pred predčasným prístupom."
+cover: "/images/library/lib-co-nvidia/cover.webp"
+coverAlt: "Sídlo spoločnosti Nvidia v kalifornskej Santa Clare"
+coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [it-správy, hry, grafika]
 date: 2026-08-05 23:45
 ---

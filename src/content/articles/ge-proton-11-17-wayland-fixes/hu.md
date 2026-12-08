@@ -1,6 +1,10 @@
 ---
 title: "Újabb Wayland-javításokat hoz a GE-Proton 11-17"
 description: "A közösségi Proton-változat a Windows-játékokat javítja Linuxon és SteamOS-en."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Ubuntu Linuxot futtató asztali számítógép"
+coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, játékok]
 date: 2026-12-07 12:45
 ---

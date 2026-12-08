@@ -1,6 +1,10 @@
 ---
 title: "GE-Proton 11-14-re váltott az Epic linuxos indítójának előzetese"
 description: "Az Epic folyamatosan javítja a Games Launcher linuxos előzetesének hibáit."
+cover: "/images/library/lib-open-source-hackathon/cover.webp"
+coverAlt: "Fejlesztők laptopokon dolgoznak egy hackathonon"
+coverCredit: "Fotó: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-hírek, linux, játékok]
 date: 2026-12-05 11:45
 ---

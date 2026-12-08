@@ -1,6 +1,10 @@
 ---
 title: "Aktualizácia 2.02 pre Crimson Desert Enhanced opravuje chyby verzie 2.0"
 description: "Záplata na PC má 196 MB."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Čierny bezdrôtový herný ovládač"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-09-11 14:15
 ---

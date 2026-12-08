@@ -1,6 +1,10 @@
 ---
 title: "Google vydal MedGemma 2, otvorený zdravotnícky model, ktorý beží offline"
 description: "Model postavený na Gemma 4 je dostupný vo verzii pre servery aj zariadenia."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Archívna fotografia laboratória zo zbierky Fortepan"
+coverCredit: "Foto: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-14 00:00
 ---

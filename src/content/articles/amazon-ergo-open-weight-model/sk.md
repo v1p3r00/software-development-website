@@ -1,6 +1,10 @@
 ---
 title: "Amazon vydal Ergo, svoj prvý AI model s otvorenými váhami"
 description: "Ergo má 1,1 bilióna parametrov a je určený na dlhé úlohy agentov, napríklad programovanie."
+cover: "/images/library/lib-ai-neural-2/cover.webp"
+coverAlt: "Rady superpočítača v zariadení NASA"
+coverCredit: "Foto: Trower, NASA / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-23 00:00
 ---

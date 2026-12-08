@@ -1,6 +1,10 @@
 ---
 title: "A Business Insider leépíti munkatársai kb. negyedét, mert az AI csökkenti a forgalmát"
 description: "Ez a kiadó idei harmadik leépítése a csökkenő forgalom és a hírkeresési szokások változása miatt."
+cover: "/images/library/lib-mobile-smartphones/cover.webp"
+coverAlt: "Öt okostelefon egymás mellett"
+coverCredit: "Fotó: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [ai-hírek, média]
 date: 2026-12-14 02:00
 ---

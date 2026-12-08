@@ -1,6 +1,10 @@
 ---
 title: "Ruskí hackeri skryli do malvéru text, ktorý mätie AI analýzu"
 description: "Podľa ESET skupina UAC-0099 vložila do skriptu VBS text, ktorý spúšťa bezpečnostné filtre AI."
+cover: "/images/library/lib-security-network/cover.webp"
+coverAlt: "Sieťové prepínače s prepojovacími káblami"
+coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-správy, bezpečnosť, malvér, AI]
 date: 2026-08-31 13:15
 ---

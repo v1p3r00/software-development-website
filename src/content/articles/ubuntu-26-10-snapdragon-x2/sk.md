@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu 26.10 dostáva skorú podporu notebookov so Snapdragon X2"
 description: "Canonical vydal predbežné ISO napríklad pre Lenovo Yoga Slim 7 (11. generácia)."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Stolný počítač so systémom Ubuntu Linux"
+coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, distribúcie, notebooky]
 date: 2026-09-30 23:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Hacker extracts the AES key from a MyQ garage door bridge"
 description: "Kusha read the key through the SWD debug pins and used a local MQTT broker so the device stops rebooting when offline."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Close-up of an electronic circuit board"
+coverCredit: "Photo: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-news, security, reverse-engineering]
 date: 2026-11-19 17:15
 ---

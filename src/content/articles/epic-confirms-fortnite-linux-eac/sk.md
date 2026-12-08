@@ -1,6 +1,10 @@
 ---
 title: "Epic potvrdil, že Fortnite príde na Linux"
 description: "Prerobený Easy Anti-Cheat v2 vyžaduje podpísané jadro a TPM 2.0."
+cover: "/images/library/lib-gaming-controller/cover.webp"
+coverAlt: "Čierny bezdrôtový herný ovládač"
+coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-správy, hry, linux]
 date: 2026-10-23 02:15
 ---

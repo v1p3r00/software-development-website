@@ -1,6 +1,10 @@
 ---
 title: "FreeBSD 15.2 is delayed by late security advisories"
 description: "FreeBSD 15.2-RC2 adds another week of testing, so the 8 December release date slips."
+cover: "/images/library/lib-linux-laptop-2/cover.webp"
+coverAlt: "Slim laptop running the Linux Mint desktop"
+coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, open-source, bsd]
 date: 2026-12-06 04:15
 ---

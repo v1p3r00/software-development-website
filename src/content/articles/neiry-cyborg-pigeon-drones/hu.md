@@ -1,6 +1,10 @@
 ---
 title: "Agyimplantátumos galambokat kínál felmérő drónként az orosz Neiry"
 description: "A cég nagy területek légi felmérésére árulja a madarakat."
+cover: "/images/library/lib-science-lab-2/cover.webp"
+coverAlt: "Archív fotó egy laboratóriumról a Fortepan gyűjteményéből"
+coverCredit: "Fotó: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [it-hírek, innováció]
 date: 2026-12-03 22:15
 ---

@@ -1,6 +1,10 @@
 ---
 title: "A usb-rea a rögzített USB-forgalomból drivervázat készít"
 description: "Emir Mrkaljević eszköze megjelölt műveletekkel rögzíti az USB-forgalmat, és jelentést, Python-drivervázat és Wireshark-dissectort ad."
+cover: "/images/library/lib-reverse-engineering/cover.webp"
+coverAlt: "Elektronikus áramköri lap közelről"
+coverCredit: "Fotó: Martin Brown / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:A2_MODULE_CIRCUIT_BOARD_-_NARA_-_17426419.jpg"
 tags: [it-hírek, biztonság, visszafejtés, nyílt forráskód]
 date: 2026-11-15 17:15
 ---

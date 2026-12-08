@@ -1,6 +1,10 @@
 ---
 title: "Kénből készült polimerből hőkamera-lencsét készítettek otthoni laborban"
 description: "Az inverz vulkanizálással előállított anyag formázható, és átengedi a hő-infravörös sugárzást."
+cover: "/images/library/lib-maker-cnc/cover.webp"
+coverAlt: "Kis CNC gép áramköri lapot mar"
+coverCredit: "Fotó: Psychlist1972 / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:CNC_PCB_Milling_Machine.jpg"
 tags: [it-hírek, maker, tudomány]
 date: 2026-12-07 08:15
 ---

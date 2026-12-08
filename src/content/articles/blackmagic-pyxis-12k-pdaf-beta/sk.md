@@ -1,6 +1,10 @@
 ---
 title: "Blackmagic PYXIS 12K dostal v bete autofokus s detekciou fázy"
 description: "Softvér 10.2.96 je zatiaľ len pre Mac, lebo inštalátor pre Windows je chybný."
+cover: "/images/library/lib-creative-photographer/cover.webp"
+coverAlt: "Fotograf s fotoaparátom na statíve"
+coverCredit: "Foto: ShenandoahNPS / Wikimedia Commons, Public domain"
+coverSource: "https://commons.wikimedia.org/wiki/File:Photographer_with_Camera_and_Tripod_(51832409816).jpg"
 tags: [it-správy, kreatívne nástroje, kamery]
 date: 2026-08-31 12:15
 ---

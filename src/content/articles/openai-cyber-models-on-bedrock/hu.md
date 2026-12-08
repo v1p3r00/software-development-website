@@ -1,6 +1,10 @@
 ---
 title: "Az OpenAI biztonsági modelljei az Amazon Bedrockra kerülnek"
 description: "A jogosult ügyfelek használhatják az OpenAI biztonsági modelljeit a Bedrockon, és akár 25 millió dollár AWS-kreditet kaphatnak."
+cover: "/images/library/lib-code-screen/cover.webp"
+coverAlt: "Programkód egy számítógép-monitoron"
+coverCredit: "Fotó: Markus Spiske markusspiske / Wikimedia Commons, CC0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-21 04:00
 ---

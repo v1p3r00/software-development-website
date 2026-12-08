@@ -1,6 +1,10 @@
 ---
 title: "819 Capital Partners buys Dutch filament maker Bedrock 3D"
 description: "The Emmen company joins the Novio-Scan Holding group."
+cover: "/images/library/lib-3dp-printer-2/cover.webp"
+coverAlt: "Desktop 3D printer in a library makerspace"
+coverCredit: "Photo: John Abella / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Delaware_Libraries_Ultimaker_3D_Printer_Build-02.jpg"
 tags: [it-news, maker, 3d-printing, business]
 date: 2026-08-22 16:15
 ---

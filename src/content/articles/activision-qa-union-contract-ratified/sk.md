@@ -1,6 +1,10 @@
 ---
 title: "Testeri Activision schválili trojročnú odborovú zmluvu"
 description: "Zmluva zvyšuje mzdy testerov a zlepšuje ich pracovné podmienky."
+cover: "/images/library/lib-gaming-convention-2/cover.webp"
+coverAlt: "Výstavná hala na veľtrhu Gamescom"
+coverCredit: "Foto: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-12-03 21:45
 ---

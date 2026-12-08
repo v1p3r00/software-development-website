@@ -1,6 +1,10 @@
 ---
 title: "A WEF 2032-ig 89 millió új munkahellyel számol, de ebből kevés jön az AI-tól"
 description: "A munkáltatók összesen 217 millió új és 128 millió megszűnő munkahelyet várnak. Az AI maga nagyjából 19 milliót teremt és 18 milliót szüntet meg."
+cover: "/images/library/lib-business-office/cover.webp"
+coverAlt: "Egyterű iroda, emberek az asztaluknál"
+coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-hírek, munka]
 date: 2026-12-10 04:00
 ---

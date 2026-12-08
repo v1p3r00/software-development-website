@@ -1,6 +1,10 @@
 ---
 title: "Wine 12.0-rc1 starts the feature freeze"
 description: "The stable Wine 12.0 release is expected in January. Wine-Staging 12.0-RC1 followed with a DualSense controller fix."
+cover: "/images/library/lib-linux-desktop/cover.webp"
+coverAlt: "Desktop PC running Ubuntu Linux"
+coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, gaming, open-source]
 date: 2026-12-05 06:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Philips Evnia 34M2C8600P má panel QD-OLED piatej generácie"
 description: "34-palcový monitor so zakrivením 1800R beží pri 280 Hz."
+cover: "/images/library/lib-hw-monitor/cover.webp"
+coverAlt: "Herný monitor zobrazujúci testovací obrazec"
+coverCredit: "Foto: Lucasbosch / Wikimedia Commons, CC BY-SA 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png"
 tags: [it-správy, hardvér, monitory]
 date: 2026-09-17 18:15
 ---

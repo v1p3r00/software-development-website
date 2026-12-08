@@ -1,6 +1,10 @@
 ---
 title: "Software-defined radio runs on an ESP32-P4 board"
 description: "The project pairs a Waveshare touchscreen board with an RTL-SDR and an ESP32-C5 for the radio input."
+cover: "/images/library/lib-maker-solder-2/cover.webp"
+coverAlt: "Home electronics workbench with tools and parts"
+coverCredit: "Photo: James Bastow / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg"
 tags: [it-news, maker, electronics]
 date: 2026-12-07 10:45
 ---

@@ -1,6 +1,10 @@
 ---
 title: "Two former US Air Force members go to prison for a BEC scheme"
 description: "Chijioke Timothy Odimegwu and Harafat Mogaji got a combined 189 months for phishing US businesses."
+cover: "/images/library/lib-security-network-2/cover.webp"
+coverAlt: "Network cables plugged into a switch"
+coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security, malware]
 date: 2026-09-30 10:45
 ---

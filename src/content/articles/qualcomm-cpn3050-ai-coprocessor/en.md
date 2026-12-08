@@ -1,6 +1,10 @@
 ---
 title: "Qualcomm's AI coprocessor for phones hits thermal limits in its own simulation"
 description: "The CPN3050 pairs AI hardware with co-packaged DRAM, but a phone reached its skin temperature limit in under 90 seconds."
+cover: "/images/library/lib-hw-wafer/cover.webp"
+coverAlt: "Silicon wafer with rainbow reflections"
+coverCredit: "Photo: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-news, hardware, chips, mobile]
 date: 2026-12-05 21:15
 ---

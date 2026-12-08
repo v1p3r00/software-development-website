@@ -1,6 +1,10 @@
 ---
 title: "AMD Adrenalin 26.10.2 fixes timeouts and crashes on Radeon RX 9000 and 7000"
 description: "The optional driver follows 26.10.1, which brought FSR 4.1 to the RX 6000 series."
+cover: "/images/library/lib-hw-ssd/cover.webp"
+coverAlt: "2.5-inch SATA solid-state drive"
+coverCredit: "Photo: PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0"
+coverSource: "https://commons.wikimedia.org/wiki/File:Samsung_870_QVO_8TB_SATA_2,5_Zoll_Internes_Solid_State_Drive_(SSD)_(MZ-77Q8T0BW)_20211008_SSD023_corr.png"
 tags: [it-news, hardware, graphics]
 date: 2026-10-30 21:15
 ---
