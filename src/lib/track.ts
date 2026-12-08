@@ -23,7 +23,8 @@ export type TrackEvent =
   | 'article_lead'
   | 'job_click'
   | 'jobs_hire_click'
-  | 'facebook_follow_click';
+  | 'facebook_follow_click'
+  | 'youtube_click';
 
 type Props = Record<string, string | number | undefined>;
 

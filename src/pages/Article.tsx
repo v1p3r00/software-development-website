@@ -25,6 +25,7 @@ import ShareButtons from '../components/ShareButtons';
 import Teaser, { useNow, useRubricName } from '../components/news/Teaser';
 import AuthorBox, { Avatar } from '../components/news/AuthorBox';
 import { HeadlineList } from '../components/news/Blocks';
+import YouTubeBox from '../components/news/YouTubeBox';
 
 export default function Article() {
   const data = usePageData();
@@ -317,6 +318,9 @@ function ArticleView({ data }: { data: ArticleData }) {
               </a>
             </aside>
           )}
+
+          {/* the site's YouTube channel */}
+          <YouTubeBox place="article" variant="wide" className="mt-12" />
 
           {data.related.length > 0 && (
             <section aria-labelledby="related" className="mt-14">

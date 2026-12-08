@@ -12,6 +12,7 @@ import { useGrowth } from '../i18n/growth';
 import { useSeo } from '../hooks/useSeo';
 import { PORTFOLIO, sectionPath } from '../lib/routes';
 import Teaser, { useNow } from '../components/news/Teaser';
+import YouTubeBox from '../components/news/YouTubeBox';
 import { DeskGrid, RubricHead, TopStories, pickLead, take } from '../components/news/Blocks';
 
 /** section ids that used to live on the home page: old links like /#contact go on to the portfolio */
@@ -168,6 +169,9 @@ export default function NewsHome() {
             </section>
           ))}
 
+          {/* the YouTube channel: in the side column on wide screens, here below that */}
+          <YouTubeBox place="front-main" variant="wide" className="mt-10 lg:hidden" />
+
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             <Link to={lp(sectionPath('news'))} className="nw-btn px-8">
               {g.front.allNews} →
@@ -195,6 +199,7 @@ export default function NewsHome() {
               {g.front.allNews} →
             </Link>
           </div>
+          <YouTubeBox place="front-side" className="mt-10" />
         </aside>
       </div>
     </div>
