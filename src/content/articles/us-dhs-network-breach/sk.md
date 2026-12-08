@@ -17,7 +17,7 @@ HSIN je hlavný systém DHS na zdieľanie citlivých, no neutajovaných informá
 
 ## Čo povedalo DHS
 
-Podľa vyjadrenia DHS, ktoré poskytol nemenovaný zástupca úradu, ministerstvo vie o nedávnom kybernetickom incidente, ktorý sa týka konkrétneho neutajovaného staršieho prostredia na zdieľanie informácií. DHS podľa vyjadrenia izolovalo zasiahnuté systémy, odstránilo zraniteľnosť a začalo forenzné vyšetrovanie, ktoré stále prebieha. Na ďalšie otázky TechCrunchu DHS neodpovedalo.
+Podľa vyjadrenia DHS poskytnutého bez uvedenia mena ministerstvo vie o nedávnom kybernetickom incidente, ktorý sa týka konkrétneho neutajovaného staršieho prostredia na zdieľanie informácií. DHS podľa vyjadrenia izolovalo zasiahnuté systémy, odstránilo zraniteľnosť a začalo forenzné vyšetrovanie, ktoré stále prebieha. Na ďalšie otázky TechCrunchu DHS neodpovedalo.
 
 Nie je známe, kto útok vykonal, aký mal cieľ ani koľko údajov sa stratilo. Ohrozené môžu byť akékoľvek informácie zdieľané na platforme.
 
