@@ -1,10 +1,10 @@
 ---
 title: "Crimson Desert dostal mód na prerobenie kamery"
 description: "CDCamera od Maszradina prerába pohľad z tretej osoby a vie kameru uzamknúť."
-cover: "/images/library/lib-modding-case/cover.webp"
-coverAlt: "Dvaja moderi stavajú vlastnú skriňu PC na výstave"
-coverCredit: "Foto: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
-coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
+cover: "/images/library/game-crimson-desert/cover.webp"
+coverAlt: "Jazdec na koni na lesnej ceste v hre Crimson Desert"
+coverCredit: "Obrázok: Pearl Abyss, tlačový materiál"
+coverSource: "https://pressreleases.triplepointpr.com/2026/01/21/pearl-abyss-announces-crimson-desert-has-gone-gold/"
 tags: [it-správy, hry, modding]
 date: 2026-03-26 18:15
 ---

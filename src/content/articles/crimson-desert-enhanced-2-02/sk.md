@@ -1,10 +1,10 @@
 ---
 title: "Aktualizácia 2.02 pre Crimson Desert Enhanced opravuje chyby verzie 2.0"
 description: "Záplata na PC má 196 MB."
-cover: "/images/library/lib-gaming-controller/cover.webp"
-coverAlt: "Čierny bezdrôtový herný ovládač"
-coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
-coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
+cover: "/images/library/game-crimson-desert/cover.webp"
+coverAlt: "Jazdec na koni na lesnej ceste v hre Crimson Desert"
+coverCredit: "Obrázok: Pearl Abyss, tlačový materiál"
+coverSource: "https://pressreleases.triplepointpr.com/2026/01/21/pearl-abyss-announces-crimson-desert-has-gone-gold/"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-09-11 14:15
 ---

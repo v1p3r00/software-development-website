@@ -1,10 +1,10 @@
 ---
 title: "NVIDIA GeForce 595.79 driver targets Crimson Desert and Death Stranding 2"
 description: "It also adds over 35 G-SYNC Compatible displays."
-cover: "/images/library/lib-co-nvidia/cover.webp"
-coverAlt: "Nvidia headquarters in Santa Clara, California"
-coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
-coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
+cover: "/images/library/game-crimson-desert/cover.webp"
+coverAlt: "A rider on horseback on a forest path in Crimson Desert"
+coverCredit: "Image: Pearl Abyss, press material"
+coverSource: "https://pressreleases.triplepointpr.com/2026/01/21/pearl-abyss-announces-crimson-desert-has-gone-gold/"
 tags: [it-news, hardware, gpu, drivers]
 date: 2026-03-10 20:15
 ---

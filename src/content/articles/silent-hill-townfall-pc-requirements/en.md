@@ -1,10 +1,10 @@
 ---
 title: "Konami publishes Silent Hill: Townfall PC requirements"
 description: "A new 15-minute video shows the game's 1996 Scotland setting."
-cover: "/images/library/lib-gaming-convention-2/cover.webp"
-coverAlt: "Exhibition hall at Gamescom"
-coverCredit: "Photo: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
-coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
+cover: "/images/library/game-silent-hill-townfall/cover.webp"
+coverAlt: "Silent Hill: Townfall key art: the main character in a foggy street"
+coverCredit: "Image: Konami, press material"
+coverSource: "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/silent-hill-townfall-releases-today-3468772"
 tags: [it-news, gaming, game-industry]
 date: 2026-07-30 01:45
 ---

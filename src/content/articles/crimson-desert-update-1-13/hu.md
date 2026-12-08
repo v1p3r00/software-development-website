@@ -1,10 +1,10 @@
 ---
 title: "Több karakter léphet az Abyssbe a Crimson Desert 1.13-as frissítése után"
 description: "Oongka és Damiane is beléphet, és új ruhák meg festési lehetőségek érkeztek."
-cover: "/images/library/lib-gaming-controller-2/cover.webp"
-coverAlt: "Profi játékvezérlő elölről"
-coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
-coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
+cover: "/images/library/game-crimson-desert/cover.webp"
+coverAlt: "Lovas egy erdei ösvényen a Crimson Desertben"
+coverCredit: "Kép: Pearl Abyss, sajtóanyag"
+coverSource: "https://pressreleases.triplepointpr.com/2026/01/21/pearl-abyss-announces-crimson-desert-has-gone-gold/"
 tags: [it-hírek, játékok, játékipar]
 date: 2026-07-05 11:15
 ---

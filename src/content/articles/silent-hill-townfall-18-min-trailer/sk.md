@@ -1,10 +1,10 @@
 ---
 title: "Konami ukázal 18 minút zo Silent Hill: Townfall"
 description: "Samostatný psychologický horor dostal dlhý trailer s hraním."
-cover: "/images/library/lib-gaming-convention/cover.webp"
-coverAlt: "Návštevníci hrajú bojovú hru na veľtrhu Gamescom"
-coverCredit: "Foto: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC BY-SA 2.0"
-coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
+cover: "/images/library/game-silent-hill-townfall/cover.webp"
+coverAlt: "Plagát hry Silent Hill: Townfall: hlavná postava v zahmlenej ulici"
+coverCredit: "Obrázok: Konami, tlačový materiál"
+coverSource: "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/silent-hill-townfall-releases-today-3468772"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-08-20 13:15
 ---

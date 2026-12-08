@@ -1,10 +1,10 @@
 ---
 title: "Final Fantasy Resonance dostal mód s HD spritmi"
 description: "PompokoTH prekreslil pixel art hrdinov, príšer, postáv a ikon."
-cover: "/images/library/lib-gaming-setup/cover.webp"
-coverAlt: "Dva monitory, klávesnica a myš na stole v hernej izbe"
-coverCredit: "Foto: Shixart1985 / Wikimedia Commons, CC BY 2.0"
-coverSource: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"
+cover: "/images/library/game-final-fantasy-resonance/cover.webp"
+coverAlt: "Boj v lese v štýle HD-2D v hre Final Fantasy Resonance"
+coverCredit: "Obrázok: Square Enix, tlačový materiál"
+coverSource: "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/free-demo-for-square-enixs-final-fantasy-resonance-now-available-3464577"
 tags: [it-správy, hry, modding]
 date: 2026-10-29 20:45
 ---

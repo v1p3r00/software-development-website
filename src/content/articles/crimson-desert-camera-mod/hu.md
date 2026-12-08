@@ -1,10 +1,10 @@
 ---
 title: "Kameramodot kapott a Crimson Desert"
 description: "Maszradine CDCamera modja átdolgozza a külső nézetet, és rögzíteni is tudja a kamerát."
-cover: "/images/library/lib-modding-case/cover.webp"
-coverAlt: "Két casemodder egyedi számítógépet épít egy kiállításon"
-coverCredit: "Fotó: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
-coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
+cover: "/images/library/game-crimson-desert/cover.webp"
+coverAlt: "Lovas egy erdei ösvényen a Crimson Desertben"
+coverCredit: "Kép: Pearl Abyss, sajtóanyag"
+coverSource: "https://pressreleases.triplepointpr.com/2026/01/21/pearl-abyss-announces-crimson-desert-has-gone-gold/"
 tags: [it-hírek, játékok, modding]
 date: 2026-03-26 18:15
 ---

@@ -1,10 +1,10 @@
 ---
 title: "Crimson Desert update adds controller remapping and pets"
 description: "Version 1.09 lets players register about 30 small animal species as pets."
-cover: "/images/library/lib-gaming-convention/cover.webp"
-coverAlt: "Visitors playing a fighting game at Gamescom"
-coverCredit: "Photo: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC BY-SA 2.0"
-coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
+cover: "/images/library/game-crimson-desert/cover.webp"
+coverAlt: "A rider on horseback on a forest path in Crimson Desert"
+coverCredit: "Image: Pearl Abyss, press material"
+coverSource: "https://pressreleases.triplepointpr.com/2026/01/21/pearl-abyss-announces-crimson-desert-has-gone-gold/"
 tags: [it-news, gaming, game-industry]
 date: 2026-05-29 11:45
 ---

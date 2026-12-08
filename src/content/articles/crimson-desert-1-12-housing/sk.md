@@ -1,10 +1,10 @@
 ---
 title: "Aktualizácia 1.12 pre Crimson Desert umožňuje zdobiť okolie domu"
 description: "Záplata pridáva dva nové nástroje na zdobenie."
-cover: "/images/library/lib-gaming-controller-2/cover.webp"
-coverAlt: "Profesionálny herný ovládač spredu"
-coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
-coverSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
+cover: "/images/library/game-crimson-desert/cover.webp"
+coverAlt: "Jazdec na koni na lesnej ceste v hre Crimson Desert"
+coverCredit: "Obrázok: Pearl Abyss, tlačový materiál"
+coverSource: "https://pressreleases.triplepointpr.com/2026/01/21/pearl-abyss-announces-crimson-desert-has-gone-gold/"
 tags: [it-správy, hry, herný priemysel]
 date: 2026-06-19 13:45
 ---
