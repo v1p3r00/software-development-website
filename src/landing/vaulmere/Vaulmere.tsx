@@ -667,7 +667,7 @@ function Footer() {
         </div>
         <div className="au-footer-base">
           <span>© {new Date().getFullYear()} Vaulmere</span>
-          <span>Vaulmere is a fictional brand — a landing page concept by David Mészáros. Not a financial product.</span>
+          <span>Vaulmere is a fictional brand — a landing page concept by SoftwareDevelopment.hu. Not a financial product.</span>
         </div>
       </div>
     </footer>

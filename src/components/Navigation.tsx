@@ -13,7 +13,7 @@ import { ArticlesPage, labPreload } from '../pages/lazy';
 import { labFor, labs } from '../data/labs';
 import { isLandingStage, readyLandings } from '../data/landings';
 import { Arrow, cx } from './ui';
-import { PORTFOLIO } from '../lib/routes';
+import { SERVICES } from '../lib/routes';
 import LogoMark from './news/LogoMark';
 
 function Monogram({ compact }: { compact: boolean }) {
@@ -135,7 +135,7 @@ function ProjectsMenu({ active, onAll }: { active: boolean; onAll: (e: React.Mou
             ))}
           </ul>
           <a
-            href={`${lp(PORTFOLIO)}#interactive`}
+            href={`${lp(SERVICES)}#demos`}
             onClick={(e) => {
               setOpen(false);
               onAll(e);
@@ -185,10 +185,8 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
 
   // the "Projects" dropdown sits right after Home, then Articles; the rest follow in page order
   const items = [
-    { id: 'projects', label: t.nav.projects },
     { id: 'services', label: t.nav.services },
-    { id: 'stack', label: t.nav.capabilities },
-    { id: 'about', label: t.nav.about },
+    { id: 'process', label: t.nav.about },
     { id: 'contact', label: t.nav.contact },
   ];
   const home = { id: 'home', label: t.nav.home };
@@ -342,8 +340,8 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
             return (
               <a
                 key={item.id}
-                href={`${lp(PORTFOLIO)}#${item.id}`}
-                onClick={goTo(item.id)}
+                href={lp('/')}
+                onClick={link(lp('/'), 'slide')}
                 data-cursor="follow"
                 className="group nv-link"
               >
@@ -359,7 +357,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
               </a>
             );
           })}
-          <ProjectsMenu active={onInterview || active === 'interactive'} onAll={goTo('interactive')} />
+          <ProjectsMenu active={onInterview || active === 'interactive'} onAll={goTo('demos')} />
           <Link
             to={toArticles}
             onClick={link(toArticles, 'slide', { prepare: () => Promise.all([ArticlesPage.preload(), prefetchPage(toArticles)]) })}
@@ -382,7 +380,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
             return (
               <a
                 key={item.id}
-                href={`${lp(PORTFOLIO)}#${item.id}`}
+                href={`${lp(SERVICES)}#${item.id}`}
                 onClick={goTo(item.id)}
                 data-cursor="follow"
                 className="group nv-link"
@@ -568,7 +566,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
             href={lp('/')}
             onClick={(e) => {
               setOpen(false);
-              goTo('home')(e);
+              link(lp('/'), 'slide')(e);
             }}
             className="flex items-baseline justify-between border-b border-line py-4 font-display text-2xl font-extrabold uppercase tracking-tight"
           >
@@ -577,10 +575,10 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
           </a>
           <div className="border-b border-line py-4">
             <a
-              href={`${lp(PORTFOLIO)}#interactive`}
+              href={`${lp(SERVICES)}#demos`}
               onClick={(e) => {
                 setOpen(false);
-                goTo('interactive')(e);
+                goTo('demos')(e);
               }}
               className="flex items-baseline justify-between font-display text-2xl font-extrabold uppercase tracking-tight"
             >
@@ -631,7 +629,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
           {items.map((item, i) => (
             <a
               key={item.id}
-              href={`${lp(PORTFOLIO)}#${item.id}`}
+              href={`${lp(SERVICES)}#${item.id}`}
               onClick={(e) => {
                 setOpen(false);
                 goTo(item.id)(e);
@@ -645,7 +643,7 @@ export default function Navigation({ onOpenPalette }: { onOpenPalette: () => voi
             </a>
           ))}
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-            <span className="label break-all">{site.email}</span>
+            <span className="label">{site.domain}</span>
             <LanguageSwitcher />
           </div>
         </nav>

@@ -3,9 +3,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useI18n } from '../i18n';
 import { useTheme } from '../hooks/useTheme';
-import { projects } from '../data/projects';
-import { site } from '../data/site';
 import { cx } from './ui';
+import { SERVICES } from '../lib/routes';
 import { usePageTransition } from '../lib/pageTransition';
 import { ArticlePage, ArticlesPage, CourseLessonPage, CoursePage, CvMakerPage, InterviewPage, LandingPagesPage, ModernizationPage } from '../pages/lazy';
 import { loadSearchIndex } from '../data/searchIndex';
@@ -35,7 +34,6 @@ export default function CommandPalette({ open, setOpen }: { open: boolean; setOp
   const navigate = useNavigate();
   const [query, setQuery] = useState('');
   const [index, setIndex] = useState(0);
-  const [copied, setCopied] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLUListElement>(null);
   // the articles come from the search index, fetched the first time the palette opens
@@ -54,19 +52,17 @@ export default function CommandPalette({ open, setOpen }: { open: boolean; setOp
 
   const goTo = (hash: string) => () => {
     setOpen(false);
-    navigate(lp('/'));
+    navigate(hash === 'home' ? lp('/') : `${lp(SERVICES)}#${hash}`);
     scrollToSection(hash);
   };
 
   const commands = useMemo<Command[]>(() => {
     const nav: Command[] = [
       { id: 'home', group: t.palette.navigate, label: t.palette.goHome, hint: '01', run: goTo('home') },
-      { id: 'interactive', group: t.palette.navigate, label: t.palette.goLabs, hint: '02', run: goTo('interactive') },
-      { id: 'projects', group: t.palette.navigate, label: t.palette.goProjects, hint: '03', run: goTo('projects') },
-      { id: 'services', group: t.palette.navigate, label: t.palette.goServices, hint: '04', run: goTo('services') },
-      { id: 'stack', group: t.palette.navigate, label: t.palette.goCapabilities, hint: '05', run: goTo('stack') },
-      { id: 'about', group: t.palette.navigate, label: t.palette.goAbout, hint: '06', run: goTo('about') },
-      { id: 'contact', group: t.palette.navigate, label: t.palette.goContact, hint: '07', run: goTo('contact') },
+      { id: 'services', group: t.palette.navigate, label: t.palette.goServices, hint: '02', run: goTo('services') },
+      { id: 'process', group: t.palette.navigate, label: t.palette.goAbout, hint: '03', run: goTo('process') },
+      { id: 'interactive', group: t.palette.navigate, label: t.palette.goLabs, hint: '04', run: goTo('demos') },
+      { id: 'contact', group: t.palette.navigate, label: t.palette.goContact, hint: '05', run: goTo('contact') },
       {
         id: 'articles',
         group: t.palette.navigate,
@@ -128,16 +124,6 @@ export default function CommandPalette({ open, setOpen }: { open: boolean; setOp
         },
       },
     ];
-    const cases: Command[] = projects.map((p) => ({
-      id: `case-${p.id}`,
-      group: t.projects.subtitle,
-      label: `${p.num} — ${p.title}`,
-      hint: '↗',
-      run: () => {
-        setOpen(false);
-        navigate(lp(`/project/${p.id}`));
-      },
-    }));
     const actions: Command[] = [
       {
         id: 'theme',
@@ -152,17 +138,6 @@ export default function CommandPalette({ open, setOpen }: { open: boolean; setOp
         label: t.ux.cursorFx,
         hint: cursorFx ? t.ux.cursorOn : t.ux.cursorOff,
         run: () => setCursorFx(!cursorFx),
-      },
-      {
-        id: 'copy',
-        group: t.palette.actions,
-        label: copied ? t.palette.copied : t.palette.copyEmail,
-        hint: site.email,
-        run: () => {
-          void navigator.clipboard?.writeText(site.email);
-          setCopied(true);
-          window.setTimeout(() => setCopied(false), 1600);
-        },
       },
     ];
     const langs: Command[] = [
@@ -218,9 +193,9 @@ export default function CommandPalette({ open, setOpen }: { open: boolean; setOp
           },
         };
       });
-    return [...nav, ...cases, ...actions, ...langs, ...articleCmds, ...lessonCmds];
+    return [...nav, ...actions, ...langs, ...articleCmds, ...lessonCmds];
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [t, theme, lang, copied, go, cursorFx, entries]);
+  }, [t, theme, lang, go, cursorFx, entries]);
 
   const filtered = useMemo(() => {
     const words = norm(query.trim()).split(/\s+/).filter(Boolean);

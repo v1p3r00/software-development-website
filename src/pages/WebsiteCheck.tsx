@@ -43,7 +43,7 @@ const T = {
     share: 'Copy link to this report',
     copied: 'Link copied',
     ctaTitle: 'Want these fixed?',
-    ctaText: 'Get a free personal review: David goes through the report, tells you what matters most for your business and what it would cost, usually within 24 hours. No obligation.',
+    ctaText: 'Get a free review: we go through the report and tell you what matters most for your business and what it would cost, usually within 24 hours. No obligation.',
     name: 'Name',
     email: 'Email',
     phone: 'Phone (optional)',
@@ -52,7 +52,7 @@ const T = {
     send: 'Request my free review',
     sending: 'Sending…',
     sent: 'Thanks! Your review request is on its way. You will get an answer by email, usually within 24 hours.',
-    failed: 'It could not be sent. Please try again or write to',
+    failed: 'It could not be sent. Please try again in a few minutes.',
     errName: 'Please add your name.',
     errEmail: 'Please add a valid email address.',
     orChat: 'Or start a full project request',
@@ -100,7 +100,7 @@ const T = {
     share: 'A jelentés linkjének másolása',
     copied: 'Link kimásolva',
     ctaTitle: 'Szeretnéd, ha ezeket valaki kijavítaná?',
-    ctaText: 'Kérj ingyenes személyes értékelést: Dávid átnézi a jelentést, megmondja, mi a legfontosabb a vállalkozásodnak, és mennyibe kerülne, általában 24 órán belül. Kötelezettség nélkül.',
+    ctaText: 'Kérj ingyenes értékelést: átnézzük a jelentést, és megírjuk, mi a legfontosabb a vállalkozásodnak, és mennyibe kerülne, általában 24 órán belül. Kötelezettség nélkül.',
     name: 'Név',
     email: 'E-mail',
     phone: 'Telefon (nem kötelező)',
@@ -109,7 +109,7 @@ const T = {
     send: 'Ingyenes értékelést kérek',
     sending: 'Küldés…',
     sent: 'Köszönöm! Az értékelési kérésed megérkezett. E-mailben kapsz választ, általában 24 órán belül.',
-    failed: 'Nem sikerült elküldeni. Próbáld újra, vagy írj ide:',
+    failed: 'Nem sikerült elküldeni. Próbáld újra pár perc múlva.',
     errName: 'Kérlek, add meg a neved.',
     errEmail: 'Kérlek, adj meg egy érvényes e-mail-címet.',
     orChat: 'Vagy indíts teljes projektmegkeresést',
@@ -157,7 +157,7 @@ const T = {
     share: 'Kopírovať odkaz na túto správu',
     copied: 'Odkaz skopírovaný',
     ctaTitle: 'Chcete to dať do poriadku?',
-    ctaText: 'Požiadajte o bezplatné osobné posúdenie: David prejde správu, povie vám, čo je pre vašu firmu najdôležitejšie a koľko by to stálo, zvyčajne do 24 hodín. Bez záväzkov.',
+    ctaText: 'Požiadajte o bezplatné posúdenie: prejdeme správu a napíšeme vám, čo je pre vašu firmu najdôležitejšie a koľko by to stálo, zvyčajne do 24 hodín. Bez záväzkov.',
     name: 'Meno',
     email: 'E-mail',
     phone: 'Telefón (nepovinné)',
@@ -166,7 +166,7 @@ const T = {
     send: 'Chcem bezplatné posúdenie',
     sending: 'Odosiela sa…',
     sent: 'Ďakujem! Vaša žiadosť o posúdenie je na ceste. Odpoveď dostanete e-mailom, zvyčajne do 24 hodín.',
-    failed: 'Nepodarilo sa odoslať. Skúste to znova alebo napíšte na',
+    failed: 'Nepodarilo sa odoslať. Skúste to znova o pár minút.',
     errName: 'Zadajte, prosím, svoje meno.',
     errEmail: 'Zadajte, prosím, platnú e-mailovú adresu.',
     orChat: 'Alebo pošlite dopyt na celý projekt',
@@ -695,10 +695,7 @@ function ReviewForm({ report, facts, speed, lang, t, lp }: { report: Report; fac
           {err && <p className="text-[13.5px] text-accent sm:col-span-2">{err}</p>}
           {status === 'error' && (
             <p className="text-[13.5px] text-accent sm:col-span-2">
-              {t.failed}{' '}
-              <a href={`mailto:${site.email}`} className="underline">
-                {site.email}
-              </a>
+              {t.failed}
             </p>
           )}
           <button type="submit" disabled={status === 'sending'} data-cursor="follow" className="h-12 bg-accent px-6 font-mono text-[12.5px] font-semibold uppercase tracking-tech text-onaccent transition-colors hover:bg-text disabled:opacity-60 sm:col-span-2">

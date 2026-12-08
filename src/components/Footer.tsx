@@ -1,12 +1,13 @@
 import { Link } from 'react-router-dom';
 import { useI18n } from '../i18n';
 import { useGrowth } from '../i18n/growth';
+import { useServicesCopy } from '../i18n/servicesPage';
 import { useGoToSection } from '../hooks/useGoToSection';
 import { site } from '../data/site';
 import { RUBRICS } from '../data/news';
 import { featuredIndustries } from '../data/featuredIndustries';
 import { useCursorPref } from '../hooks/useCursorPref';
-import { PORTFOLIO, sectionPath } from '../lib/routes';
+import { SERVICES, sectionPath } from '../lib/routes';
 import { JOBS_SEO } from '../data/jobsSeo';
 import { useRubricName } from './news/Teaser';
 import LogoMark from './news/LogoMark';
@@ -22,20 +23,19 @@ function Column({ title, children }: { title: string; children: React.ReactNode 
 
 const linkCls = 'text-muted transition-colors hover:text-accent';
 
-/** Newspaper footer: masthead, the rubrics, the portfolio sections, the free tools and the industry pages. */
+/** Newspaper footer: masthead, the rubrics, the services, the free tools and the industry pages. */
 export default function Footer() {
   const { t, lp, lang } = useI18n();
   const g = useGrowth();
+  const sv = useServicesCopy();
   const rubricName = useRubricName();
   const goTo = useGoToSection();
   const [cursorFx, setCursorFx] = useCursorPref();
   const year = new Date().getFullYear();
 
-  const portfolio: [string, string][] = [
-    ['projects', g.nav.work],
-    ['services', t.nav.services],
-    ['interactive', t.nav.labs],
-    ['about', t.nav.about],
+  const services: [string, string][] = [
+    ...sv.services.map((x): [string, string] => [`service-${x.id}`, x.title]),
+    ['process', sv.processTitle],
     ['contact', t.nav.contact],
   ];
   const tools: [string, string][] = [
@@ -82,10 +82,10 @@ export default function Footer() {
             </li>
           </Column>
 
-          <Column title={g.footer.portfolio}>
-            {portfolio.map(([id, label]) => (
+          <Column title={sv.kicker}>
+            {services.map(([id, label]) => (
               <li key={id}>
-                <a href={`${lp(PORTFOLIO)}#${id}`} onClick={goTo(id)} className={linkCls}>
+                <a href={`${lp(SERVICES)}#${id}`} onClick={goTo(id)} className={linkCls}>
                   {label}
                 </a>
               </li>
@@ -120,7 +120,7 @@ export default function Footer() {
 
         <div className="flex flex-col gap-3 border-t border-line pt-5 text-[13px] text-dim sm:flex-row sm:items-center sm:justify-between">
           <span>
-            © {year} {t.ui.fullName}. {t.footer.rights}
+            © {year} {site.brand}. {t.footer.rights}
           </span>
           <span className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <span className="text-muted">{g.footer.follow}:</span>

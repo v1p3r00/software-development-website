@@ -6,8 +6,8 @@
 // what: articles | pages | more | icons | all (default: all)
 //   articles  public/articles/<slug>/share.jpg, share-hu.jpg, share-sk.jpg for every article
 //             whose frontmatter sets `image:` (the title, the rubric and the byline)
-//   pages     public/og.png, public/og/{front,portfolio,news}.{en,hu,sk}.png
-//   more      public/og/project-<id>, industry-<slug>, industries, website-check and jobs .{en,hu,sk}.png
+//   pages     public/og.png, public/og/{front,services,news}.{en,hu,sk}.png
+//   more      public/og/industry-<slug>, industries, website-check and jobs .{en,hu,sk}.png
 //   icons     public/apple-touch-icon.png, public/icon-512.png
 //   --facebook <dir>  also the Facebook page's profile picture and cover photo
 //
@@ -25,7 +25,7 @@ const PUB = path.join(ROOT, 'public');
 const args = process.argv.slice(2);
 const fbAt = args.indexOf('--facebook');
 const fbDir = fbAt >= 0 ? args[fbAt + 1] : null;
-const what = new Set(args.filter((a, i) => !a.startsWith('--') && i !== fbAt + 1));
+const what = new Set(args.filter((a, i) => !a.startsWith('--') && (fbAt < 0 || i !== fbAt + 1)));
 const want = (k) => what.size === 0 || what.has('all') || what.has(k);
 
 /* ---------- brand ---------- */
@@ -56,11 +56,11 @@ body{background:${C.paper};color:${C.ink};font-family:Inter,sans-serif;-webkit-f
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const wordmark = (px) => `<span class="wordmark" style="font-size:${px}px">SoftwareDevelopment<b>.hu</b></span>`;
-const portrait = pathToFileURL(path.join(PUB, 'portrait-480.webp')).href;
 
 const COPY = {
-  author: { en: 'David Mészáros', hu: 'Mészáros Dávid', sk: 'David Mészáros' },
-  role: { en: 'Full-stack developer, Budapest', hu: 'Full-stack fejlesztő, Budapest', sk: 'Full-stack vývojár, Budapešť' },
+  // the byline is the brand, never a person
+  author: { en: 'SoftwareDevelopment.hu', hu: 'SoftwareDevelopment.hu', sk: 'SoftwareDevelopment.hu' },
+  role: { en: 'Editorial desk, Budapest', hu: 'Szerkesztőség, Budapest', sk: 'Redakcia, Budapešť' },
   rubric: {
     websites: { en: 'Websites and visibility', hu: 'Weboldal és láthatóság', sk: 'Web a viditeľnosť' },
     software: { en: 'Custom software and digitalisation', hu: 'Egyedi szoftver és digitalizálás', sk: 'Softvér na mieru a digitalizácia' },
@@ -88,16 +88,16 @@ const COPY = {
     hu: 'Rövid hírek minden nap: mi történt, és mit jelent egy cégnek.',
     sk: 'Krátke správy každý deň: čo sa stalo a čo to znamená pre firmu.',
   },
-  hero: {
-    en: ['Websites and business applications,', 'from design to launch.'],
-    hu: ['Weboldalak és üzleti alkalmazások,', 'a tervezéstől az élesítésig.'],
-    sk: ['Weby a biznis aplikácie,', 'od návrhu po spustenie.'],
+  servicesLabel: { en: 'Services', hu: 'Szolgáltatások', sk: 'Služby' },
+  servicesTitle: {
+    en: 'Websites, web apps, mobile apps and brand identity',
+    hu: 'Weboldal, webalkalmazás, mobilalkalmazás és arculat',
+    sk: 'Weby, webové a mobilné aplikácie a vizuálna identita',
   },
-  heroEyebrow: { en: 'David Mészáros · Full-stack developer', hu: 'Mészáros Dávid · Full-stack fejlesztő', sk: 'David Mészáros · Full-stack vývojár' },
-  heroLine: {
-    en: 'Company websites, customer portals and internal systems. Front end and back end in one hand.',
-    hu: 'Céges weboldalak, ügyfélportálok és belső rendszerek. A felület és a háttérrendszer egy kézben.',
-    sk: 'Firemné weby, zákaznícke portály a interné systémy. Rozhranie aj backend v jedných rukách.',
+  services: {
+    en: ['Website', 'Web app', 'Mobile app', 'Brand identity'],
+    hu: ['Weboldal', 'Webalkalmazás', 'Mobilalkalmazás', 'Arculattervezés'],
+    sk: ['Web', 'Webová aplikácia', 'Mobilná aplikácia', 'Vizuálna identita'],
   },
 };
 const LOCALE = { en: 'en-GB', hu: 'hu-HU', sk: 'sk-SK' };
@@ -117,7 +117,7 @@ const masthead = (right) => `
 const byline = (lang, right) => `
   <div style="position:absolute;left:64px;right:64px;bottom:40px;border-top:1px solid ${C.line};padding-top:20px;display:flex;align-items:center;justify-content:space-between">
     <div style="display:flex;align-items:center;gap:14px">
-      <img src="${portrait}" style="width:50px;height:50px;border-radius:50%;object-fit:cover;filter:grayscale(1)">
+      ${mark(50)}
       <div><div style="font-weight:650;font-size:19px">${esc(COPY.author[lang])}</div><div style="font-size:15.5px;color:${C.dim};margin-top:2px">${esc(COPY.role[lang])}</div></div>
     </div>
     <div style="font-size:16px;color:${C.dim}">${right}</div>
@@ -158,19 +158,17 @@ function newsCard(lang) {
   </div>`;
 }
 
-function portfolioCard(lang) {
-  return `<div style="position:relative;width:1200px;height:630px;overflow:hidden;display:grid;grid-template-columns:1fr 400px">
-    <div style="position:relative;padding:0 0 0 64px">
-      <div style="height:10px;background:${C.blue};margin-left:-64px"></div>
-      <div style="display:flex;align-items:center;gap:14px;margin-top:34px">${mark(44)}${wordmark(27)}</div>
-      <div class="kicker" style="font-size:16px;margin-top:62px;color:${C.dim}">${esc(COPY.heroEyebrow[lang])}</div>
-      <h1 class="serif" style="font-size:60px;font-weight:640;line-height:1.05;letter-spacing:-0.015em;margin-top:16px;padding-right:40px">${esc(COPY.hero[lang][0])}<br><span style="color:${C.blue}">${esc(COPY.hero[lang][1])}</span></h1>
-      <p style="font-size:21px;line-height:1.5;color:${C.muted};margin-top:24px;padding-right:56px">${esc(COPY.heroLine[lang])}</p>
+/** the services page: four services under the masthead, no person or portrait */
+function servicesCard(lang) {
+  return `<div style="position:relative;width:1200px;height:630px;overflow:hidden">
+    ${masthead(esc(COPY.servicesLabel[lang]))}
+    <div style="position:absolute;left:64px;right:64px;top:150px">
+      <h1 class="serif fit" data-max="68" data-min="44" style="font-weight:640;line-height:1.06;letter-spacing:-0.012em;max-width:1000px">${esc(COPY.servicesTitle[lang])}</h1>
     </div>
-    <div style="position:relative;background:${C.grey}">
-      <div style="height:10px;background:${C.blue}"></div>
-      <img src="${pathToFileURL(path.join(PUB, 'portrait.jpg')).href}" style="position:absolute;inset:10px 0 0 0;width:100%;height:calc(100% - 10px);object-fit:cover;object-position:50% 30%;filter:grayscale(1) contrast(1.02)">
+    <div style="position:absolute;left:64px;right:64px;bottom:150px;display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid ${C.ink}">
+      ${COPY.services[lang].map((x, i) => `<div style="padding:16px 18px 0 0"><div style="font-size:15px;font-weight:650;color:${C.blue}">0${i + 1}</div><div class="serif" style="font-size:27px;font-weight:620;line-height:1.1;margin-top:6px">${esc(x)}</div></div>`).join('')}
     </div>
+    ${byline(lang, 'softwaredevelopment.hu')}
   </div>`;
 }
 
@@ -271,18 +269,12 @@ const splitSeo = (t) => {
 async function moreJobs() {
   // the data files are plain TypeScript without imports of their own: load them with type stripping
   const load = (f) => import(pathToFileURL(path.join(ROOT, 'src/data', f)).href);
-  const { projects } = await load('projects.ts');
   const { industries, INDUSTRIES_SEO } = await load('industries.ts');
   const { CHECK_SEO } = await load('siteCheck.ts');
   const { JOBS_SEO } = await load('jobsSeo.ts');
   const out = (base, lang) => path.join(PUB, 'og', `${base}.${lang}.png`);
   const jobs = [];
   for (const lang of LANGS) {
-    for (const p of projects) {
-      const status = STATUS[statusOf[p.id]]?.[lang] ?? PAGE_LABEL.work[lang];
-      const dek = [p.kind?.[lang], p.client].filter(Boolean).join(' · ');
-      jobs.push({ out: out(`project-${p.id}`, lang), html: pageCard({ lang, label: PAGE_LABEL.work[lang], kicker: status, title: p.title, dek }), w: 1200, h: 630 });
-    }
     for (const ind of industries) {
       const poster = ind.demo && fs.existsSync(path.join(PUB, 'landing', ind.demo, 'poster.webp')) ? pathToFileURL(path.join(PUB, 'landing', ind.demo, 'poster.webp')).href : undefined;
       jobs.push({ out: out(`industry-${ind.slug}`, lang), html: pageCard({ lang, label: PAGE_LABEL.industries[lang], kicker: ind.hero.kicker[lang], title: ind.hero.title[lang].join(' '), picture: poster }), w: 1200, h: 630 });
@@ -306,7 +298,7 @@ if (want('pages')) {
   for (const lang of LANGS) {
     jobs.push({ out: path.join(PUB, 'og', `front.${lang}.png`), html: frontCard(lang), w: 1200, h: 630 });
     jobs.push({ out: path.join(PUB, 'og', `news.${lang}.png`), html: newsCard(lang), w: 1200, h: 630 });
-    jobs.push({ out: path.join(PUB, 'og', `portfolio.${lang}.png`), html: portfolioCard(lang), w: 1200, h: 630 });
+    jobs.push({ out: path.join(PUB, 'og', `services.${lang}.png`), html: servicesCard(lang), w: 1200, h: 630 });
   }
 }
 if (want('more')) jobs.push(...(await moreJobs()));

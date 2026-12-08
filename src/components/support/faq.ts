@@ -59,7 +59,7 @@ export const faqs: Faq[] = [
       hu: ['szolgáltatás', 'szolgáltatások', 'készít', 'készítesz', 'fejleszt', 'fejlesztés', 'csinálsz', 'mit', 'segít', 'munka'],
       sk: ['sluzby', 'sluzba', 'sluzieb', 'robite', 'vyvijate', 'vyvoj', 'vytvorit', 'vytvarate', 'ponuka', 'ponukate', 'pomoc', 'pomozete', 'praca', 'co'],
     },
-    next: [{ show: 'services' }, { show: 'projects' }, { order: true }],
+    next: [{ show: 'services' }, { show: 'demos' }, { order: true }],
   },
   {
     id: 'price-website',
@@ -93,7 +93,7 @@ export const faqs: Faq[] = [
       hu: ['alkalmazás', 'webalkalmazás', 'webapp', 'szoftver', 'egyedi', 'rendszer', 'mvp', 'portál', 'ár', 'költség', 'mennyibe'],
       sk: ['aplikacia', 'aplikaciu', 'aplikacie', 'webapp', 'softver', 'softveru', 'mieru', 'system', 'systemu', 'mvp', 'saas', 'portal', 'cena', 'kolko', 'stoji', 'naklady'],
     },
-    next: [{ order: true }, { faq: 'timeline' }, { show: 'projects' }],
+    next: [{ order: true }, { faq: 'timeline' }, { show: 'services' }],
   },
   {
     id: 'timeline',
@@ -289,7 +289,7 @@ export const faqs: Faq[] = [
       hu: ['technológia', 'technológiák', 'stack', 'nyelv', 'keretrendszer', 'eszközök', 'programozás'],
       sk: ['technologia', 'technologie', 'technologii', 'stack', 'jazyk', 'framework', 'nastroje', 'programovanie'],
     },
-    next: [{ show: 'stack' }, { show: 'projects' }],
+    next: [{ show: 'stack' }, { show: 'services' }],
   },
   {
     id: 'languages',
@@ -325,9 +325,9 @@ export const faqs: Faq[] = [
     id: 'contact',
     q: { en: 'How can I get in touch?', hu: 'Hogyan tudlak elérni?', sk: 'Ako vás môžem kontaktovať?' },
     a: {
-      en: 'The quickest way is a project request right here — it takes about a minute. You can also use the contact form at the bottom of the page or write an email. Replies usually come within 24 hours.',
-      hu: 'A leggyorsabb egy projektmegkeresés itt — kb. egy perc. Használhatod az oldal alján lévő kapcsolatfelvételi űrlapot is, vagy írhatsz e-mailt. Válasz általában 24 órán belül érkezik.',
-      sk: 'Najrýchlejšie je poslať požiadavku na projekt priamo tu — zaberie to asi minútu. Môžete použiť aj kontaktný formulár v spodnej časti stránky alebo napísať e-mail. Odpoveď zvyčajne príde do 24 hodín.',
+      en: 'The quickest way is a project request right here — it takes about a minute. You can also use the contact form on the services page. Replies usually come within 24 hours.',
+      hu: 'A leggyorsabb egy projektmegkeresés itt — kb. egy perc. Használhatod a szolgáltatások oldal kapcsolatfelvételi űrlapját is. Válasz általában 24 órán belül érkezik.',
+      sk: 'Najrýchlejšie je poslať požiadavku na projekt priamo tu — zaberie to asi minútu. Môžete použiť aj kontaktný formulár na stránke služieb. Odpoveď zvyčajne príde do 24 hodín.',
     },
     keys: {
       en: ['contact', 'touch', 'email', 'reach', 'phone', 'call', 'message', 'write', 'human', 'person', 'reply'],
@@ -353,18 +353,18 @@ export const faqs: Faq[] = [
   },
   {
     id: 'references',
-    q: { en: 'Can I see previous work?', hu: 'Megnézhetem a korábbi munkáidat?', sk: 'Môžem vidieť vaše predchádzajúce práce?' },
+    q: { en: 'Can I see examples?', hu: 'Megnézhetek példákat?', sk: 'Môžem vidieť ukážky?' },
     a: {
-      en: 'Sure. The case studies cover enterprise platforms, banking and fintech systems, a government platform, reporting and accounting software, websites and webshops, brand identity and photography. The interactive demos on the site show web design and 3D work you can try yourself.',
-      hu: 'Persze. Az esettanulmányok között vállalati platformok, banki és fintech rendszerek, államigazgatási platform, riportáló és könyvelő szoftver, weboldalak és webshopok, arculat és fotózás szerepel. Az oldal interaktív bemutatói webdesign- és 3D-munkákat mutatnak, amiket ki is próbálhatsz.',
-      sk: 'Samozrejme. Prípadové štúdie zahŕňajú podnikové platformy, bankové a fintech systémy, štátnu platformu, reportingový a účtovný softvér, weby a e-shopy, vizuálnu identitu a fotografiu. Interaktívne ukážky na webe predstavujú webdizajn a 3D práce, ktoré si môžete sami vyskúšať.',
+      en: 'The interactive demos on the site show web design and 3D work you can try yourself: landing pages, website redesigns and 3D configurators. The services page lists what we build: websites, web apps, mobile apps and brand identity.',
+      hu: 'Az oldal interaktív bemutatói webdesign- és 3D-munkákat mutatnak, amiket ki is próbálhatsz: landing oldalakat, weboldal-újratervezéseket és 3D konfigurátorokat. A szolgáltatások oldalon látod, mit készítünk: weboldalt, webalkalmazást, mobilalkalmazást és arculatot.',
+      sk: 'Interaktívne ukážky na webe predstavujú webdizajn a 3D práce, ktoré si môžete sami vyskúšať: landing pages, redizajny webov a 3D konfigurátory. Na stránke služieb nájdete, čo robíme: weby, webové a mobilné aplikácie a vizuálnu identitu.',
     },
     keys: {
       en: ['previous', 'work', 'references', 'reference', 'portfolio', 'projects', 'clients', 'case', 'studies', 'experience', 'done'],
       hu: ['korábbi', 'munkák', 'munkáid', 'referencia', 'referenciák', 'portfólió', 'projektek', 'ügyfelek', 'esettanulmány', 'tapasztalat'],
       sk: ['predchadzajuce', 'prace', 'prac', 'referencie', 'referencia', 'portfolio', 'projekty', 'klienti', 'pripadova', 'studia', 'studie', 'skusenosti', 'skusenost'],
     },
-    next: [{ show: 'projects' }, { show: 'demos' }],
+    next: [{ show: 'demos' }, { show: 'services' }],
   },
   {
     id: 'learning',

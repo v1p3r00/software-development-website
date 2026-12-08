@@ -1,61 +1,50 @@
 import { Link } from 'react-router-dom';
 import { useI18n } from '../../i18n';
-import { useGrowth } from '../../i18n/growth';
+import { useServicesCopy } from '../../i18n/servicesPage';
 import { useGoToSection } from '../../hooks/useGoToSection';
-import { PORTFOLIO } from '../../lib/routes';
+import { SERVICES } from '../../lib/routes';
 import { track } from '../../lib/track';
 import { cx } from '../ui';
 
-/** small square portrait, used in bylines and the author box */
-export function Avatar({ size = 56, className = '' }: { size?: number; className?: string }) {
-  return (
-    <img
-      src="/portrait-480.webp"
-      alt=""
-      width={size}
-      height={size}
-      loading="lazy"
-      decoding="async"
-      className={cx('shrink-0 rounded-full object-cover object-[50%_22%] grayscale-[0.2]', className)}
-      style={{ width: size, height: size }}
-    />
-  );
-}
-
 /**
- * The portfolio on the side of the news pages: who writes here, what he builds,
- * and the two ways on (the portfolio page and the contact form).
+ * The services on the side of the news pages: the four things we build, and the two
+ * ways on (the services page and the contact form). No person, no portrait.
  */
 export default function AuthorBox({ place, className = '' }: { place: string; className?: string }) {
-  const { t, lp } = useI18n();
-  const g = useGrowth();
+  const { lp } = useI18n();
+  const c = useServicesCopy();
   const goTo = useGoToSection();
   return (
-    <aside aria-labelledby={`author-${place}`} className={cx('nw-box', className)}>
-      <h2 id={`author-${place}`} className="nw-box-title">
-        {g.front.authorTitle}
+    <aside aria-labelledby={`services-${place}`} className={cx('nw-box', className)}>
+      <h2 id={`services-${place}`} className="nw-box-title">
+        {c.kicker}
       </h2>
-      <div className="mt-4 flex items-center gap-3.5">
-        <Avatar size={64} />
-        <div className="min-w-0">
-          <div className="font-serif text-lg font-semibold leading-tight text-text">{t.ui.fullName}</div>
-          <div className="mt-0.5 text-[13.5px] leading-snug text-muted">{g.article.role}</div>
-        </div>
-      </div>
-      <p className="mt-4 text-[14.5px] leading-relaxed text-text/85">{g.hero.intro}</p>
+      <p className="mt-3 text-[14.5px] leading-relaxed text-text/85">{c.boxText}</p>
+      <ul className="mt-3">
+        {c.services.map((s) => (
+          <li key={s.id}>
+            <Link to={`${lp(SERVICES)}#service-${s.id}`} className="flex items-baseline justify-between gap-3 border-b border-line py-2.5 font-serif text-[1.05rem] font-semibold leading-tight text-text transition-colors hover:text-accent">
+              {s.title}
+              <span aria-hidden className="text-[13px] text-dim">
+                →
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
       <div className="mt-5 grid gap-2">
         <a
-          href={`${lp(PORTFOLIO)}#contact`}
+          href={`${lp(SERVICES)}#contact`}
           onClick={(e) => {
             track('contact_cta_click', { place });
             goTo('contact')(e);
           }}
           className="nw-btn"
         >
-          {g.hero.primary}
+          {c.primary}
         </a>
-        <Link to={lp(PORTFOLIO)} className="nw-btn-ghost">
-          {g.front.portfolio} →
+        <Link to={lp(SERVICES)} className="nw-btn-ghost">
+          {c.boxAll} →
         </Link>
       </div>
     </aside>

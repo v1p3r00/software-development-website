@@ -1082,7 +1082,7 @@ function Footer() {
         </div>
         <div className="vm-footer-base">
           <span>© {new Date().getFullYear()} Velmira</span>
-          <span>Velmira is a fictional brand — a landing page concept by David Mészáros.</span>
+          <span>Velmira is a fictional brand — a landing page concept by SoftwareDevelopment.hu.</span>
         </div>
       </div>
     </footer>

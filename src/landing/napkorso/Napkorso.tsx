@@ -1259,7 +1259,7 @@ function Footer() {
         </div>
         <div className="nk-footer-base">
           <span>© {new Date().getFullYear()} Napkorsó Birtok · Fogyassz felelősséggel.</span>
-          <span>A Napkorsó Birtok kitalált márka — David Mészáros landing page koncepciója.</span>
+          <span>A Napkorsó Birtok kitalált márka — a SoftwareDevelopment.hu landing page koncepciója.</span>
         </div>
       </div>
     </footer>

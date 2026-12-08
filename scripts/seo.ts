@@ -26,7 +26,8 @@ import { inLang } from '../src/data/articles.ts';
 import { RUBRICS, coverOf, inRubric, isDesk } from '../src/data/news.ts';
 import type { Rubric } from '../src/data/news.ts';
 import { GROWTH } from '../src/i18n/growth.ts';
-import { SEARCH, articleHref, sectionPath } from '../src/lib/routes.ts';
+import { SEARCH, SERVICES, articleHref, sectionPath } from '../src/lib/routes.ts';
+import { SERVICES_PAGE } from '../src/i18n/servicesPage.ts';
 import { tracks } from '../src/data/interview/tracks.ts';
 import { modules as courseModules } from '../src/data/courseSyllabus.ts';
 import { readyLandings } from '../src/data/landings.ts';
@@ -149,6 +150,16 @@ function headTags(page: Page) {
   return `<!--seo-->\n    ${tags.join('\n    ')}\n    <!--/seo-->`;
 }
 
+/** a page that only forwards to another address on the site, keeping a #section */
+const redirectPage = (to: string) => `<!doctype html>
+<html><head><meta charset="utf-8"><title>${esc(site.brand)}</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="${site.url}${to}">
+<meta http-equiv="refresh" content="0; url=${to}">
+<script>location.replace(${JSON.stringify(to)} + location.hash)</script>
+</head><body><a href="${to}">${esc(site.brand)}</a></body></html>
+`;
+
 const render = (html: string, page: Page) =>
   html.replace(MARKER, headTags(page)).replace(/<html lang="[a-z]+"/, `<html lang="${page.lang}"`);
 
@@ -168,23 +179,9 @@ function pages(root: string, c: Catalog, now: string): Page[] {
     const og = (base: string) => ogFor(root, base, lang);
     const at = (bare: string) => localePath(bare, lang);
 
-    // the news front page, and the portfolio (work, services, contact) on its own page
+    // the news front page, and the services page (website, web app, mobile app, brand identity, contact)
     list.push({ path: at('/'), lang, alternates: both('/'), title: t.seo.frontTitle, description: t.seo.frontDescription, image: og('front'), newsPage: true });
-    list.push({ path: at('/portfolio/'), lang, alternates: both('/portfolio/'), title: t.seo.homeTitle, description: t.seo.homeDescription, image: og('portfolio') });
-
-    for (const p of projects) {
-      const bare = `/project/${p.id}/`;
-      list.push({
-        path: at(bare),
-        lang,
-        alternates: both(bare),
-        title: `${p.title}${p.kind ? ` — ${p.kind[lang]}` : ''} | ${site.name}`,
-        description: clip(p.context[lang]),
-        // each case study shares with its own picture (public/og/project-<id>.<lang>.png)
-        image: og(`project-${p.id}`),
-        imageAlt: `${p.title}${p.kind ? ` — ${p.kind[lang]}` : ''}`,
-      });
-    }
+    list.push({ path: at(SERVICES), lang, alternates: both(SERVICES), title: SERVICES_PAGE[lang].seoTitle, description: SERVICES_PAGE[lang].seoDescription, image: og('services') });
 
     // the archive and each rubric, with their numbered pages (each its own canonical address)
     for (const { rubric, pages: count, total } of lists) {
@@ -476,6 +473,17 @@ export function seoPages(): Plugin {
         const file = path.join(outDir, page.path, 'index.html');
         fs.mkdirSync(path.dirname(file), { recursive: true });
         fs.writeFileSync(file, render(template, page));
+      }
+
+      // the old portfolio and case-study addresses: a small page that sends the visitor
+      // (and search engines, through the canonical link) on to the services page
+      for (const lang of LANGS) {
+        const to = localePath(SERVICES, lang);
+        for (const bare of ['/portfolio/', ...projects.map((p) => `/project/${p.id}/`)]) {
+          const file = path.join(outDir, localePath(bare, lang), 'index.html');
+          fs.mkdirSync(path.dirname(file), { recursive: true });
+          fs.writeFileSync(file, redirectPage(to));
+        }
       }
 
       // GitHub Pages serves this for any unknown URL (with a 404 status); the

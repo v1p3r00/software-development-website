@@ -1286,7 +1286,7 @@ function Footer() {
         </div>
         <div className="pc-footer-base">
           <span>© {new Date().getFullYear()} Porcelia Klinika</span>
-          <span>A Porcelia Klinika kitalált márka — David Mészáros landing page koncepciója. Nem valódi egészségügyi szolgáltató.</span>
+          <span>A Porcelia Klinika kitalált márka — a SoftwareDevelopment.hu landing page koncepciója. Nem valódi egészségügyi szolgáltató.</span>
         </div>
       </div>
     </footer>

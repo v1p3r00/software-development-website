@@ -1423,7 +1423,7 @@ function Footer() {
         </div>
         <div className="rh-footer-base">
           <span>© {new Date().getFullYear()} Révhajlat Rezidencia</span>
-          <span>A Révhajlat Rezidencia fiktív márka — David Mészáros landing page koncepciója.</span>
+          <span>A Révhajlat Rezidencia fiktív márka — a SoftwareDevelopment.hu landing page koncepciója.</span>
         </div>
       </div>
     </footer>

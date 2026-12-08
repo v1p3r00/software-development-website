@@ -192,7 +192,7 @@ export interface GrowthCopy {
 
 const hu: GrowthCopy = {
   hero: {
-    eyebrow: 'Mészáros Dávid · Full-stack fejlesztő',
+    eyebrow: 'SoftwareDevelopment.hu · Weboldal, alkalmazás, arculat',
     title: ['Weboldalak és üzleti alkalmazások,', 'a tervezéstől az élesítésig.'],
     intro:
       'Céges weboldalakat, ügyfélportálokat és egyedi belső rendszereket tervezek és fejlesztek. A felület és a háttérrendszer kialakítását is kézben tartom.',
@@ -242,9 +242,9 @@ const hu: GrowthCopy = {
     ctaText: 'Írd le pár mondatban, mi a helyzet. Megírom, hogyan kezdenék neki.',
   },
   services: {
-    subtitle: 'Miben segítek',
+    subtitle: 'Miben segítünk',
     title: 'Szolgáltatások',
-    intro: 'Három irány, amelyekben a legtöbbet tudok hozzátenni egy cég működéséhez.',
+    intro: 'Három irány, amelyekben a legtöbbet tudunk hozzátenni egy cég működéséhez.',
     situation: 'Ha ez ismerős',
     offer: 'Amit építek',
     proofWork: 'Kapcsolódó munka',
@@ -267,7 +267,7 @@ const hu: GrowthCopy = {
     devText: 'Ingyenes eszközök tanuláshoz, interjúfelkészüléshez és önéletrajzíráshoz.',
     tools: 'Ingyenes eszközök cégeknek',
     toolsText: 'Gyors ellenőrzés és iparági példák a saját weboldalad átgondolásához.',
-    seoTitle: 'Demók és ingyenes eszközök: weboldal-, 3D- és fejlesztői projektek | Mészáros Dávid',
+    seoTitle: 'Demók és ingyenes eszközök: weboldal-, 3D- és fejlesztői projektek | SoftwareDevelopment.hu',
     seoDescription:
       'Böngészőben kipróbálható demók: landing oldalak, előtte–utána weboldal-modernizálás, 3D konfigurátorok, valamint ingyenes fejlesztői kurzus, interjúgyakorló és önéletrajz-készítő.',
   },
@@ -323,7 +323,7 @@ const hu: GrowthCopy = {
     tools: 'Ingyenes eszközök',
     industries: 'Iparágak',
     follow: 'Kövesd',
-    editor: 'Írja és szerkeszti Mészáros Dávid, full-stack fejlesztő, Budapest.',
+    editor: 'A SoftwareDevelopment.hu szerkesztősége, Budapest.',
   },
   hub: {
     intro:
@@ -348,7 +348,7 @@ const hu: GrowthCopy = {
   },
   article: {
     by: 'Írta',
-    role: 'Full-stack fejlesztő, Budapest',
+    role: 'szerkesztőség',
     moreIn: 'Még a rovatból: {rubric}',
     latestNews: 'Legfrissebb hírek',
     authorBio:
@@ -356,23 +356,23 @@ const hu: GrowthCopy = {
     authorLink: 'Bemutatkozás',
     answers: 'Erre a kérdésre válaszol',
     nextTitle: 'Ha ez a téma most aktuális nálad',
-    nextIntro: 'Így tudok segíteni a gyakorlatban.',
+    nextIntro: 'Így tudunk segíteni a gyakorlatban.',
     service: 'Szolgáltatás',
     work: 'Esettanulmány',
     demo: 'Kipróbálható demó',
     askTitle: {
-      websites: 'Átnézzem a weboldaladat?',
+      websites: 'Átnézzük a weboldaladat?',
       software: 'Átgondoljuk, milyen rendszer kell nektek?',
       integration: 'Összekötnéd a rendszereidet?',
       ai: 'AI-t építenél a működésetekbe?',
     },
     askText: {
-      websites: 'Küldd el a címét és pár mondatot arról, mit vársz tőle. Megírom, hol veszít látogatókat, és mit javítanék először.',
-      software: 'Írd le röviden, hogyan dolgoztok most. Megírom, mi lenne a legkisebb hasznos első lépés.',
-      integration: 'Írd le, mely rendszerek között jár kézzel az adat. Megírom, milyen megoldás jöhet szóba.',
-      ai: 'Írd le, melyik folyamatban segítene. Megírom, hol van értelme, és hol nincs.',
+      websites: 'Küldd el a címét és pár mondatot arról, mit vársz tőle. Megírjuk, hol veszít látogatókat, és mit javítanánk először.',
+      software: 'Írd le röviden, hogyan dolgoztok most. Megírjuk, mi lenne a legkisebb hasznos első lépés.',
+      integration: 'Írd le, mely rendszerek között jár kézzel az adat. Megírjuk, milyen megoldás jöhet szóba.',
+      ai: 'Írd le, melyik folyamatban segítene. Megírjuk, hol van értelme, és hol nincs.',
     },
-    askButton: 'Írok erről',
+    askButton: 'Írok nektek erről',
     alsoRead: 'Kapcsolódó olvasnivaló',
   },
   about: {
@@ -387,14 +387,14 @@ const hu: GrowthCopy = {
   contact: {
     subtitle: 'Kapcsolatfelvétel',
     title: 'Beszéljük át a projekted',
-    intro: 'Elég pár mondat arról, mit szeretnél. Egy munkanapon belül válaszolok, és ha kell, egyeztetünk egy rövid hívást.',
+    intro: 'Elég pár mondat arról, mit szeretnél. Egy munkanapon belül válaszolunk, és ha kell, egyeztetünk egy rövid hívást.',
     required: 'kötelező',
     details: 'További részletek',
     detailsHint: 'nem kötelező: típus, keret, határidő, telefonszám, cég',
     topic: 'Téma',
     removeTopic: 'Téma eltávolítása',
     sending: 'Küldés folyamatban…',
-    successTitle: 'Köszönöm, megkaptam az üzenetedet.',
+    successTitle: 'Köszönjük, megkaptuk az üzenetedet.',
     errorTitle: 'Az üzenetet nem sikerült elküldeni.',
     direct: 'Inkább e-mailt írnál?',
     chat: 'Kérdésed van? Nyisd meg a chatet',
@@ -403,7 +403,7 @@ const hu: GrowthCopy = {
 
 const en: GrowthCopy = {
   hero: {
-    eyebrow: 'David Mészáros · Full-stack developer',
+    eyebrow: 'SoftwareDevelopment.hu · Websites, apps, brand identity',
     title: ['Websites and business applications,', 'from design to launch.'],
     intro:
       'I design and build company websites, customer portals and custom internal systems. I take care of both the interface and the system behind it.',
@@ -453,9 +453,9 @@ const en: GrowthCopy = {
     ctaText: 'Describe the situation in a few sentences. I will tell you how I would start.',
   },
   services: {
-    subtitle: 'How I can help',
+    subtitle: 'How we can help',
     title: 'Services',
-    intro: 'Three directions where I can add the most to how a company works.',
+    intro: 'Three directions where we can add the most to how a company works.',
     situation: 'If this sounds familiar',
     offer: 'What I build',
     proofWork: 'Related work',
@@ -466,7 +466,7 @@ const en: GrowthCopy = {
   demos: {
     subtitle: 'Try them',
     title: 'Demos',
-    intro: 'Demos I built that run in your browser. The brands are made up, the features work.',
+    intro: 'Demos we built that run in your browser. The brands are made up, the features work.',
     all: 'All demos and tools',
     try: 'Try it',
     pageTitle: 'Demos and tools',
@@ -478,7 +478,7 @@ const en: GrowthCopy = {
     devText: 'Free tools for learning, interview practice and writing a CV.',
     tools: 'Free tools for businesses',
     toolsText: 'A quick check and industry examples to help you think about your own site.',
-    seoTitle: 'Demos and free tools: web, 3D and developer projects | David Mészáros',
+    seoTitle: 'Demos and free tools: web, 3D and developer projects | SoftwareDevelopment.hu',
     seoDescription:
       'Demos you can try in the browser: landing pages, before and after website redesigns, 3D configurators, plus a free developer course, interview practice and a CV maker.',
   },
@@ -534,7 +534,7 @@ const en: GrowthCopy = {
     tools: 'Free tools',
     industries: 'Industries',
     follow: 'Follow',
-    editor: 'Written and edited by David Mészáros, full-stack developer, Budapest.',
+    editor: 'The SoftwareDevelopment.hu desk, Budapest.',
   },
   hub: {
     intro:
@@ -559,7 +559,7 @@ const en: GrowthCopy = {
   },
   article: {
     by: 'Written by',
-    role: 'Full-stack developer, Budapest',
+    role: 'editorial desk',
     moreIn: 'More in {rubric}',
     latestNews: 'Latest news',
     authorBio:
@@ -567,23 +567,23 @@ const en: GrowthCopy = {
     authorLink: 'About me',
     answers: 'The question it answers',
     nextTitle: 'If this topic is on your desk right now',
-    nextIntro: 'This is how I can help in practice.',
+    nextIntro: 'This is how we can help in practice.',
     service: 'Service',
     work: 'Case study',
     demo: 'Demo to try',
     askTitle: {
-      websites: 'Want me to look at your website?',
+      websites: 'Want us to look at your website?',
       software: 'Shall we work out what system you need?',
       integration: 'Want to connect your systems?',
       ai: 'Thinking of using AI in your operations?',
     },
     askText: {
-      websites: 'Send me the address and a few lines about what you expect from it. I will tell you where it loses visitors and what I would fix first.',
-      software: 'Describe briefly how you work today. I will tell you what the smallest useful first step would be.',
-      integration: 'Tell me which systems you copy data between by hand. I will tell you which approach could work.',
-      ai: 'Tell me which process it should help with. I will tell you where it makes sense and where it does not.',
+      websites: 'Send us the address and a few lines about what you expect from it. We will tell you where it loses visitors and what we would fix first.',
+      software: 'Describe briefly how you work today. We will tell you what the smallest useful first step would be.',
+      integration: 'Tell us which systems you copy data between by hand. We will tell you which approach could work.',
+      ai: 'Tell us which process it should help with. We will tell you where it makes sense and where it does not.',
     },
-    askButton: 'Write to me about this',
+    askButton: 'Write to us about this',
     alsoRead: 'Related reading',
   },
   about: {
@@ -598,7 +598,7 @@ const en: GrowthCopy = {
   contact: {
     subtitle: 'Get in touch',
     title: 'Let’s talk about your project',
-    intro: 'A few lines about what you need are enough. I reply within one working day and, if useful, we set up a short call.',
+    intro: 'A few lines about what you need are enough. We reply within one working day and, if useful, we set up a short call.',
     required: 'required',
     details: 'More details',
     detailsHint: 'optional: type, budget, timeline, phone, company',
@@ -614,7 +614,7 @@ const en: GrowthCopy = {
 
 const sk: GrowthCopy = {
   hero: {
-    eyebrow: 'David Mészáros · Full-stack vývojár',
+    eyebrow: 'SoftwareDevelopment.hu · Weby, aplikácie, identita',
     title: ['Weby a biznis aplikácie,', 'od návrhu po spustenie.'],
     intro:
       'Navrhujem a vyvíjam firemné weby, zákaznícke portály a interné systémy na mieru. Mám pod kontrolou rozhranie aj systém, ktorý za ním beží.',
@@ -664,9 +664,9 @@ const sk: GrowthCopy = {
     ctaText: 'Opíšte situáciu v pár vetách. Napíšem vám, ako by som začal.',
   },
   services: {
-    subtitle: 'S čím pomôžem',
+    subtitle: 'S čím pomôžeme',
     title: 'Služby',
-    intro: 'Tri smery, v ktorých môžem firme pomôcť najviac.',
+    intro: 'Tri smery, v ktorých môžeme firme pomôcť najviac.',
     situation: 'Ak to poznáte',
     offer: 'Čo postavím',
     proofWork: 'Súvisiaca práca',
@@ -677,7 +677,7 @@ const sk: GrowthCopy = {
   demos: {
     subtitle: 'Na vyskúšanie',
     title: 'Ukážky',
-    intro: 'Ukážky, ktoré som vyvinul a ktoré bežia v prehliadači. Značky sú vymyslené, funkcie fungujú.',
+    intro: 'Ukážky, ktoré sme vyvinuli a ktoré bežia v prehliadači. Značky sú vymyslené, funkcie fungujú.',
     all: 'Všetky ukážky a nástroje',
     try: 'Vyskúšať',
     pageTitle: 'Ukážky a nástroje',
@@ -689,7 +689,7 @@ const sk: GrowthCopy = {
     devText: 'Bezplatné nástroje na učenie, prípravu na pohovor a písanie životopisu.',
     tools: 'Bezplatné nástroje pre firmy',
     toolsText: 'Rýchla kontrola a príklady z odvetví, ktoré pomôžu premyslieť váš vlastný web.',
-    seoTitle: 'Ukážky a bezplatné nástroje: webové, 3D a vývojárske projekty | David Mészáros',
+    seoTitle: 'Ukážky a bezplatné nástroje: webové, 3D a vývojárske projekty | SoftwareDevelopment.hu',
     seoDescription:
       'Ukážky na vyskúšanie v prehliadači: landing pages, redizajn webov pred a po, 3D konfigurátory, k tomu bezplatný kurz pre vývojárov, tréning pohovorov a tvorca životopisu.',
   },
@@ -745,7 +745,7 @@ const sk: GrowthCopy = {
     tools: 'Nástroje zadarmo',
     industries: 'Odvetvia',
     follow: 'Sledujte',
-    editor: 'Píše a redaguje David Mészáros, full-stack vývojár, Budapešť.',
+    editor: 'Redakcia SoftwareDevelopment.hu, Budapešť.',
   },
   hub: {
     intro:
@@ -770,7 +770,7 @@ const sk: GrowthCopy = {
   },
   article: {
     by: 'Autor',
-    role: 'Full-stack vývojár, Budapešť',
+    role: 'redakcia',
     moreIn: 'Ďalšie z rubriky {rubric}',
     latestNews: 'Najnovšie správy',
     authorBio:
@@ -778,21 +778,21 @@ const sk: GrowthCopy = {
     authorLink: 'O mne',
     answers: 'Na akú otázku odpovedá',
     nextTitle: 'Ak je táto téma u vás práve aktuálna',
-    nextIntro: 'Takto vám viem pomôcť v praxi.',
+    nextIntro: 'Takto vám vieme pomôcť v praxi.',
     service: 'Služba',
     work: 'Prípadová štúdia',
     demo: 'Ukážka na vyskúšanie',
     askTitle: {
-      websites: 'Mám sa pozrieť na váš web?',
+      websites: 'Máme sa pozrieť na váš web?',
       software: 'Premyslíme, aký systém potrebujete?',
       integration: 'Chcete prepojiť svoje systémy?',
       ai: 'Uvažujete o AI vo vašej prevádzke?',
     },
     askText: {
-      websites: 'Pošlite mi adresu a pár viet o tom, čo od webu čakáte. Napíšem vám, kde stráca návštevníkov a čo by som opravil najskôr.',
-      software: 'Stručne opíšte, ako dnes pracujete. Napíšem vám, aký by bol najmenší užitočný prvý krok.',
-      integration: 'Napíšte, medzi ktorými systémami prenášate dáta ručne. Napíšem vám, aké riešenie prichádza do úvahy.',
-      ai: 'Napíšte, s ktorým procesom by mala pomôcť. Napíšem vám, kde to dáva zmysel a kde nie.',
+      websites: 'Pošlite nám adresu a pár viet o tom, čo od webu čakáte. Napíšeme vám, kde stráca návštevníkov a čo by sme opravili najskôr.',
+      software: 'Stručne opíšte, ako dnes pracujete. Napíšeme vám, aký by bol najmenší užitočný prvý krok.',
+      integration: 'Napíšte, medzi ktorými systémami prenášate dáta ručne. Napíšeme vám, aké riešenie prichádza do úvahy.',
+      ai: 'Napíšte, s ktorým procesom by mala pomôcť. Napíšeme vám, kde to dáva zmysel a kde nie.',
     },
     askButton: 'Napísať o tejto téme',
     alsoRead: 'Súvisiace čítanie',
@@ -809,14 +809,14 @@ const sk: GrowthCopy = {
   contact: {
     subtitle: 'Kontakt',
     title: 'Poďme prebrať váš projekt',
-    intro: 'Stačí pár viet o tom, čo potrebujete. Odpoviem do jedného pracovného dňa a ak to pomôže, dohodneme si krátky hovor.',
+    intro: 'Stačí pár viet o tom, čo potrebujete. Odpovieme do jedného pracovného dňa a ak to pomôže, dohodneme si krátky hovor.',
     required: 'povinné',
     details: 'Ďalšie podrobnosti',
     detailsHint: 'nepovinné: typ, rozpočet, termín, telefón, firma',
     topic: 'Téma',
     removeTopic: 'Odstrániť tému',
     sending: 'Odosielam…',
-    successTitle: 'Ďakujem, vaša správa prišla.',
+    successTitle: 'Ďakujeme, vaša správa prišla.',
     errorTitle: 'Správu sa nepodarilo odoslať.',
     direct: 'Radšej e-mail?',
     chat: 'Máte otázku? Otvorte chat',

@@ -24,11 +24,9 @@ function lazyPage(load: () => Promise<{ default: ComponentType }>) {
   return Object.assign(Page, { preload });
 }
 
-// the news front page and the portfolio
+// the news front page and the services page
 export const NewsHomePage = lazyPage(() => import('./NewsHome'));
-export const HomePage = lazyPage(() => import('./Home'));
-// the case-study pages
-export const ProjectDetailPage = lazyPage(() => import('./ProjectDetail'));
+export const ServicesPage = lazyPage(() => import('./Services'));
 // the rubric pages and the archive, an article, and the search
 export const ArticlesPage = lazyPage(() => import('./Articles'));
 export const ArticlePage = lazyPage(() => import('./Article'));
@@ -77,10 +75,9 @@ type Page = { preload: () => Promise<void> };
 /** the page component of an address, by the first part of its path, and its source file in src/pages */
 const BY_PREFIX: [RegExp, Page, string][] = [
   [/^\/$/, NewsHomePage, 'NewsHome'],
-  [/^\/portfolio\b/, HomePage, 'Home'],
+  [/^\/services\b/, ServicesPage, 'Services'],
   [/^\/search\b/, SearchPage, 'Search'],
   [/^\/jobs\b/, JobsPage, 'Jobs'],
-  [/^\/project\//, ProjectDetailPage, 'ProjectDetail'],
   [/^\/interview\/[^/]+/, InterviewTrackPage, 'InterviewTrack'],
   [/^\/interview\b/, InterviewPage, 'Interview'],
   [/^\/cv-maker\b/, CvMakerPage, 'CvMaker'],

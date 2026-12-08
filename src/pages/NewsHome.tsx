@@ -10,13 +10,13 @@ import { site } from '../data/site';
 import { useI18n } from '../i18n';
 import { useGrowth } from '../i18n/growth';
 import { useSeo } from '../hooks/useSeo';
-import { PORTFOLIO, sectionPath } from '../lib/routes';
+import { SERVICES, sectionPath } from '../lib/routes';
 import Teaser, { useNow } from '../components/news/Teaser';
 import YouTubeBox from '../components/news/YouTubeBox';
 import { DeskGrid, RubricHead, TopStories, pickLead, take } from '../components/news/Blocks';
 
-/** section ids that used to live on the home page: old links like /#contact go on to the portfolio */
-const PORTFOLIO_SECTIONS = new Set(['contact', 'projects', 'services', 'interactive', 'about', 'stack']);
+/** section ids that used to live on the home page: old links like /#contact go on to the services page */
+const SERVICE_SECTIONS = new Set(['contact', 'projects', 'services', 'interactive', 'about', 'stack']);
 
 /**
  * The news front page. The newest news lead (the lead story is the newest brief with a
@@ -36,7 +36,7 @@ export default function NewsHome() {
   // a shared link from before the redesign (/#contact, /hu/#projects …) still lands on its section
   useEffect(() => {
     const id = decodeURIComponent(window.location.hash.slice(1));
-    if (PORTFOLIO_SECTIONS.has(id)) navigate(`${lp(PORTFOLIO)}#${id}`, { replace: true });
+    if (SERVICE_SECTIONS.has(id)) navigate(`${lp(SERVICES)}#${id}`, { replace: true });
   }, [navigate, lp]);
 
   const pool = data.kind === 'front' ? data.pool : null;

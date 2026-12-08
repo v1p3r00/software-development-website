@@ -3,9 +3,8 @@ import { Link, useNavigate } from 'react-router-dom';
 import { formatDate } from '../data/articles';
 import { isoDate, isPublished } from '../content/frontmatter';
 import { site } from '../data/site';
-import { projects } from '../data/projects';
 import { labs } from '../data/labs';
-import { serviceById, topicLab, topicProject, topicService } from '../data/growth';
+import { serviceById, topicLab, topicService } from '../data/growth';
 import { isTopic } from '../data/news';
 import { prefetchPage, usePageData } from '../data/pageData';
 import type { ArticleData } from '../data/pageData';
@@ -15,7 +14,7 @@ import { useSeo } from '../hooks/useSeo';
 import { useGoToSection } from '../hooks/useGoToSection';
 import { usePageTransition } from '../lib/pageTransition';
 import { startEmbed } from '../lib/embeds';
-import { PORTFOLIO, SEARCH, articleHref, sectionPath } from '../lib/routes';
+import { SERVICES, SEARCH, articleHref, sectionPath } from '../lib/routes';
 import { articleLd } from '../lib/seo-shared';
 import { setContactOrigin, track } from '../lib/track';
 import { ArticlesPage } from './lazy';
@@ -23,7 +22,8 @@ import Breadcrumbs from '../components/Breadcrumbs';
 import TableOfContents from '../components/TableOfContents';
 import ShareButtons from '../components/ShareButtons';
 import Teaser, { useNow, useRubricName } from '../components/news/Teaser';
-import AuthorBox, { Avatar } from '../components/news/AuthorBox';
+import AuthorBox from '../components/news/AuthorBox';
+import LogoMark from '../components/news/LogoMark';
 import { HeadlineList } from '../components/news/Blocks';
 import YouTubeBox from '../components/news/YouTubeBox';
 
@@ -109,7 +109,6 @@ function ArticleView({ data }: { data: ArticleData }) {
   });
 
   const service = topic ? serviceById(topicService[topic]) : null;
-  const project = topic ? projects.find((p) => p.id === topicProject[topic]) : undefined;
   const lab = topic && topicLab[topic] ? labs.find((l) => l.id === topicLab[topic]) : undefined;
   const from = { slug: card.slug, topic: topic ?? 'news' };
 
@@ -119,19 +118,11 @@ function ArticleView({ data }: { data: ArticleData }) {
       label: g.article.service,
       title: service.title[lang],
       text: service.offer[lang],
-      href: `${lp(PORTFOLIO)}#services`,
+      href: `${lp(SERVICES)}#services`,
       onClick: (e: React.MouseEvent) => {
         track('article_to_service', { ...from, service: service.id });
         goTo('services')(e);
       },
-    },
-    project && {
-      key: 'work',
-      label: g.article.work,
-      title: project.client ? `${project.client}: ${project.kind?.[lang] ?? project.title}` : (project.kind?.[lang] ?? project.title),
-      text: project.summary[lang],
-      to: lp(`/project/${project.id}/`),
-      onClick: () => track('article_to_case_study', { ...from, project: project.id }),
     },
     lab && {
       key: 'demo',
@@ -184,13 +175,10 @@ function ArticleView({ data }: { data: ArticleData }) {
             {/* byline */}
             <div className="mt-6 flex flex-col gap-4 border-y border-line py-4 sm:flex-row sm:items-center sm:justify-between">
               <div className="flex items-center gap-3">
-                <Avatar size={44} />
+                <LogoMark className="h-11 w-11 shrink-0" />
                 <div className="text-[14px] leading-snug">
                   <div>
-                    {g.article.by}{' '}
-                    <a href={`${lp(PORTFOLIO)}#about`} onClick={goTo('about')} rel="author" className="font-semibold text-text hover:text-accent">
-                      {t.ui.fullName}
-                    </a>
+                    {g.article.by} <span className="font-semibold text-text">{site.brand}</span>
                     <span className="text-muted">, {g.article.role}</span>
                   </div>
                   <div className="text-dim">
@@ -310,7 +298,7 @@ function ArticleView({ data }: { data: ArticleData }) {
               <h2 className="font-serif text-[1.6rem] font-bold leading-tight">{g.article.askTitle[topic]}</h2>
               <p className="mt-2 max-w-[60ch] text-[15.5px] leading-relaxed opacity-90">{g.article.askText[topic]}</p>
               <a
-                href={`${lp(PORTFOLIO)}#contact`}
+                href={`${lp(SERVICES)}#contact`}
                 onClick={askContact}
                 className="mt-5 inline-flex min-h-[44px] items-center gap-2 bg-onaccent px-5 py-2.5 text-[15px] font-semibold text-accent transition-opacity hover:opacity-90"
               >

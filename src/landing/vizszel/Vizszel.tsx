@@ -1035,7 +1035,7 @@ function Footer() {
         </div>
         <div className="vz-footer-base">
           <span>© {new Date().getFullYear()} Vízszél Villa</span>
-          <span>A Vízszél Villa fiktív márka — David Mészáros landing page koncepciója.</span>
+          <span>A Vízszél Villa fiktív márka — a SoftwareDevelopment.hu landing page koncepciója.</span>
         </div>
       </div>
     </footer>

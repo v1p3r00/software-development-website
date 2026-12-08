@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useI18n } from '../../i18n';
 import { useGrowth } from '../../i18n/growth';
+import { useServicesCopy } from '../../i18n/servicesPage';
 import { stripLang } from '../../i18n/paths';
 import { useScrollFrame } from '../../hooks/useMisc';
 import { useTheme } from '../../hooks/useTheme';
@@ -10,7 +11,7 @@ import { RUBRICS } from '../../data/news';
 import { LOCALE } from '../../data/articles';
 import { site } from '../../data/site';
 import { labs } from '../../data/labs';
-import { PORTFOLIO, SEARCH, parseListPath, sectionPath } from '../../lib/routes';
+import { SERVICES, SEARCH, parseListPath, sectionPath } from '../../lib/routes';
 import { SearchPage } from '../../pages/lazy';
 import { JOBS_SEO } from '../../data/jobsSeo';
 import { track } from '../../lib/track';
@@ -61,6 +62,7 @@ const ThemeIcon = ({ dark }: { dark: boolean }) => (
 export default function NewsHeader() {
   const { t, lp, lang } = useI18n();
   const g = useGrowth();
+  const sv = useServicesCopy();
   const rubricName = useRubricName();
   const { theme, toggle } = useTheme();
   const { pathname } = useLocation();
@@ -88,7 +90,7 @@ export default function NewsHeader() {
   // the rubric of the list being read
   const topic = parseListPath(path)?.rubric ?? null;
   const onFront = path === '/';
-  const onPortfolio = path.startsWith('/portfolio') || path.startsWith('/project');
+  const onServices = path.startsWith('/services');
 
   const rubricLinks = [
     { key: 'front', label: g.front.frontPage, to: lp('/'), on: onFront },
@@ -135,7 +137,7 @@ export default function NewsHeader() {
           <button type="button" onClick={toggle} aria-label={t.palette.theme} title={t.palette.theme} className="nh-icon max-md:hidden">
             <ThemeIcon dark={theme === 'dark'} />
           </button>
-          <a href={`${lp(PORTFOLIO)}#contact`} onClick={contact('header')} className="nw-btn ml-2 !min-h-[40px] max-sm:!hidden">
+          <a href={`${lp(SERVICES)}#contact`} onClick={contact('header')} className="nw-btn ml-2 !min-h-[40px] max-sm:!hidden">
             <span className="max-lg:hidden">{g.nav.cta}</span>
             <span className="lg:hidden">{g.nav.ctaShort}</span>
           </a>
@@ -162,8 +164,8 @@ export default function NewsHeader() {
               {l.label}
             </Link>
           ))}
-          <Link to={lp(PORTFOLIO)} aria-current={onPortfolio ? 'page' : undefined} className={cx('nh-link shrink-0', onPortfolio && 'is-on')}>
-            {g.nav.portfolio}
+          <Link to={lp(SERVICES)} aria-current={onServices ? 'page' : undefined} className={cx('nh-link shrink-0', onServices && 'is-on')}>
+            {sv.kicker}
           </Link>
         </div>
       </nav>
@@ -185,17 +187,16 @@ export default function NewsHeader() {
               </ul>
             </div>
             <div>
-              <p className="nw-box-title">{g.nav.portfolio}</p>
+              <p className="nw-box-title">{sv.kicker}</p>
               <ul className="mt-2">
                 {[
-                  ['projects', g.nav.work],
-                  ['services', g.nav.services],
-                  ['interactive', g.demos.pageTitle],
-                  ['about', g.nav.about],
+                  ...sv.services.map((x) => [`service-${x.id}`, x.title]),
+                  ['process', sv.processTitle],
+                  ['demos', g.demos.pageTitle],
                 ].map(([id, label]) => (
                   <li key={id}>
                     <a
-                      href={`${lp(PORTFOLIO)}#${id}`}
+                      href={`${lp(SERVICES)}#${id}`}
                       onClick={(e) => {
                         setOpen(false);
                         goTo(id)(e);
@@ -225,13 +226,10 @@ export default function NewsHeader() {
                     </li>
                   ))}
               </ul>
-              <a href={`${lp(PORTFOLIO)}#contact`} onClick={contact('menu')} className="nw-btn mt-8 w-full">
+              <a href={`${lp(SERVICES)}#contact`} onClick={contact('menu')} className="nw-btn mt-8 w-full">
                 {g.nav.cta}
               </a>
-              <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-                <a href={`mailto:${site.email}`} className="break-all text-[13.5px] text-muted hover:text-accent">
-                  {site.email}
-                </a>
+              <div className="mt-5 flex flex-wrap items-center justify-end gap-3">
                 <div className="flex items-center gap-2">
                   <button type="button" onClick={toggle} aria-label={t.palette.theme} className="nh-icon border-line">
                     <ThemeIcon dark={theme === 'dark'} />

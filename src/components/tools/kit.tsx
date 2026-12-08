@@ -3,7 +3,7 @@ import { useI18n } from '../../i18n';
 import type { Lang } from '../../data/projects';
 import { useGoToSection } from '../../hooks/useGoToSection';
 import { Arrow, cx } from '../ui';
-import { PORTFOLIO } from '../../lib/routes';
+import { SERVICES } from '../../lib/routes';
 
 /** The offer under every configurator: this is a demo, a custom one is a conversation away. */
 export function ConsultCta({ className = '' }: { className?: string }) {
@@ -39,7 +39,7 @@ export function ConsultCta({ className = '' }: { className?: string }) {
         {c.body}
       </p>
       <a
-        href={`${lp(PORTFOLIO)}#contact`}
+        href={`${lp(SERVICES)}#contact`}
         onClick={goTo('contact')}
         data-cursor="follow"
         className="hero-cta group mt-4 inline-flex items-center gap-3 bg-accent px-5 py-3 font-mono text-[12.5px] font-semibold uppercase tracking-tech text-onaccent transition-colors hover:bg-text"
