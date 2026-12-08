@@ -5,7 +5,7 @@ tags: [it-správy, linux, distribúcie]
 date: 2026-10-28 21:45
 ---
 
-Canonical obnovil práce na Ubuntu Core Desktop, svojom nemennom desktope postavenom na balíkoch snap, a vytvoril preň samostatný tím. Plán 28. októbra 2026 oznámil na fóre Ubuntu Discourse Jon Seager (vedenie inžinierstva Ubuntu v Canonicale). Zostavy majú byť k dispozícii ešte pred Ubuntu 27.04, ktoré vyjde v apríli 2027.
+Canonical obnovil práce na Ubuntu Core Desktop, svojom nemennom desktope postavenom na balíkoch snap, a vytvoril preň samostatný tím. Plán 28. októbra 2026 ohlasuje na fóre Ubuntu Discourse príspevok Jona Seagera (vedenie inžinierstva Ubuntu v Canonicale). Zostavy majú byť k dispozícii ešte pred Ubuntu 27.04, ktoré vyjde v apríli 2027.
 
 ## Čo je Ubuntu Core Desktop
 
