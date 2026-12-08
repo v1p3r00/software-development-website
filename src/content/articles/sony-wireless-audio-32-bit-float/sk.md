@@ -1,11 +1,11 @@
 ---
-title: "Inžinier Sony vysvetlil, prečo pravý 32-bit float potrebuje dva prevodníky"
+title: "Sony Europe vysvetľuje, prečo pravý 32-bit float potrebuje dva prevodníky"
 description: "Markus Warlich hovorí, že 32-bitový A/D prevodník neexistuje a pásmo UHF pre mikrofóny sa od roku 2012 takmer zmenšilo na polovicu."
 tags: [it-správy, kreatívne nástroje, zvuk]
 date: 2026-10-29 17:15
 ---
 
-Markus Warlich, ktorý vedie oblasť profesionálneho zvuku v Sony Europe, tvrdí, že 32-bitový analógovo-digitálny prevodník neexistuje, a preto rekordér so skutočným 32-bitovým záznamom s pohyblivou desatinnou čiarkou potrebuje dva spolupracujúce prevodníky. Warlich to uviedol v 140. epizóde podcastu Focus Check od CineD, zverejnenej 29. októbra 2026, ktorá sa venovala aj bezdrôtovým mikrofónom, porovnaniu systémov 2,4 GHz a UHF a zmenšujúcemu sa rádiovému spektru pre profesionálny zvuk.
+Markus Warlich, ktorý vedie oblasť profesionálneho zvuku v Sony Europe, tvrdí, že 32-bitový analógovo-digitálny prevodník neexistuje, a preto rekordér so skutočným 32-bitovým záznamom s pohyblivou desatinnou čiarkou potrebuje dva spolupracujúce prevodníky. Zaznelo to v 140. epizóde podcastu Focus Check od CineD, zverejnenej 29. októbra 2026, ktorá sa venovala aj bezdrôtovým mikrofónom, porovnaniu systémov 2,4 GHz a UHF a zmenšujúcemu sa rádiovému spektru pre profesionálny zvuk.
 
 ## Kto je Markus Warlich
 
