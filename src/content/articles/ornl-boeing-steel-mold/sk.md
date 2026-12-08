@@ -17,7 +17,7 @@ Podľa Andrzeja Nycza z robotického výskumu ORNL umožňuje viacmateriálová 
 
 Zváranie zanecháva v kove pnutie a nástroj sa pri chladnutí zdeformoval. Tím pridal dočasné podporné rebrá a vykonal 32 kôl počítačových simulácií, aby deformáciu predpovedal a vyrovnal. Hotový nástroj sa od plánovaného tvaru líšil len o niekoľko milimetrov. Firma Baker Industries, dcérska spoločnosť Lincoln Electric v Michigane, ho potom žíhala na odstránenie pnutia, odstránila rebrá a obrobila ho podľa špecifikácií Boeingu.
 
-Podľa Williama Cartera z Manufacturing Demonstration Facility v ORNL bolo východiskom, že Boeing chcel preskúmať možnosti aditívnej výroby oblúkom a drôtom. Podľa Michaela Matlacka, ktorý v Boeingu pôsobí ako Technical Fellow, je nevyhnutné, aby americké firmy ďalej inovovali a posúvali technické hranice.
+Podľa Williama Cartera z Manufacturing Demonstration Facility v ORNL bolo východiskom, že Boeing chcel preskúmať možnosti aditívnej výroby oblúkom a drôtom. Podľa Michaela Matlacka (Boeing, pozícia Technical Fellow) je nevyhnutné, aby americké firmy ďalej inovovali a posúvali technické hranice.
 
 ## Súčasť programu NASA
 
