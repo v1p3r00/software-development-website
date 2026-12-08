@@ -5,7 +5,7 @@ tags: [it-správy, hry]
 date: 2026-12-04 14:45
 ---
 
-AdHoc Studio potvrdil druhú sériu hry Dispatch, príbehovej hry o dispečerovi tímu superhrdinov. Druhú sériu bude štúdio opäť vyvíjať aj vydávať samo. O správe informoval 4. decembra 2026 GamingOnLinux v článku Liama Squires-Handa, ktorý vychádza z oznámenia štúdia na Steame.
+AdHoc Studio potvrdil druhú sériu hry Dispatch, príbehovej hry o dispečerovi tímu superhrdinov. Druhú sériu bude štúdio opäť vyvíjať aj vydávať samo. O správe informoval 4. decembra 2026 GamingOnLinux v článku s podpisom Liam Squires-Hand, ktorý vychádza z oznámenia štúdia na Steame.
 
 ## Čo je známe
 

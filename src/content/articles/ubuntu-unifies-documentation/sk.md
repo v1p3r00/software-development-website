@@ -5,7 +5,7 @@ tags: [it-správy, linux, distribúcie]
 date: 2026-12-04 22:15
 ---
 
-Technickí autori Canonicalu testujú jednu spoločnú dokumentáciu pre Ubuntu Desktop a Ubuntu Server namiesto dvoch samostatných príručiek. Prototyp je dostupný na ubuntu.com/os/docs. Phoronix o experimente informoval 4. decembra 2026 v článku Michaela Larabela na základe príspevku na fóre Ubuntu Discourse.
+Technickí autori Canonicalu testujú jednu spoločnú dokumentáciu pre Ubuntu Desktop a Ubuntu Server namiesto dvoch samostatných príručiek. Prototyp je dostupný na ubuntu.com/os/docs. Phoronix o experimente informoval 4. decembra 2026 v článku s podpisom Michael Larabel na základe príspevku na fóre Ubuntu Discourse.
 
 ## Prečo ich spojiť
 

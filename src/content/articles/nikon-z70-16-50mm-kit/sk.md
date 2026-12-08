@@ -5,7 +5,7 @@ tags: [it-správy, kreatívne nástroje, kamery, video]
 date: 2026-12-05 04:45
 ---
 
-Nový fotoaparát Nikon Z70 sa bude predávať aj v kite s novým objektívom NIKKOR Z DX 16-50mm f/2.8 VR. No Film School o kite informoval 4. decembra 2026 v článku Jourdana Aldredgea spolu s oznámením fotoaparátu.
+Nový fotoaparát Nikon Z70 sa bude predávať aj v kite s novým objektívom NIKKOR Z DX 16-50mm f/2.8 VR. No Film School o kite informoval 4. decembra 2026 v článku s podpisom Jourdan Aldredge spolu s oznámením fotoaparátu.
 
 ## Objektív
 

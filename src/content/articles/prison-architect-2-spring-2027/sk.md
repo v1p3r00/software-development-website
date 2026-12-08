@@ -5,7 +5,7 @@ tags: [it-správy, hry]
 date: 2026-12-04 10:45
 ---
 
-Paradox Interactive oznámil, že Prison Architect 2 vyjde na jar 2027. Firma ukázala nový trailer počas PC Gaming Show: Most Wanted 2026 a potvrdila cenu 39,99 dolára, 34,99 libry alebo 39,99 eura. O správe informoval 4. decembra 2026 GamingOnLinux v článku Liama Squires-Handa.
+Paradox Interactive oznámil, že Prison Architect 2 vyjde na jar 2027. Firma ukázala nový trailer počas PC Gaming Show: Most Wanted 2026 a potvrdila cenu 39,99 dolára, 34,99 libry alebo 39,99 eura. O správe informoval 4. decembra 2026 GamingOnLinux v článku s podpisom Liam Squires-Hand.
 
 ## Dlhá cesta
 

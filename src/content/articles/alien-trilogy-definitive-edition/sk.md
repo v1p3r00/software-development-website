@@ -5,7 +5,7 @@ tags: [it-správy, hry]
 date: 2026-12-04 13:15
 ---
 
-Atari a Nightdive Studios oznámili Alien Trilogy: Definitive Edition, remaster strieľačky z pohľadu prvej osoby z roku 1996 podľa filmov Votrelec. Hra má vyjsť v roku 2027 a už sa dá pridať do zoznamu želaní na Steame a GOG. O oznámení informoval 4. decembra 2026 GamingOnLinux v článku Liama Squires-Handa.
+Atari a Nightdive Studios oznámili Alien Trilogy: Definitive Edition, remaster strieľačky z pohľadu prvej osoby z roku 1996 podľa filmov Votrelec. Hra má vyjsť v roku 2027 a už sa dá pridať do zoznamu želaní na Steame a GOG. O oznámení informoval 4. decembra 2026 GamingOnLinux v článku s podpisom Liam Squires-Hand.
 
 ## Čo sa mení
 

@@ -5,7 +5,7 @@ tags: [it-správy, linux, jadro]
 date: 2026-12-05 02:15
 ---
 
-Jani Nikula po viac ako 12 rokoch končí ako správca linuxového grafického ovládača Intel i915 a kódu displeja, ktorý zdieľajú ovládače i915 a Xe. Nikula odchádza aj z Intelu, vo firme však ostane ešte niekoľko mesiacov. Phoronix o tom informoval 4. decembra 2026 v článku Michaela Larabela.
+Jani Nikula po viac ako 12 rokoch končí ako správca linuxového grafického ovládača Intel i915 a kódu displeja, ktorý zdieľajú ovládače i915 a Xe. Nikula odchádza aj z Intelu, vo firme však ostane ešte niekoľko mesiacov. Phoronix o tom informoval 4. decembra 2026 v článku s podpisom Michael Larabel.
 
 ## Ako to bolo oznámené
 

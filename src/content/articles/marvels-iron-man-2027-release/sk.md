@@ -5,7 +5,7 @@ tags: [it-správy, hry]
 date: 2026-12-04 14:15
 ---
 
-Electronic Arts a Motive Studio ukázali prvý trailer hry Marvel's Iron Man a potvrdili, že vyjde v roku 2027, a to aj na PC. O odhalení informoval 4. decembra 2026 GamingOnLinux v článku Liama Squires-Handa. Presný dátum nie je známy, ďalšie podrobnosti sľubuje Iron Man Direct 20. januára 2027.
+Electronic Arts a Motive Studio ukázali prvý trailer hry Marvel's Iron Man a potvrdili, že vyjde v roku 2027, a to aj na PC. O odhalení informoval 4. decembra 2026 GamingOnLinux v článku s podpisom Liam Squires-Hand. Presný dátum nie je známy, ďalšie podrobnosti sľubuje Iron Man Direct 20. januára 2027.
 
 ## Príbeh
 

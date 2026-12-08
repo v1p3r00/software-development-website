@@ -5,7 +5,7 @@ tags: [it-správy, vesmír]
 date: 2026-12-04 11:45
 ---
 
-Nemecká firma Isar Aerospace predstavila plány rakety Spectrum Super Heavy. Čiastočne opakovane použiteľná raketa má vynášať 50 ton na obežnú dráhu a prvý let je plánovaný na rok 2031. O pláne informoval 4. decembra 2026 New Atlas v článku Davida Szondyho na základe vlastného oznámenia firmy Isar.
+Nemecká firma Isar Aerospace predstavila plány rakety Spectrum Super Heavy. Čiastočne opakovane použiteľná raketa má vynášať 50 ton na obežnú dráhu a prvý let je plánovaný na rok 2031. O pláne informoval 4. decembra 2026 New Atlas v článku s podpisom David Szondy na základe vlastného oznámenia firmy Isar.
 
 ## Raketa
 

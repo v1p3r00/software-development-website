@@ -5,7 +5,7 @@ tags: [it-správy, kreatívne nástroje, video]
 date: 2026-12-05 03:15
 ---
 
-Hollyland predstavil Solidcom SE 2, bezdrôtový slúchadlový interkom pre filmové a video štáby. No Film School o novom systéme informoval 4. decembra 2026 v článku Jourdana Aldredgea, ktorý ho označuje za cenovo rozumnú možnosť pre produkcie, kde štáb potrebuje komunikovať.
+Hollyland predstavil Solidcom SE 2, bezdrôtový slúchadlový interkom pre filmové a video štáby. No Film School o novom systéme informoval 4. decembra 2026 v článku s podpisom Jourdan Aldredge, ktorý ho označuje za cenovo rozumnú možnosť pre produkcie, kde štáb potrebuje komunikovať.
 
 ## Ako funguje
 

@@ -5,7 +5,7 @@ tags: [it-správy, hry]
 date: 2026-12-04 12:45
 ---
 
-Pocketpair vydá 15. decembra 2026 aktualizáciu Palworld: Side by Side, verziu 1.1 svojej survival hry o chytaní tvorov. Hlavnou novinkou je, že hráči môžu získať bossov z veží za spojencov. O dátume informoval 4. decembra GamingOnLinux v článku Liama Squires-Handa.
+Pocketpair vydá 15. decembra 2026 aktualizáciu Palworld: Side by Side, verziu 1.1 svojej survival hry o chytaní tvorov. Hlavnou novinkou je, že hráči môžu získať bossov z veží za spojencov. O dátume informoval 4. decembra GamingOnLinux v článku s podpisom Liam Squires-Hand.
 
 ## Čo aktualizácia prináša
 

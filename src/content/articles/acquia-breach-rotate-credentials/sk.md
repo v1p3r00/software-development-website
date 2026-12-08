@@ -5,7 +5,7 @@ tags: [it-správy, bezpečnosť, únik dát]
 date: 2026-12-04 18:45
 ---
 
-Acquia, firma stojaca za široko používanou cloudovou platformou pre weby na Drupale, oznámila prienik, pri ktorom útočníci mohli z prostredí zákazníkov ukradnúť konfiguračné údaje vrátane prihlasovacích údajov. SecurityWeek o incidente informoval 4. decembra 2026 v článku Ionuta Arghireho na základe aktualizácií od Acquie.
+Acquia, firma stojaca za široko používanou cloudovou platformou pre weby na Drupale, oznámila prienik, pri ktorom útočníci mohli z prostredí zákazníkov ukradnúť konfiguračné údaje vrátane prihlasovacích údajov. SecurityWeek o incidente informoval 4. decembra 2026 v článku s podpisom Ionut Arghire na základe aktualizácií od Acquie.
 
 ## Časová os
 

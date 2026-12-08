@@ -5,7 +5,7 @@ tags: [it-správy, kreatívne nástroje, video, kamery]
 date: 2026-12-05 12:15
 ---
 
-RED Digital Cinema vydala verziu 4.0.2 aplikácie RED Control a aktualizácia pridáva beta podporu pre Nikon ZR, kameru materskej spoločnosti RED. Newsshooter o vydaní informoval 5. decembra 2026 v článku Matthewa Allarda, ktorý obsahuje aj vlastný test nového režimu.
+RED Digital Cinema vydala verziu 4.0.2 aplikácie RED Control a aktualizácia pridáva beta podporu pre Nikon ZR, kameru materskej spoločnosti RED. Newsshooter o vydaní informoval 5. decembra 2026 v článku s podpisom Matthew Allard, ktorý obsahuje aj vlastný test nového režimu.
 
 ## Čo aplikácia so ZR dokáže
 

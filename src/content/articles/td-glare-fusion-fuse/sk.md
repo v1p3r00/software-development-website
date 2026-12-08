@@ -5,7 +5,7 @@ tags: [it-správy, kreatívne nástroje, video, VFX]
 date: 2026-12-05 00:45
 ---
 
-td_Glare je nový GPU Fuse pre kompozitný softvér Fusion od Blackmagic Design, ktorý vytvára difrakčné žiary a hviezdicové lúče z tvaru clony virtuálneho objektívu. Za nástrojom stojí tida. Digital Production ho predstavil v rubrike Fridays for Fusion 4. decembra 2026 v článku Manuela Kotullu ako Fuse, ktorý z geometrie clony počíta difrakčné hviezdy na GPU priamo vo Fusione.
+td_Glare je nový GPU Fuse pre kompozitný softvér Fusion od Blackmagic Design, ktorý vytvára difrakčné žiary a hviezdicové lúče z tvaru clony virtuálneho objektívu. Za nástrojom stojí tida. Digital Production ho predstavil v rubrike Fridays for Fusion 4. decembra 2026 v článku s podpisom Manuel Kotulla ako Fuse, ktorý z geometrie clony počíta difrakčné hviezdy na GPU priamo vo Fusione.
 
 ## Fyzika namiesto kreslených odleskov
 

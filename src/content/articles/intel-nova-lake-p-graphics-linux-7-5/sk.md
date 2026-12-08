@@ -5,7 +5,7 @@ tags: [it-správy, linux, jadro, hardvér]
 date: 2026-12-04 20:45
 ---
 
-Linux 7.5 predvolene zapne integrovanú grafiku procesorov Intel Nova Lake P bez ďalšej voľby jadra, ktorú experimentálny hardvér zvyčajne potrebuje. Záplata v tohtocyklovej žiadosti drm-xe-next odstraňuje pre tieto čipy požiadavku force_probe. Phoronix o tom informoval 4. decembra 2026 v článku Michaela Larabela.
+Linux 7.5 predvolene zapne integrovanú grafiku procesorov Intel Nova Lake P bez ďalšej voľby jadra, ktorú experimentálny hardvér zvyčajne potrebuje. Záplata v tohtocyklovej žiadosti drm-xe-next odstraňuje pre tieto čipy požiadavku force_probe. Phoronix o tom informoval 4. decembra 2026 v článku s podpisom Michael Larabel.
 
 ## Čo znamená force_probe
 

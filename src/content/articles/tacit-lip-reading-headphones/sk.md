@@ -5,7 +5,7 @@ tags: [it-správy, hardvér, gadgety, inovácie]
 date: 2026-12-04 22:45
 ---
 
-Startup Tacit zo San Francisca vyvíja slúchadlá cez uši, s ktorými sa dá diktovať text a zadávať príkazy počítaču bez hlasného rozprávania. Slúchadlá čítajú pohyby pier, jazyka a čeľuste pomocou rádiových senzorov. New Atlas o zariadení informoval 4. decembra 2026 v článku Abhimanyu Ghoshala.
+Startup Tacit zo San Francisca vyvíja slúchadlá cez uši, s ktorými sa dá diktovať text a zadávať príkazy počítaču bez hlasného rozprávania. Slúchadlá čítajú pohyby pier, jazyka a čeľuste pomocou rádiových senzorov. New Atlas o zariadení informoval 4. decembra 2026 v článku s podpisom Abhimanyu Ghoshal.
 
 https://www.youtube.com/watch?v=35wFOeoMWe0
 

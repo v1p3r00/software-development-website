@@ -5,7 +5,7 @@ tags: [it-správy, vesmír]
 date: 2026-12-04 21:15
 ---
 
-Krátka správa amerického Úradu pre kontrolu vládnej činnosti (GAO) uvádza, že lunárna ekonomika by do roku 2050 mohla mať hodnotu viac ako 300 miliárd dolárov, a pýta sa zákonodarcov, kto by mal regulovať ťažbu na Mesiaci. 404 Media o dvojstranovom brífingu informovali 4. decembra 2026 v článku Matthewa Gaulta.
+Krátka správa amerického Úradu pre kontrolu vládnej činnosti (GAO) uvádza, že lunárna ekonomika by do roku 2050 mohla mať hodnotu viac ako 300 miliárd dolárov, a pýta sa zákonodarcov, kto by mal regulovať ťažbu na Mesiaci. 404 Media o dvojstranovom brífingu informovali 4. decembra 2026 v článku s podpisom Matthew Gault.
 
 ## Odkiaľ je to číslo
 

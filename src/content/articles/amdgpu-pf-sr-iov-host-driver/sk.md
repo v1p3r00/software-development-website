@@ -5,7 +5,7 @@ tags: [it-správy, linux, jadro, hardvér]
 date: 2026-12-04 23:45
 ---
 
-AMD zverejnil sériu 34 záplat, ktoré pridávajú podporu hostiteľa SR-IOV do linuxového ovládača jadra AMDGPU, čo je krok k rozdeleniu jedného fyzického GPU na viac virtuálnych GPU pod Linuxom. Séria pochádza od Emily Deng z AMD, je označená ako žiadosť o pripomienky a Phoronix o nej informoval 4. decembra 2026 v článku Michaela Larabela. Sprievodný list to zhŕňa jednou vetou: žiadosť pridáva do ovládača amdgpu režim hostiteľa SR-IOV PF.
+AMD zverejnil sériu 34 záplat, ktoré pridávajú podporu hostiteľa SR-IOV do linuxového ovládača jadra AMDGPU, čo je krok k rozdeleniu jedného fyzického GPU na viac virtuálnych GPU pod Linuxom. Séria pochádza od Emily Deng z AMD, je označená ako žiadosť o pripomienky a Phoronix o nej informoval 4. decembra 2026 v článku s podpisom Michael Larabel. Sprievodný list to zhŕňa jednou vetou: žiadosť pridáva do ovládača amdgpu režim hostiteľa SR-IOV PF.
 
 ## Čo robí SR-IOV
 

@@ -5,7 +5,7 @@ tags: [it-správy, linux, hry, distribúcie]
 date: 2026-12-04 15:45
 ---
 
-Bazzite, linuxová distribúcia projektu Universal Blue zameraná na hry, vydala 3. decembra 2026 rýchlu aktualizáciu, aby mohlo Fortnite spustiť viac hráčov. Vydanie s názvom The Fortnite Update pripravuje systémy na linuxovú betu Easy Anti-Cheat vo verzii 2. O vydaní informoval 4. decembra GamingOnLinux v článku Liama Squires-Handa.
+Bazzite, linuxová distribúcia projektu Universal Blue zameraná na hry, vydala 3. decembra 2026 rýchlu aktualizáciu, aby mohlo Fortnite spustiť viac hráčov. Vydanie s názvom The Fortnite Update pripravuje systémy na linuxovú betu Easy Anti-Cheat vo verzii 2. O vydaní informoval 4. decembra GamingOnLinux v článku s podpisom Liam Squires-Hand.
 
 ## Pozadie
 

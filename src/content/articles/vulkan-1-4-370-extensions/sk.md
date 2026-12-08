@@ -5,7 +5,7 @@ tags: [it-správy, linux, grafika, open source]
 date: 2026-12-04 19:45
 ---
 
-Khronos Group vydala Vulkan 1.4.370, aktualizáciu špecifikácie, ktorá popri bežných opravách a spresneniach pridáva štyri nové rozšírenia. Phoronix o vydaní informoval 4. decembra 2026 v článku Michaela Larabela.
+Khronos Group vydala Vulkan 1.4.370, aktualizáciu špecifikácie, ktorá popri bežných opravách a spresneniach pridáva štyri nové rozšírenia. Phoronix o vydaní informoval 4. decembra 2026 v článku s podpisom Michael Larabel.
 
 ## Cooperative vectors pre malé neurónové siete
 

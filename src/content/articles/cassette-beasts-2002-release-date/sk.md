@@ -5,7 +5,7 @@ tags: [it-správy, hry]
 date: 2026-12-04 12:15
 ---
 
-Cassette Beasts 2002, nová RPG hra o zbieraní tvorov od Bytten Studio a Raw Fury, vyjde 4. marca 2027 s natívnou verziou pre Linux. O dátume vydania informoval 4. decembra 2026 GamingOnLinux v článku Liama Squires-Handa.
+Cassette Beasts 2002, nová RPG hra o zbieraní tvorov od Bytten Studio a Raw Fury, vyjde 4. marca 2027 s natívnou verziou pre Linux. O dátume vydania informoval 4. decembra 2026 GamingOnLinux v článku s podpisom Liam Squires-Hand.
 
 ## Prostredie
 

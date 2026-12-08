@@ -5,7 +5,7 @@ tags: [it-správy, bezpečnosť, regulácia]
 date: 2026-12-04 16:15
 ---
 
-Vláda Spojeného kráľovstva chce zakázať organizáciám verejného sektora a prevádzkovateľom kritickej národnej infraštruktúry platiť výkupné skupinám s ransomvérom. Tým, ktorí zaplatia napriek zákazu, by hrozili pokuty. Plány opisuje písomné vyhlásenie pre parlament z 3. decembra 2026, o ktorom 4. decembra informoval SecurityWeek v článku Eduarda Kovacsa.
+Vláda Spojeného kráľovstva chce zakázať organizáciám verejného sektora a prevádzkovateľom kritickej národnej infraštruktúry platiť výkupné skupinám s ransomvérom. Tým, ktorí zaplatia napriek zákazu, by hrozili pokuty. Plány opisuje písomné vyhlásenie pre parlament z 3. decembra 2026, o ktorom 4. decembra informoval SecurityWeek v článku s podpisom Eduard Kovacs.
 
 ## Na koho sa zákaz vzťahuje
 

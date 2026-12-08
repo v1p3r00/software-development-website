@@ -5,7 +5,7 @@ tags: [it-správy, hry, konzoly]
 date: 2026-12-04 20:15
 ---
 
-V Spojených štátoch Sony už aj certifikované repasované konzoly PlayStation 5 predáva len na predobjednávku, čo ukazuje, aká vzácna sa konzola stala. Maďarský technologický web HWSW o situácii informoval 4. decembra 2026 v článku Tamása Koia.
+V Spojených štátoch Sony už aj certifikované repasované konzoly PlayStation 5 predáva len na predobjednávku, čo ukazuje, aká vzácna sa konzola stala. Maďarský technologický web HWSW o situácii informoval 4. decembra 2026 v článku s podpisom Tamás Koi.
 
 ## Repasované kusy na čakacej listine
 

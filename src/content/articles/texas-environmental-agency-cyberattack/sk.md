@@ -5,7 +5,7 @@ tags: [it-správy, bezpečnosť, verejný sektor]
 date: 2026-12-05 00:15
 ---
 
-Texaskí predstavitelia kybernetickej bezpečnosti vyšetrujú kybernetický útok na Texaskú komisiu pre kvalitu životného prostredia (TCEQ), štátny environmentálny úrad. Útok spôsobil výpadky v kanceláriách úradu. The Record o incidente informoval 4. decembra 2026 v článku Jonathana Greiga.
+Texaskí predstavitelia kybernetickej bezpečnosti vyšetrujú kybernetický útok na Texaskú komisiu pre kvalitu životného prostredia (TCEQ), štátny environmentálny úrad. Útok spôsobil výpadky v kanceláriách úradu. The Record o incidente informoval 4. decembra 2026 v článku s podpisom Jonathan Greig.
 
 ## Čo sa stalo
 

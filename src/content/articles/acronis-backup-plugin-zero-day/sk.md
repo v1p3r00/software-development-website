@@ -5,7 +5,7 @@ tags: [it-správy, bezpečnosť, zraniteľnosti]
 date: 2026-12-04 11:15
 ---
 
-Acronis opravil druhú zero-day zraniteľnosť vo svojom zásuvnom module Backup pre ovládacie panely webhostingu a podľa firmy ju útočníci zneužili v obmedzených, cielených útokoch. Chyba CVE-2026-87887 sa týka modulu Backup pre cPanel a WHM a rozšírenia Backup pre Plesk na Linuxe. O chybe informoval 4. decembra 2026 SecurityWeek v článku Ionuta Arghireho.
+Acronis opravil druhú zero-day zraniteľnosť vo svojom zásuvnom module Backup pre ovládacie panely webhostingu a podľa firmy ju útočníci zneužili v obmedzených, cielených útokoch. Chyba CVE-2026-87887 sa týka modulu Backup pre cPanel a WHM a rozšírenia Backup pre Plesk na Linuxe. O chybe informoval 4. decembra 2026 SecurityWeek v článku s podpisom Ionut Arghire.
 
 ## Zraniteľnosť
 

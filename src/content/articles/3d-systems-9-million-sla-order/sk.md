@@ -5,7 +5,7 @@ tags: [it-správy, maker, 3D tlač]
 date: 2026-12-04 19:15
 ---
 
-3D Systems získala objednávku za 9 miliónov dolárov na svoje veľké tlačiarne SLA 825 Dual, ktoré obranná firma použije na výrobu modelov na odlievanie kovových dielov pre letectvo. Dodávka je plánovaná na prvý polrok 2027. 3DPrint.com o objednávke informoval 4. decembra 2026 v článku Jorisa Peelsa.
+3D Systems získala objednávku za 9 miliónov dolárov na svoje veľké tlačiarne SLA 825 Dual, ktoré obranná firma použije na výrobu modelov na odlievanie kovových dielov pre letectvo. Dodávka je plánovaná na prvý polrok 2027. 3DPrint.com o objednávke informoval 4. decembra 2026 v článku s podpisom Joris Peels.
 
 ## Tlačiarne
 

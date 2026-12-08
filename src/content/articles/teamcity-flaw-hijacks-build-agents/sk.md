@@ -5,7 +5,7 @@ tags: [it-správy, bezpečnosť, DevOps]
 date: 2026-12-04 16:45
 ---
 
-Útočníci začali zneužívať kritickú chybu obídenia autentifikácie v JetBrains TeamCity približne deň po tom, ako ju firma zverejnila. Chyba CVE-2026-136858 so skóre CVSS 9,1 umožňuje neprihlásenému útočníkovi vydávať sa za build agenta a prevziať jeho buildy. O útokoch informoval 4. decembra 2026 SecurityWeek v článku Ionuta Arghireho.
+Útočníci začali zneužívať kritickú chybu obídenia autentifikácie v JetBrains TeamCity približne deň po tom, ako ju firma zverejnila. Chyba CVE-2026-136858 so skóre CVSS 9,1 umožňuje neprihlásenému útočníkovi vydávať sa za build agenta a prevziať jeho buildy. O útokoch informoval 4. decembra 2026 SecurityWeek v článku s podpisom Ionut Arghire.
 
 ## Čo chyba umožňuje
 

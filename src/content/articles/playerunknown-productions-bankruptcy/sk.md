@@ -5,7 +5,7 @@ tags: [it-správy, hry, herný priemysel]
 date: 2026-12-05 02:45
 ---
 
-PlayerUnknown Productions, nezávislé štúdio Brendana Greena, autora PUBG, podalo v Holandsku návrh na konkurz a zrejme skončilo. Ako prvý o tom informoval Kotaku, Game Developer priniesol správu v článku Imrana Khana 4. decembra 2026. Prípad je zapísaný v holandskom registri insolvencií.
+PlayerUnknown Productions, nezávislé štúdio Brendana Greena, autora PUBG, podalo v Holandsku návrh na konkurz a zrejme skončilo. Ako prvý o tom informoval Kotaku, Game Developer priniesol správu v článku s podpisom Imran Khan 4. decembra 2026. Prípad je zapísaný v holandskom registri insolvencií.
 
 ## Z projektu Kraftonu nezávislé štúdio
 
