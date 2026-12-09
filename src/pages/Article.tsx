@@ -102,8 +102,11 @@ function ArticleView({ data }: { data: ArticleData }) {
     path: articleHref(card.slug),
     type: 'article',
     image: data.image,
-    // scheduled: reachable by link, but kept out of search results until its date
-    noindex: !isPublished(card.date, now),
+    // scheduled: reachable by link, but kept out of search results until its date. Only a page
+    // the build rendered as scheduled can be noindex: the client may lift it once the time has
+    // passed, but never adds it to a published page. Googlebot renders with a clock that can lag
+    // behind, and it saw fresh articles as noindex when this used the browser's clock alone.
+    noindex: !data.published && !isPublished(card.date, now),
     langs: data.langs,
     jsonLd,
   });
