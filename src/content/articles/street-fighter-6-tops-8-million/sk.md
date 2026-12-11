@@ -7,6 +7,7 @@ coverCredit: "Foto: Arcade Perfect / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Retrovolt_Arcade_2017_-_Arcade_Machines_1.jpg"
 tags: [it-správy, hry, capcom]
 date: 2026-12-11 07:24
+image: /articles/street-fighter-6-tops-8-million/share-sk.jpg
 ---
 
 Bojová hra Street Fighter 6 sa celosvetovo predala vo viac ako ôsmich miliónoch kusov, oznámila spoločnosť Capcom na sieti X. O míľniku informoval portál Gematsu v stredu 9. decembra. Hra vyšla 2. júna 2023 pre PlayStation 5, PlayStation 4, Xbox Series X|S a PC cez Steam, 5. júna 2025 pribudla aj verzia pre Nintendo Switch 2.

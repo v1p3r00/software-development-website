@@ -7,6 +7,7 @@ coverCredit: "Photo: Jemimus / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Server_cabling_-_IMG_3460.jpg"
 tags: [it-news, ai, openai]
 date: 2026-12-11 07:33
+image: /articles/chatgpt-codex-outage-december/share.jpg
 ---
 
 OpenAI's ChatGPT on the web and Codex Web suffered elevated error rates for roughly an hour on Thursday, 10 December. According to OpenAI's status page, users ran into errors loading ChatGPT conversations and Dots, setup failures in ChatGPT Work, and problems with a range of other web features. OpenAI identified the cause, deployed a fix and declared the incident resolved about 67 minutes after it first reported the problem. BleepingComputer reported on the outage while the fix was rolling out.

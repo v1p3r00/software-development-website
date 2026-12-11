@@ -7,6 +7,7 @@ coverCredit: "Photo: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [ai-news, cybersecurity]
 date: 2026-12-11 16:00
+image: /articles/fbi-warns-ai-agents-automate-attacks/share.jpg
 ---
 
 The FBI has warned that criminal and state-backed hackers are using AI agents to automate cyberattacks against US government agencies and private companies. The bureau's Internet Crime Complaint Center (IC3) published the alert on 5 December, under the title "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector".

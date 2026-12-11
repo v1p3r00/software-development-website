@@ -7,6 +7,7 @@ coverCredit: "Foto: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-11 06:00
+image: /articles/terawulf-bond-anthropic-kentucky/share-sk.jpg
 ---
 
 TeraWulf, americká firma, ktorá začínala ťažbou bitcoinu a dnes stavia dátové centrá pre AI, chce vydať vysokovýnosové dlhopisy za približne 5 miliárd dolárov na financovanie areálu dátových centier v Kentucky, ktorý si prenajíma Anthropic. Plán vo štvrtok 3. decembra zverejnil Financial Times a uviedol, že predaj sa môže začať v priebehu niekoľkých dní. The Energy Mag správu zhrnul 4. decembra.

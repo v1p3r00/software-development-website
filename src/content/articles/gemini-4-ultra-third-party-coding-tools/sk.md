@@ -7,6 +7,7 @@ coverCredit: "Foto: Markus Spiske markusspiske / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [it-správy, programovanie, google]
 date: 2026-12-11 07:21
+image: /articles/gemini-4-ultra-third-party-coding-tools/share-sk.jpg
 ---
 
 Google spustil pilotný program, v ktorom môžu predplatitelia Google AI Ultra používať modely Gemini 4 zahrnuté v ich osobnom pláne aj vo vybraných kódovacích nástrojoch a agentoch tretích strán, namiesto toho, aby platili osobitne za prístup cez API. Program v stredu 9. decembra oznámili Seth Odoom a Evan Otero z Google DeepMind v blogovom príspevku Google a potrvá do 9. januára 2027. Portál 9to5Google ho opísal ako úvodný 30-dňový pilot.

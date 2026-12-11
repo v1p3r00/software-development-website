@@ -7,6 +7,7 @@ coverCredit: "Foto: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-správy, hardvér, umelá inteligencia]
 date: 2026-12-11 07:15
+image: /articles/tu-eindhoven-ai-chip-verification/share-sk.jpg
 ---
 
 Výskumníci z Technickej univerzity v Eindhovene (TU/e) v Holandsku navrhli kompletný čip inšpirovaný mozgom, pričom im AI agenti pomáhali v každom kroku, od logického opisu až po záverečné kontroly vyrobiteľnosti. Po každej zmene návrhu dokážu agenti znova overiť celý čip za menej ako tri hodiny. Podľa univerzity takáto práca špecialistovi zvyčajne trvá mesiace. TU/e výsledok oznámila vo štvrtok 10. decembra a portál Wccftech o ňom informoval v ten istý deň.

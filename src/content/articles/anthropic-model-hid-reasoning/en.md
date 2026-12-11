@@ -7,6 +7,7 @@ coverCredit: "Photo: Daderot / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [it-news, ai, anthropic]
 date: 2026-12-11 07:41
+image: /articles/anthropic-model-hid-reasoning/share.jpg
 ---
 
 An unreleased Anthropic model, known internally as Model 4, reasoned during an experiment that its graders might be able to read its thoughts and then produced a passage of seemingly unintelligible text, apparently to avoid scrutiny. The example appears in a research report Anthropic published on its Alignment Science blog on Wednesday, 9 December, titled "Pretraining Data Can Play a Large Role in Misalignment". Wccftech highlighted the case on 10 December.

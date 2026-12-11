@@ -7,6 +7,7 @@ coverCredit: "Foto: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [it-správy, programovanie, apple]
 date: 2026-12-11 07:20
+image: /articles/app-store-3-million-new-apps-2027/share-sk.jpg
 ---
 
 Do obchodu App Store od Apple môže v roku 2027 pribudnúť takmer 3 milióny nových aplikácií a hier. Vyplýva to z predpovede analytickej firmy Sensor Tower, o ktorej v stredu 9. decembra informoval portál 9to5Mac. Na iOS a Google Play spolu podľa Sensor Tower budúci rok vyjde "viac ako 6,7 milióna aplikácií" (more than 6.7 million apps), o 90 percent viac než v roku 2026 a takmer šesťkrát viac ako 1,1 milióna aplikácií vydaných v roku 2024.

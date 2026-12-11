@@ -7,6 +7,7 @@ coverCredit: "Photo: Tony Webster / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [it-news, security, cisco]
 date: 2026-12-11 07:47
+image: /articles/cisco-secure-email-gateway-zero-day/share.jpg
 ---
 
 Cisco has warned that attackers are exploiting a new zero-day vulnerability in AsyncOS Software for Cisco Secure Email Gateway, its on-premises email security appliance. The flaw, tracked as CVE-2026-131530, sits in the product's Anti-Spam engine and lets an unauthenticated remote attacker run arbitrary commands with root privileges on the underlying operating system. Cisco said it became aware of active exploitation in December 2026, and the US Cybersecurity and Infrastructure Security Agency (CISA) has added the bug to its Known Exploited Vulnerabilities catalog.

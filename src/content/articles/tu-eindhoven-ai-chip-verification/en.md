@@ -7,6 +7,7 @@ coverCredit: "Photo: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-news, hardware, ai]
 date: 2026-12-11 07:15
+image: /articles/tu-eindhoven-ai-chip-verification/share.jpg
 ---
 
 Researchers at Eindhoven University of Technology (TU/e) in the Netherlands have designed a complete brain-inspired chip with AI agents helping at every step, from the logic description to the final manufacturability checks. After each design change, the agents can re-verify the entire chip in under three hours, a job that the university says typically takes a specialist months. TU/e announced the work on Thursday, 10 December, and Wccftech reported on it the same day.

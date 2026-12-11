@@ -7,6 +7,7 @@ coverCredit: "Foto: User:Kowalski7cc / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-správy, linux, kde]
 date: 2026-12-11 07:06
+image: /articles/kde-gear-26-12-released/share-sk.jpg
 ---
 
 Komunita KDE vo štvrtok 10. decembra vydala KDE Gear 26.12, decembrovú aktualizáciu svojej zbierky aplikácií pre Linux a ďalšie platformy. Balík, ktorý KDE nazýva vydaním „Winter Gifts“ (zimné darčeky), prichádza krátko po desktopovom prostredí Plasma 6.8 a zasahuje väčšinu hlavných aplikácií KDE, od správcu súborov Dolphin a editora Kate cez prehliadač dokumentov Okular a kancelársky balík Calligra až po strihový program Kdenlive.

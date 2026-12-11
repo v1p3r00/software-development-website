@@ -7,6 +7,7 @@ coverCredit: "Photo: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-news, gaming]
 date: 2026-12-11 07:48
+image: /articles/game-awards-2026-biggest-reveals/share.jpg
 ---
 
 The Game Awards 2026, held on Thursday, 10 December in Los Angeles, was again as much a trailer show as an awards ceremony. Between the prizes, where Grand Theft Auto VI won Game of the Year, host Geoff Keighley put dozens of world premieres on stage. The biggest came from CD Projekt Red, 2K, Sony and FromSoftware, according to the live coverage of ABC News, Shacknews and Kotaku.

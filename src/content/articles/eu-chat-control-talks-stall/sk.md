@@ -7,6 +7,7 @@ coverCredit: "Foto: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [it-správy, regulácia, súkromie]
 date: 2026-12-11 07:28
+image: /articles/eu-chat-control-talks-stall/share-sk.jpg
 ---
 
 Vyjednávači Európskeho parlamentu, Rady EÚ a Európskej komisie sa v utorok 8. decembra ani na siedmom kole trialógu nedohodli na nariadení o boji proti sexuálnemu zneužívaniu detí, ktoré kritici nazývajú „Chat Control". Hlavným sporným bodom zostáva, či by komunikačné služby mohli skenovať súkromné správy ľudí bez akéhokoľvek podozrenia. Sieť organizácií za digitálne práva EDRi vo svojom bulletine z 10. decembra napísala, že „zákonodarcovia nedokázali dosiahnuť dohodu a sú naďalej v slepej uličke" (the lawmakers were unable to reach a deal and remain at an impasse).

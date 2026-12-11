@@ -7,6 +7,7 @@ coverCredit: "Photo: Blogtrepreneur / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg"
 tags: [it-news, regulation, ftc]
 date: 2026-12-11 07:23
+image: /articles/rocket-money-ftc-settlement/share.jpg
 ---
 
 Rocket Money, a personal finance app that promises to find and cancel forgotten subscriptions, has agreed to pay 27.5 million dollars to settle claims by the US Federal Trade Commission and five states that it misled users about savings and made its own subscription hard to cancel, TechCrunch reported on Thursday, 10 December. Florida, Maryland, North Carolina, Pennsylvania and Utah joined the FTC in the case. The proposed settlement still needs court approval.

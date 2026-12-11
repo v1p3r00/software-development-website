@@ -7,6 +7,7 @@ coverCredit: "Photo: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
 coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-news, modding, gaming]
 date: 2026-12-11 07:14
+image: /articles/gothic-3-adanos-engine-ray-tracing/share.jpg
 ---
 
 A modder known as RealBercik has released Adanos, a new native 64-bit engine for the 2006 role-playing game Gothic 3. The project, covered by DSOGaming on Wednesday, 9 December, and earlier by the Polish site PurePC, is built on DirectX 12. It adds optional ray tracing, modern upscalers with frame generation, HDR10 and ultrawide support, while keeping the game's original systems. Adanos is free and available on GitHub, but you need your own copy of Gothic 3 to use it.

@@ -7,6 +7,7 @@ coverCredit: "Foto: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-správy, bezpečnosť]
 date: 2026-12-11 07:42
+image: /articles/us-unemployment-portals-cyberattacks/share-sk.jpg
 ---
 
 Systémy podpory v nezamestnanosti vo viacerých štátoch USA čelia útokom a Texas s Marylandom už potvrdili, že riešia kybernetické incidenty. Podľa údajov, ktoré denník The Washington Post videl zo stredajšieho hovoru federálneho ministerstva práce so štátnymi úradmi práce, útoky zasiahli systémy najmenej 17 štátov a najmenej sedem z nich odpojilo svoje portály na podávanie žiadostí. Americké ministerstvo práce uviedlo, že vo veci „v súčasnosti prebieha trestné vyšetrovanie" (currently an open criminal investigation).

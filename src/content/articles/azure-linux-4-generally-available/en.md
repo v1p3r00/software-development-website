@@ -7,6 +7,7 @@ coverCredit: "Photo: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-news, linux, microsoft]
 date: 2026-12-11 07:08
+image: /articles/azure-linux-4-generally-available/share.jpg
 ---
 
 Microsoft has two pieces of news for Azure Linux, its in-house Linux distribution for cloud workloads. Azure Linux 4.0 reached general availability on 17 November with little public attention, and on 9 December the company published Azure Linux 3.0.20261207, a maintenance release for the previous generation that Phoronix counts as fixing at least 247 CVEs. Phoronix reported both on Thursday, 10 December.

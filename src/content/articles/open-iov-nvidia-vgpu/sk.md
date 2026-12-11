@@ -7,6 +7,7 @@ coverCredit: "Foto: Luke Jones / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-správy, linux, nvidia]
 date: 2026-12-11 07:02
+image: /articles/open-iov-nvidia-vgpu/share-sk.jpg
 ---
 
 Nový open source projekt Open-IOV zverejnil predbežné vydanie verzie 1.0, ktoré sľubuje, že neupravené ovládače NVIDIA pre Linux aj Windows budú vo virtuálnych strojoch fungovať s GPU akceleráciou bez licencií NVIDIA vGPU a bez obmedzení, ktoré NVIDIA uplatňuje na karty GeForce. Portál Phoronix o projekte informoval v stredu 9. decembra, po tom, čo bol 6. decembra predstavený na fóre Level1Techs.

@@ -7,6 +7,7 @@ coverCredit: "Photo: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-news, security]
 date: 2026-12-11 07:16
+image: /articles/latitude-sh-breach-customer-servers/share.jpg
 ---
 
 Latitude.sh, a bare metal server host owned by the Australian network company Megaport, has confirmed a security breach that disrupted its platform and led to attackers compromising customer servers. In a filing with the Australian Securities Exchange (ASX), Megaport said that after reviewing logs from about 13,000 of its more than 16,000 customer servers, it had found 20 physical machines that had been accessed, five of which were compromised. Limited customer information in a back-office database "appears to have been accessed," the company said.

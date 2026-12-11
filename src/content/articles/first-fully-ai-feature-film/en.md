@@ -7,6 +7,7 @@ coverCredit: "Photo: Carlos Varela / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg"
 tags: [ai-news, media]
 date: 2026-12-11 02:00
+image: /articles/first-fully-ai-feature-film/share.jpg
 ---
 
 "Gods Don't Give Gifts", a dark science fiction film in which every image was created with generative AI, has opened in cinemas in Los Angeles. CBS News called it the first major theatrical release of a fully AI-made feature film. The limited release began in the first week of December, and a wider release is planned for January.

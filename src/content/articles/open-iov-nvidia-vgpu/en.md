@@ -7,6 +7,7 @@ coverCredit: "Photo: Luke Jones / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-news, linux, nvidia]
 date: 2026-12-11 07:02
+image: /articles/open-iov-nvidia-vgpu/share.jpg
 ---
 
 A new open source project called Open-IOV has published a pre-release of version 1.0 that promises to let unmodified NVIDIA Linux and Windows drivers run with GPU acceleration inside virtual machines, without NVIDIA's vGPU licences and without the restrictions NVIDIA places on GeForce cards. Phoronix reported on the project on Wednesday, 9 December, after it was announced on the Level1Techs forums on 6 December.

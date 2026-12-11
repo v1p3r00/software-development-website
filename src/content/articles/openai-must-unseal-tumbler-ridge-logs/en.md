@@ -7,6 +7,7 @@ coverCredit: "Photo: Diliff / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-11 18:00
+image: /articles/openai-must-unseal-tumbler-ridge-logs/share.jpg
 ---
 
 A US federal judge has rejected OpenAI's request to keep secret the ChatGPT conversations of the person who carried out the school shooting in Tumbler Ridge, British Columbia. Judge Jacqueline Corley ruled on 3 December that most of the logs must be made public in lawsuits filed against the company in California. CBC News and other outlets reported the decision.

@@ -7,6 +7,7 @@ coverCredit: "Foto: Lukkojaska / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Rake_Lock_Picks.png"
 tags: [it-správy, bezpečnosť]
 date: 2026-12-11 07:44
+image: /articles/fbi-breach-100000-people-raskin/share-sk.jpg
 ---
 
 Septembrový kybernetický útok na FBI odhalil osobné údaje najmenej 100-tisíc ľudí. Tvrdí to Jamie Raskin, najvyššie postavený demokrat v justičnom výbore Snemovne reprezentantov USA. V liste riaditeľovi FBI Kashovi Patelovi z 9. decembra a vo vyjadreniach vo štvrtok 10. decembra obvinil Patela aj z „zakrývania" (cover up) druhého incidentu z novembra, ktorý podľa neho nebol Kongresu nikdy formálne oznámený.

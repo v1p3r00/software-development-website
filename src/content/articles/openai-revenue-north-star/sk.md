@@ -7,6 +7,7 @@ coverCredit: "Foto: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-11 20:00
+image: /articles/openai-revenue-north-star/share-sk.jpg
 ---
 
 OpenAI oznámila zamestnancom, že hlavným meradlom úspechu sú odteraz tržby, nie počet týždenných používateľov. Prezident Greg Brockman zmenu predstavil vo štvrtok 3. decembra v internom liste, o ktorom na druhý deň informoval Bloomberg. Posun prichádza v čase, keď sa OpenAI pripravuje na vstup na burzu plánovaný na rok 2027.

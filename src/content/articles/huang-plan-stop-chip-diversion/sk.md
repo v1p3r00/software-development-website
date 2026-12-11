@@ -7,6 +7,7 @@ coverCredit: "Foto: Diliff / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [it-správy, biznis, nvidia]
 date: 2026-12-11 07:43
+image: /articles/huang-plan-stop-chip-diversion/share-sk.jpg
 ---
 
 Generálny riaditeľ Nvidie Jensen Huang predstavil vo štvrtok 10. decembra pred spravodajským výborom Snemovne reprezentantov USA plán, ako zabrániť tomu, aby sa AI čipy firmy dostávali do Číny. V úvodnom vyhlásení k neverejnému brífingu, o ktorom informoval TechCrunch, Huang uviedol, že Nvidia pri dodávkach pre cloudových poskytovateľov prejde na "obchodný model s úplnou kontrolou zhody" (end-to-end compliance business model when delivering Nvidia AI infrastructure). Hardvér si ponechá vo vlastníctve a od zákazníkov bude vyžadovať, aby uviedli, kto ho používa.

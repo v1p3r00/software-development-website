@@ -7,6 +7,7 @@ coverCredit: "Foto: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-správy, bezpečnosť]
 date: 2026-12-11 07:40
+image: /articles/immigration-systems-exposed-passports/share-sk.jpg
 ---
 
 Vládne imigračné systémy najmenej šiestich krajín sprístupňovali pasy, žiadosti o víza a cestovné údaje miliónov ľudí. Zistenia zazneli vo štvrtok 10. decembra na konferencii Black Hat Europe 2026 v Londýne. Za výskumom stojí Eaton Zveare. Ide o Nigériu, Etiópiu, Fidži, Ghanu, Srí Lanku a Zambiu. Podľa Zveare sú už všetky zraniteľnosti opravené, a to po mesiacoch komunikácie s vládami a dodávateľmi systémov.

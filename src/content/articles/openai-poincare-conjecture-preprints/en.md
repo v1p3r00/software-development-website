@@ -7,6 +7,7 @@ coverCredit: "Photo: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wi
 coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-11 00:00
+image: /articles/openai-poincare-conjecture-preprints/share.jpg
 ---
 
 OpenAI has published six manuscripts that claim to disprove the smooth four-dimensional Poincaré conjecture, one of the best-known open problems in mathematics. The papers were produced by an unnamed internal AI model and posted on 4 December in OpenAI's public mathematics repository on GitHub, together with a formal proof in the Lean proof assistant.

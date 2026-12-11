@@ -7,6 +7,7 @@ coverCredit: "Foto: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-správy, 3d-tlač]
 date: 2026-12-11 07:04
+image: /articles/johns-hopkins-27-micron-printed-walls/share-sk.jpg
 ---
 
 Výskumníci z Johns Hopkins University vyvinuli metódu 3D tlače, ktorá nanáša celé plochy na jeden prechod namiesto toho, aby ich skladala čiaru po čiare. Technika s názvom line-extrusion 3D printing (LE3DP) dokáže vytvoriť steny hrubé len 27 mikrometrov a znižuje drsnosť a zvlnenie povrchu až o 78 percent, informuje portál 3D Printing Industry. Univerzita výsledky oznámila 23. novembra, štúdia vyšla v auguste v časopise Additive Manufacturing pod názvom „Embedded line-extrusion 3D printing of thin-walled structures“.

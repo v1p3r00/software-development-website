@@ -7,6 +7,7 @@ coverCredit: "Photo: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [it-news, regulation, privacy]
 date: 2026-12-11 07:28
+image: /articles/eu-chat-control-talks-stall/share.jpg
 ---
 
 Negotiators from the European Parliament, the Council of the EU and the European Commission failed to agree on the Child Sexual Abuse Regulation, the proposal critics call "Chat Control," at a seventh round of trilogue talks on Tuesday, 8 December. The sticking point remains whether messaging services should be allowed to scan people's private communications without suspicion. Digital rights network EDRi wrote in its newsletter on 10 December that "the lawmakers were unable to reach a deal and remain at an impasse."

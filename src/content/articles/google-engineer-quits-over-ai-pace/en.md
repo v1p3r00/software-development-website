@@ -7,6 +7,7 @@ coverCredit: "Photo: ChrisDag / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [it-news, ai, google]
 date: 2026-12-11 07:45
+image: /articles/google-engineer-quits-over-ai-pace/share.jpg
 ---
 
 Jeff Klingner, a senior software engineer who spent 14 years at Google, publicly resigned on Thursday, 10 December, saying the company has abandoned its promise not to build AI for weapons and is taking part in a race toward self-improving AI that moves too fast to control. Klingner, who worked mostly on Google Translate, published his reasons on a personal website, whyileftgoogle.ai, and TechCrunch reported the departure the same day.

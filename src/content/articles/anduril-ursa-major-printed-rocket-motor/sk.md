@@ -7,6 +7,7 @@ coverCredit: "Foto: Scott Andrews, Canon / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:STS-125_Atlantis_Liftoff_02.jpg"
 tags: [it-správy, 3d-tlač, anduril]
 date: 2026-12-11 07:03
+image: /articles/anduril-ursa-major-printed-rocket-motor/share-sk.jpg
 ---
 
 Americká obranná spoločnosť Anduril Industries si vybrala firmu Ursa Major za druhého dodávateľa raketových motorov na tuhé palivo a zadala jej viacmiliónovú zákazku na vývoj nového stredne veľkého motora pre budúce raketové systémy. Obe firmy dohodu oznámili vo štvrtok 3. decembra. Ursa Major z Colorada navrhne a postaví motor pomocou svojho výrobného procesu Lynx, ktorý spája aditívnu výrobu, štandardizované komponenty a softvérovo riadené pracovné postupy. Presnú hodnotu zákazky ani to, pre ktorú raketu je motor určený, žiadna z firiem nezverejnila.

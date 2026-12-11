@@ -7,6 +7,7 @@ coverCredit: "Photo: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [it-news, business, ai]
 date: 2026-12-11 07:11
+image: /articles/rogo-raises-at-3-75-billion/share.jpg
 ---
 
 Rogo, a startup that sells AI-powered financial analysis software to investment banks and other financial firms, has raised a 400 million dollar Series E round at a valuation of 3.75 billion dollars, the company announced on Thursday, 10 December. Bessemer Venture Partners and General Catalyst co-led the round, TechCrunch reported.

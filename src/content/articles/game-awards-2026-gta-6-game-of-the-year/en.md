@@ -7,6 +7,7 @@ coverCredit: "Photo: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC 
 coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
 tags: [it-news, gaming, rockstar]
 date: 2026-12-11 07:49
+image: /articles/game-awards-2026-gta-6-game-of-the-year/share.jpg
 ---
 
 Grand Theft Auto VI won Game of the Year at The Game Awards 2026, held on Thursday, 10 December at the Peacock Theater in Los Angeles and hosted by Geoff Keighley. Rockstar Games' open-world crime game left the ceremony with seven awards in total, the largest haul of the night, according to the full winners list published by Kotaku and reports from ABC News, Deadline and TheGamer.

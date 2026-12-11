@@ -7,6 +7,7 @@ coverCredit: "Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-11 12:00
+image: /articles/nvidia-parts-reached-russia/share.jpg
 ---
 
 At least 108 million dollars' worth of Nvidia parts reached Russia despite Western sanctions, according to an investigation sponsored by Finland's public broadcaster Yle and reported by Tom's Hardware on 6 December. Some of the chips were later found in Russian drones and cruise missiles that struck Ukraine.

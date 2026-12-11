@@ -7,6 +7,7 @@ coverCredit: "Foto: Trower, NASA / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [it-správy, umelá inteligencia]
 date: 2026-12-11 07:35
+image: /articles/pew-americans-sour-on-ai/share-sk.jpg
 ---
 
 Američania sa za posledný rok začali na umelú inteligenciu pozerať výrazne negatívnejšie, vyplýva z prieskumu Pew Research Center zverejneného v stredu 9. decembra. Podiel dospelých v USA, ktorí tvrdia, že AI napreduje príliš rýchlo, stúpol od februára do októbra z 63 na 72 percent a negatívne očakávania sa zvýšili takmer vo všetkých oblastiach, na ktoré sa Pew pýtal, najviac medzi dospelými do 30 rokov. Portál Engadget o výsledkoch informoval v ten istý deň.

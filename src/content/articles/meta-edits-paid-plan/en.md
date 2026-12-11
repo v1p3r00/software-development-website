@@ -7,6 +7,7 @@ coverCredit: "Photo: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-news, video-production, meta]
 date: 2026-12-11 07:07
+image: /articles/meta-edits-paid-plan/share.jpg
 ---
 
 Meta has added a paid subscription to Edits, its short-form video editing app, TechCrunch reported on Thursday, 10 December. The new Edits Plus plan costs 4.99 dollars a month and includes 200 GB of cloud storage and higher usage limits for the app's AI features. At the same time, Meta is launching Edits Cloud, a free storage tier with 10 GB for all users. Meta shared the news with TechCrunch exclusively.

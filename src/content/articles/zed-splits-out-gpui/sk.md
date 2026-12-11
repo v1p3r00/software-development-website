@@ -7,6 +7,7 @@ coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, open source, programovanie]
 date: 2026-12-11 07:10
+image: /articles/zed-splits-out-gpui/share-sk.jpg
 ---
 
 Spoločnosť Zed Industries, ktorá vyvíja editor kódu Zed, vyčlenila GPUI, teda framework používateľského rozhrania v jazyku Rust, ktorý vykresľuje každý pixel editora, z kódovej základne Zedu do samostatného Git repozitára. Zmenu oznámil spoluzakladateľ Nathan Sobo na blogu Zedu v stredu 9. decembra. Spolu s ňou vyšla na crates.io nová verzia GPUI, publikovaná už z nového repozitára. Framework je dostupný pod licenciou Apache 2.0.

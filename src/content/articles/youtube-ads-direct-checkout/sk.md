@@ -7,6 +7,7 @@ coverCredit: "Foto: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [it-správy, biznis, google]
 date: 2026-12-11 07:25
+image: /articles/youtube-ads-direct-checkout/share-sk.jpg
 ---
 
 Google aktualizoval svoj Universal Commerce Protocol (UCP) tak, aby si zákazníci v Spojených štátoch mohli kúpiť produkty z reklám na YouTube bez toho, aby reklamu opustili, informoval vo štvrtok 10. decembra TechCrunch. Platba cez Google Pay v reklamách na YouTube v mobile a v televízore sa po testovacom období tento týždeň stáva v USA všeobecne dostupnou. Rovnaký spôsob platby už funguje v aplikácii Gemini a v režime AI Mode vo vyhľadávaní Google.

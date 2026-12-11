@@ -7,6 +7,7 @@ coverCredit: "Foto: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [it-správy, umelá inteligencia, anthropic]
 date: 2026-12-11 07:39
+image: /articles/claude-duet-150-countries/share-sk.jpg
 ---
 
 Anthropic ukončil fázu výskumnej ukážky pre Claude Duet, svojho proaktívneho AI agenta na prácu. Od štvrtka 10. decembra už neexistuje čakacia listina a agent je dostupný vo viac ako 150 krajinách pre predplatiteľov plánov Pro, Max, Ultra a Team. Európsky hospodársky priestor, Spojené kráľovstvo a Švajčiarsko na zozname zatiaľ nie sú. Podľa Anthropicu firma pracuje na ich pridaní. Slovensko teda zatiaľ zostáva bokom.

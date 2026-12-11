@@ -7,6 +7,7 @@ coverCredit: "Foto: Jemimus / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Server_cabling_-_IMG_3460.jpg"
 tags: [it-správy, umelá inteligencia, openai]
 date: 2026-12-11 07:33
+image: /articles/chatgpt-codex-outage-december/share-sk.jpg
 ---
 
 Webová verzia ChatGPT a Codex Web od OpenAI mali vo štvrtok 10. decembra približne hodinu zvýšenú chybovosť. Podľa stavovej stránky OpenAI používatelia narážali na chyby pri načítaní konverzácií v ChatGPT a Dots, na zlyhania pri nastavovaní ChatGPT Work a na problémy s ďalšími webovými funkciami. OpenAI identifikoval príčinu, nasadil opravu a incident označil za vyriešený približne 67 minút po prvom hlásení. Portál BleepingComputer o výpadku informoval ešte počas nasadzovania opravy.

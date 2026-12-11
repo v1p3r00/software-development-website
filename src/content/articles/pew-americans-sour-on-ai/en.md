@@ -7,6 +7,7 @@ coverCredit: "Photo: Trower, NASA / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [it-news, ai]
 date: 2026-12-11 07:35
+image: /articles/pew-americans-sour-on-ai/share.jpg
 ---
 
 Americans have become markedly more negative about artificial intelligence over the past year, according to a Pew Research Center survey published on Wednesday, 9 December. The share of US adults who say AI is advancing too quickly rose from 63% in February to 72% in October, and negative expectations grew in almost every area Pew asked about, most of all among adults under 30. Engadget reported the findings the same day.

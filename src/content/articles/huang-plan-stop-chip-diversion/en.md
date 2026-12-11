@@ -7,6 +7,7 @@ coverCredit: "Photo: Diliff / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [it-news, business, nvidia]
 date: 2026-12-11 07:43
+image: /articles/huang-plan-stop-chip-diversion/share.jpg
 ---
 
 Nvidia chief executive Jensen Huang laid out a plan to stop the company's AI chips from being diverted to China when he appeared before the House Intelligence Committee on Thursday, 10 December. In an opening statement for the closed-door briefing, reported by TechCrunch, Huang said Nvidia would move to what he called an "end-to-end compliance business model when delivering Nvidia AI infrastructure" to cloud providers, keeping ownership of the hardware and requiring customers to disclose who uses it.

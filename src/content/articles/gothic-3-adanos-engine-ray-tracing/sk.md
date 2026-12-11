@@ -7,6 +7,7 @@ coverCredit: "Foto: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
 coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-správy, modding, hry]
 date: 2026-12-11 07:14
+image: /articles/gothic-3-adanos-engine-ray-tracing/share-sk.jpg
 ---
 
 Hra Gothic 3 z roku 2006 dostala nový natívny 64-bitový engine s názvom Adanos. Jeho autorom je modder vystupujúci pod prezývkou RealBercik. O projekte postavenom na DirectX 12 informoval v stredu 9. decembra portál DSOGaming a ešte predtým poľský web PurePC. Adanos prináša voliteľný ray tracing, moderné upscalery s generovaním snímok, HDR10 a podporu ultraširokých monitorov, pričom zachováva pôvodné systémy hry. Je zadarmo a dostupný na GitHube, na spustenie však potrebujete vlastnú kópiu Gothic 3.

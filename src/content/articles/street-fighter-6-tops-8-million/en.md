@@ -7,6 +7,7 @@ coverCredit: "Photo: Arcade Perfect / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Retrovolt_Arcade_2017_-_Arcade_Machines_1.jpg"
 tags: [it-news, gaming, capcom]
 date: 2026-12-11 07:24
+image: /articles/street-fighter-6-tops-8-million/share.jpg
 ---
 
 Street Fighter 6 has sold more than eight million units worldwide, Capcom announced on X. Gematsu reported the milestone on Wednesday, 9 December. The fighting game launched on 2 June 2023 for PlayStation 5, PlayStation 4, Xbox Series X|S and PC via Steam, and arrived on Nintendo Switch 2 on 5 June 2025.

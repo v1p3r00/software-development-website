@@ -7,6 +7,7 @@ coverCredit: "Photo: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [it-news, programming, ai]
 date: 2026-12-11 07:13
+image: /articles/hercules-raises-41-million-vibe-coding/share.jpg
 ---
 
 Hercules, a San Francisco startup that lets businesses build their own software by describing it to an AI, has raised a 41 million dollar Series A led by General Catalyst, with Andreessen Horowitz (a16z) participating, TechCrunch reported on Wednesday, 9 December. The company also disclosed a previously unannounced 5 million dollar seed round from a16z in 2025, bringing its total funding to 46 million dollars. Quentin Clark, a former chief technology officer of SAP and Dropbox, has joined the board.

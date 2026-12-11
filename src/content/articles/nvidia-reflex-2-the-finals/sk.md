@@ -7,6 +7,7 @@ coverCredit: "Foto: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-správy, hry, nvidia]
 date: 2026-12-11 07:27
+image: /articles/nvidia-reflex-2-the-finals/share-sk.jpg
 ---
 
 NVIDIA vo štvrtok 10. decembra vydala Reflex 2, druhú generáciu svojej technológie na znižovanie latencie. Prvou podporovanou hrou je bezplatná strieľačka THE FINALS od štúdia Embark Studios. Vydanie prichádza takmer dva roky po tom, čo NVIDIA funkciu prvýkrát ukázala na veľtrhu CES v januári 2025. Reflex 2 funguje na všetkých grafických kartách GeForce RTX a systémoch RTX Spark, zatiaľ ho však nemožno používať spolu s generovaním snímok DLSS Frame Generation.

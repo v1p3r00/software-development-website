@@ -7,6 +7,7 @@ coverCredit: "Foto: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wik
 coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-news, science]
 date: 2026-12-11 00:00
+image: /articles/openai-poincare-conjecture-preprints/share-sk.jpg
 ---
 
 OpenAI zverejnila šesť rukopisov, ktoré tvrdia, že vyvracajú hladkú štvorrozmernú Poincarého domnienku, jeden z najznámejších otvorených problémov matematiky. Práce vytvoril nemenovaný interný AI model a 4. decembra sa objavili vo verejnom matematickom repozitári OpenAI na GitHube spolu s formálnym dôkazom v systéme Lean.

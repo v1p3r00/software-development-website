@@ -7,6 +7,7 @@ coverCredit: "Photo: Grendelkhan / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_side_view.gk.jpg"
 tags: [it-news, gadgets, rivian]
 date: 2026-12-11 07:22
+image: /articles/rivian-point-to-point-uber-robotaxi/share.jpg
 ---
 
 Rivian owners will be able to try the company's Point to Point assisted driving system as soon as next week. The electric vehicle maker announced the early access programme at its second annual AI and Autonomy Day, held this week, where it also showed D2, the robotaxi it is building for Uber on the basis of its R2 SUV. Engadget reported the details on Wednesday, 9 December.

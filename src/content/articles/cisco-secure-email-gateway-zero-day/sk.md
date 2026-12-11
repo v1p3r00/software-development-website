@@ -7,6 +7,7 @@ coverCredit: "Foto: Tony Webster / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [it-správy, bezpečnosť, cisco]
 date: 2026-12-11 07:47
+image: /articles/cisco-secure-email-gateway-zero-day/share-sk.jpg
 ---
 
 Spoločnosť Cisco upozornila, že útočníci zneužívajú novú zero-day zraniteľnosť v softvéri AsyncOS pre Cisco Secure Email Gateway, svoje lokálne nasadzované zariadenie na ochranu e-mailu. Chyba s označením CVE-2026-131530 sa nachádza v module Anti-Spam a umožňuje neoverenému vzdialenému útočníkovi spúšťať ľubovoľné príkazy s oprávneniami root v operačnom systéme zariadenia. Cisco uviedlo, že o aktívnom zneužívaní sa dozvedelo v decembri 2026. Americká agentúra pre kybernetickú bezpečnosť CISA chybu zaradila do katalógu aktívne zneužívaných zraniteľností (KEV).

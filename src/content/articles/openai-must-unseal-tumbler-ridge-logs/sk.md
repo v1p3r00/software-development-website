@@ -7,6 +7,7 @@ coverCredit: "Foto: Diliff / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-news, regulation]
 date: 2026-12-11 18:00
+image: /articles/openai-must-unseal-tumbler-ridge-logs/share-sk.jpg
 ---
 
 Americká federálna sudkyňa zamietla žiadosť OpenAI, aby zostali utajené konverzácie s ChatGPT osoby, ktorá spáchala streľbu v škole v Tumbler Ridge v Britskej Kolumbii. Sudkyňa Jacqueline Corley 3. decembra rozhodla, že väčšina záznamov sa musí zverejniť v žalobách podaných proti firme v Kalifornii. O rozhodnutí informovali CBC News a ďalšie médiá.

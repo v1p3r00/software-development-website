@@ -7,6 +7,7 @@ coverCredit: "Photo: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-news, security]
 date: 2026-12-11 07:42
+image: /articles/us-unemployment-portals-cyberattacks/share.jpg
 ---
 
 State unemployment benefit systems across the United States are under attack, and Texas and Maryland have now confirmed they are dealing with cyber incidents. According to figures The Washington Post saw from a Wednesday call between the federal Labor Department and state workforce agencies, attacks have reached the unemployment systems of at least 17 states, and at least seven have taken their claims portals offline. The US Department of Labor said the matter is "currently an open criminal investigation."

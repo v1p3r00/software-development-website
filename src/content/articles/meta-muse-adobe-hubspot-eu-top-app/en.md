@@ -7,6 +7,7 @@ coverCredit: "Photo: Jérémy Barande / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Robot_hand_-_VivaTech_(47816344952).jpg"
 tags: [it-news, ai, meta]
 date: 2026-12-11 07:31
+image: /articles/meta-muse-adobe-hubspot-eu-top-app/share.jpg
 ---
 
 Meta is connecting its Muse AI agent to seven more business platforms, Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk, and will test the agent inside its paid Meta One professional plans, TechCrunch reported on Thursday, 10 December. On the same day, 9to5Mac reported that Muse had reached first place in the App Store's free iPhone apps chart in all 27 European Union member states, including Hungary and Slovakia, only three days after its EU launch.

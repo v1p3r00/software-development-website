@@ -7,6 +7,7 @@ coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [it-správy, biznis, spotify]
 date: 2026-12-11 07:34
+image: /articles/spotify-cuts-400-jobs/share-sk.jpg
 ---
 
 Spotify prepúšťa približne 400 zamestnancov, teda zhruba 5 percent pracovnej sily. V stredu 9. decembra to v internom liste zamestnancom oznámili spoloční generálni riaditelia Alex Norström a Gustav Söderström, informoval portál Engadget. Navrhované zmeny v niektorých krajinách, ktoré "podliehajú konzultácii so zamestnaneckou radou" (subject to workers council consultation), sa môžu navyše dotknúť "približne 250 pozícií v roku 2027" (around 250 roles in 2027).

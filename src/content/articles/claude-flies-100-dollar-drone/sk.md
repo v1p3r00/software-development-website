@@ -7,6 +7,7 @@ coverCredit: "Foto: Markus Spiske markusspiske / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-11 10:00
+image: /articles/claude-flies-100-dollar-drone/share-sk.jpg
 ---
 
 Vývojár pripojil AI model Claude od Anthropicu k lacnému spotrebiteľskému dronu a požiadal ho, aby preletel miestnosťou a našiel obrázok na stene. Oleksandr Gorpynich opísal experiment 5. decembra v blogovom príspevku a nazval ho základným dôkazom konceptu.

@@ -7,6 +7,7 @@ coverCredit: "Foto: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-správy, umelá inteligencia, google]
 date: 2026-12-11 07:30
+image: /articles/gemini-in-chrome-auto-skills/share-sk.jpg
 ---
 
 Google pridal do Gemini v prehliadači Chrome tri nové schopnosti súvisiace so skillmi, teda opakovane použiteľnými súbormi pokynov, ktoré AI asistenta v prehliadači naučia vykonávať opakovanú úlohu zakaždým rovnako. Od štvrtka 10. decembra môže Gemini sám použiť uložený skill, keď sa hodí k stránke a úlohe, používatelia môžu skill vytvoriť v rozhovore s Gemini a skilly môžu popri pokynoch obsahovať aj referenčné súbory. Aktualizácia prichádza do Chrome pre počítače vo všetkých regiónoch a jazykoch, v ktorých je Gemini v Chrome dostupný.

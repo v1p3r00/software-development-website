@@ -7,6 +7,7 @@ coverCredit: "Foto: Vee Satayamas / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Lenovo_Ideapad_720s_with_Linux_Mint.jpg"
 tags: [it-správy, linux, microsoft]
 date: 2026-12-11 07:08
+image: /articles/azure-linux-4-generally-available/share-sk.jpg
 ---
 
 Microsoft má dve novinky pre Azure Linux, vlastnú linuxovú distribúciu pre cloudové úlohy. Azure Linux 4.0 sa stal všeobecne dostupným 17. novembra bez väčšej pozornosti a 9. decembra firma vydala Azure Linux 3.0.20261207, údržbové vydanie predchádzajúcej generácie, ktoré podľa portálu Phoronix opravuje najmenej 247 zraniteľností CVE. Phoronix o oboch informoval vo štvrtok 10. decembra.

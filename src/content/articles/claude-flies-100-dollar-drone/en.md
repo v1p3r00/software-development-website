@@ -7,6 +7,7 @@ coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-news, developer-tools]
 date: 2026-12-11 10:00
+image: /articles/claude-flies-100-dollar-drone/share.jpg
 ---
 
 A developer has connected Anthropic's AI model Claude to a cheap consumer drone and asked it to fly around a room and find a picture on a wall. Oleksandr Gorpynich described the experiment in a blog post on 5 December, calling it "a rudimentary proof of concept".

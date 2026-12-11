@@ -7,6 +7,7 @@ coverCredit: "Foto: Carlos Varela / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg"
 tags: [ai-news, media]
 date: 2026-12-11 02:00
+image: /articles/first-fully-ai-feature-film/share-sk.jpg
 ---
 
 V kinách v Los Angeles mal premiéru temný sci-fi film „Gods Don't Give Gifts“, v ktorom bol každý obraz vytvorený generatívnou AI. CBS News ho označila za prvé veľké kinové uvedenie celovečerného filmu vytvoreného úplne pomocou AI. Obmedzená distribúcia sa začala v prvom decembrovom týždni a širšie uvedenie sa plánuje na január.

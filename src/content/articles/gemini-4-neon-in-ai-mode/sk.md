@@ -7,6 +7,7 @@ coverCredit: "Foto: ChrisDag / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [ai-news, ai-models]
 date: 2026-12-11 14:00
+image: /articles/gemini-4-neon-in-ai-mode/share-sk.jpg
 ---
 
 Google pridal svoj model Gemini 4 Neon do AI Mode, vyhľadávania v štýle chatbota v Google Search. Od 4. decembra si predplatitelia platených plánov Google AI Pro a AI Ultra môžu pre odpovede v AI Mode vybrať Gemini 4 Neon alebo model Gemini 4 Carbon, informoval 9to5Google.

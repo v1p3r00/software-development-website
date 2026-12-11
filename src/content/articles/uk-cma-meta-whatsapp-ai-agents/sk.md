@@ -7,6 +7,7 @@ coverCredit: "Foto: Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
 coverSource: "https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG"
 tags: [it-správy, regulácia, meta]
 date: 2026-12-11 07:36
+image: /articles/uk-cma-meta-whatsapp-ai-agents/share-sk.jpg
 ---
 
 Britský Úrad pre hospodársku súťaž a trhy (Competition and Markets Authority, CMA) v stredu 9. decembra začal vyšetrovanie, či Meta porušila súťažné právo tým, že ľuďom bráni používať AI agentov tretích strán cez WhatsApp. Úrad zároveň Mete oznámil, že sa prikláňa k urýchlenému uloženiu predbežných opatrení, ktoré by firmu prinútili nechať konkurenčných AI agentov vo WhatsAppe fungovať počas celého konania.

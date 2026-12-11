@@ -7,6 +7,7 @@ coverCredit: "Foto: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-11 04:00
+image: /articles/claude-us-midterms-politics-share/share-sk.jpg
 ---
 
 Počas amerických volieb v polovici funkčného obdobia v roku 2026 používalo Claude viac ľudí ako počas akýchkoľvek predchádzajúcich amerických volieb, uviedol Anthropic v správe zverejnenej 3. decembra. V deň volieb sa asi 10 percent amerických konverzácií na Claude.ai týkalo politiky a viac ako 5 percent konkrétne volieb alebo hlasovania.

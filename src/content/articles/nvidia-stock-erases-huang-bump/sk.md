@@ -7,6 +7,7 @@ coverCredit: "Foto: Ank Kumar / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar,_Infosys)_01.jpg"
 tags: [it-správy, biznis, nvidia]
 date: 2026-12-11 07:38
+image: /articles/nvidia-stock-erases-huang-bump/share-sk.jpg
 ---
 
 Cena akcií Nvidie sa vrátila tam, kde bola pred návratom Jensena Huanga na post generálneho riaditeľa. Akcie vo štvrtok 10. decembra uzavreli na 125,57 dolára, čo je denný pokles o 5,5 percenta a iba 4 centy nad úrovňou spred 23. novembra, keď ho predstavenstvo opäť dosadilo do funkcie, informoval TechCrunch. Rast po jeho návrate pridal firme na vrchole takmer bilión dolárov trhovej hodnoty, no vydržal menej ako tri týždne.

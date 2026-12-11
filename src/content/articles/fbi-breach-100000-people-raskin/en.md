@@ -7,6 +7,7 @@ coverCredit: "Photo: Lukkojaska / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Rake_Lock_Picks.png"
 tags: [it-news, security]
 date: 2026-12-11 07:44
+image: /articles/fbi-breach-100000-people-raskin/share.jpg
 ---
 
 A September cyberattack on the FBI exposed the personal information of at least 100,000 people, according to Rep. Jamie Raskin, the most senior Democrat on the House Judiciary Committee. In a letter to FBI Director Kash Patel dated 9 December and in comments on Thursday, 10 December, Raskin also accused Patel of a "cover up" over a second breach in November that he says was never formally disclosed to Congress.

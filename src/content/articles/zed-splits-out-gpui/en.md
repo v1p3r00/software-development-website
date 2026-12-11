@@ -7,6 +7,7 @@ coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, open-source, programming]
 date: 2026-12-11 07:10
+image: /articles/zed-splits-out-gpui/share.jpg
 ---
 
 Zed Industries, the company behind the Zed code editor, has moved GPUI, the Rust user interface framework that draws every pixel of the editor, out of the Zed codebase and into a standalone Git repository. Co-founder Nathan Sobo announced the change on the Zed blog on Wednesday, 9 December, together with a new GPUI release on crates.io published from the new repository. The framework is licensed under Apache 2.0.

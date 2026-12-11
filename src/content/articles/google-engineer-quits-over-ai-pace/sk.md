@@ -7,6 +7,7 @@ coverCredit: "Foto: ChrisDag / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [it-správy, umelá inteligencia, google]
 date: 2026-12-11 07:45
+image: /articles/google-engineer-quits-over-ai-pace/share-sk.jpg
 ---
 
 Jeff Klingner, senior softvérový inžinier, ktorý v Google pracoval 14 rokov, vo štvrtok 10. decembra verejne oznámil svoj odchod. Podľa neho firma opustila sľub, že nebude vyvíjať umelú inteligenciu pre zbrane, a zapojila sa do pretekov o samozlepšujúcu sa AI, ktoré sú rýchlejšie, než sa dá zvládnuť. Klingner pracoval najmä na Google Translate. Svoje dôvody zverejnil na osobnej stránke whyileftgoogle.ai a portál TechCrunch o odchode informoval ešte v ten istý deň.

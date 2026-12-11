@@ -7,6 +7,7 @@ coverCredit: "Foto: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-správy, open source]
 date: 2026-12-11 07:01
+image: /articles/redox-os-wayland-orbital/share-sk.jpg
 ---
 
 Redox OS, operačný systém s mikrojadrom napísaný v Ruste, už dokáže spúšťať Wayland aplikácie vo vlastnom desktopovom prostredí Orbital. Mesačná správa projektu za november, ktorú v stredu 9. decembra zhrnul portál Phoronix, uvádza počiatočnú podporu Waylandu pre Orbital, základné spracovanie nedostatku pamäte v jadre a prvú verziu obnovy systému, popri vylepšeniach výkonu a sérii opráv.

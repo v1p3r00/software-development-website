@@ -7,6 +7,7 @@ coverCredit: "Photo: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-news, open-source]
 date: 2026-12-11 07:01
+image: /articles/redox-os-wayland-orbital/share.jpg
 ---
 
 Redox OS, the microkernel operating system written in Rust, can now run Wayland applications on its own Orbital desktop. The project's monthly report for November, summarised by Phoronix on Wednesday, 9 December, lists initial Wayland support for Orbital, basic out-of-memory handling in the kernel and a first version of system recovery, alongside performance work and a series of fixes.
