@@ -7,6 +7,7 @@ coverCredit: "Fotó: Diliff / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [ai-hírek, szabályozás]
 date: 2026-12-11 18:00
+image: /articles/openai-must-unseal-tumbler-ridge-logs/share-hu.jpg
 ---
 
 Egy amerikai szövetségi bíró elutasította az OpenAI kérését, hogy titokban tartsa a brit columbiai Tumbler Ridge-ben iskolai lövöldözést elkövető személy ChatGPT-beszélgetéseit. Jacqueline Corley bíró december 3-án úgy döntött, hogy a naplók nagy részét nyilvánossá kell tenni a cég ellen Kaliforniában indított perekben. A döntésről a CBC News és más lapok is beszámoltak.

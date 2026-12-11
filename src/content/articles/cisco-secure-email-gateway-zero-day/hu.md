@@ -7,6 +7,7 @@ coverCredit: "Fotó: Tony Webster / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:DARPA_Cyber_Grand_Challenge_CTF_(Capture_the_Flag)_at_DEF_CON_24.jpg"
 tags: [it-hírek, biztonság, cisco]
 date: 2026-12-11 07:47
+image: /articles/cisco-secure-email-gateway-zero-day/share-hu.jpg
 ---
 
 A Cisco arra figyelmeztet, hogy támadók aktívan kihasználnak egy új, nulladik napi sebezhetőséget a Cisco Secure Email Gateway levélbiztonsági eszköz AsyncOS szoftverében. A CVE-2026-131530 azonosítójú hiba a termék Anti-Spam motorjában van, és lehetővé teszi, hogy egy hitelesítés nélküli, távoli támadó tetszőleges parancsokat futtasson root jogosultsággal az eszköz operációs rendszerén. A Cisco közlése szerint 2026 decemberében szerzett tudomást az aktív kihasználásról, az amerikai kiberbiztonsági ügynökség, a CISA pedig felvette a hibát az aktívan kihasznált sebezhetőségek (KEV) katalógusába.

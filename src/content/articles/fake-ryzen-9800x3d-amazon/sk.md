@@ -7,6 +7,7 @@ coverCredit: "Foto: Martijn Boer / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-správy, hardvér, amd]
 date: 2026-12-11 07:19
+image: /articles/fake-ryzen-9800x3d-amazon/share-sk.jpg
 ---
 
 Objednávka procesora AMD Ryzen 7 9800X3D z Amazonu sa skončila falzifikátom: v krabici bolo púzdro iného čipu, na ktoré bol prilepený rozvádzač tepla z 9800X3D. Fotky sa objavili na Reddite v príspevku účtu u/ProfessionalCasual96, ktorý patrí niekomu zo známych kupujúceho, a portál Wccftech o prípade informoval vo štvrtok 10. decembra.

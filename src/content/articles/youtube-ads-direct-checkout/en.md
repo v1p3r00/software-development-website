@@ -7,6 +7,7 @@ coverCredit: "Photo: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [it-news, business, google]
 date: 2026-12-11 07:25
+image: /articles/youtube-ads-direct-checkout/share.jpg
 ---
 
 Google has updated its Universal Commerce Protocol (UCP) so that shoppers in the United States can buy products shown in YouTube ads without leaving the ad, TechCrunch reported on Thursday, 10 December. Checkout through Google Pay for YouTube ads on mobile and TV is becoming generally available in the US this week after a testing period. The same checkout already works in the Gemini app and in Google Search's AI Mode.

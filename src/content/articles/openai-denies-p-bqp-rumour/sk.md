@@ -7,6 +7,7 @@ coverCredit: "Foto: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [ai-news, encryption]
 date: 2026-12-11 08:00
+image: /articles/openai-denies-p-bqp-rumour/share-sk.jpg
 ---
 
 Výskumníci OpenAI popreli tvrdenie investora Martina Shkreliho, že firma dokázala P=BQP, výsledok teórie zložitosti, ktorý by mal veľké dôsledky pre moderné šifrovanie. The Decoder o spore informoval 5. decembra, v týždni, keď obavy z AI a kryptografie už aj tak doliehali na kryptotrh.

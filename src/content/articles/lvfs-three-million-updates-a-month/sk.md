@@ -7,6 +7,7 @@ coverCredit: "Foto: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-správy, linux]
 date: 2026-12-11 07:00
+image: /articles/lvfs-three-million-updates-a-month/share-sk.jpg
 ---
 
 Linux Vendor Firmware Service (LVFS) a jej klientsky nástroj fwupd dnes doručujú používateľom Linuxu viac ako tri milióny aktualizácií firmvéru mesačne. Údaj uviedol Richard Hughes, inžinier Red Hatu, ktorý oba projekty vedie, v koncoročnom príspevku v oznamovacej e-mailovej konferencii LVFS. Portál Phoronix o ňom informoval v stredu 9. decembra.

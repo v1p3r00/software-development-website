@@ -7,6 +7,7 @@ coverCredit: "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [it-správy, programovanie, umelá inteligencia]
 date: 2026-12-11 07:13
+image: /articles/hercules-raises-41-million-vibe-coding/share-sk.jpg
 ---
 
 Startup Hercules zo San Francisca, s ktorým si firmy môžu postaviť vlastný softvér tak, že ho opíšu umelej inteligencii, získal 41 miliónov dolárov v kole série A pod vedením fondu General Catalyst s účasťou Andreessen Horowitz (a16z), informoval v stredu 9. decembra TechCrunch. Firma zverejnila aj doteraz neoznámené počiatočné kolo z roku 2025 vo výške 5 miliónov dolárov, tiež od a16z, takže celkovo získala 46 miliónov dolárov. Do predstavenstva vstúpil Quentin Clark, bývalý technologický riaditeľ SAP a Dropboxu.

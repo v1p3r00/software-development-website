@@ -7,6 +7,7 @@ coverCredit: "Photo: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-news, gaming, nvidia]
 date: 2026-12-11 07:27
+image: /articles/nvidia-reflex-2-the-finals/share.jpg
 ---
 
 NVIDIA released Reflex 2, the second generation of its latency reduction technology, on Thursday, 10 December, with Embark Studios' free-to-play shooter THE FINALS as the first supported game. The launch comes nearly two years after NVIDIA first showed the feature at CES in January 2025. Reflex 2 works on all GeForce RTX graphics cards and RTX Spark systems, but for now it cannot be used together with DLSS Frame Generation.

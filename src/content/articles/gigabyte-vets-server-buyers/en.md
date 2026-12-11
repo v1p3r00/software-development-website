@@ -7,6 +7,7 @@ coverCredit: "Photo: devopstom / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Viglen_blade_servers.jpg"
 tags: [it-news, hardware, gigabyte]
 date: 2026-12-11 07:17
+image: /articles/gigabyte-vets-server-buyers/share.jpg
 ---
 
 Gigabyte will check its customers before it accepts orders and will approve server production only for buyers who pass those checks, chairman Yeh Pei-cheng said on Thursday, 10 December, according to Taiwan's Central News Agency (CNA) as reported by Wccftech. The change follows a Bloomberg investigation that found a Gigabyte-built AI server rack with export-restricted Nvidia chips in a data center in Shanghai.

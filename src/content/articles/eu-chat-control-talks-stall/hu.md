@@ -7,6 +7,7 @@ coverCredit: "Fotó: Andersen Pecorone / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
 tags: [it-hírek, szabályozás, adatvédelem]
 date: 2026-12-11 07:28
+image: /articles/eu-chat-control-talks-stall/share-hu.jpg
 ---
 
 Az Európai Parlament, az EU Tanácsa és az Európai Bizottság tárgyalói kedden, december 8-án, a hetedik háromoldalú egyeztetésen (trilógus) sem tudtak megállapodni a gyermekek szexuális bántalmazásáról szóló rendeletről, amelyet bírálói "Chat Control" néven emlegetnek. A fő vitapont továbbra is az, hogy az üzenetküldő szolgáltatások gyanú nélkül átvizsgálhatják-e az emberek magánbeszélgetéseit. Az EDRi digitális jogvédő hálózat december 10-i hírlevelében azt írta, hogy "a jogalkotók nem tudtak megállapodni, és továbbra is holtpontra jutottak" (the lawmakers were unable to reach a deal and remain at an impasse).

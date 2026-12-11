@@ -7,6 +7,7 @@ coverCredit: "Foto: Jérémy Barande / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Robot_hand_-_VivaTech_(47816344952).jpg"
 tags: [it-správy, umelá inteligencia, meta]
 date: 2026-12-11 07:31
+image: /articles/meta-muse-adobe-hubspot-eu-top-app/share-sk.jpg
 ---
 
 Meta prepája svojho AI agenta Muse so siedmimi ďalšími firemnými platformami, konkrétne Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero a Zendesk, a bude ho testovať v platených profesionálnych plánoch Meta One, informoval vo štvrtok 10. decembra portál TechCrunch. V ten istý deň 9to5Mac uviedol, že Muse sa dostal na prvé miesto rebríčka bezplatných aplikácií pre iPhone v App Store vo všetkých 27 členských štátoch Európskej únie vrátane Slovenska, a to len tri dni po spustení v EÚ.

@@ -7,6 +7,7 @@ coverCredit: "Photo: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-news, linux]
 date: 2026-12-11 07:00
+image: /articles/lvfs-three-million-updates-a-month/share.jpg
 ---
 
 The Linux Vendor Firmware Service (LVFS) and its client tool fwupd now deliver more than three million firmware updates per month to Linux users, according to Richard Hughes, the Red Hat engineer who leads both projects. Hughes gave the figure in a year-end post on the LVFS announcement mailing list, which Phoronix reported on Wednesday, 9 December.

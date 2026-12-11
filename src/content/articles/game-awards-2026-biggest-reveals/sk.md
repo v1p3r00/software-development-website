@@ -7,6 +7,7 @@ coverCredit: "Foto: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-správy, hry]
 date: 2026-12-11 07:48
+image: /articles/game-awards-2026-biggest-reveals/share-sk.jpg
 ---
 
 The Game Awards 2026, ktoré sa konali vo štvrtok 10. decembra v Los Angeles, boli aj tento rok rovnako prehliadkou trailerov ako odovzdávaním cien. Medzi oceneniami, pri ktorých sa hrou roka stala Grand Theft Auto VI, uviedol moderátor Geoff Keighley desiatky svetových premiér. Najväčšie prišli od CD Projekt Red, 2K, Sony a FromSoftware, vyplýva zo živého spravodajstva ABC News, Shacknews a Kotaku.

@@ -7,6 +7,7 @@ coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-news, gaming, rockstar]
 date: 2026-12-11 07:37
+image: /articles/gta-6-online-beta-summer-2027/share.jpg
 ---
 
 Grand Theft Auto VI's online multiplayer mode may not arrive until summer 2027, and it could launch in a beta state, according to a report by Kotaku that Wccftech summarized on Thursday, 10 December. Rockstar Games has not announced a date for the mode or confirmed any details, so the timeline below is based on unnamed sources and remains unconfirmed.

@@ -7,6 +7,7 @@ coverCredit: "Photo: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-news, security]
 date: 2026-12-11 07:40
+image: /articles/immigration-systems-exposed-passports/share.jpg
 ---
 
 Government immigration systems in at least six countries exposed the passports, visa applications and travel data of millions of people, security researcher Eaton Zveare disclosed at the Black Hat Europe 2026 conference in London on Thursday, 10 December. The affected countries are Nigeria, Ethiopia, Fiji, Ghana, Sri Lanka and Zambia. Zveare says all of the vulnerabilities have now been fixed, after months of disclosure work with the governments and their contractors.

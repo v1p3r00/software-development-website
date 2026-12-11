@@ -7,6 +7,7 @@ coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-news, data-centers]
 date: 2026-12-11 06:00
+image: /articles/terawulf-bond-anthropic-kentucky/share.jpg
 ---
 
 TeraWulf, a US company that began in bitcoin mining and now builds data centres for AI, plans to raise about 5 billion dollars in high-yield bonds to fund a data centre campus in Kentucky leased to Anthropic. The Financial Times reported the plan on Thursday, 3 December, and said the sale could launch within days. The Energy Mag summarised the report on 4 December.

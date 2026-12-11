@@ -7,6 +7,7 @@ coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-hírek, munka]
 date: 2026-12-11 04:00
+image: /articles/claude-us-midterms-politics-share/share-hu.jpg
 ---
 
 A 2026-os amerikai félidős választások idején többen használták a Claude-ot, mint bármelyik korábbi amerikai választáskor, közölte az Anthropic egy december 3-án közzétett jelentésben. A választás napján a Claude.ai amerikai beszélgetéseinek mintegy 10 százaléka érintette a politikát, és több mint 5 százalékuk kifejezetten a választásról vagy a szavazásról szólt.

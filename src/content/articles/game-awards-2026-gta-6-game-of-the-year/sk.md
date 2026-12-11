@@ -7,6 +7,7 @@ coverCredit: "Foto: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC B
 coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
 tags: [it-správy, hry, rockstar]
 date: 2026-12-11 07:49
+image: /articles/game-awards-2026-gta-6-game-of-the-year/share-sk.jpg
 ---
 
 Hrou roka na The Game Awards 2026 sa stala Grand Theft Auto VI. Odovzdávanie cien sa konalo vo štvrtok 10. decembra v divadle Peacock Theater v Los Angeles a moderoval ho Geoff Keighley. Otvorená kriminálna hra od Rockstar Games si z večera odniesla celkovo sedem cien, najviac zo všetkých titulov. Vyplýva to z úplného zoznamu víťazov, ktorý zverejnil Kotaku, a zo správ ABC News, Deadline a TheGamer.

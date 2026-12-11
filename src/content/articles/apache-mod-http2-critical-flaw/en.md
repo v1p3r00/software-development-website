@@ -7,6 +7,7 @@ coverCredit: "Photo: Fourhazzy / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-news, security, apache]
 date: 2026-12-11 07:32
+image: /articles/apache-mod-http2-critical-flaw/share.jpg
 ---
 
 The Apache Software Foundation released Apache HTTP Server 2.4.72 on Wednesday, 9 December, fixing a critical vulnerability in mod_http2, the module that handles HTTP/2 traffic. The flaw, CVE-2026-137827, lets a remote attacker corrupt heap memory and crash a server child process, which could lead to remote code execution. It affects versions 2.4.17 through 2.4.71, but only on servers that have HTTP/2 enabled and that perform reverse DNS lookups on client addresses.

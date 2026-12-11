@@ -7,6 +7,7 @@ coverCredit: "Fotó: Lukkojaska / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Rake_Lock_Picks.png"
 tags: [it-hírek, biztonság]
 date: 2026-12-11 07:44
+image: /articles/fbi-breach-100000-people-raskin/share-hu.jpg
 ---
 
 Egy szeptemberi, az FBI elleni kibertámadás legalább 100 ezer ember személyes adatait tette ki, állítja Jamie Raskin, az amerikai képviselőház igazságügyi bizottságának rangidős demokrata tagja. Raskin a Kash Patel FBI-igazgatónak címzett, december 9-i levelében és csütörtöki, december 10-i nyilatkozataiban azzal is megvádolta Patelt, hogy "eltussol" (cover up) egy novemberi, második incidenst, amelyet szerinte soha nem jelentettek hivatalosan a Kongresszusnak.

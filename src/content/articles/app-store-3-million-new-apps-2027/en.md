@@ -7,6 +7,7 @@ coverCredit: "Photo: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [it-news, programming, apple]
 date: 2026-12-11 07:20
+image: /articles/app-store-3-million-new-apps-2027/share.jpg
 ---
 
 Apple's App Store could receive nearly 3 million new apps and games in 2027, according to a forecast by the market intelligence firm Sensor Tower, reported by 9to5Mac on Wednesday, 9 December. Across both iOS and Google Play, Sensor Tower expects "more than 6.7 million apps" to launch next year, up 90% from 2026 and nearly six times the 1.1 million apps released in 2024.

@@ -7,6 +7,7 @@ coverCredit: "Fotó: Dulamas / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Gamescom_2025_12.jpg"
 tags: [it-hírek, játék]
 date: 2026-12-11 07:48
+image: /articles/game-awards-2026-biggest-reveals/share-hu.jpg
 ---
 
 A csütörtökön, december 10-én Los Angelesben tartott The Game Awards 2026 idén is legalább annyira szólt az előzetesekről, mint a díjakról. A díjátadások között, ahol a Grand Theft Auto VI lett az év játéka, Geoff Keighley műsorvezető több tucat világpremiert mutatott be. A legnagyobb bejelentések a CD Projekt Redtől, a 2K-tól, a Sonytól és a FromSoftware-től érkeztek az ABC News, a Shacknews és a Kotaku élő tudósításai szerint.

@@ -7,6 +7,7 @@ coverCredit: "Fotó: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-hírek, 3d-nyomtatás]
 date: 2026-12-11 07:04
+image: /articles/johns-hopkins-27-micron-printed-walls/share-hu.jpg
 ---
 
 A Johns Hopkins Egyetem kutatói olyan 3D nyomtatási eljárást fejlesztettek ki, amely egyetlen menetben visz fel teljes felületeket, ahelyett hogy vonalról vonalra építené fel őket. A vonalextrudáló 3D nyomtatásnak (line-extrusion 3D printing, LE3DP) nevezett technikával akár 27 mikrométer vékony falak is készíthetők, a felületi érdesség és hullámosság pedig akár 78 százalékkal csökken, írja a 3D Printing Industry. Az egyetem november 23-án jelentette be az eredményt, a tanulmány augusztusban jelent meg az Additive Manufacturing folyóiratban „Embedded line-extrusion 3D printing of thin-walled structures” címmel.

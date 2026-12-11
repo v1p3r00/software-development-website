@@ -7,6 +7,7 @@ coverCredit: "Photo: Svitlana Lozova / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg"
 tags: [it-news, 3d-printing]
 date: 2026-12-11 07:04
+image: /articles/johns-hopkins-27-micron-printed-walls/share.jpg
 ---
 
 Researchers at Johns Hopkins University have developed a 3D printing method that deposits entire surfaces in a single pass instead of building them up line by line. The technique, called line-extrusion 3D printing (LE3DP), can produce walls as thin as 27 micrometers and reduces surface roughness and waviness by up to 78 percent, according to 3D Printing Industry. The university announced the work on 23 November. The study was published in August in the journal Additive Manufacturing under the title "Embedded line-extrusion 3D printing of thin-walled structures."

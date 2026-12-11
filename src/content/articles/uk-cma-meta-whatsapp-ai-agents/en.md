@@ -7,6 +7,7 @@ coverCredit: "Photo: Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
 coverSource: "https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG"
 tags: [it-news, regulation, meta]
 date: 2026-12-11 07:36
+image: /articles/uk-cma-meta-whatsapp-ai-agents/share.jpg
 ---
 
 The UK's Competition and Markets Authority (CMA) opened an investigation on Wednesday, 9 December, into whether Meta has broken competition law by preventing people from using third-party AI agents through WhatsApp. The regulator also told Meta that it is minded to impose interim measures as a matter of urgency, which would force the company to let rival AI agents keep operating on WhatsApp while the case continues.

@@ -7,6 +7,7 @@ coverCredit: "Photo: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-news, business]
 date: 2026-12-11 20:00
+image: /articles/openai-revenue-north-star/share.jpg
 ---
 
 OpenAI has told its staff that revenue, not the number of weekly users, is now the company's main measure of success. President Greg Brockman set out the change in a memo to employees on Thursday, 3 December, which Bloomberg reported the next day. The shift comes as OpenAI prepares for a stock market listing planned for 2027.

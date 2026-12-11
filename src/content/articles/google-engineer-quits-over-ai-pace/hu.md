@@ -7,6 +7,7 @@ coverCredit: "Fotó: ChrisDag / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg"
 tags: [it-hírek, mesterséges intelligencia, google]
 date: 2026-12-11 07:45
+image: /articles/google-engineer-quits-over-ai-pace/share-hu.jpg
 ---
 
 Jeff Klingner, a Google 14 éve ott dolgozó vezető szoftvermérnöke december 10-én, csütörtökön nyilvánosan felmondott. Indoklása szerint a cég feladta azt az ígéretét, hogy nem fejleszt mesterséges intelligenciát fegyverekhez, és részt vesz egy olyan versenyben, amelynek célja az önmagát fejlesztő MI, és amely gyorsabb annál, amit kezelni lehet. Klingner főleg a Google Fordítón dolgozott. Indokait a whyileftgoogle.ai nevű saját weboldalán tette közzé, a távozásáról a TechCrunch még aznap beszámolt.

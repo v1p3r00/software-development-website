@@ -7,6 +7,7 @@ coverCredit: "Foto: devopstom / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Viglen_blade_servers.jpg"
 tags: [it-správy, hardvér, gigabyte]
 date: 2026-12-11 07:17
+image: /articles/gigabyte-vets-server-buyers/share-sk.jpg
 ---
 
 Gigabyte bude pred prijatím objednávok preverovať svojich zákazníkov a výrobu serverov schváli len tým, ktorí kontrolou prejdú. Podľa tchajwanskej tlačovej agentúry CNA, ktorú citoval portál Wccftech, to vo štvrtok 10. decembra vyhlásil predseda firmy Yeh Pei-cheng. Krok nasleduje po vyšetrovaní agentúry Bloomberg, ktorá v dátovom centre v Šanghaji našla serverový rack postavený firmou Gigabyte s čipmi Nvidia, na ktoré sa vzťahujú exportné obmedzenia.

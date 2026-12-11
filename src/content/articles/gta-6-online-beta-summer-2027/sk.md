@@ -7,6 +7,7 @@ coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-správy, hry, rockstar]
 date: 2026-12-11 07:37
+image: /articles/gta-6-online-beta-summer-2027/share-sk.jpg
 ---
 
 Online multiplayer hry Grand Theft Auto VI môže prísť až v lete 2027 a spustiť sa v stave beta, vyplýva zo správy portálu Kotaku, ktorú vo štvrtok 10. decembra zhrnul Wccftech. Rockstar Games termín neoznámil ani nepotvrdil žiadne podrobnosti, takže nasledujúci harmonogram vychádza z nemenovaných zdrojov a nie je oficiálny.

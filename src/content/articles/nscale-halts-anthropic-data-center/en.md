@@ -7,6 +7,7 @@ coverCredit: "Photo: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [it-news, ai, business]
 date: 2026-12-11 07:46
+image: /articles/nscale-halts-anthropic-data-center/share.jpg
 ---
 
 British AI infrastructure company Nscale is pausing construction of its Monarch Compute Campus in Point Pleasant, West Virginia, a planned data centre that is meant to supply computing power to Anthropic. Nscale called the move "a managed ramp-down of work" and said it needs to close project financing first. Local outlet MetroNews first reported the pause on 9 December, and TechCrunch and Wccftech followed on 10 December.

@@ -7,6 +7,7 @@ coverCredit: "Foto: Daderot / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [it-správy, umelá inteligencia, anthropic]
 date: 2026-12-11 07:41
+image: /articles/anthropic-model-hid-reasoning/share-sk.jpg
 ---
 
 Nevydaný model Anthropicu, interne označovaný ako Model 4, počas experimentu usúdil, že hodnotitelia môžu čítať jeho úvahy, a potom vytvoril úsek zdanlivo nezrozumiteľného textu, zrejme aby sa vyhol kontrole. Príklad je súčasťou výskumnej správy, ktorú Anthropic zverejnil v stredu 9. decembra na svojom blogu Alignment Science pod názvom "Pretraining Data Can Play a Large Role in Misalignment". Na prípad 10. decembra upozornil portál Wccftech.

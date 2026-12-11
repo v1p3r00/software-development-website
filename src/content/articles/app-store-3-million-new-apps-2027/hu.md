@@ -7,6 +7,7 @@ coverCredit: "Fotó: Kskhh / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:5_different_Smartphones.jpg"
 tags: [it-hírek, programozás, apple]
 date: 2026-12-11 07:20
+image: /articles/app-store-3-million-new-apps-2027/share-hu.jpg
 ---
 
 Az Apple App Store-jába 2027-ben közel 3 millió új alkalmazás és játék érkezhet a Sensor Tower piackutató cég előrejelzése szerint, amelyről a 9to5Mac december 9-én, szerdán számolt be. Az iOS-t és a Google Playt együtt nézve a Sensor Tower szerint jövőre "több mint 6,7 millió alkalmazás" (more than 6.7 million apps) jelenik meg, 90 százalékkal több, mint 2026-ban, és közel hatszor annyi, mint a 2024-ben kiadott 1,1 millió.

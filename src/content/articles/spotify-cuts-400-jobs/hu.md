@@ -7,6 +7,7 @@ coverCredit: "Fotó: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [it-hírek, üzlet, spotify]
 date: 2026-12-11 07:34
+image: /articles/spotify-cuts-400-jobs/share-hu.jpg
 ---
 
 A Spotify nagyjából 400 alkalmazottat, a létszám körülbelül 5 százalékát bocsátja el, közölte a cég két társ-vezérigazgatója, Alex Norström és Gustav Söderström december 9-én, szerdán a dolgozóknak küldött levelében, írta az Engadget. Egyes országokban további, "üzemi tanácsi egyeztetéstől függő" (subject to workers council consultation) változások "2027-ben nagyjából 250 munkakört" (around 250 roles in 2027) érinthetnek.

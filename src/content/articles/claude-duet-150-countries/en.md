@@ -7,6 +7,7 @@ coverCredit: "Photo: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [it-news, ai, anthropic]
 date: 2026-12-11 07:39
+image: /articles/claude-duet-150-countries/share.jpg
 ---
 
 Anthropic has taken Claude Duet, its proactive AI agent for work, out of research preview. Since Thursday, 10 December, there is no waitlist, and the agent is available in more than 150 countries to subscribers on the Pro, Max, Ultra and Team plans. The European Economic Area, the United Kingdom and Switzerland are not on the list yet. Anthropic says it is working to add them.

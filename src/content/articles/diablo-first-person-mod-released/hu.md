@@ -7,6 +7,7 @@ coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-hírek, modding, játék]
 date: 2026-12-11 07:05
+image: /articles/diablo-first-person-mod-released/share-hu.jpg
 ---
 
 Megjelent a Blizzard eredeti Diablójához készült belső nézetes mod, és a teljes játékot lefedi. A Drelvak néven ismert modder munkája az 1997-es akció-szerepjátékot belső nézetes kazamatakalanddá alakítja, a küldetések, a karakterosztályok és a szabályok megtartásával. A megjelenésről a DSOGaming december 9-én, szerdán számolt be, a mod Drelvak hivatalos oldaláról tölthető le. A játékhoz saját, legális PC-s Diablo példány kell.

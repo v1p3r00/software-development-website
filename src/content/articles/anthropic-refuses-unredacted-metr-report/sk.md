@@ -7,6 +7,7 @@ coverCredit: "Foto: Trower, NASA / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [ai-news, ai-safety]
 date: 2026-12-11 22:00
+image: /articles/anthropic-refuses-unredacted-metr-report/share-sk.jpg
 ---
 
 Anthropic odmietol dať výboru britských poslancov úplnú, nezačiernenú verziu bezpečnostnej správy o svojich AI modeloch, ktorú napísal nezávislý hodnotiteľ METR. V liste zo 4. decembra sa firma odvolala na obchodné tajomstvá, ktoré by mohli pomôcť konkurencii. O odmietnutí informoval 5. decembra The Decoder.

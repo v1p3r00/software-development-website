@@ -7,6 +7,7 @@ coverCredit: "Foto: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-správy, bezpečnosť]
 date: 2026-12-11 07:09
+image: /articles/emperador-ransomware-systemkiller/share-sk.jpg
 ---
 
 Ransomvérová skupina Emperador používa doteraz neznámy nástroj SystemKiller, ktorým pred zašifrovaním systémov obetí vypína bezpečnostný softvér. Vyplýva to z výskumu tímu Symantec Threat Hunter Team, o ktorom informoval portál BleepingComputer. Nástroj zneužíva KSLDriver.sys, legitímny ovládač jadra podpísaný Microsoftom, aby získal prístup na úrovni jadra a ukončil procesy produktov najmenej 30 bezpečnostných firiem vrátane Microsoftu, CrowdStrike, SentinelOne, Sophos, ESET, Kaspersky, McAfee, Trend Micro a Bitdefender.

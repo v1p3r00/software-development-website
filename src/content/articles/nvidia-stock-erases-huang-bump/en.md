@@ -7,6 +7,7 @@ coverCredit: "Photo: Ank Kumar / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar,_Infosys)_01.jpg"
 tags: [it-news, business, nvidia]
 date: 2026-12-11 07:38
+image: /articles/nvidia-stock-erases-huang-bump/share.jpg
 ---
 
 Nvidia's share price has fallen back to where it was before Jensen Huang returned as chief executive. The stock closed on Thursday, 10 December, at 125.57 dollars, down 5.5% on the day and only 4 cents above its level before the board reinstated Huang on 23 November, TechCrunch reported. The rally that followed his return, which at its peak added close to 1 trillion dollars to the company's market value, lasted less than three weeks.

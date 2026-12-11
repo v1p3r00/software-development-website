@@ -7,6 +7,7 @@ coverCredit: "Photo: Martijn Boer / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-news, hardware, amd]
 date: 2026-12-11 07:19
+image: /articles/fake-ryzen-9800x3d-amazon/share.jpg
 ---
 
 A buyer who ordered an AMD Ryzen 7 9800X3D from Amazon received a counterfeit processor built from a different chip package with a 9800X3D heat spreader glued on top, according to photos posted on Reddit by a friend of the buyer under the name u/ProfessionalCasual96. Wccftech reported the case on Thursday, 10 December.

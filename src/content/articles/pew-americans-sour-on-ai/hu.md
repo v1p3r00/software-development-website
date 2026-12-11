@@ -7,6 +7,7 @@ coverCredit: "Fotó: Trower, NASA / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg"
 tags: [it-hírek, mesterséges intelligencia]
 date: 2026-12-11 07:35
+image: /articles/pew-americans-sour-on-ai/share-hu.jpg
 ---
 
 Az amerikaiak az elmúlt évben jelentősen negatívabban kezdtek gondolkodni a mesterséges intelligenciáról, derül ki a Pew Research Center december 9-én, szerdán közzétett felméréséből. Azok aránya, akik szerint az MI túl gyorsan fejlődik, februárról októberre 63 százalékról 72 százalékra nőtt, és szinte minden vizsgált területen erősödtek a negatív várakozások, a legjobban a 30 év alatti felnőttek körében. Az eredményekről az Engadget még aznap beszámolt.

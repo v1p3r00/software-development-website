@@ -7,6 +7,7 @@ coverCredit: "Foto: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [it-správy, umelá inteligencia, biznis]
 date: 2026-12-11 07:46
+image: /articles/nscale-halts-anthropic-data-center/share-sk.jpg
 ---
 
 Britská firma Nscale, ktorá stavia infraštruktúru pre AI, pozastavuje výstavbu kampusu Monarch Compute Campus v meste Point Pleasant v Západnej Virgínii. Plánované dátové centrum má dodávať výpočtový výkon spoločnosti Anthropic. Nscale krok označila za "riadený útlm prác" (a managed ramp-down of work) a uviedla, že najprv musí uzavrieť financovanie projektu. O pozastavení ako prvý informoval 9. decembra miestny portál MetroNews, TechCrunch a Wccftech o ňom písali 10. decembra.

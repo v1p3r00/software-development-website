@@ -7,6 +7,7 @@ coverCredit: "Fotó: Solijon Solayev / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg"
 tags: [it-hírek, nyílt forráskód, programozás]
 date: 2026-12-11 07:10
+image: /articles/zed-splits-out-gpui/share-hu.jpg
 ---
 
 A Zed kódszerkesztőt fejlesztő Zed Industries kiemelte a GPUI-t, vagyis azt a Rust nyelvű felhasználóifelület-keretrendszert, amely a szerkesztő minden képpontját kirajzolja, a Zed kódbázisából, és önálló Git-tárolóba helyezte át. A változást Nathan Sobo társalapító jelentette be a Zed blogján december 9-én, szerdán. Ezzel együtt megjelent egy új GPUI-kiadás is a crates.io-n, már az új tárolóból közzétéve. A keretrendszer Apache 2.0 licenc alatt érhető el.

@@ -7,6 +7,7 @@ coverCredit: "Fotó: Martijn Boer / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Collection_of_historical_CPUs.jpg"
 tags: [it-hírek, hardver, amd]
 date: 2026-12-11 07:19
+image: /articles/fake-ryzen-9800x3d-amazon/share-hu.jpg
 ---
 
 Egy vásárló, aki AMD Ryzen 7 9800X3D processzort rendelt az Amazonról, hamisítványt kapott: egy másik chip tokozását, amelyre egy 9800X3D hőelosztó lapját ragasztották. A fotókat a vásárló egyik ismerőse tette közzé a Redditen u/ProfessionalCasual96 néven, az esetről a Wccftech december 10-én, csütörtökön számolt be.

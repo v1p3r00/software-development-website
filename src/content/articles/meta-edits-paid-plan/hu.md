@@ -7,6 +7,7 @@ coverCredit: "Fotó: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-hírek, videókészítés, meta]
 date: 2026-12-11 07:07
+image: /articles/meta-edits-paid-plan/share-hu.jpg
 ---
 
 A Meta fizetős előfizetést vezetett be rövidvideó-szerkesztő alkalmazásában, az Editsben, írta a TechCrunch december 10-én, csütörtökön. Az új Edits Plus csomag havi 4,99 dollárba kerül, 200 GB felhőtárhelyet és magasabb használati kereteket ad az alkalmazás mesterséges intelligenciás funkcióihoz. A Meta ezzel együtt elindítja az Edits Cloudot is, egy ingyenes, 10 GB-os tárhelyszintet minden felhasználónak. A hírt a Meta exkluzívan a TechCrunchcsal osztotta meg.

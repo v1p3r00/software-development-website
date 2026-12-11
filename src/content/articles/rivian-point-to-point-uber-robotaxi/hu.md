@@ -7,6 +7,7 @@ coverCredit: "Fotó: Grendelkhan / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_side_view.gk.jpg"
 tags: [it-hírek, kütyük, rivian]
 date: 2026-12-11 07:22
+image: /articles/rivian-point-to-point-uber-robotaxi/share-hu.jpg
 ---
 
 A Rivian tulajdonosai már jövő héttől kipróbálhatják a cég Point to Point nevű vezetéstámogató rendszerét. Az elektromosautó-gyártó a héten megtartott második éves AI és autonómia napján (AI and Autonomy Day) jelentette be a korai hozzáférési programot, és ugyanott mutatta be a D2-t, azt a robotaxit, amelyet az R2-es SUV-ra építve készít az Uber számára. A részletekről az Engadget december 9-én, szerdán számolt be.

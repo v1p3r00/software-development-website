@@ -7,6 +7,7 @@ coverCredit: "Foto: Joe Mabel / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:KEXP_studio_03_-_video_editing_room.jpg"
 tags: [it-správy, video, meta]
 date: 2026-12-11 07:07
+image: /articles/meta-edits-paid-plan/share-sk.jpg
 ---
 
 Meta pridala do svojej aplikácie na strih krátkych videí Edits platené predplatné, informoval vo štvrtok 10. decembra portál TechCrunch. Nový plán Edits Plus stojí 4,99 dolára mesačne a zahŕňa 200 GB cloudového úložiska a vyššie limity pre funkcie umelej inteligencie. Zároveň Meta spúšťa Edits Cloud, bezplatnú úroveň úložiska s 10 GB pre všetkých používateľov. Správu Meta poskytla exkluzívne TechCrunchu.

@@ -7,6 +7,7 @@ coverCredit: "Fotó: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-hírek, chipek]
 date: 2026-12-11 12:00
+image: /articles/nvidia-parts-reached-russia/share-hu.jpg
 ---
 
 Legalább 108 millió dollár értékű Nvidia-alkatrész jutott Oroszországba a nyugati szankciók ellenére, derül ki a finn közszolgálati médium, a Yle által támogatott vizsgálatból, amelyről a Tom's Hardware december 6-án számolt be. A chipek egy részét később orosz drónokban és manőverező robotrepülőgépekben találták meg, amelyek Ukrajnát támadták.

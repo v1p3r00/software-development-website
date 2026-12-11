@@ -7,6 +7,7 @@ coverCredit: "Foto: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-správy, bezpečnosť]
 date: 2026-12-11 07:16
+image: /articles/latitude-sh-breach-customer-servers/share-sk.jpg
 ---
 
 Latitude.sh, poskytovateľ dedikovaných fyzických serverov (bare metal), ktorý patrí austrálskej sieťovej spoločnosti Megaport, potvrdil bezpečnostný incident. Ten narušil jeho platformu a viedol k napadnutiu zákazníckych serverov. Megaport v oznámení pre Austrálsku burzu cenných papierov (ASX) uviedol, že po preverení logov z približne 13-tisíc z viac ako 16-tisíc zákazníckych serverov našiel 20 fyzických strojov, ku ktorým získal prístup niekto neoprávnený, a päť z nich bolo kompromitovaných. K obmedzeným zákazníckym údajom v internej databáze sa podľa firmy útočník „zrejme dostal" (appears to have been accessed).

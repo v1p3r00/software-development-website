@@ -7,6 +7,7 @@ coverCredit: "Fotó: Diliff / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
 tags: [it-hírek, üzlet, nvidia]
 date: 2026-12-11 07:43
+image: /articles/huang-plan-stop-chip-diversion/share-hu.jpg
 ---
 
 Jensen Huang, az Nvidia vezérigazgatója csütörtökön, december 10-én az amerikai képviselőház hírszerzési bizottsága előtt ismertette, hogyan akarja megakadályozni, hogy a cég AI-chipjei Kínába kerüljenek. A zárt ülésre készült nyitónyilatkozatában, amelyről a TechCrunch számolt be, Huang azt mondta, hogy az Nvidia "végponttól végpontig terjedő megfelelési üzleti modellre" (end-to-end compliance business model when delivering Nvidia AI infrastructure) áll át a felhőszolgáltatóknál: megtartja a hardver tulajdonjogát, és megköveteli, hogy az ügyfelek megnevezzék, ki használja azt.

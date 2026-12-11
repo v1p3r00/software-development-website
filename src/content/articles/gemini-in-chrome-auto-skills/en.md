@@ -7,6 +7,7 @@ coverCredit: "Photo: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-news, ai, google]
 date: 2026-12-11 07:30
+image: /articles/gemini-in-chrome-auto-skills/share.jpg
 ---
 
 Google has given Gemini in Chrome three new abilities around skills, the reusable instruction sets that teach the browser's AI assistant to handle a repeated task the same way each time. From Thursday, 10 December, Gemini can apply a saved skill on its own when it fits the page and the task, users can build a skill by chatting with Gemini, and skills can carry reference files alongside their instructions. The update is rolling out to Chrome on desktop in all regions and languages where Gemini in Chrome is available.

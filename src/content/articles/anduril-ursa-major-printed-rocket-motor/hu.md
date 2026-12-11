@@ -7,6 +7,7 @@ coverCredit: "Fotó: Scott Andrews, Canon / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:STS-125_Atlantis_Liftoff_02.jpg"
 tags: [it-hírek, 3d-nyomtatás, anduril]
 date: 2026-12-11 07:03
+image: /articles/anduril-ursa-major-printed-rocket-motor/share-hu.jpg
 ---
 
 Az amerikai Anduril Industries védelmi vállalat az Ursa Majort választotta második szilárd hajtóanyagú rakétamotor-beszállítójának, és több millió dolláros szerződést adott neki egy új, közepes méretű motor kifejlesztésére jövőbeli rakétarendszerekhez. A két cég december 3-án, csütörtökön jelentette be a megállapodást. A coloradói Ursa Major a Lynx nevű gyártási eljárásával tervezi és építi meg a motort, amely additív gyártást, egységesített alkatrészeket és szoftveresen támogatott munkafolyamatokat ötvöz. A szerződés pontos értékét és azt, hogy melyik rakétához készül a motor, egyik cég sem árulta el.

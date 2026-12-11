@@ -350,11 +350,13 @@ function ogFor(c: Catalog, base: string, lang: Lang) {
 /**
  * The link-preview picture of an article: a long-form article with a photo shares the photo
  * with the site's mark (photo-share.jpg next to cover.webp), one with its own share picture
- * shares that, and a news brief without one shares the news rubric's card.
+ * shares that (a news brief's: its photo and headline, from `newspaper.mjs briefs`), and a news
+ * brief without one shares the news rubric's card.
  */
 export function shareImageOf(c: Catalog, a: CatalogArticle, lang: Lang): { src: string; alt?: string } {
   const v = inLang(a, lang);
-  const own = v.image ?? a.versions.en?.image ?? a.versions.hu?.image ?? a.versions.sk?.image;
+  // a brief's share picture has the headline in its own language on it, so only that language uses it
+  const own = a.news ? v.image : (v.image ?? a.versions.en?.image ?? a.versions.hu?.image ?? a.versions.sk?.image);
   const cover = coverOf(a, lang);
   const photoShare = cover && /\/cover\.(webp|jpg)$/.test(cover.src) ? cover.src.replace(/cover\.\w+$/, 'photo-share.jpg') : undefined;
   if (photoShare && fs.existsSync(path.join(c.root, 'public', photoShare))) return { src: photoShare, alt: cover!.alt };

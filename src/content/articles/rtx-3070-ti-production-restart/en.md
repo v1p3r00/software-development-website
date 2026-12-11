@@ -7,6 +7,7 @@ coverCredit: "Photo: Joydeep / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG"
 tags: [it-news, hardware, nvidia]
 date: 2026-12-11 07:18
+image: /articles/rtx-3070-ti-production-restart/share.jpg
 ---
 
 NVIDIA is preparing to put the GeForce RTX 3070 Ti, a graphics card first launched in 2021, back on sale in China, according to a report from the Chinese site IT Home that cites the supply chain source ChannelGate. Wccftech, which relayed the report on Thursday, 10 December, says shipments are expected in late December 2026 or early January 2027 and that NVIDIA has been in talks with its board partners about the relaunch.

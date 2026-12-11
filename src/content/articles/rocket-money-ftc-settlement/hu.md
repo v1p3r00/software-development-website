@@ -7,6 +7,7 @@ coverCredit: "Fotó: Blogtrepreneur / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg"
 tags: [it-hírek, szabályozás, ftc]
 date: 2026-12-11 07:23
+image: /articles/rocket-money-ftc-settlement/share-hu.jpg
 ---
 
 A Rocket Money, az a pénzügyi alkalmazás, amely azt ígéri, hogy megkeresi és lemondja az elfelejtett előfizetéseket, 27,5 millió dollárt fizet, hogy lezárja az amerikai Szövetségi Kereskedelmi Bizottság (FTC) és öt állam eljárását, írta december 10-én, csütörtökön a TechCrunch. A hatóságok szerint a cég félrevezette a felhasználókat a megtakarításokról, és a saját előfizetését nehezen lehetett lemondani. Az FTC-hez Florida, Maryland, Észak-Karolina, Pennsylvania és Utah csatlakozott. A javasolt egyezséget még a bíróságnak jóvá kell hagynia.

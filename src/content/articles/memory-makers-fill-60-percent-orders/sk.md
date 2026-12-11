@@ -7,6 +7,7 @@ coverCredit: "Foto: I would appreciate being notified if you use my work outside
 coverSource: "https://commons.wikimedia.org/wiki/File:RAM_(1).jpg"
 tags: [it-správy, hardvér]
 date: 2026-12-11 07:26
+image: /articles/memory-makers-fill-60-percent-orders/share-sk.jpg
 ---
 
 Výrobcovia pamätí plnia len približne 60 percent prijatých objednávok, hoci dopyt po časti spotrebnej elektroniky na konci roka 2026 slabne. Uvádza to správa taiwanského odborného portálu DIGITIMES, o ktorej vo štvrtok 10. decembra písal Wccftech. Ten z nej vyvodzuje, že prudký pokles cien RAM v roku 2027 je nepravdepodobný, aj keď SSD disky môžu zlacnieť.

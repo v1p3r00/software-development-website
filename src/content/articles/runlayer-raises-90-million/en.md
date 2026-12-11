@@ -7,6 +7,7 @@ coverCredit: "Photo: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-news, business, ai]
 date: 2026-12-11 07:12
+image: /articles/runlayer-raises-90-million/share.jpg
 ---
 
 Runlayer, a New York startup that secures and governs AI agents inside companies, has raised a 90 million dollar Series B round led by Iconiq at a valuation of 850 million dollars, TechCrunch reported on Thursday, 10 December. Microsoft chief executive Satya Nadella, Microsoft AI chief Mustafa Suleyman and former LinkedIn chief executive Jeff Weiner joined as angel investors.

@@ -7,6 +7,7 @@ coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [ai-news, work]
 date: 2026-12-11 04:00
+image: /articles/claude-us-midterms-politics-share/share.jpg
 ---
 
 More people used Claude during the 2026 US midterm elections than during any previous US election, Anthropic said in a report published on 3 December. On Election Day, about 10% of US conversations on Claude.ai touched on politics, and more than 5% were specifically about elections or voting.

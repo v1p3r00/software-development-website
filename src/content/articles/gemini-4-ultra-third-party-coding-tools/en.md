@@ -7,6 +7,7 @@ coverCredit: "Photo: Markus Spiske markusspiske / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [it-news, programming, google]
 date: 2026-12-11 07:21
+image: /articles/gemini-4-ultra-third-party-coding-tools/share.jpg
 ---
 
 Google has started a pilot that lets Google AI Ultra subscribers use the Gemini 4 models included in their personal plan inside selected third-party coding tools and agents, instead of paying separately for API access. The programme was announced on Wednesday, 9 December, in a Google blog post by Seth Odoom and Evan Otero of Google DeepMind, and runs until 9 January 2027. 9to5Google described it as an initial 30-day pilot.

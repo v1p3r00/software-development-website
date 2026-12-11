@@ -7,6 +7,7 @@ coverCredit: "Foto: Blogtrepreneur / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg"
 tags: [it-správy, regulácia, ftc]
 date: 2026-12-11 07:23
+image: /articles/rocket-money-ftc-settlement/share-sk.jpg
 ---
 
 Rocket Money, aplikácia na osobné financie, ktorá sľubuje nájsť a zrušiť zabudnuté predplatné, zaplatí 27,5 milióna dolárov, aby urovnala obvinenia americkej Federálnej obchodnej komisie (FTC) a piatich štátov, informoval vo štvrtok 10. decembra TechCrunch. Podľa úradov firma zavádzala používateľov o úsporách a jej vlastné predplatné sa dalo zrušiť len ťažko. K FTC sa pridali Florida, Maryland, Severná Karolína, Pensylvánia a Utah. Navrhované urovnanie ešte musí schváliť súd.

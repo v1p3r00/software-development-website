@@ -7,6 +7,7 @@ coverCredit: "Fotó: Solutionservice21 / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Laptop_open_servicing.jpg"
 tags: [it-hírek, mesterséges intelligencia, google]
 date: 2026-12-11 07:30
+image: /articles/gemini-in-chrome-auto-skills/share-hu.jpg
 ---
 
 A Google három új képességet adott a Chrome-ba épített Gemininek a skillek, vagyis azoknak az újrahasználható utasításcsomagoknak a terén, amelyekkel a böngésző MI-asszisztense egy ismétlődő feladatot minden alkalommal ugyanúgy végez el. December 10-től, csütörtöktől a Gemini magától is alkalmazhat egy mentett skillt, ha az illik az oldalhoz és a feladathoz, skillt beszélgetésben is létrehozhatsz, és a skillekhez referenciafájlokat is csatolhatsz. A frissítés az asztali Chrome-ban érkezik minden olyan régióban és nyelven, ahol a Gemini in Chrome elérhető.

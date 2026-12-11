@@ -7,6 +7,7 @@ coverCredit: "Photo: VeronicaTherese / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
 tags: [it-news, business, spotify]
 date: 2026-12-11 07:34
+image: /articles/spotify-cuts-400-jobs/share.jpg
 ---
 
 Spotify is laying off about 400 employees, roughly 5% of its workforce, co-chief executives Alex Norström and Gustav Söderström told staff in a memo on Wednesday, 9 December, Engadget reported. Proposed changes in some countries, which are "subject to workers council consultation," could affect "around 250 roles in 2027" on top of that.

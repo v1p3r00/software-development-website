@@ -7,6 +7,7 @@ coverCredit: "Fotó: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [it-hírek, mesterséges intelligencia, anthropic]
 date: 2026-12-11 07:39
+image: /articles/claude-duet-150-countries/share-hu.jpg
 ---
 
 Az Anthropic kivezette a kutatási előzetesből a Claude Duetet, a munkához szánt, önállóan kezdeményező MI-ügynökét. December 10. óta nincs várólista, az ügynök több mint 150 országban elérhető a Pro, Max, Ultra és Team csomagok előfizetőinek. Az Európai Gazdasági Térség, az Egyesült Királyság és Svájc egyelőre nincs a listán, az Anthropic szerint dolgoznak a bevonásukon. Magyarország tehát egyelőre kimarad.

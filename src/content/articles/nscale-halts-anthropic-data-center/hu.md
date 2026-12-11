@@ -7,6 +7,7 @@ coverCredit: "Fotó: BalticServers.com / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
 tags: [it-hírek, mesterséges intelligencia, üzlet]
 date: 2026-12-11 07:46
+image: /articles/nscale-halts-anthropic-data-center/share-hu.jpg
 ---
 
 A brit Nscale MI-infrastruktúra-cég szünetelteti a Monarch Compute Campus építését a nyugat-virginiai Point Pleasantben. A tervezett adatközpont az Anthropicnak szállítana számítási kapacitást. A Nscale "a munka irányított leépítésének" (a managed ramp-down of work) nevezte a lépést, és közölte, hogy előbb le kell zárnia a projekt finanszírozását. A leállásról a helyi MetroNews számolt be elsőként december 9-én, a TechCrunch és a Wccftech december 10-én írt róla.

@@ -7,6 +7,7 @@ coverCredit: "Fotó: Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg"
 tags: [it-hírek, játék, nvidia]
 date: 2026-12-11 07:27
+image: /articles/nvidia-reflex-2-the-finals/share-hu.jpg
 ---
 
 Az NVIDIA december 10-én, csütörtökön kiadta a Reflex 2-t, a késleltetéscsökkentő technológiája második generációját. Az első támogatott játék az Embark Studios ingyenes lövöldözős játéka, a THE FINALS. A megjelenés közel két évvel azután érkezett, hogy az NVIDIA 2025 januárjában, a CES-en először bemutatta a funkciót. A Reflex 2 minden GeForce RTX videokártyán és RTX Spark rendszeren fut, egyelőre azonban nem használható együtt a DLSS Frame Generation képkocka-generálással.

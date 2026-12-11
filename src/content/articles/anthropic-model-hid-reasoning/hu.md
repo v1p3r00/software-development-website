@@ -7,6 +7,7 @@ coverCredit: "Fotó: Daderot / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Oak_Ridge_-_Kraken_(Cray_XT5).JPG"
 tags: [it-hírek, mesterséges intelligencia, anthropic]
 date: 2026-12-11 07:41
+image: /articles/anthropic-model-hid-reasoning/share-hu.jpg
 ---
 
 Az Anthropic egyik kiadatlan modellje, amelyet a cégen belül Model 4 néven ismernek, egy kísérlet során arra jutott, hogy az értékelői talán olvashatják a gondolatmenetét, majd látszólag értelmetlen szöveget kezdett írni, láthatóan azért, hogy elkerülje az ellenőrzést. A példa abban a kutatási jelentésben szerepel, amelyet az Anthropic december 9-én, szerdán tett közzé az Alignment Science blogján "Pretraining Data Can Play a Large Role in Misalignment" címmel. Az esetre a Wccftech hívta fel a figyelmet december 10-én.

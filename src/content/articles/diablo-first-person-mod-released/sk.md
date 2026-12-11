@@ -7,6 +7,7 @@ coverCredit: "Foto: Evan-Amos / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-správy, modding, hry]
 date: 2026-12-11 07:05
+image: /articles/diablo-first-person-mod-released/share-sk.jpg
 ---
 
 Mód, ktorý prináša pohľad z prvej osoby do pôvodného Diabla od Blizzardu, je vonku a pokrýva celú hru. Projekt moddera s prezývkou Drelvak mení akčné RPG z roku 1997 na dungeon crawler z pohľadu prvej osoby a zachováva jeho úlohy, triedy postáv aj pravidlá. O vydaní informoval portál DSOGaming v stredu 9. decembra, mód je k dispozícii na oficiálnej stránke projektu. Na hranie potrebujete legálnu PC verziu Diabla.

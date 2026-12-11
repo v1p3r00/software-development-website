@@ -7,6 +7,7 @@ coverCredit: "Fotó: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [it-hírek, üzlet, mesterséges intelligencia]
 date: 2026-12-11 07:11
+image: /articles/rogo-raises-at-3-75-billion/share-hu.jpg
 ---
 
 A befektetési bankoknak és más pénzügyi cégeknek mesterséges intelligenciára épülő elemzőszoftvert áruló Rogo 400 millió dolláros E körös befektetést zárt 3,75 milliárd dolláros értékeléssel, jelentette be a cég december 10-én, csütörtökön. A kört a Bessemer Venture Partners és a General Catalyst közösen vezette, írta a TechCrunch.

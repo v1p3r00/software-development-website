@@ -7,6 +7,7 @@ coverCredit: "Photo: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-news, security]
 date: 2026-12-11 07:09
+image: /articles/emperador-ransomware-systemkiller/share.jpg
 ---
 
 The Emperador ransomware group is using a previously unknown tool called SystemKiller to switch off security software before encrypting victims' systems, according to research from Symantec's Threat Hunter Team reported by BleepingComputer. The tool abuses KSLDriver.sys, a legitimate kernel driver signed by Microsoft, to gain kernel-level access and terminate processes belonging to products from at least 30 security vendors, including Microsoft, CrowdStrike, SentinelOne, Sophos, ESET, Kaspersky, McAfee, Trend Micro and Bitdefender.

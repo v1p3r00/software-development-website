@@ -7,6 +7,7 @@ coverCredit: "Foto: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-správy, biznis, umelá inteligencia]
 date: 2026-12-11 07:12
+image: /articles/runlayer-raises-90-million/share-sk.jpg
 ---
 
 Newyorský startup Runlayer, ktorý vo firmách zabezpečuje a riadi AI agentov, získal 90 miliónov dolárov v investičnom kole série B pod vedením fondu Iconiq pri ocenení 850 miliónov dolárov, informoval vo štvrtok 10. decembra TechCrunch. Ako anjelskí investori sa pridali generálny riaditeľ Microsoftu Satya Nadella, šéf divízie Microsoft AI Mustafa Suleyman a bývalý šéf LinkedInu Jeff Weiner.

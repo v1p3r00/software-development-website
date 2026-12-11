@@ -7,6 +7,7 @@ coverCredit: "Fotó: Markus Spiske markusspiske / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [it-hírek, programozás, google]
 date: 2026-12-11 07:21
+image: /articles/gemini-4-ultra-third-party-coding-tools/share-hu.jpg
 ---
 
 A Google kísérleti programot indított, amelyben a Google AI Ultra előfizetők a személyes csomagjukban foglalt Gemini 4 modelleket kiválasztott külső kódolóeszközökben és ügynökökben is használhatják, külön API-díj fizetése nélkül. A programot december 9-én, szerdán jelentette be Seth Odoom és Evan Otero, a Google DeepMind munkatársai a Google blogján, és 2027. január 9-ig tart. A 9to5Google kezdeti, 30 napos kísérletként írt róla.

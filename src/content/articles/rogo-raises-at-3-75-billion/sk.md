@@ -7,6 +7,7 @@ coverCredit: "Foto: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [it-správy, biznis, umelá inteligencia]
 date: 2026-12-11 07:11
+image: /articles/rogo-raises-at-3-75-billion/share-sk.jpg
 ---
 
 Startup Rogo, ktorý predáva investičným bankám a ďalším finančným firmám softvér na finančné analýzy postavený na umelej inteligencii, získal 400 miliónov dolárov v kole série E pri ocenení 3,75 miliardy dolárov. Firma to oznámila vo štvrtok 10. decembra. Kolo spoločne viedli fondy Bessemer Venture Partners a General Catalyst, informoval TechCrunch.

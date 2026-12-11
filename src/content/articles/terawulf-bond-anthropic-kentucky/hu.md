@@ -7,6 +7,7 @@ coverCredit: "Fotó: Christopher Bowns / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg"
 tags: [ai-hírek, adatközpontok]
 date: 2026-12-11 06:00
+image: /articles/terawulf-bond-anthropic-kentucky/share-hu.jpg
 ---
 
 A TeraWulf, egy bitcoinbányászatból indult amerikai cég, amely ma már AI-adatközpontokat épít, nagyjából 5 milliárd dollárt akar gyűjteni magas hozamú kötvényekkel egy Kentucky állambeli adatközpont-kampusz finanszírozására, amelyet az Anthropic bérel. A Financial Times december 3-án, csütörtökön számolt be a tervről, és azt írta, hogy a kibocsátás napokon belül indulhat. A The Energy Mag december 4-én foglalta össze a beszámolót.

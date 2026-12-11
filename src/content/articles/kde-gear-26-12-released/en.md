@@ -7,6 +7,7 @@ coverCredit: "Photo: User:Kowalski7cc / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Stickers_and_pins_related_to_Linux_and_Free_software_-_Linux_Day_2022_in_Milano.jpg"
 tags: [it-news, linux, kde]
 date: 2026-12-11 07:06
+image: /articles/kde-gear-26-12-released/share.jpg
 ---
 
 The KDE community released KDE Gear 26.12 on Thursday, 10 December, the December update of its collection of applications for Linux and other platforms. The bundle, which KDE calls its "Winter Gifts" edition, arrives shortly after the Plasma 6.8 desktop and touches most of the major KDE apps, from the Dolphin file manager and the Kate editor to the Okular document viewer, the Calligra office suite and the Kdenlive video editor.

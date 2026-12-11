@@ -7,6 +7,7 @@ coverCredit: "Photo: I would appreciate being notified if you use my work outsid
 coverSource: "https://commons.wikimedia.org/wiki/File:RAM_(1).jpg"
 tags: [it-news, hardware]
 date: 2026-12-11 07:26
+image: /articles/memory-makers-fill-60-percent-orders/share.jpg
 ---
 
 Memory manufacturers are fulfilling only around 60 percent of the orders they receive, even as demand for some consumer electronics weakens at the end of 2026, according to a report by the Taiwanese trade publication DIGITIMES. Wccftech, which covered the report on Thursday, 10 December, concludes that a sharp fall in RAM prices is unlikely in 2027, even if SSDs get cheaper.

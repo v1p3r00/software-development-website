@@ -7,6 +7,7 @@ coverCredit: "Fotó: I would appreciate being notified if you use my work outsid
 coverSource: "https://commons.wikimedia.org/wiki/File:RAM_(1).jpg"
 tags: [it-hírek, hardver]
 date: 2026-12-11 07:26
+image: /articles/memory-makers-fill-60-percent-orders/share-hu.jpg
 ---
 
 A memóriagyártók a beérkező rendeléseknek csak körülbelül 60 százalékát teljesítik, pedig 2026 végére egyes szórakoztatóelektronikai termékek iránt gyengült a kereslet. Ezt a tajvani DIGITIMES szakportál jelentése állítja, amelyről a Wccftech december 10-én, csütörtökön írt. A Wccftech következtetése az, hogy 2027-ben nem valószínű a RAM-árak meredek zuhanása, még akkor sem, ha az SSD-k olcsóbbak lesznek.

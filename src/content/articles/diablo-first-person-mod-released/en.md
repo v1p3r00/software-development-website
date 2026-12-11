@@ -7,6 +7,7 @@ coverCredit: "Photo: Evan-Amos / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
 tags: [it-news, modding, gaming]
 date: 2026-12-11 07:05
+image: /articles/diablo-first-person-mod-released/share.jpg
 ---
 
 The first-person mod for Blizzard's original Diablo has been released, and it covers the whole game. The mod, made by a modder known as Drelvak, turns the 1997 action RPG into a first-person dungeon crawler while keeping its quests, classes and rules. DSOGaming reported the release on Wednesday, 9 December, and the mod is available from Drelvak's official site. You need to own a legitimate PC copy of Diablo to play it.

@@ -7,6 +7,7 @@ coverCredit: "Photo: Scott Andrews, Canon / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:STS-125_Atlantis_Liftoff_02.jpg"
 tags: [it-news, 3d-printing, anduril]
 date: 2026-12-11 07:03
+image: /articles/anduril-ursa-major-printed-rocket-motor/share.jpg
 ---
 
 Defense company Anduril Industries has chosen Ursa Major as a second-source supplier of solid rocket motors and awarded it a multimillion dollar contract to develop a new mid-sized motor for future missile systems. The two companies announced the deal on Thursday, 3 December. Ursa Major, based in Colorado, will design and build the motor with Lynx, its production process that combines additive manufacturing, common components and software-driven workflows. Neither company disclosed the exact value of the contract or which missile the motor is for.

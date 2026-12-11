@@ -7,6 +7,7 @@ coverCredit: "Foto: Fourhazzy / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-správy, bezpečnosť, apache]
 date: 2026-12-11 07:32
+image: /articles/apache-mod-http2-critical-flaw/share-sk.jpg
 ---
 
 Apache Software Foundation v stredu 9. decembra vydala Apache HTTP Server 2.4.72, ktorý opravuje kritickú zraniteľnosť v module mod_http2, ktorý spracúva prevádzku HTTP/2. Chyba CVE-2026-137827 umožňuje vzdialenému útočníkovi poškodiť pamäť haldy a zhodiť podriadený proces servera, čo môže viesť až k vzdialenému spusteniu kódu. Týka sa verzií 2.4.17 až 2.4.71, ale iba na serveroch so zapnutým HTTP/2, ktoré pri klientskych adresách robia reverzné DNS vyhľadávanie.

@@ -7,6 +7,7 @@ coverCredit: "Photo: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [ai-news, encryption]
 date: 2026-12-11 08:00
+image: /articles/openai-denies-p-bqp-rumour/share.jpg
 ---
 
 OpenAI researchers have denied a claim by the investor Martin Shkreli that the company proved P=BQP, a result in complexity theory that would have major consequences for modern encryption. The Decoder reported the exchange on 5 December, in a week when fears about AI and cryptography were already weighing on the crypto market.

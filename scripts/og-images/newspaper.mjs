@@ -9,6 +9,10 @@
 //   pages     public/og.png, public/og/{front,services,news}.{en,hu,sk}.png
 //   more      public/og/industry-<slug>, industries, website-check and jobs .{en,hu,sk}.png
 //   icons     public/apple-touch-icon.png, public/icon-512.png
+//   briefs <slug>…  a news brief's own share picture (its cover photo, desk and headline):
+//             public/articles/<slug>/share.jpg, share-hu.jpg, share-sk.jpg, and sets `image:`
+//             in that language's .md, so every brief shared on Facebook gets its own thumbnail.
+//             With --langs hu (comma list) only those languages.
 //   --facebook <dir>  also the Facebook page's profile picture and cover photo
 //
 // Run with `node --experimental-strip-types` (Node 22.6+) for `more`, which reads src/data/*.ts.
@@ -25,8 +29,13 @@ const PUB = path.join(ROOT, 'public');
 const args = process.argv.slice(2);
 const fbAt = args.indexOf('--facebook');
 const fbDir = fbAt >= 0 ? args[fbAt + 1] : null;
-const what = new Set(args.filter((a, i) => !a.startsWith('--') && (fbAt < 0 || i !== fbAt + 1)));
-const want = (k) => what.size === 0 || what.has('all') || what.has(k);
+const langsAt = args.indexOf('--langs');
+const onlyLangs = langsAt >= 0 ? args[langsAt + 1].split(',') : null;
+const KEYWORDS = new Set(['articles', 'pages', 'more', 'icons', 'all', 'briefs']);
+const positional = args.filter((a, i) => !a.startsWith('--') && (fbAt < 0 || i !== fbAt + 1) && (langsAt < 0 || i !== langsAt + 1));
+const what = new Set(positional.filter((a) => KEYWORDS.has(a)));
+const briefSlugs = positional.filter((a) => !KEYWORDS.has(a));
+const want = (k) => (what.size === 0 && !briefSlugs.length) || what.has('all') || what.has(k);
 
 /* ---------- brand ---------- */
 
@@ -130,6 +139,28 @@ function articleCard({ title, lang, rubric, date }) {
       <h1 class="serif fit" data-max="76" data-min="44" style="font-weight:640;line-height:1.06;letter-spacing:-0.012em;max-width:1040px">${esc(title)}</h1>
     </div>
     ${byline(lang, esc(fmtDate(date, lang)))}
+  </div>`;
+}
+
+/**
+ * A news brief's share picture: the cover photo on the right, the desk, the headline and the
+ * date on the left. The headline makes each one unique even when briefs share a library photo.
+ */
+function briefCard({ title, lang, desk, date, photo }) {
+  return `<div style="position:relative;width:1200px;height:630px;overflow:hidden;background:${C.paper}">
+    <div style="position:absolute;left:0;top:0;width:1200px;height:10px;background:${C.blue}"></div>
+    <div style="position:absolute;right:0;top:10px;width:500px;height:620px;overflow:hidden;background:${C.grey}">
+      <img src="${photo}" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%">
+    </div>
+    <div style="position:absolute;left:56px;top:46px;display:flex;align-items:center;gap:14px">${mark(44)}${wordmark(27)}</div>
+    <div style="position:absolute;left:56px;top:112px;width:588px;height:3px;background:${C.ink}"></div>
+    <div style="position:absolute;left:56px;top:140px;width:588px;bottom:104px;display:flex;flex-direction:column;justify-content:center;overflow:hidden">
+      <div class="kicker" style="font-size:17px;margin-bottom:16px">${esc(desk)}</div>
+      <h1 class="serif fit" data-max="54" data-min="32" style="font-weight:640;line-height:1.08;letter-spacing:-0.01em">${esc(title)}</h1>
+    </div>
+    <div style="position:absolute;left:56px;width:588px;bottom:40px;border-top:1px solid ${C.line};padding-top:18px;display:flex;justify-content:space-between;font-size:17px;color:${C.dim}">
+      <span>${esc(fmtDate(date, lang))}</span><span style="font-weight:600;color:${C.ink}">softwaredevelopment.hu</span>
+    </div>
   </div>`;
 }
 
@@ -237,10 +268,73 @@ function articleJobs() {
       const file = path.join(dir, slug, `${lang}.md`);
       if (!fs.existsSync(file)) continue;
       const fm = frontmatter(file);
-      // only articles that already have a share picture of their own; news briefs use og/news
+      // only articles that already have a share picture of their own; other news briefs use og/news
       if (!fm.image || !fm.image.startsWith(`/articles/${slug}/`)) continue;
+      if (isBrief(fm)) {
+        const job = briefJob(slug, lang, fm);
+        if (job) jobs.push(job);
+        continue;
+      }
       const out = path.join(PUB, 'articles', slug, lang === 'en' ? 'share.jpg' : `share-${lang}.jpg`);
       jobs.push({ out, html: articleCard({ title: fm.title, lang, rubric: TOPIC_OF[slug] ?? 'ai', date: fm.date }), w: 1200, h: 630, type: 'jpeg' });
+    }
+  }
+  return jobs;
+}
+
+/* ---------- news briefs ---------- */
+
+const DESK_LABEL = {
+  news: COPY.rubric.news,
+  ai: { en: 'AI news', hu: 'AI-hírek', sk: 'AI správy' },
+  gaming: { en: 'Gaming', hu: 'Gaming', sk: 'Gaming' },
+  hardware: { en: 'Hardware', hu: 'Hardver', sk: 'Hardvér' },
+  maker: { en: '3D printing', hu: '3D nyomtatás', sk: '3D tlač' },
+  security: { en: 'Security', hu: 'Biztonság', sk: 'Bezpečnosť' },
+  linux: { en: 'Linux', hu: 'Linux', sk: 'Linux' },
+  creative: { en: 'Creative', hu: 'Kreatív', sk: 'Kreatívne' },
+};
+// the same tags as DESK_OF_TAG in src/data/news.ts: the first English tag that names a desk wins
+const DESK_OF_TAG = { gaming: 'gaming', modding: 'gaming', hardware: 'hardware', gadgets: 'hardware', maker: 'maker', '3d-printing': 'maker', security: 'security', 'reverse-engineering': 'security', linux: 'linux', 'open-source': 'linux', 'creative-tools': 'creative', 'video-production': 'creative', '3d-graphics': 'creative' };
+const NEWS_TAGS = new Set(['ai-news', 'it-news', 'ai-hírek', 'it-hírek', 'ai-správy', 'it-správy', 'news', 'hírek', 'správy']);
+const tagsOf = (fm) => (fm.tags ?? '').replace(/^\[|\]$/g, '').split(',').map((t) => t.trim().replace(/^(['"])(.*)\1$/, '$2').toLowerCase()).filter(Boolean);
+const isBrief = (fm) => tagsOf(fm).some((t) => NEWS_TAGS.has(t));
+function deskOfBrief(slug) {
+  const en = path.join(ROOT, 'src/content/articles', slug, 'en.md');
+  const tags = fs.existsSync(en) ? tagsOf(frontmatter(en)) : [];
+  if (tags.includes('ai-news')) return 'ai';
+  for (const t of tags) if (DESK_OF_TAG[t]) return DESK_OF_TAG[t];
+  return 'news';
+}
+const shareName = (lang) => (lang === 'en' ? 'share.jpg' : `share-${lang}.jpg`);
+
+function briefJob(slug, lang, fm) {
+  const cover = fm.cover && fm.cover.startsWith('/') ? path.join(PUB, fm.cover) : null;
+  const photo = cover && fs.existsSync(cover) ? pathToFileURL(cover).href : null;
+  if (!photo) return null;
+  return { out: path.join(PUB, 'articles', slug, shareName(lang)), html: briefCard({ title: fm.title, lang, desk: DESK_LABEL[deskOfBrief(slug)][lang], date: fm.date, photo }), w: 1200, h: 630, type: 'jpeg', quality: 72 };
+}
+
+/** share pictures for the named briefs, and `image:` in their front matter */
+function briefJobs(slugs) {
+  const jobs = [];
+  for (const slug of slugs) {
+    for (const lang of onlyLangs ?? LANGS) {
+      const file = path.join(ROOT, 'src/content/articles', slug, `${lang}.md`);
+      if (!fs.existsSync(file)) continue;
+      const fm = frontmatter(file);
+      if (!isBrief(fm)) { console.warn('skip (not a news brief)', slug, lang); continue; }
+      const job = briefJob(slug, lang, fm);
+      if (!job) { console.warn('skip (no cover photo yet: run cover.py auto first)', slug, lang); continue; }
+      const want = `/articles/${slug}/${shareName(lang)}`;
+      if (fm.image !== want) {
+        const raw = fs.readFileSync(file, 'utf8');
+        const end = raw.indexOf('\n---', 4);
+        let head = raw.slice(0, end).replace(/\nimage:.*$/m, '');
+        head += `\nimage: ${want}`;
+        fs.writeFileSync(file, head + raw.slice(end));
+      }
+      jobs.push(job);
     }
   }
   return jobs;
@@ -293,6 +387,7 @@ async function moreJobs() {
 
 const jobs = [];
 if (want('articles')) jobs.push(...articleJobs());
+if (briefSlugs.length) jobs.push(...briefJobs(briefSlugs));
 if (want('pages')) {
   jobs.push({ out: path.join(PUB, 'og.png'), html: frontCard('en'), w: 1200, h: 630 });
   for (const lang of LANGS) {
@@ -335,7 +430,7 @@ for (const job of jobs) {
     }
   });
   fs.mkdirSync(path.dirname(job.out), { recursive: true });
-  await page.screenshot({ path: job.out, type: job.type ?? 'png', quality: job.type === 'jpeg' ? 88 : undefined, clip: { x: 0, y: 0, width: job.w, height: job.h } });
+  await page.screenshot({ path: job.out, type: job.type ?? 'png', quality: job.type === 'jpeg' ? (job.quality ?? 88) : undefined, clip: { x: 0, y: 0, width: job.w, height: job.h } });
   console.log('ok', path.relative(ROOT, job.out));
 }
 fs.rmSync(tmp, { force: true });

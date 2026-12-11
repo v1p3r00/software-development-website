@@ -7,6 +7,7 @@ coverCredit: "Fotó: Jemimus / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Server_cabling_-_IMG_3460.jpg"
 tags: [it-hírek, mesterséges intelligencia, openai]
 date: 2026-12-11 07:33
+image: /articles/chatgpt-codex-outage-december/share-hu.jpg
 ---
 
 Az OpenAI ChatGPT webes felületén és a Codex Weben december 10-én, csütörtökön nagyjából egy órán át megnövekedett hibaarány volt tapasztalható. Az OpenAI állapotoldala szerint a felhasználóknak nem töltődtek be a ChatGPT-beszélgetések és a Dots, a ChatGPT Work beállítása hibára futott, és több más webes funkció is akadozott. Az OpenAI azonosította az okot, javítást telepített, és nagyjából 67 perccel az első bejelentés után lezártnak nyilvánította az incidenst. A BleepingComputer még a javítás bevezetése közben beszámolt a kiesésről.

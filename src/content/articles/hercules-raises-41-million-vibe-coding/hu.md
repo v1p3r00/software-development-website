@@ -7,6 +7,7 @@ coverCredit: "Fotó: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:IBM_Model_M_Spanish_layout_Keyboard.jpg"
 tags: [it-hírek, programozás, mesterséges intelligencia]
 date: 2026-12-11 07:13
+image: /articles/hercules-raises-41-million-vibe-coding/share-hu.jpg
 ---
 
 A Hercules, egy San Franciscó-i startup, amellyel a cégek úgy építhetnek saját szoftvert, hogy elmondják egy mesterséges intelligenciának, mire van szükségük, 41 millió dolláros A körös befektetést zárt a General Catalyst vezetésével, az Andreessen Horowitz (a16z) részvételével, írta december 9-én, szerdán a TechCrunch. A cég egy eddig be nem jelentett, 5 millió dolláros 2025-ös magvető kört is nyilvánosságra hozott, amelyet szintén az a16z adott, így összesen 46 millió dollárt vont be. Az igazgatótanácsba bekerült Quentin Clark, az SAP és a Dropbox korábbi technológiai igazgatója.

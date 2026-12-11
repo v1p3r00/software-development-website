@@ -7,6 +7,7 @@ coverCredit: "Foto: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
 tags: [ai-news, chips]
 date: 2026-12-11 12:00
+image: /articles/nvidia-parts-reached-russia/share-sk.jpg
 ---
 
 Najmenej 108 miliónov dolárov v súčiastkach Nvidia sa napriek západným sankciám dostalo do Ruska, vyplýva z vyšetrovania podporeného fínskou verejnoprávnou televíziou Yle, o ktorom 6. decembra informoval Tom's Hardware. Niektoré čipy sa neskôr našli v ruských dronoch a riadených strelách, ktoré zasiahli Ukrajinu.
