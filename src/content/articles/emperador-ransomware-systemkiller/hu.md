@@ -7,6 +7,7 @@ coverCredit: "Fotó: ProjectManhattan / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg"
 tags: [it-hírek, biztonság]
 date: 2026-12-11 07:09
+image: /articles/emperador-ransomware-systemkiller/share-hu.jpg
 ---
 
 Az Emperador zsarolóvírus-csoport egy korábban ismeretlen, SystemKiller nevű eszközzel kapcsolja ki a biztonsági szoftvereket, mielőtt titkosítaná az áldozatok rendszereit, derül ki a Symantec Threat Hunter Team kutatásából, amelyről a BleepingComputer számolt be. Az eszköz a KSLDriver.sys nevű, a Microsoft által aláírt, legitim kernelmeghajtóval szerez kernelszintű hozzáférést, és legalább 30 biztonsági gyártó termékeinek folyamatait állítja le, köztük a Microsoft, a CrowdStrike, a SentinelOne, a Sophos, az ESET, a Kaspersky, a McAfee, a Trend Micro és a Bitdefender megoldásait.

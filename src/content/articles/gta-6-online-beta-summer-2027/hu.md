@@ -7,6 +7,7 @@ coverCredit: "Fotó: Evan-Amos / Wikimedia Commons, Public domain"
 coverSource: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg"
 tags: [it-hírek, játék, rockstar]
 date: 2026-12-11 07:37
+image: /articles/gta-6-online-beta-summer-2027/share-hu.jpg
 ---
 
 A Grand Theft Auto VI online többjátékos módja csak 2027 nyarán érkezhet, és akár béta állapotban is indulhat, derül ki a Kotaku beszámolójából, amelyet a Wccftech december 10-én, csütörtökön foglalt össze. A Rockstar Games nem jelentett be dátumot, és semmilyen részletet nem erősített meg, az alábbi menetrend tehát névtelen forrásokon alapul, és nem hivatalos.

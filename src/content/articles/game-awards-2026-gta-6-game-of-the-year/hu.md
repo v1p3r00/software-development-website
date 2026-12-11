@@ -7,6 +7,7 @@ coverCredit: "Fotó: Sergey Galyonkin from Raleigh, USA / Wikimedia Commons, CC 
 coverSource: "https://commons.wikimedia.org/wiki/File:Street_Fighter_V_at_Gamescom_2015_(19808159733).jpg"
 tags: [it-hírek, játék, rockstar]
 date: 2026-12-11 07:49
+image: /articles/game-awards-2026-gta-6-game-of-the-year/share-hu.jpg
 ---
 
 A Grand Theft Auto VI nyerte az év játéka díjat a The Game Awards 2026 gáláján, amelyet csütörtökön, december 10-én tartottak a Los Angeles-i Peacock Theaterben Geoff Keighley házigazdaságával. A Rockstar Games nyitott világú bűnügyi játéka összesen hét díjat vitt haza, ez volt az este legnagyobb fogása a Kotaku által közölt teljes nyertesek listája, valamint az ABC News, a Deadline és a TheGamer beszámolói szerint.

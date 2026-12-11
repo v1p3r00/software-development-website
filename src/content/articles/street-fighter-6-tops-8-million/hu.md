@@ -7,6 +7,7 @@ coverCredit: "Fotó: Arcade Perfect / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Retrovolt_Arcade_2017_-_Arcade_Machines_1.jpg"
 tags: [it-hírek, játék, capcom]
 date: 2026-12-11 07:24
+image: /articles/street-fighter-6-tops-8-million/share-hu.jpg
 ---
 
 A Street Fighter 6 világszerte több mint nyolcmillió példányban kelt el, jelentette be a Capcom az X-en. A mérföldkőről a Gematsu december 9-én, szerdán számolt be. A verekedős játék 2023. június 2-án jelent meg PlayStation 5-re, PlayStation 4-re, Xbox Series X|S-re és PC-re a Steamen keresztül, 2025. június 5-én pedig Nintendo Switch 2-re is kijött.

@@ -7,6 +7,7 @@ coverCredit: "Fotó: Jadon Barnes xjadonx / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg"
 tags: [it-hírek, üzlet, google]
 date: 2026-12-11 07:25
+image: /articles/youtube-ads-direct-checkout/share-hu.jpg
 ---
 
 A Google frissítette a Universal Commerce Protocolt (UCP), így az Egyesült Államokban a vásárlók a hirdetésből való kilépés nélkül megvehetik a YouTube-reklámokban látott termékeket, írta december 10-én, csütörtökön a TechCrunch. A Google Payes fizetés a mobilos és tévés YouTube-hirdetésekben egy tesztidőszak után ezen a héten válik általánosan elérhetővé az USA-ban. Ugyanez a fizetési folyamat már működik a Gemini alkalmazásban és a Google keresőjének AI Mode nevű funkciójában.

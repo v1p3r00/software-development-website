@@ -7,6 +7,7 @@ coverCredit: "Fotó: Enrique Jiménez / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg"
 tags: [it-hírek, hardver, mesterséges intelligencia]
 date: 2026-12-11 07:15
+image: /articles/tu-eindhoven-ai-chip-verification/share-hu.jpg
 ---
 
 A holland Eindhoveni Műszaki Egyetem (TU/e) kutatói egy teljes, az agy működését utánzó chipet terveztek meg úgy, hogy minden lépésnél MI-ügynökök segítettek, a logikai leírástól a gyárthatósági ellenőrzésekig. Minden tervmódosítás után az ügynökök kevesebb mint három óra alatt újraellenőrzik a teljes chipet, ami az egyetem szerint egy szakembernek jellemzően hónapokig tart. A TU/e december 10-én, csütörtökön jelentette be az eredményt, a Wccftech még aznap beszámolt róla.

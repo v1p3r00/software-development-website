@@ -7,6 +7,7 @@ coverCredit: "Fotó: Ank Kumar / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar,_Infosys)_01.jpg"
 tags: [it-hírek, üzlet, nvidia]
 date: 2026-12-11 07:38
+image: /articles/nvidia-stock-erases-huang-bump/share-hu.jpg
 ---
 
 Az Nvidia árfolyama visszaesett oda, ahol Jensen Huang vezérigazgatói visszatérése előtt állt. A részvény csütörtökön, december 10-én 125,57 dolláron zárt, ami napi 5,5 százalékos esés, és mindössze 4 centtel magasabb annál a szintnél, ahol a november 23-i visszahelyezés előtt járt, írja a TechCrunch. A visszatérést követő emelkedés a csúcson közel 1000 milliárd dollárral növelte a cég piaci értékét, de három hétnél is rövidebb ideig tartott.

@@ -7,6 +7,7 @@ coverCredit: "Fotó: Markus Spiske markusspiske / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
 tags: [ai-hírek, fejlesztői-eszközök]
 date: 2026-12-11 10:00
+image: /articles/claude-flies-100-dollar-drone/share-hu.jpg
 ---
 
 Egy fejlesztő az Anthropic Claude nevű AI-modelljét egy olcsó hobbidrónhoz kapcsolta, és megkérte, hogy repüljön körbe egy szobában, és keressen meg egy képet a falon. Oleksandr Gorpynich december 5-én egy blogbejegyzésben írta le a kísérletet, amelyet kezdetleges koncepcióbizonyításnak nevezett.

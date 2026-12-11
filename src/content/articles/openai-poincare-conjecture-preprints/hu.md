@@ -7,6 +7,7 @@ coverCredit: "Fotó: FOTO:Fortepan — ID 870: Adományozó/Donor: UVATERV. / Wi
 coverSource: "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg"
 tags: [ai-hírek, tudomány]
 date: 2026-12-11 00:00
+image: /articles/openai-poincare-conjecture-preprints/share-hu.jpg
 ---
 
 Az OpenAI hat kéziratot tett közzé, amelyek azt állítják, hogy cáfolják a sima négydimenziós Poincaré-sejtést, a matematika egyik legismertebb nyitott problémáját. A tanulmányokat egy meg nem nevezett belső AI-modell készítette, és december 4-én jelentek meg az OpenAI nyilvános GitHub-os matematikai tárolójában, egy Lean bizonyításellenőrzővel készült formális bizonyítással együtt.

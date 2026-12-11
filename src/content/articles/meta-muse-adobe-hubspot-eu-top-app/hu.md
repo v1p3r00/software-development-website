@@ -7,6 +7,7 @@ coverCredit: "Fotó: Jérémy Barande / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Robot_hand_-_VivaTech_(47816344952).jpg"
 tags: [it-hírek, mesterséges intelligencia, meta]
 date: 2026-12-11 07:31
+image: /articles/meta-muse-adobe-hubspot-eu-top-app/share-hu.jpg
 ---
 
 A Meta hét újabb üzleti platformhoz köti Muse nevű MI-ügynökét: az Adobe, az Airtable, a Gusto, a Hootsuite, a HubSpot, a Xero és a Zendesk kapcsolódik, és az ügynököt a fizetős Meta One professzionális csomagokban is teszteli, írta a TechCrunch december 10-én, csütörtökön. Ugyanaznap a 9to5Mac arról számolt be, hogy a Muse az App Store ingyenes iPhone-alkalmazásainak listáján mind a 27 uniós tagállamban, köztük Magyarországon is az első helyre került, mindössze három nappal az uniós indulása után.

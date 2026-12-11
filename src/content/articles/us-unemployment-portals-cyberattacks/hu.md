@@ -7,6 +7,7 @@ coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [it-hírek, biztonság]
 date: 2026-12-11 07:42
+image: /articles/us-unemployment-portals-cyberattacks/share-hu.jpg
 ---
 
 Támadások érik az Egyesült Államok több tagállamának munkanélküli-segély rendszereit, Texas és Maryland pedig már hivatalosan is megerősítette, hogy kiberincidenssel küzd. A The Washington Post által látott adatok szerint, amelyek a szövetségi munkaügyi minisztérium és az állami foglalkoztatási hivatalok szerdai egyeztetéséről származnak, legalább 17 állam munkanélküli-rendszerét érték támadások, és legalább hét állam lekapcsolta az igénylési portálját. Az amerikai munkaügyi minisztérium szerint az ügyben "jelenleg büntetőeljárás folyik" (currently an open criminal investigation).

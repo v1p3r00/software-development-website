@@ -7,6 +7,7 @@ coverCredit: "Fotó: devopstom / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Viglen_blade_servers.jpg"
 tags: [it-hírek, hardver, gigabyte]
 date: 2026-12-11 07:17
+image: /articles/gigabyte-vets-server-buyers/share-hu.jpg
 ---
 
 A Gigabyte a megrendelések elfogadása előtt átvilágítja az ügyfeleit, és csak azoknak engedélyezi a szervergyártást, akik átmennek az ellenőrzésen, mondta csütörtökön, december 10-én a cég elnöke, Yeh Pei-cheng a tajvani Központi Hírügynökség (CNA) szerint, amelyről a Wccftech számolt be. A lépés egy Bloomberg-vizsgálat nyomán született, amely egy sanghaji adatközpontban talált egy Gigabyte által épített, exportkorlátozás alá eső Nvidia-chipeket tartalmazó AI-szerverrackot.

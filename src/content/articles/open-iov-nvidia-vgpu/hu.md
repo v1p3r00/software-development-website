@@ -7,6 +7,7 @@ coverCredit: "Fotó: Luke Jones / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:PC_Lenovo_H535_running_Linux_Ubuntu.jpg"
 tags: [it-hírek, linux, nvidia]
 date: 2026-12-11 07:02
+image: /articles/open-iov-nvidia-vgpu/share-hu.jpg
 ---
 
 Az Open-IOV nevű új nyílt forráskódú projekt közzétette 1.0-s verziójának előzetes kiadását, amely azt ígéri, hogy a módosítatlan NVIDIA Linux- és Windows-meghajtók GPU-gyorsítással futhatnak virtuális gépekben, az NVIDIA vGPU-licencei nélkül és a GeForce kártyákra vonatkozó NVIDIA-korlátozások nélkül. A Phoronix december 9-én, szerdán számolt be a projektről, miután azt december 6-án bejelentették a Level1Techs fórumán.

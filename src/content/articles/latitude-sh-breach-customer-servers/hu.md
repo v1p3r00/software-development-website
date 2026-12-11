@@ -7,6 +7,7 @@ coverCredit: "Fotó: ShakataGaNai / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Network_switches.jpg"
 tags: [it-hírek, biztonság]
 date: 2026-12-11 07:16
+image: /articles/latitude-sh-breach-customer-servers/share-hu.jpg
 ---
 
 A Latitude.sh, az ausztrál Megaport hálózati cég tulajdonában lévő bare metal (dedikált fizikai) szerverszolgáltató megerősítette, hogy biztonsági incidens érte, amely megbénította a platformját, és ügyfélszerverek feltöréséhez vezetett. A Megaport az ausztrál értéktőzsdének (ASX) küldött bejelentésében azt írta, hogy több mint 16 ezer ügyfélszerveréből nagyjából 13 ezer naplóit átnézve 20 fizikai gépet talált, amelyekhez illetéktelenül hozzáfértek, ezek közül ötöt kompromittáltak. A cég szerint egy háttérirodai adatbázisban tárolt, korlátozott ügyféladatokhoz "a jelek szerint hozzáfértek" (appears to have been accessed).

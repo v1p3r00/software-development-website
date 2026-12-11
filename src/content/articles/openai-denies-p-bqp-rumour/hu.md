@@ -7,6 +7,7 @@ coverCredit: "Fotó: Ian Cunliffe / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Padlock_and_chain_on_an_old_shed_-_geograph.org.uk_-_3367486.jpg"
 tags: [ai-hírek, titkosítás]
 date: 2026-12-11 08:00
+image: /articles/openai-denies-p-bqp-rumour/share-hu.jpg
 ---
 
 Az OpenAI kutatói cáfolták Martin Shkreli befektető állítását, miszerint a cég bebizonyította, hogy P=BQP. Ez a bonyolultságelmélet olyan eredménye lenne, amely komoly következményekkel járna a mai titkosításra nézve. A The Decoder december 5-én számolt be a vitáról, egy olyan héten, amikor az AI-val és a titkosítással kapcsolatos félelmek már amúgy is nyomták a kriptopiacot.

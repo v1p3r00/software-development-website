@@ -7,6 +7,7 @@ coverCredit: "Fotó: Vmuru / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Junction_2015.jpg"
 tags: [it-hírek, nyílt forráskód]
 date: 2026-12-11 07:01
+image: /articles/redox-os-wayland-orbital/share-hu.jpg
 ---
 
 A Rustban írt mikrokernel-alapú operációs rendszer, a Redox OS mostantól Wayland-alkalmazásokat is képes futtatni saját Orbital nevű asztali környezetén. A projekt novemberi havi jelentése, amelyet a Phoronix december 9-én, szerdán foglalt össze, kezdeti Wayland-támogatást hozott az Orbitalhoz, alapszintű memóriahiány-kezelést a kernelben és a rendszer-helyreállítás első változatát, mellette teljesítményjavításokat és egy sor hibajavítást.

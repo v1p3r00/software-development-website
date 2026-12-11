@@ -7,6 +7,7 @@ coverCredit: "Fotó: D-Kuru / Wikimedia Commons, CC BY-SA 3.0 at"
 coverSource: "https://commons.wikimedia.org/wiki/File:Case_modding-case_modders_-_gamescom_2009_PNr%C2%B00146.JPG"
 tags: [it-hírek, modding, játék]
 date: 2026-12-11 07:14
+image: /articles/gothic-3-adanos-engine-ray-tracing/share-hu.jpg
 ---
 
 A RealBercik néven ismert modder kiadta az Adanost, egy új, natív 64 bites motort a 2006-os Gothic 3 szerepjátékhoz. A DirectX 12-re épülő projektről december 9-én, szerdán a DSOGaming, korábban pedig a lengyel PurePC számolt be. Az Adanos opcionális sugárkövetést, képkocka-generálással kiegészített modern felskálázókat, HDR10-et és ultraszéles monitortámogatást hoz, miközben megtartja a játék eredeti rendszereit. Ingyenes, a GitHubon érhető el, de a használatához saját Gothic 3 példány kell.

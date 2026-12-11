@@ -7,6 +7,7 @@ coverCredit: "Fotó: Carlos Varela / Wikimedia Commons, CC BY 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg"
 tags: [ai-hírek, média]
 date: 2026-12-11 02:00
+image: /articles/first-fully-ai-feature-film/share-hu.jpg
 ---
 
 Los Angeles-i mozikban bemutatták a „Gods Don't Give Gifts” című sötét sci-fit, amelynek minden képkockája generatív AI-jal készült. A CBS News szerint ez az első teljesen AI-val készült nagyjátékfilm, amely rendes mozis bemutatót kapott. A korlátozott forgalmazás december első hetében indult, szélesebb bemutatót januárra terveznek.

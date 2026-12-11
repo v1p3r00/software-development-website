@@ -6,7 +6,12 @@
 
 - every article's share picture: `public/articles/<slug>/share.jpg`, `share-hu.jpg`, `share-sk.jpg`
   (title, rubric, byline, date), for articles whose frontmatter sets `image:`
-- `public/og.png` and `public/og/{front,portfolio,news}.{en,hu,sk}.png` (news briefs share with `news`)
+- every news brief's own share picture (cover photo on the right, desk and headline on the left):
+  `public/articles/<slug>/share-hu.jpg` (and `share.jpg`, `share-sk.jpg` with `--langs`), and the
+  script writes `image:` into that language's front matter. Briefs without one share `news`.
+  The daily news run calls it for the new Hungarian briefs, after `cover.py auto`:
+  `node scripts/og-images/newspaper.mjs briefs --langs hu <slug>…` (about 95 KB a picture)
+- `public/og.png` and `public/og/{front,portfolio,news}.{en,hu,sk}.png` (news briefs without their own picture share `news`)
 - the case studies, industry pages and website check: `public/og/project-*`, `industry-*`,
   `industries`, `website-check`
 - `public/apple-touch-icon.png`, `public/icon-512.png`

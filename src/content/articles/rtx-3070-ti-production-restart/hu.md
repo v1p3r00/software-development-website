@@ -7,6 +7,7 @@ coverCredit: "Fotó: Joydeep / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:ASUS_NVIDIA_GeForce_210_silent_graphics_card_with_HDMI.JPG"
 tags: [it-hírek, hardver, nvidia]
 date: 2026-12-11 07:18
+image: /articles/rtx-3070-ti-production-restart/share-hu.jpg
 ---
 
 Az NVIDIA újra forgalomba hozná Kínában a 2021-ben bemutatott GeForce RTX 3070 Ti videokártyát, derül ki a kínai IT Home jelentéséből, amely a ChannelGate nevű ellátásilánc-forrásra hivatkozik. A Wccftech, amely december 10-én, csütörtökön vette át a hírt, azt írja, hogy a szállítások 2026 december végén vagy 2027 január elején indulhatnak, és az NVIDIA már egyeztetett a kártyagyártó partnereivel az újraindításról.

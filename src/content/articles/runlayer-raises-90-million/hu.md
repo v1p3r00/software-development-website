@@ -7,6 +7,7 @@ coverCredit: "Fotó: Sludge G / Wikimedia Commons, CC BY-SA 2.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Meeting_Pod_Chiswick_Business_Park_-_2024-07-21.jpg"
 tags: [it-hírek, üzlet, mesterséges intelligencia]
 date: 2026-12-11 07:12
+image: /articles/runlayer-raises-90-million/share-hu.jpg
 ---
 
 A vállalati AI-ügynökök biztonságával és irányításával foglalkozó New York-i Runlayer 90 millió dolláros B körös befektetést zárt az Iconiq vezetésével, 850 millió dolláros értékelés mellett, írta a TechCrunch december 10-én, csütörtökön. Angyalbefektetőként beszállt Satya Nadella, a Microsoft vezérigazgatója, Mustafa Suleyman, a Microsoft AI-részlegének vezetője és Jeff Weiner, a LinkedIn korábbi vezérigazgatója is.

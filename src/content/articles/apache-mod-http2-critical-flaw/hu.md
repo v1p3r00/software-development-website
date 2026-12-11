@@ -7,6 +7,7 @@ coverCredit: "Fotó: Fourhazzy / Wikimedia Commons, CC0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Closed-circuit_television_(CCTV)_cameras.jpg"
 tags: [it-hírek, biztonság, apache]
 date: 2026-12-11 07:32
+image: /articles/apache-mod-http2-critical-flaw/share-hu.jpg
 ---
 
 Az Apache Software Foundation szerdán, december 9-én kiadta az Apache HTTP Server 2.4.72-es verzióját, amely kritikus sebezhetőséget javít a mod_http2 modulban, ez kezeli a HTTP/2 forgalmat. A CVE-2026-137827 azonosítójú hiba révén egy távoli támadó megrongálhatja a halommemóriát és összeomlaszthatja a szerver egyik gyermekfolyamatát, ami távoli kódfuttatáshoz is vezethet. A 2.4.17-től a 2.4.71-ig terjedő verziók érintettek, de csak azokon a szervereken, ahol a HTTP/2 be van kapcsolva, és a szerver fordított DNS-lekérdezést végez a kliensek címére.

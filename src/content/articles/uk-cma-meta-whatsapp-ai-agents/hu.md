@@ -7,6 +7,7 @@ coverCredit: "Fotó: Adrian Grycuk / Wikimedia Commons, CC BY-SA 3.0 pl"
 coverSource: "https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG"
 tags: [it-hírek, szabályozás, meta]
 date: 2026-12-11 07:36
+image: /articles/uk-cma-meta-whatsapp-ai-agents/share-hu.jpg
 ---
 
 A brit Verseny- és Piacfelügyeleti Hatóság (Competition and Markets Authority, CMA) szerdán, december 9-én vizsgálatot indított annak kiderítésére, hogy a Meta megsértette-e a versenyjogot azzal, hogy megakadályozza a külső MI-ügynökök használatát a WhatsAppon keresztül. A hatóság azt is közölte a Metával, hogy sürgősen ideiglenes intézkedéseket kíván elrendelni, amelyek köteleznék a céget, hogy a vizsgálat idejére engedje tovább működni a rivális MI-ügynököket a WhatsAppon.

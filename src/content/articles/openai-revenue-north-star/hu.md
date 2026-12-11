@@ -7,6 +7,7 @@ coverCredit: "Fotó: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg"
 tags: [ai-hírek, üzlet]
 date: 2026-12-11 20:00
+image: /articles/openai-revenue-north-star/share-hu.jpg
 ---
 
 Az OpenAI közölte munkatársaival, hogy a siker fő mércéje mostantól a bevétel, nem a heti felhasználók száma. Greg Brockman elnök december 3-án, csütörtökön egy belső levélben jelentette be a változást, amelyről másnap a Bloomberg számolt be. A váltás akkor jön, amikor az OpenAI 2027-re tervezett tőzsdei bevezetésére készül.

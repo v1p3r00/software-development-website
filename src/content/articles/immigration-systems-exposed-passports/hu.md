@@ -7,6 +7,7 @@ coverCredit: "Fotó: ArnoldReinhold / Wikimedia Commons, CC BY-SA 3.0"
 coverSource: "https://commons.wikimedia.org/wiki/File:Contest_area_Def_Con_24.agr.jpg"
 tags: [it-hírek, biztonság]
 date: 2026-12-11 07:40
+image: /articles/immigration-systems-exposed-passports/share-hu.jpg
 ---
 
 Legalább hat ország kormányzati bevándorlási rendszere tette hozzáférhetővé emberek millióinak útlevél-, vízum- és utazási adatait, jelentette be Eaton Zveare biztonsági kutató csütörtökön, december 10-én a londoni Black Hat Europe 2026 konferencián. Az érintett országok: Nigéria, Etiópia, a Fidzsi-szigetek, Ghána, Srí Lanka és Zambia. Zveare szerint a sebezhetőségeket mostanra mind kijavították, miután hónapokon át egyeztetett a kormányokkal és a rendszereket fejlesztő cégekkel.
