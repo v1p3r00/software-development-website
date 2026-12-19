@@ -1,5 +1,5 @@
 ---
-title: "Rekordot döntött a Micron 63,6 milliárd dolláros negyedévvel, és szerint 2027-ben még szűkösebb lesz a DRAM"
+title: "Rekordot döntött a Micron 63,6 milliárd dolláros negyedévvel, a cég szerint 2027-ben még szűkösebb lesz a DRAM"
 description: "A Micron bevétele egy év alatt 13,6 milliárdról 63,6 milliárd dollárra nőtt. A 2027-es HBM-termelése elkelt, a vezérigazgató nem látja a hiány végét."
 cover: "/images/library/lib-hw-ram/cover.webp"
 coverAlt: "Számítógépes memóriamodulok"
