@@ -68,18 +68,19 @@ export const labs: Lab[] = [
   },
   {
     id: 'shirt',
-    tagline: { en: 'Put your text or image on a T-shirt or hoodie, in 3D', hu: 'Saját szöveg vagy kép pólón és pulóveren, 3D-ben', sk: 'Vlastný text alebo obrázok na tričku či mikine, v 3D' },
+    tagline: { en: 'Try a T-shirt, a hoodie and trousers on a body with your measurements, in 3D', hu: 'Póló, pulcsi és nadrág felpróbálása a saját méreteidre szabott alakon, 3D-ben', sk: 'Vyskúšajte tričko, mikinu a nohavice na postave s vašimi mierami, v 3D' },
     num: '04',
     short: 'TEE',
+    // the page at this address forwards to the standalone app at /polotervezo/ (apps/polotervezo)
     path: '/shirt-designer/',
-    title: { en: '3D T-shirt & hoodie designer', hu: '3D póló- és pulóvertervező', sk: '3D návrhár tričiek a mikín' },
+    title: { en: '3D T-shirt studio and fitting room', hu: '3D pólótervező és próbafülke', sk: '3D návrhár tričiek a skúšobná kabínka' },
     desc: {
-      en: 'Choose a man or a woman model, a T-shirt or a hoodie and a colour, then print your own text or image on the front or the back. The print wraps onto the 3D garment as you type, studio lighting presets show it in different light, and the order price updates with size and quantity.\n\nIf you want a custom development like this for your own site, ask for a free consultation.',
-      hu: 'Válassz férfi vagy női modellt, pólót vagy kapucnis pulóvert és színt, majd nyomtass saját szöveget vagy képet az elejére vagy a hátára. A minta gépelés közben rákerül a 3D ruhára, a világítási beállításokkal különböző fényben is megnézheted, a rendelési ár pedig követi a méretet és a mennyiséget.\n\nHa szeretnél egy ilyen egyedi fejlesztést a saját oldaladra, kérj ingyenes konzultációt.',
-      sk: 'Vyberte mužský alebo ženský model, tričko alebo mikinu a farbu a potom potlačte prednú či zadnú stranu vlastným textom alebo obrázkom. Potlač sa už počas písania prenesie na 3D odev, predvoľby štúdiového osvetlenia ho ukážu v rôznom svetle a cena objednávky sa mení podľa veľkosti a počtu kusov.\n\nAk chcete podobné riešenie na mieru pre svoj web, požiadajte o bezplatnú konzultáciu.',
+      en: 'Set up a woman or a man with your own height, weight and measurements, then pick a T-shirt, a long sleeve or a hoodie and a pair of trousers in exact sizes. The app shows where the clothes are tight, loose, short or long, in several poses, in a 3D view and in a 2D view with dimension lines. You can change the shoes and print your own text or image on the top.\n\nIf you want a custom development like this for your own site, ask for a free consultation.',
+      hu: 'Állíts be egy női vagy férfi alakot a saját magasságoddal, súlyoddal és méreteiddel, majd válassz pólót, hosszú ujjút vagy kapucnis pulcsit és nadrágot pontos méretben. Az alkalmazás megmutatja, hol szűk, bő, rövid vagy hosszú a ruha, több pózban, 3D nézetben és méretvonalas 2D nézetben. A cipőt is cserélheted, a felsőre pedig saját szöveget vagy képet tehetsz.\n\nHa szeretnél egy ilyen egyedi fejlesztést a saját oldaladra, kérj ingyenes konzultációt.',
+      sk: 'Nastavte ženskú alebo mužskú postavu s vlastnou výškou, hmotnosťou a mierami a potom vyberte tričko, tričko s dlhým rukávom alebo mikinu s kapucňou a nohavice v presných rozmeroch. Aplikácia ukáže, kde je oblečenie tesné, voľné, krátke alebo dlhé, vo viacerých pózach, v 3D pohľade aj v 2D pohľade s kótami. Môžete zmeniť topánky a na vrchný diel dať vlastný text alebo obrázok.\n\nAk chcete podobné riešenie na mieru pre svoj web, požiadajte o bezplatnú konzultáciu.',
     },
     cta: { en: 'Design a T-shirt', hu: 'Tervezz pólót', sk: 'Navrhnite tričko' },
-    tags: ['three.js', 'WebGL shader', 'Webshop'],
+    tags: ['three.js', 'WebGL shader', 'Virtual fitting'],
   },
   {
     id: 'camera',
