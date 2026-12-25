@@ -45,6 +45,8 @@ export interface Dict {
     weight: string;
     muscle: string;
     type: string;
+    build: string;
+    figure: string;
     typeLocked: string;
     advanced: string;
     sexFine: string;
@@ -158,6 +160,8 @@ const hu: Dict = {
     weight: 'Testsúly',
     muscle: 'Izomzat',
     type: 'Testalkat',
+    build: 'Felépítés',
+    figure: 'Alak',
     typeLocked: 'A rögzített méretek alkatváltáskor is megmaradnak.',
     advanced: 'Finomhangolás',
     sexFine: 'Nőies és férfias között',
@@ -336,6 +340,8 @@ const en: Dict = {
     weight: 'Weight',
     muscle: 'Muscle',
     type: 'Body type',
+    build: 'Build',
+    figure: 'Shape',
     typeLocked: 'Your fixed measurements stay when you switch body type.',
     advanced: 'Fine tuning',
     sexFine: 'Between female and male',
@@ -514,6 +520,8 @@ const sk: Dict = {
     weight: 'Hmotnosť',
     muscle: 'Svalstvo',
     type: 'Typ postavy',
+    build: 'Stavba tela',
+    figure: 'Tvar',
     typeLocked: 'Pevné miery ostanú aj po zmene typu postavy.',
     advanced: 'Jemné ladenie',
     sexFine: 'Medzi ženskou a mužskou',

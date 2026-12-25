@@ -1,4 +1,4 @@
-import { PRESETS, SHAPE_GROUPS } from '../controls';
+import { BUILD_KEYS, BUILDS, FIGURE_KEYS, FIGURES, hasKeys, SHAPE_GROUPS, withKeys } from '../controls';
 import { DEFAULT_BODY, type BodyParams, type MeasureKey } from '../engine/human';
 import { EYES, HAIR_COLORS, HAIRS, SKINS } from '../engine/looks';
 import { num } from '../i18n';
@@ -13,22 +13,36 @@ const GROUPS: { id: 'torso' | 'arms' | 'legs'; keys: MeasureKey[] }[] = [
 const pct = (v: number) => `${Math.round(v * 100)}%`;
 const signedPct = (v: number) => `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.round(Math.abs(v) * 100)}`;
 
-const sameMods = (a: Record<string, number>, b: Record<string, number>) => {
-  const ka = Object.keys(a);
-  return ka.length === Object.keys(b).length && ka.every((k) => a[k] === b[k]);
-};
-
 export function BodyPanel({ state, set, t, lang, measures, kgRange }: PanelProps & { kgRange: [number, number] }) {
   const { body, look } = state;
   const b = t.body;
   const up = (p: Partial<BodyParams>) => set('body', p);
   const female = body.gender < 0.5;
 
+  const builds = BUILDS[female ? 'f' : 'm'];
+  const figures = FIGURES[female ? 'f' : 'm'];
+  // a build counts as chosen while its mass, muscle and sliders stand; a typed weight takes its place
+  const build = body.kg === null ? builds.find((p) => p.muscle === body.muscle && p.weight === body.weight && hasKeys(body.mods, BUILD_KEYS, p.mods)) : undefined;
+  const figure = figures.find((p) => hasKeys(body.mods, FIGURE_KEYS, p.mods));
+
   const setSex = (g: number) => {
     // an untouched height or haircut follows the usual one of the chosen sex
     const from = female ? 166 : 178;
     const to = g < 0.5 ? 166 : 178;
-    up({ gender: g, height: body.height === from ? to : body.height });
+    // a chosen build or figure goes over to the other sex's one of the same name, or to its usual one
+    const sex = g < 0.5 ? 'f' : 'm';
+    const next: Partial<BodyParams> = { gender: g, height: body.height === from ? to : body.height };
+    let mods = body.mods;
+    if (sex !== (female ? 'f' : 'm')) {
+      if (build) {
+        const b2 = BUILDS[sex].find((x) => x.id === build.id) ?? BUILDS[sex].find((x) => x.id === 'average')!;
+        Object.assign(next, { muscle: b2.muscle, weight: b2.weight });
+        mods = withKeys(mods, BUILD_KEYS, b2.mods);
+      }
+      mods = withKeys(mods, FIGURE_KEYS, FIGURES[sex].find((x) => x.id === figure?.id)?.mods ?? {});
+      next.mods = mods;
+    }
+    up(next);
     if (g < 0.5 && look.hair === 'short01') set('look', { hair: 'long01' });
     if (g >= 0.5 && look.hair === 'long01') set('look', { hair: 'short01' });
   };
@@ -44,7 +58,6 @@ export function BodyPanel({ state, set, t, lang, measures, kgRange }: PanelProps
     else mods[name] = v;
     up({ mods });
   };
-  const preset = body.kg === null ? PRESETS.find((p) => p.muscle === body.muscle && p.weight === body.weight && sameMods(p.mods, body.mods)) : undefined;
   const locked = Object.keys(body.locks).length;
   const kg = body.kg ?? measures.kg;
 
@@ -63,10 +76,25 @@ export function BodyPanel({ state, set, t, lang, measures, kgRange }: PanelProps
       </Section>
 
       <Section title={b.type} hint={locked ? b.typeLocked : undefined}>
-        <Chips label={b.type} value={preset?.id ?? null} options={PRESETS.map((p) => ({ value: p.id, label: p.name[lang] }))} onChange={(id) => {
-          const p = PRESETS.find((x) => x.id === id)!;
-          up({ kg: null, muscle: p.muscle, weight: p.weight, mods: { ...p.mods } });
-        }} />
+        <Field label={b.build}>
+          <Chips
+            label={b.build}
+            value={build?.id ?? null}
+            options={builds.map((p) => ({ value: p.id, label: p.name[lang] }))}
+            onChange={(id) => {
+              const p = builds.find((x) => x.id === id)!;
+              up({ kg: null, muscle: p.muscle, weight: p.weight, mods: withKeys(body.mods, BUILD_KEYS, p.mods) });
+            }}
+          />
+        </Field>
+        <Field label={b.figure}>
+          <Chips
+            label={b.figure}
+            value={figure?.id ?? null}
+            options={figures.map((p) => ({ value: p.id, label: p.name[lang] }))}
+            onChange={(id) => up({ mods: withKeys(body.mods, FIGURE_KEYS, figures.find((x) => x.id === id)!.mods) })}
+          />
+        </Field>
       </Section>
 
       <Section title={b.measures} hint={b.measuresHint} action={locked > 0 && <Button kind="quiet" onClick={() => up({ locks: {} })}>{`${b.release} (${locked})`}</Button>}>

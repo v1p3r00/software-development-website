@@ -860,6 +860,22 @@ export class Outfit {
           }
       }
       this.relax(out, this.topVerts, this.topAdj, 4, this.topArm);
+      // smoothing must not sink a close sleeve into the arm: the skin would show through at the sleeve's end
+      for (let i = 0; i < verts.length; i++) {
+        const w = smooth(0.3, 0.8, this.topArm[i * 2 + 1]);
+        if (w <= 0) continue;
+        const v = verts[i] * 3;
+        const k = i * 3;
+        const nx = this.bodyN3[v];
+        const ny = this.bodyN3[v + 1];
+        const nz = this.bodyN3[v + 2];
+        const lack = (TC - ((out[k] - P[v]) * nx + (out[k + 1] - P[v + 1]) * ny + (out[k + 2] - P[v + 2]) * nz)) * w;
+        if (lack > 0) {
+          out[k] += nx * lack;
+          out[k + 1] += ny * lack;
+          out[k + 2] += nz * lack;
+        }
+      }
       // the navel and other pockets of the body land folded on the cloth: spread them into a flat patch
       for (let r = 0; r < 48; r++) {
         for (const i of r < 8 ? pockets : domes) {

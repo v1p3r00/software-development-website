@@ -1,6 +1,7 @@
 /** Poses: the body's skeleton turned joint by joint, and linear blend skinning for everything it carries. */
-import { cross, norm, sub, type V3 } from './geom';
+import { add, clamp, cross, dot, norm, sub, type V3 } from './geom';
 import type { Human } from './human';
+import { REF, REF_BONES, REF_DIR, type RefBone } from './poses.data';
 
 export const POSES = ['stand', 'apose', 'armsUp', 'reach', 'bend', 'squat', 'sit', 'walk'] as const;
 export type PoseId = (typeof POSES)[number];
@@ -24,59 +25,225 @@ export interface PoseState {
   info: PoseInfo;
 }
 
-type M3 = number[]; // row-major 3 × 3
+type Q = [number, number, number, number]; // x y z w
 
-const I3: M3 = [1, 0, 0, 0, 1, 0, 0, 0, 1];
-function axisAngle(a: V3, deg: number): M3 {
+const X: V3 = [1, 0, 0];
+const Y: V3 = [0, 1, 0];
+const Z: V3 = [0, 0, 1];
+const DOWN: V3 = [0, -1, 0];
+const ONE: Q = [0, 0, 0, 1];
+
+const qmul = (a: Q, b: Q): Q => [
+  a[3] * b[0] + a[0] * b[3] + a[1] * b[2] - a[2] * b[1],
+  a[3] * b[1] - a[0] * b[2] + a[1] * b[3] + a[2] * b[0],
+  a[3] * b[2] + a[0] * b[1] - a[1] * b[0] + a[2] * b[3],
+  a[3] * b[3] - a[0] * b[0] - a[1] * b[1] - a[2] * b[2],
+];
+const qinv = (q: Q): Q => [-q[0], -q[1], -q[2], q[3]];
+const qaxis = (a: V3, deg: number): Q => {
   const [x, y, z] = norm(a);
-  const t = (deg * Math.PI) / 180;
-  const c = Math.cos(t);
-  const s = Math.sin(t);
-  const k = 1 - c;
-  return [c + x * x * k, x * y * k - z * s, x * z * k + y * s, y * x * k + z * s, c + y * y * k, y * z * k - x * s, z * x * k - y * s, z * y * k + x * s, c + z * z * k];
+  const t = (deg * Math.PI) / 360;
+  const sn = Math.sin(t);
+  return [x * sn, y * sn, z * sn, Math.cos(t)];
+};
+const qrot = (q: Q, v: V3): V3 => {
+  const [x, y, z, w] = q;
+  const tx = 2 * (y * v[2] - z * v[1]);
+  const ty = 2 * (z * v[0] - x * v[2]);
+  const tz = 2 * (x * v[1] - y * v[0]);
+  return [v[0] + w * tx + y * tz - z * ty, v[1] + w * ty + z * tx - x * tz, v[2] + w * tz + x * ty - y * tx];
+};
+/** the shortest turn that takes direction `a` to direction `b` */
+const qarc = (a: V3, b: V3): Q => {
+  const d = dot(a, b);
+  if (d < -0.999999) return qaxis(Math.abs(a[0]) < 0.9 ? cross(a, X) : cross(a, Y), 180);
+  const c = cross(a, b);
+  const l = Math.hypot(c[0], c[1], c[2], 1 + d);
+  return [c[0] / l, c[1] / l, c[2] / l, (1 + d) / l];
+};
+const qmix = (a: Q, b: Q, t: number): Q => {
+  const o = new Float32Array(4);
+  slerp(Float32Array.from(a), Float32Array.from(b), 0, t, o);
+  return [o[0], o[1], o[2], o[3]];
+};
+/** the same turn seen in a mirror (x → -x) */
+const qflip = (q: Q): Q => [q[0], -q[1], -q[2], q[3]];
+const deg = (rad: number) => (rad * 180) / Math.PI;
+const between = (a: V3, b: V3) => deg(Math.acos(clamp(dot(a, b), -1, 1)));
+
+/* --------------------------------------------------------------------------------- the reference figure
+ * A pose is first written for the skeleton of the recordings (REF_BONES): one turn per bone, in the
+ * world, counted from a rest pose with the arms straight out and the palms down. The standing,
+ * walking and sitting poses are frames of real recordings. The others start from the recorded
+ * standing posture and turn joints by the angles people reach in those moves.
+ */
+type Fig = Record<RefBone, Q>;
+type Side = 'Left' | 'Right';
+const SIDES: Side[] = ['Left', 'Right'];
+const KIDS: Partial<Record<RefBone, RefBone[]>> = {
+  Hips: ['Spine', 'LeftUpLeg', 'RightUpLeg'],
+  Spine: ['Spine1'],
+  Spine1: ['Spine2'],
+  Spine2: ['Neck', 'LeftShoulder', 'RightShoulder'],
+  Neck: ['Head'],
+  LeftShoulder: ['LeftArm'],
+  LeftArm: ['LeftForeArm'],
+  LeftForeArm: ['LeftHand'],
+  RightShoulder: ['RightArm'],
+  RightArm: ['RightForeArm'],
+  RightForeArm: ['RightHand'],
+  LeftUpLeg: ['LeftLeg'],
+  LeftLeg: ['LeftFoot'],
+  RightUpLeg: ['RightLeg'],
+  RightLeg: ['RightFoot'],
+};
+const figOf = (rot: number[]): Fig => {
+  const f = {} as Fig;
+  REF_BONES.forEach((b, i) => (f[b] = [rot[i * 4], rot[i * 4 + 1], rot[i * 4 + 2], rot[i * 4 + 3]]));
+  return f;
+};
+/** turns bones in the world, each about its own joint */
+const turn = (f: Fig, bones: RefBone[], axis: V3, d: number) => {
+  const q = qaxis(axis, d);
+  for (const b of bones) f[b] = qmul(q, f[b]);
+};
+/** turns a bone and everything that hangs on it */
+const swing = (f: Fig, bone: RefBone, axis: V3, d: number) => {
+  turn(f, [bone], axis, d);
+  for (const k of KIDS[bone] ?? []) swing(f, k, axis, d);
+};
+/** the arm bones of one side */
+const armOf = (s: Side): RefBone[] => [`${s}Arm`, `${s}ForeArm`, `${s}Hand`];
+
+interface ArmPose {
+  /** how far the upper arm is lifted from hanging, degrees */
+  lift: number;
+  /** the plane it is lifted in: 0 out to the side, 90 straight forward */
+  plane: number;
+  /** turn about its own length: + turns the thumb outward */
+  twist: number;
+  elbow: number;
+  /** the shoulder girdle: shrug up and reach forward, degrees */
+  shrug?: number;
+  forward?: number;
+  /** hand bent back (+) or to the palm (-) */
+  wrist?: number;
 }
-function mul3(a: M3, b: M3): M3 {
-  const o = new Array<number>(9);
-  for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) o[r * 3 + c] = a[r * 3] * b[c] + a[r * 3 + 1] * b[3 + c] + a[r * 3 + 2] * b[6 + c];
-  return o;
+/**
+ * Sets one arm from joint angles. `frame` is the turn of what the angles are counted from: the chest
+ * for a reach, the world for arms held level whatever the trunk does.
+ */
+function setArm(f: Fig, s: Side, a: ArmPose, frame: Q, chest: Q) {
+  const m = (q: Q) => (s === 'Left' ? q : qflip(q));
+  const girdle = qmul(qaxis(Y, -(a.forward ?? 0)), qaxis(Z, a.shrug ?? 0));
+  const ph = (a.plane * Math.PI) / 180;
+  // hanging with the palm to the thigh, turned about its length, then lifted in its plane
+  const upper = qmul(qaxis([-Math.sin(ph), 0, Math.cos(ph)], a.lift), qmul(qaxis(Y, a.twist), qaxis(Z, -90)));
+  const fore = qmul(upper, qaxis(Y, -a.elbow));
+  const hand = qmul(fore, qaxis(Z, a.wrist ?? 0));
+  f[`${s}Shoulder`] = qmul(chest, m(girdle));
+  f[`${s}Arm`] = qmul(frame, m(upper));
+  f[`${s}ForeArm`] = qmul(frame, m(fore));
+  f[`${s}Hand`] = qmul(frame, m(hand));
 }
 
-function toQuat(m: M3, out: Float32Array, o: number) {
-  const tr = m[0] + m[4] + m[8];
-  let x: number;
-  let y: number;
-  let z: number;
-  let w: number;
-  if (tr > 0) {
-    const s = Math.sqrt(tr + 1) * 2;
-    w = s / 4;
-    x = (m[7] - m[5]) / s;
-    y = (m[2] - m[6]) / s;
-    z = (m[3] - m[1]) / s;
-  } else if (m[0] > m[4] && m[0] > m[8]) {
-    const s = Math.sqrt(1 + m[0] - m[4] - m[8]) * 2;
-    w = (m[7] - m[5]) / s;
-    x = s / 4;
-    y = (m[1] + m[3]) / s;
-    z = (m[2] + m[6]) / s;
-  } else if (m[4] > m[8]) {
-    const s = Math.sqrt(1 + m[4] - m[0] - m[8]) * 2;
-    w = (m[2] - m[6]) / s;
-    x = (m[1] + m[3]) / s;
-    y = s / 4;
-    z = (m[5] + m[7]) / s;
-  } else {
-    const s = Math.sqrt(1 + m[8] - m[0] - m[4]) * 2;
-    w = (m[3] - m[1]) / s;
-    x = (m[2] + m[6]) / s;
-    y = (m[5] + m[7]) / s;
-    z = s / 4;
+/** The pose as turns of the reference skeleton. `hang` is how far the arms must stay out to clear the hips, degrees. */
+function figure(id: Exclude<PoseId, 'apose'>, hang: number): Fig {
+  const f = figOf(id === 'walk' ? REF.walk : id === 'sit' ? REF.sit : REF.stand);
+  if (id !== 'walk' && id !== 'sit') plumb(f);
+  const chest = () => f.Spine2;
+  switch (id) {
+    case 'armsUp':
+      // a stretch: the arms go up and a little out and forward, in the plane the shoulder blades
+      // lie in, and the blades turn up with them. The back arches a little, the elbows stay soft
+      // and one hand ends higher than the other
+      swing(f, 'Spine1', X, -3);
+      swing(f, 'Spine2', X, -4);
+      turn(f, ['Neck', 'Head'], X, -4);
+      setArm(f, 'Left', { lift: 154, plane: 40, twist: 20, elbow: 30, shrug: 20, wrist: 8 }, chest(), chest());
+      setArm(f, 'Right', { lift: 148, plane: 36, twist: 16, elbow: 40, shrug: 18, wrist: 8 }, chest(), chest());
+      break;
+    case 'reach':
+      // both hands to something at shoulder height: the shoulders come forward with the arms
+      swing(f, 'Spine', X, 3);
+      swing(f, 'Spine2', X, 3);
+      turn(f, ['Neck', 'Head'], X, -4);
+      for (const s of SIDES) setArm(f, s, { lift: 80, plane: 80, twist: 26, elbow: 22, forward: 14, shrug: 4 }, chest(), chest());
+      break;
+    case 'bend': {
+      // a hip hinge: the pelvis tips forward and goes back over the heels, the knees stay soft,
+      // the back rounds a little and the arms hang to the floor
+      const arms = SIDES.flatMap(armOf).map((b) => [b, f[b]] as const);
+      const legs: RefBone[] = ['LeftUpLeg', 'RightUpLeg', 'LeftLeg', 'RightLeg', 'LeftFoot', 'RightFoot'];
+      const kept = legs.map((b) => [b, f[b]] as const);
+      swing(f, 'Hips', X, 52);
+      swing(f, 'Spine', X, 9);
+      swing(f, 'Spine1', X, 9);
+      swing(f, 'Spine2', X, 8);
+      turn(f, ['Neck'], X, -10);
+      turn(f, ['Head'], X, -22);
+      for (const [b, q] of kept) f[b] = q;
+      turn(f, ['LeftUpLeg', 'RightUpLeg'], X, -15);
+      turn(f, ['LeftLeg', 'RightLeg'], X, -3);
+      // the arms hang from the shoulders, a little in front of the knees and closer together than at the hips
+      for (const [b, q] of arms) f[b] = qmul(qaxis(Z, b.startsWith('Left') ? -5 : 5), qmul(qaxis(X, -6), q));
+      for (const s of SIDES) f[`${s}Shoulder`] = qmul(chest(), s === 'Left' ? qaxis(Y, -10) : qaxis(Y, 10));
+      break;
+    }
+    case 'squat': {
+      // a deep squat with the heels down: knees out over the toes, shins well forward, the trunk
+      // leaning to keep the weight over the feet, arms held out level for balance
+      const out = 17;
+      const stood = { ...f };
+      swing(f, 'Hips', X, 34);
+      swing(f, 'Spine1', X, 4);
+      turn(f, ['Neck'], X, -12);
+      turn(f, ['Head'], X, -26);
+      for (const s of SIDES) {
+        const k = s === 'Left' ? 1 : -1;
+        f[`${s}UpLeg`] = qmul(qaxis(Y, k * out), qmul(qaxis(X, -97), stood[`${s}UpLeg`]));
+        f[`${s}Leg`] = qmul(qaxis(Y, k * out), qmul(qaxis(X, 33), stood[`${s}Leg`]));
+        f[`${s}Foot`] = qmul(qaxis(Y, k * out), stood[`${s}Foot`]);
+        setArm(f, s, { lift: 80, plane: 84, twist: 30, elbow: 16, forward: 10 }, ONE, chest());
+      }
+      break;
+    }
+    default:
+      break;
   }
-  out[o] = x;
-  out[o + 1] = y;
-  out[o + 2] = z;
-  out[o + 3] = w;
+  // hanging arms stay clear of the hips, however wide those are
+  for (const s of id === 'bend' ? [] : SIDES) {
+    const k = s === 'Left' ? 1 : -1;
+    const out = (b: RefBone) => {
+      const d = qrot(f[b], REF_DIR[b]!);
+      return d[1] < -0.5 ? deg(Math.atan2(k * d[0], -d[1])) : 90;
+    };
+    const up = out(`${s}Arm`);
+    if (up < hang) turn(f, armOf(s), Z, k * (hang - up));
+    const low = out(`${s}ForeArm`);
+    if (low < hang * 0.7) turn(f, [`${s}ForeArm`, `${s}Hand`], Z, k * (hang * 0.7 - low));
+  }
+  return f;
 }
+/**
+ * The recorded standing frame keeps the knees bent and the trunk tipped forward more than a person
+ * at ease does: the capture's own rest pose is not a true upright. These degrees bring it to the
+ * plumb line of a relaxed stance, seen from the side: ear over shoulder joint over hip joint, the
+ * knee just behind that line and the ankle a little behind the knee.
+ */
+const STANCE = { shin: 11, back: 7, chest: 2, neck: 2, head: 3, fore: 12 };
+function plumb(f: Fig) {
+  // the shins come up under the knees (the feet stay flat: every bone's turn is given in the world)
+  turn(f, ['LeftLeg', 'RightLeg'], X, -STANCE.shin);
+  // the trunk straightens from the waist up, the head ends level
+  swing(f, 'Spine', X, -STANCE.back);
+  swing(f, 'Spine2', X, -STANCE.chest);
+  swing(f, 'Neck', X, -STANCE.neck);
+  turn(f, ['Head'], X, -STANCE.head);
+  // the elbows keep a soft bend only: the hands hang beside the thighs, not in front of them
+  turn(f, ['LeftForeArm', 'LeftHand', 'RightForeArm', 'RightHand'], X, STANCE.fore);
+}
+
 /** the turn a share `t` of the way from one quaternion to another, the short way round */
 function slerp(a: Float32Array, b: Float32Array, o: number, t: number, out: Float32Array) {
   let bx = b[o];
@@ -109,10 +276,6 @@ function slerp(a: Float32Array, b: Float32Array, o: number, t: number, out: Floa
   out[o + 2] = z / l;
   out[o + 3] = w / l;
 }
-
-const X: V3 = [1, 0, 0];
-const Y: V3 = [0, 1, 0];
-const Z: V3 = [0, 0, 1];
 
 export class Skeleton {
   private order: number[] = [];
@@ -167,127 +330,151 @@ export class Skeleton {
   private local(id: PoseId): PoseState {
     const h = this.h;
     const L = h.lm;
-    const R = new Map<number, M3>();
-    const rot = (bone: string, axis: V3, deg: number) => {
-      const i = h.boneId.get(bone);
-      if (i === undefined) return;
-      R.set(i, mul3(axisAngle(axis, deg), R.get(i) ?? I3));
-    };
-    const both = (stem: string, axis: V3, deg: number) => {
-      rot(`${stem}.L`, axis, deg);
-      rot(`${stem}.R`, [axis[0], -axis[1], -axis[2]], deg);
-    };
-    const up = norm(sub(L.elbow, L.shoulderJ));
-    const fore = norm(sub(L.wristJ, L.elbow));
-    const elbowAxis = norm(cross(up, fore));
-    const restElbow = (Math.acos(Math.min(1, up[0] * fore[0] + up[1] * fore[1] + up[2] * fore[2])) * 180) / Math.PI;
-    /** angle of the upper arm from straight down, at rest */
-    const restArm = (Math.atan2(up[0], -up[1]) * 180) / Math.PI;
-    const armLen = Math.hypot(L.elbow[0] - L.shoulderJ[0], L.elbow[1] - L.shoulderJ[1]) + Math.hypot(L.wristJ[0] - L.elbow[0], L.wristJ[1] - L.elbow[1]);
-    // arms hang beside the body, clear of the hips
-    const hipHalf = Math.max(h.girth(L.hipY), h.girth(L.waistY), h.girth(L.bellyY)) / Math.PI / 2 + 0.035;
-    const hang = Math.max(9, (Math.asin(Math.min(0.8, Math.max(0, (hipHalf + 0.07 - L.shoulderJ[0]) / armLen))) * 180) / Math.PI);
-    const armsDown = (angle: number, elbow: number) => {
-      both('upperarm01', Z, -(restArm - angle));
-      both('lowerarm01', elbowAxis, elbow - restElbow);
-    };
-    const TWIST = -25;
+    const n = h.bones.length;
+    const q = new Float32Array(n * 4);
+    for (let i = 0; i < n; i++) q[i * 4 + 3] = 1;
     const info: PoseInfo = { armRaise: 0, spine: 0, hip: 0, knee: 0, seated: 0, seat: 0, seatAt: [0, 0] };
-    const stance = (deg: number) => {
-      both('upperleg01', Z, -deg);
-      both('foot', Z, deg);
+    if (id === 'apose') return { q, info };
+
+    // arms hang beside the body, clear of the hips
+    const armLen = Math.hypot(L.elbow[0] - L.shoulderJ[0], L.elbow[1] - L.shoulderJ[1]) + Math.hypot(L.wristJ[0] - L.elbow[0], L.wristJ[1] - L.elbow[1]);
+    const hipHalf = Math.max(h.girth(L.hipY), h.girth(L.waistY), h.girth(L.bellyY)) / Math.PI / 2 + 0.035;
+    const hang = Math.max(7, deg(Math.asin(Math.min(0.8, Math.max(0, (hipHalf + 0.06 - L.shoulderJ[0]) / armLen)))));
+    const fig = figure(id, hang);
+
+    // our own bones at rest: where each limb points, to line it up with the recording's rest pose
+    const J = (bone: string) => h.joint(bone);
+    const from = (a: string, b: string) => norm(sub(J(b), J(a)));
+    const lined = {} as Record<RefBone, Q>;
+    const rest = {} as Record<RefBone, V3>;
+    for (const s of SIDES) {
+      const e = s === 'Left' ? 'L' : 'R';
+      // each bone is first carried by the one above it, then turned the rest of the way: no twist is added
+      const chain = (bones: RefBone[], joints: string[]) => {
+        let carry: Q = ONE;
+        bones.forEach((b, i) => {
+          rest[b] = from(joints[i], joints[i + 1]);
+          carry = qmul(qarc(qrot(carry, rest[b]), REF_DIR[b]!), carry);
+          lined[b] = carry;
+        });
+      };
+      chain([`${s}Arm`, `${s}ForeArm`, `${s}Hand`], [`upperarm01.${e}`, `lowerarm01.${e}`, `wrist.${e}`, `finger3-1.${e}`]);
+      chain([`${s}UpLeg`, `${s}Leg`], [`upperleg01.${e}`, `lowerleg01.${e}`, `foot.${e}`]);
+    }
+    const W = (b: RefBone): Q => (lined[b] ? qmul(fig[b], lined[b]) : fig[b]);
+    /** the world turn of one of our bones, or null when it just follows its parent */
+    const want = (name: string): Q | null => {
+      const dotAt = name.lastIndexOf('.');
+      const stem = dotAt < 0 ? name : name.slice(0, dotAt);
+      const s: Side = name.endsWith('.R') ? 'Right' : 'Left';
+      switch (stem) {
+        case 'root':
+          return W('Hips');
+        // the recording has three joints in the back and one in the neck: ours share their bends
+        case 'spine05':
+          return qmix(W('Hips'), W('Spine'), 0.5);
+        case 'spine04':
+          return W('Spine');
+        case 'spine03':
+          return W('Spine1');
+        case 'spine02':
+          return qmix(W('Spine1'), W('Spine2'), 0.5);
+        case 'spine01':
+          return W('Spine2');
+        case 'neck01':
+          return qmix(W('Spine2'), W('Neck'), 0.5);
+        case 'neck02':
+          return W('Neck');
+        case 'neck03':
+          return qmix(W('Neck'), W('Head'), 0.5);
+        case 'head':
+          return W('Head');
+        case 'clavicle':
+          return W(`${s}Shoulder`);
+        case 'upperarm01':
+          return W(`${s}Arm`);
+        case 'lowerarm01':
+          return W(`${s}ForeArm`);
+        case 'wrist':
+          return W(`${s}Hand`);
+        case 'upperleg01':
+          return W(`${s}UpLeg`);
+        case 'lowerleg01':
+          return W(`${s}Leg`);
+        case 'foot':
+          return W(`${s}Foot`);
+        default:
+          return null;
+      }
     };
-    switch (id) {
-      case 'apose':
-        break;
-      case 'stand':
-        armsDown(hang, 16);
-        stance(3.5);
-        break;
-      case 'armsUp':
-        // a stretch, not a salute: the arms turn outward as they go up, the elbows stay soft and
-        // point out, the hands end above the head, one a little higher than the other
-        both('upperarm01', up, TWIST);
-        both('clavicle', Z, 22);
-        rot('upperarm01.L', Z, 118);
-        rot('upperarm01.R', Z, -112);
-        both('upperarm01', X, -10);
-        rot('lowerarm01.L', elbowAxis, 34 - restElbow);
-        rot('lowerarm01.R', [elbowAxis[0], -elbowAxis[1], -elbowAxis[2]], 46 - restElbow);
-        rot('spine03', X, -4);
-        rot('neck01', X, -6);
-        stance(3.5);
-        info.armRaise = 1;
-        break;
-      case 'reach':
-        both('upperarm01', Z, -(restArm - 12));
-        both('upperarm01', X, -82);
-        both('lowerarm01', elbowAxis, 14 - restElbow);
-        stance(3.5);
-        info.armRaise = 0.42;
-        break;
-      case 'bend':
-        rot('spine05', X, 26);
-        rot('spine04', X, 8);
-        rot('spine03', X, 14);
-        rot('spine02', X, 14);
-        rot('spine01', X, 6);
-        rot('neck01', X, -14);
-        both('upperarm01', Z, -(restArm - 10));
-        both('upperarm01', X, -62);
-        both('lowerarm01', elbowAxis, 10 - restElbow);
-        stance(3.5);
-        info.spine = 68;
-        info.armRaise = 0.12;
-        break;
-      case 'squat':
-        rot('root', X, 30);
-        both('upperleg01', X, -116);
-        both('upperleg01', Z, 7);
-        both('lowerleg01', X, 126);
-        both('foot', X, -40);
-        rot('spine03', X, -6);
-        rot('neck01', X, -12);
-        both('upperarm01', Z, -(restArm - 14));
-        both('upperarm01', X, -78);
-        both('lowerarm01', elbowAxis, 18 - restElbow);
-        info.hip = 116;
-        info.knee = 126;
-        info.spine = 22;
-        info.armRaise = 0.3;
-        break;
-      case 'sit':
-        rot('root', X, 4);
-        both('upperleg01', X, -88);
-        both('upperleg01', Z, 3);
-        both('lowerleg01', X, 86);
-        both('foot', X, -2);
-        both('upperarm01', Z, -(restArm - 14));
-        both('upperarm01', X, -26);
-        both('lowerarm01', elbowAxis, 62 - restElbow);
-        info.hip = 88;
-        info.knee = 86;
-        info.seated = 1;
-        break;
-      case 'walk':
-        stance(4.5);
-        rot('upperleg01.L', X, -26);
-        rot('lowerleg01.L', X, 10);
-        rot('foot.L', X, 16);
-        rot('upperleg01.R', X, 14);
-        rot('lowerleg01.R', X, 22);
-        rot('foot.R', X, -14);
-        armsDown(hang, 22);
-        rot('upperarm01.L', X, 20);
-        rot('upperarm01.R', X, -24);
-        rot('spine02', Y, 6);
-        info.hip = 20;
-        info.knee = 12;
-        break;
+    // both feet reach the floor. Our legs are not the recorded person's, so in a stride one foot
+    // can end above it: that leg swings down from the hip
+    const under: Record<Side, V3[]> = { Left: [], Right: [] };
+    const soleY = J('foot.L')[1] * 0.4;
+    for (let v = 0, P = h.P; v < h.bodyN; v++) if (P[v * 3 + 1] < soleY) under[P[v * 3] > 0 ? 'Left' : 'Right'].push([P[v * 3], P[v * 3 + 1], P[v * 3 + 2]]);
+    const sole = (s: Side) => {
+      const e = s === 'Left' ? 'L' : 'R';
+      const a = J(`foot.${e}`);
+      const hip = qrot(W('Hips'), sub(J(`upperleg01.${e}`), J('root')));
+      const knee = add(hip, qrot(W(`${s}UpLeg`), sub(J(`lowerleg01.${e}`), J(`upperleg01.${e}`))));
+      const ankle = add(knee, qrot(W(`${s}Leg`), sub(a, J(`lowerleg01.${e}`))));
+      const foot = W(`${s}Foot`);
+      let low = Infinity;
+      for (const p of under[s]) low = Math.min(low, ankle[1] + qrot(foot, sub(p, a))[1]);
+      return { low, reach: ankle[2] - hip[2] };
+    };
+    for (let pass = 0; pass < 2 && id !== 'sit'; pass++) {
+      const feet = { Left: sole('Left'), Right: sole('Right') };
+      const high: Side = feet.Left.low > feet.Right.low ? 'Left' : 'Right';
+      const gap = Math.abs(feet.Left.low - feet.Right.low);
+      const reach = feet[high].reach;
+      if (gap > 0.003 && Math.abs(reach) > 0.15) swing(fig, `${high}UpLeg`, X, clamp(deg(gap / reach), -8, 8));
     }
 
-    const q = new Float32Array(h.bones.length * 4);
-    for (let i = 0; i < h.bones.length; i++) toQuat(R.get(i) ?? I3, q, i * 4);
+    const world: Q[] = new Array(n);
+    for (const i of this.order) {
+      const b = h.bones[i];
+      const up: Q = b.p < 0 ? ONE : world[b.p];
+      world[i] = want(b.n) ?? up;
+      const r = qmul(qinv(up), world[i]);
+      q.set(r, i * 4);
+    }
+
+    // a hand at ease: the fingers curl towards the palm, more at the middle joint
+    for (const e of ['L', 'R']) {
+      const w = J(`wrist.${e}`);
+      let palm = norm(cross(sub(J(`finger2-1.${e}`), w), sub(J(`finger5-1.${e}`), w)));
+      if (palm[1] > 0) palm = [-palm[0], -palm[1], -palm[2]];
+      for (let fi = 1; fi <= 5; fi++) {
+        const along = from(`finger${fi}-1.${e}`, `finger${fi}-3.${e}`);
+        const axis = norm(cross(along, palm));
+        const curl = fi === 1 ? [0, 6, 8] : [2 + fi * 2, 6 + fi * 3, 8];
+        curl.forEach((c, k) => {
+          const i = h.boneId.get(`finger${fi}-${k + 1}.${e}`);
+          if (i !== undefined && c) q.set(qaxis(axis, c), i * 4);
+        });
+      }
+    }
+
+    // what the pose does to clothes, read off the figure itself
+    const trunkDown = qrot(fig.Spine2, DOWN);
+    const pelvisDown = qrot(fig.Hips, DOWN);
+    for (const s of SIDES) {
+      const arm = qrot(W(`${s}Arm`), rest[`${s}Arm`]);
+      const thigh = qrot(W(`${s}UpLeg`), rest[`${s}UpLeg`]);
+      const shin = qrot(W(`${s}Leg`), rest[`${s}Leg`]);
+      info.armRaise = Math.max(info.armRaise, clamp((between(arm, trunkDown) - 28) / 125, 0, 1));
+      info.hip = Math.max(info.hip, between(thigh, pelvisDown) - 8);
+      info.knee = Math.max(info.knee, between(thigh, shin) - 6);
+    }
+    info.hip = Math.max(0, info.hip);
+    info.knee = Math.max(0, info.knee);
+    // the back of a top is drawn up by the back rounding forward and, half as much, by the pelvis tipping
+    const up = qrot(fig.Spine2, Y);
+    const seat = qrot(fig.Hips, Y);
+    const tip = deg(Math.atan2(seat[2], seat[1]));
+    info.spine = Math.max(0, deg(Math.atan2(up[2], up[1])) - tip + Math.max(0, tip) * 0.5 - 6);
+    if (id === 'sit') info.seated = 1;
     return { q, info };
   }
 

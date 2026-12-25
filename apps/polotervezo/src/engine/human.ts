@@ -136,6 +136,8 @@ const starts = (n: string, list: string[]) => list.some((p) => n.startsWith(p));
 const DENSITY = 1.0;
 /** how breadths follow stature: 1 would scale the whole body alike */
 const BREADTH = 0.55;
+/** the span below the base of the neck over which the height stretch eases into the neck's own, model units (dm) */
+const NECK_EASE = 0.8;
 /** the height the figure starts with, cm: women, men */
 export const USUAL_HEIGHT: [number, number] = [166, 178];
 /** the mass blend runs past the model's own thinnest (0) and heaviest (1) body, so that real weights can be reached */
@@ -402,29 +404,38 @@ export class Human {
     // A taller person is not wider in the same measure: breadths follow stature to the power
     // BREADTH, so weight goes up with about the square of height, as it does in people.
     // At the usual height of each sex the body keeps the model's own proportions.
-    // The head keeps its own shape and is sized like the breadths.
+    // Head and neck keep their own shape and are sized like the breadths: all the extra length
+    // goes into trunk and legs.
     const own = (hi - lo) / 10; // the stature this sex and age comes with, m
     const norm = (USUAL_HEIGHT[0] + (USUAL_HEIGHT[1] - USUAL_HEIGHT[0]) * p.gender) / 100;
     const kw = 0.1 * (norm / own) * (p.height / 100 / norm) ** BREADTH;
+    // the base of the neck: where the neck bones hand the skin over to the trunk
     const head = this.reg.head;
-    let neck = 0;
+    const nk = this.reg.neck;
+    let nb = 0;
     let n = 0;
     for (let v = 0; v < this.bodyN; v++)
-      if (head[v] > 0.3 && head[v] < 0.7) {
-        neck += d[v * 3 + 1];
+      if (nk[v] > 0.3 && nk[v] < 0.7 && head[v] < 0.05) {
+        nb += d[v * 3 + 1];
         n++;
       }
-    neck = n ? neck / n : hi;
-    const ky = (p.height / 100 - kw * (hi - neck)) / (neck - lo);
+    nb = n ? nb / n : lo + (hi - lo) * 0.844;
+    // One height map for every vertex, skin and helpers alike, so eyes, lashes, hair and joints
+    // stay where the skin goes: heights stretch by ky up to the shoulders, by kw from the base of
+    // the neck, and the stretch eases from one to the other over the shoulder girdle.
+    const y0 = nb - NECK_EASE;
+    const half = (nb - y0) / 2;
+    const ky = (p.height / 100 - kw * (hi - nb + half)) / (y0 - lo + half);
+    const atY0 = (y0 - lo) * ky;
+    const atNb = atY0 + half * (ky + kw);
     this.k = kw;
     const P = this.P;
     const used = this.used;
     for (let i = 0; i < used.length; i++) {
       const v = used[i] * 3;
       const y = d[v + 1];
-      const w = used[i] < this.bodyN ? head[used[i]] : 0;
       P[v] = d[v] * kw;
-      P[v + 1] = w > 0 ? (neck - lo) * ky + (y - neck) * (ky + (kw - ky) * w) : (y - lo) * ky;
+      P[v + 1] = y <= y0 ? (y - lo) * ky : y >= nb ? atNb + (y - nb) * kw : atY0 + (y - y0) * ky + ((kw - ky) * (y - y0) * (y - y0)) / (4 * half);
       P[v + 2] = d[v + 2] * kw;
     }
   }

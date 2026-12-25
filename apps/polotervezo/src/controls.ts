@@ -140,18 +140,106 @@ export const SHAPE_GROUPS: ShapeGroup[] = [
   },
 ];
 
-export interface Preset {
+/**
+ * Body types, from published references instead of slider guesses.
+ *
+ * A build says how much muscle and fat there is. Its mass is set so the body lands on a BMI, and
+ * its girths are checked against the German ready-to-wear size charts (men: normal, slender,
+ * stocky and belly sizes; women: sizes 34 to 48). A figure says where the girth sits: for women
+ * the classes of the Female Figure Identification Technique (Simmons, Istook and Devarajan, 2004),
+ * for men the usual apparel classes, spaced by the chest-to-waist drop of those size charts.
+ * Figures are stored as the measure modifiers that reach the class on the usual body, so they
+ * keep working at any height and weight.
+ */
+export interface Build {
   id: string;
   name: Names;
   muscle: number;
+  /** the mass slider that gives the build's BMI at the usual height */
   weight: number;
   mods: Record<string, number>;
 }
-export const PRESETS: Preset[] = [
-  { id: 'slim', name: { hu: 'Vékony', en: 'Slim', sk: 'Štíhla' }, muscle: 0.42, weight: 0.28, mods: { 'stomach-tone': 0.3 } },
-  { id: 'average', name: { hu: 'Átlagos', en: 'Average', sk: 'Priemerná' }, muscle: 0.5, weight: 0.5, mods: {} },
-  { id: 'athletic', name: { hu: 'Sportos', en: 'Athletic', sk: 'Športová' }, muscle: 0.8, weight: 0.48, mods: { 'torso-vshape': 0.45, 'stomach-tone': 0.5, 'upperarm-shoulder-muscle': 0.35 } },
-  { id: 'stocky', name: { hu: 'Zömök', en: 'Stocky', sk: 'Zavalitá' }, muscle: 0.68, weight: 0.68, mods: { 'torso-scale-horiz': 0.3, 'torso-scale-depth': 0.2 } },
-  { id: 'belly', name: { hu: 'Pocakos', en: 'Belly', sk: 'S bruškom' }, muscle: 0.42, weight: 0.65, mods: { 'stomach-pregnant': 0.4, 'stomach-tone': -0.4 } },
-  { id: 'plus', name: { hu: 'Telt', en: 'Plus size', sk: 'Plnšia' }, muscle: 0.45, weight: 0.86, mods: { 'stomach-tone': -0.3 } },
-];
+export interface Figure {
+  id: string;
+  name: Names;
+  mods: Record<string, number>;
+}
+/** the sliders a build may set, and those a figure may set: the two never share one */
+export const BUILD_KEYS = ['stomach-tone', 'stomach-pregnant', 'upperarm-shoulder-muscle', 'torso-muscle-pectoral', 'torso-muscle-dorsi', 'torso-scale-horiz', 'torso-scale-depth'];
+export const FIGURE_KEYS = ['measure-bust-circ', 'measure-waist-circ', 'measure-hips-circ', 'measure-shoulder-dist'];
+
+const n = (hu: string, en: string, sk: string): Names => ({ hu, en, sk });
+const fig = (chest: number, waist: number, hips: number, shoulder: number): Record<string, number> => {
+  const m: Record<string, number> = {};
+  if (chest) m['measure-bust-circ'] = chest;
+  if (waist) m['measure-waist-circ'] = waist;
+  if (hips) m['measure-hips-circ'] = hips;
+  if (shoulder) m['measure-shoulder-dist'] = shoulder;
+  return m;
+};
+
+export const BUILDS: Record<'f' | 'm', Build[]> = {
+  m: [
+    // BMI 20.5: chest 95, waist 70 to 85 (size 46 to 48)
+    { id: 'slim', name: n('Vékony', 'Slim', 'Štíhla'), muscle: 0.42, weight: 0.049, mods: { 'torso-scale-horiz': -0.35, 'torso-scale-depth': -0.25, 'stomach-tone': 0.2 } },
+    // BMI 24: chest 103, waist 81 to 91 (size 50 to 52)
+    { id: 'average', name: n('Átlagos', 'Average', 'Priemerná'), muscle: 0.5, weight: 0.5, mods: {} },
+    // BMI 25, mostly muscle: chest 106 over a waist of 81
+    { id: 'athletic', name: n('Sportos', 'Athletic', 'Športová'), muscle: 0.85, weight: 0.58, mods: { 'stomach-tone': 0.5, 'upperarm-shoulder-muscle': 0.3, 'torso-muscle-pectoral': 0.4, 'torso-muscle-dorsi': 0.4 } },
+    // BMI 28: chest 108, waist 88 to 95 (stocky sizes 26 to 27)
+    { id: 'strong', name: n('Zömök', 'Stocky', 'Zavalitá'), muscle: 0.62, weight: 0.968, mods: {} },
+    // BMI 31, the fat carried in front: chest 110, waist 101 (belly sizes 53 to 55)
+    { id: 'heavy', name: n('Pocakos', 'Belly', 'S bruškom'), muscle: 0.35, weight: 0.93, mods: { 'stomach-pregnant': 0.55, 'stomach-tone': -0.6, 'torso-scale-horiz': -0.3 } },
+  ],
+  f: [
+    // BMI 18.5: 85 / 65 / 91 (size 34 to 36)
+    { id: 'slim', name: n('Vékony', 'Slim', 'Štíhla'), muscle: 0.42, weight: 0.283, mods: { 'stomach-tone': 0.3 } },
+    // BMI 20: 87 / 68 / 95 (size 36 to 38)
+    { id: 'average', name: n('Átlagos', 'Average', 'Priemerná'), muscle: 0.5, weight: 0.5, mods: {} },
+    // BMI 21.5, mostly muscle: 93 / 68 / 93
+    { id: 'athletic', name: n('Sportos', 'Athletic', 'Športová'), muscle: 0.78, weight: 0.703, mods: { 'stomach-tone': 0.5 } },
+    // BMI 26, the fat on hips and thighs: 98 / 79 / 109 (size 42 to 44)
+    { id: 'full', name: n('Telt', 'Full', 'Plnšia'), muscle: 0.45, weight: 1.268, mods: {} },
+    // BMI 30.5: 106 / 88 / 117 (size 46 to 48)
+    { id: 'heavy', name: n('Molett', 'Plus size', 'Moletná'), muscle: 0.4, weight: 1.534, mods: { 'stomach-tone': -0.3 } },
+  ],
+};
+
+export const FIGURES: Record<'f' | 'm', Figure[]> = {
+  m: [
+    // the model's own: chest 12 to 16 cm over the waistband, as in the normal sizes
+    { id: 'base', name: n('Arányos', 'Balanced', 'Vyvážená'), mods: {} },
+    // inverted triangle: chest +5, waist -2, hips -2, shoulders +3 cm
+    { id: 'v', name: n('V alak', 'V shape', 'Tvar V'), mods: fig(0.151, -0.086, -0.116, 0.564) },
+    // rectangle: chest -4, waist +5, shoulders -1 cm, chest and hips alike
+    { id: 'rectangle', name: n('Téglalap', 'Rectangle', 'Obdĺžnik'), mods: fig(-0.171, 0.476, -0.073, -0.349) },
+    // triangle: hips 7 cm over the chest, narrow shoulders
+    { id: 'triangle', name: n('Háromszög', 'Triangle', 'Trojuholník'), mods: fig(-0.266, 0.501, 0.229, -0.873) },
+    // oval: the waist comes close to the chest (+13 cm)
+    { id: 'oval', name: n('Ovális', 'Oval', 'Ovál'), mods: fig(0.038, 1.674, 0.2, -0.349) },
+  ],
+  f: [
+    { id: 'base', name: n('Arányos', 'Balanced', 'Vyvážená'), mods: {} },
+    // bust and hips alike, waist 26 cm smaller
+    { id: 'hourglass', name: n('Homokóra', 'Hourglass', 'Presýpacie hodiny'), mods: fig(0.278, -0.184, 0.01, 0) },
+    // hips 16 cm over the bust and 30 cm over the waist (FFIT spoon)
+    { id: 'pear', name: n('Körte', 'Pear', 'Hruška'), mods: fig(-0.169, 0.247, 0.338, -0.36) },
+    // bust and hips within 4 cm, waist less than 18 cm smaller
+    { id: 'rectangle', name: n('Téglalap', 'Rectangle', 'Obdĺžnik'), mods: fig(0.062, 0.768, -0.149, 0) },
+    // bust 9 cm over the hips, broader shoulders
+    { id: 'inverted', name: n('Fordított háromszög', 'Inverted triangle', 'Obrátený trojuholník'), mods: fig(0.585, 0.964, -0.297, 0.485) },
+    // the waist comes within 10 cm of the bust (FFIT oval)
+    { id: 'apple', name: n('Alma', 'Apple', 'Jablko'), mods: fig(0.455, 1.849, 0.354, 0) },
+  ],
+};
+
+/** the mods with one group of sliders replaced */
+export function withKeys(mods: Record<string, number>, keys: string[], next: Record<string, number>): Record<string, number> {
+  const out: Record<string, number> = {};
+  for (const [k, v] of Object.entries(mods)) if (!keys.includes(k)) out[k] = v;
+  return { ...out, ...next };
+}
+/** whether one group of sliders stands exactly as a preset sets it */
+export function hasKeys(mods: Record<string, number>, keys: string[], want: Record<string, number>): boolean {
+  return keys.every((k) => (mods[k] ?? 0) === (want[k] ?? 0));
+}
