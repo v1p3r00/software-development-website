@@ -5,8 +5,9 @@
  * markup goes into <div id="root">, so the first paint needs no JavaScript;
  * main.tsx then hydrates it. The page's data (the articles it shows, see
  * src/data/pageData.ts) goes in as <script id="page-data">, and the page's own
- * code is preloaded next to the main script. The stylesheet the page needs above
- * the fold is inlined and the full one loads without blocking the render.
+ * code is preloaded next to the main script. The rules the page needs above the fold
+ * go into a small shared stylesheet (assets/critical-<hash>.css, one per distinct set of
+ * rules) and the full one loads without blocking the render.
  *
  * A page that fails to render keeps its empty root and simply renders in the
  * browser, as before.
@@ -14,6 +15,7 @@
  * The pages are shared out over worker threads (one per CPU core, at most 8): with
  * a few thousand articles this is most of the build's time.
  */
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -142,9 +144,9 @@ async function renderPages(files) {
 
   /**
    * Critical CSS covers the first screen only: beasties reads a copy of the page that keeps
-   * the header and the first section, and its result (inline styles + async stylesheet) is
-   * put in front of the full page. Inlining the rules of every section made each page's
-   * HTML tens of kilobytes heavier for no visible gain.
+   * the header and the first section, and its result (critical styles + async stylesheet) is
+   * put in front of the full page. Taking the rules of every section made the critical
+   * part tens of kilobytes heavier for no visible gain.
    */
   /** hover, focus and other interaction states can wait for the full stylesheet */
   const INTERACTIVE = /:(hover|focus|focus-visible|focus-within|active)\b|::placeholder|::selection/;
@@ -200,7 +202,25 @@ async function renderPages(files) {
     return scrollbarCss.get(href);
   }
 
-  async function inlineCritical(html) {
+  /**
+   * The critical rules come out the same for thousands of pages (about 70 different sets for
+   * 7000 pages), so they are linked, not inlined: inline they took 19 KB of every page, and
+   * the host caps the whole site at 1 GB. The link stays where the <style> was, before the
+   * full stylesheet, so the cascade does not change.
+   */
+  const criticalFiles = new Set();
+  function linkCritical(head) {
+    return head.replace(/<style>([\s\S]*?)<\/style>/, (_, css) => {
+      const name = `critical-${createHash('sha256').update(css).digest('hex').slice(0, 10)}.css`;
+      if (!criticalFiles.has(name)) {
+        fs.writeFileSync(path.join(dist, 'assets', name), css);
+        criticalFiles.add(name);
+      }
+      return `<link rel="stylesheet" href="/assets/${name}">`;
+    });
+  }
+
+  async function addCritical(html) {
     const cut = html.indexOf('<body');
     if (cut < 0) return beasties.process(html);
     const firstScreen = dropBlocks(dropBlocks(html, 'section', (i) => i === 0), 'footer', () => false);
@@ -209,7 +229,7 @@ async function renderPages(files) {
     if (headEnd < 0) return beasties.process(html);
     const extra = scrollbarRules(html);
     const head = dropInteractive(processed.slice(0, headEnd));
-    return (extra ? head.replace('</style>', () => `${extra}</style>`) : head) + html.slice(cut);
+    return linkCritical(extra ? head.replace('</style>', () => `${extra}</style>`) : head) + html.slice(cut);
   }
 
   let done = 0;
@@ -224,7 +244,7 @@ async function renderPages(files) {
       let out = html
         .replace('<div id="root"></div>', () => `<div id="root">${app}</div><script type="application/json" id="page-data">${json}</script>`)
         .replace('</head>', () => `${preloadLinks(url)}</head>`);
-      if (beasties) out = await inlineCritical(out);
+      if (beasties) out = await addCritical(out);
       fs.writeFileSync(file, out);
       done++;
     } catch (err) {
