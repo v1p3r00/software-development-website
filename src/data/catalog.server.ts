@@ -138,11 +138,16 @@ function view(c: Catalog, now: string) {
   return v;
 }
 
-/** the newest briefs (and the scheduled ones due before the next build) for side columns */
+/**
+ * The newest n briefs for side columns, plus the last n scheduled ones due before the next
+ * build. The column is on every article page and shows n lines, so the whole morning batch
+ * (50 briefs) would add about 12 KB to each of them. While the batch is coming out, the
+ * hourly build brings in the earlier ones; the front page and the lists carry them all.
+ */
 function latestCards(c: Catalog, lang: Lang, now: string, n: number, except?: string) {
   const { published, upcoming } = view(c, now);
   const pick = (list: CatalogArticle[]) => list.filter((a) => a.news && a.slug !== except);
-  return [...pick(upcoming), ...pick(published).slice(0, n)].map((a) => lineOf(a, lang));
+  return [...pick(upcoming).slice(0, n), ...pick(published).slice(0, n)].map((a) => lineOf(a, lang));
 }
 
 /* ---------- the front page ---------- */
