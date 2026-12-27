@@ -43,6 +43,6 @@ Na kartách NVIDIA môžete použiť DLSS Super Resolution a Ray Reconstruction.
 
 Podľa DSOGamingu prebiehajú pokusy s načítaním bodových svetiel, ktoré používa edícia World Tour, a v pláne je aj úprava vzhľadu kvapalín. Termín nie je známy ani pri jednom.
 
-Staré akčné hry sú pre podobné projekty stále obľúbeným cieľom. Tento rok sa s path tracingom ukázal aj [Carmageddon](/sk/articles/carmageddon-rtx-remix/).
+Staré akčné hry sú pre podobné projekty stále obľúbeným cieľom. Tento rok sa s path tracingom ukázal aj Carmageddon.
 
 Zdroje: [DSOGaming](https://www.dsogaming.com/news/duke-nukem-3d-path-tracing-rtx-remix-mod-v0-7-0-released/), [TechSpot](https://www.techspot.com/news/112151-duke-rt-adds-ray-traced-rendering-duke-nukem.html), [GitHub](https://github.com/postmemetic/Duke-RT)

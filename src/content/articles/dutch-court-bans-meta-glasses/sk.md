@@ -40,7 +40,7 @@ Okuliare vyrába Meta spolu so značkami Ray-Ban a Oakley. Stoja od 259 do 469 e
 
 Verdikt je prísnejší než doterajší postoj holandských úradov. Vláda v septembri nepodporila všeobecný zákaz okuliarov s kamerou a tamojší úrad na ochranu osobných údajov predtým vyhlásil, že jednoduchý zákaz nie je riešením.
 
-Meta čelí tlaku aj inde. V marci ju [zažalovali v Spojených štátoch](/sk/articles/meta-glasses-privacy-lawsuit/) po správach, že pracovníci subdodávateľa prezerali súkromné zábery používateľov.
+Meta čelí tlaku aj inde. V marci ju zažalovali v Spojených štátoch po správach, že pracovníci subdodávateľa prezerali súkromné zábery používateľov.
 
 ## Čo to znamená pre vašu firmu
 

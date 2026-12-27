@@ -54,6 +54,6 @@ Javult a Fujifilm GFX ETERNA 55 nyers képének feldolgozása is, erről nincsen
 
 Ha van támogatott színmérőd, a forgatáson sokkal egyszerűbb lesz a kalibrálás, mert nem kell hozzá laptop. Ha nincs, a frissítés önmagában még nem kalibrál semmit. Fizetős munka előtt időben telepítsd, és készíts próbafelvételt pontosan abban a módban, amelyet használni fogsz. A telepítési útmutató az Atomos terméktámogatási oldalain található.
 
-A cég júniusban az [AtomOS 12.7-tel](/hu/articles/atomos-12-7-prores-raw/) három másik kamerát tett támogatottá.
+A cég júniusban az AtomOS 12.7-tel három másik kamerát tett támogatottá.
 
 Források: [Atomos kiadási jegyzék](https://www.atomos.com/wp-content/uploads/2026/12/AtomOS_12_9_0_Release_Notes_NINJATX_TXGO_RAW.html), [CineD](https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/)

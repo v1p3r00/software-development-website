@@ -10,7 +10,7 @@ date: 2026-12-27 07:27
 image: /articles/dark-souls-3-path-tracing-mod-released/share-sk.jpg
 ---
 
-Mod DS3LightingEngine, ktorý nahrádza osvetlenie v Dark Souls 3 path tracingom v reálnom čase, je dostupný na stiahnutie. Autorom je profil Ganaboy a súbory sú na webe Nexus Mods, informoval 25. decembra DSOGaming. Vydaniu predchádzali [mesiace ukážok](/sk/articles/dark-souls-3-path-tracing-mod/). Mod pokrýva všetky oblasti hry vrátane rozšírení.
+Mod DS3LightingEngine, ktorý nahrádza osvetlenie v Dark Souls 3 path tracingom v reálnom čase, je dostupný na stiahnutie. Autorom je profil Ganaboy a súbory sú na webe Nexus Mods, informoval 25. decembra DSOGaming. Vydaniu predchádzali mesiace ukážok. Mod pokrýva všetky oblasti hry vrátane rozšírení.
 
 Path tracing počíta, ako sa svetlo v scéne šíri a odráža. Pôvodná hra z roku 2016 používa staršie a jednoduchšie postupy.
 

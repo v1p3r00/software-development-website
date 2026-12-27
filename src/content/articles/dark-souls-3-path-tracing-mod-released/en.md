@@ -10,7 +10,7 @@ date: 2026-12-27 07:27
 image: /articles/dark-souls-3-path-tracing-mod-released/share.jpg
 ---
 
-Modder Ganaboy has released DS3LightingEngine, a mod that replaces the lighting of Dark Souls 3 with real-time path tracing. It can be downloaded from Nexus Mods, DSOGaming reported on December 25. The release follows [months of previews](/articles/dark-souls-3-path-tracing-mod/), and all areas of the game and its expansions are covered.
+Modder Ganaboy has released DS3LightingEngine, a mod that replaces the lighting of Dark Souls 3 with real-time path tracing. It can be downloaded from Nexus Mods, DSOGaming reported on December 25. The release follows months of previews, and all areas of the game and its expansions are covered.
 
 Path tracing calculates how light travels and bounces around a scene. The original 2016 game relies on older, simpler methods.
 

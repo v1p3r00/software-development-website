@@ -37,7 +37,7 @@ Nedá sa používať spolu s ENB, Community Shaders ani s upscalerom od PureDark
 
 ## Súčasť série
 
-Technológia pochádza z RTX modu pre Fallout 4, ktorý Kim2091 podľa DSOGaming v polovici decembra sprístupnil v platenom predbežnom prístupe. Z rovnakej dielne je aj [path tracing mod pre Fallout: New Vegas](/sk/articles/fallout-new-vegas-path-tracing-mod/), ktorý je už zadarmo. Rovnaký plán je podľa DSOGaming aj pri Falloute 4.
+Technológia pochádza z RTX modu pre Fallout 4, ktorý Kim2091 podľa DSOGaming v polovici decembra sprístupnil v platenom predbežnom prístupe. Z rovnakej dielne je aj path tracing mod pre Fallout: New Vegas, ktorý je už zadarmo. Rovnaký plán je podľa DSOGaming aj pri Falloute 4.
 
 ## Čo to znamená pre vás
 

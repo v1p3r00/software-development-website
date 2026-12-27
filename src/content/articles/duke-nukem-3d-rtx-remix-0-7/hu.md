@@ -43,6 +43,6 @@ NVIDIA kártyán használhatod a DLSS Super Resolutiont és a Ray Reconstruction
 
 A DSOGaming szerint a fejlesztő azzal kísérletezik, hogy a mod beolvassa a World Tour kiadás pontszerű fényeit, és a folyadékok látványát is tervezi átdolgozni. Egyikhez sem adott meg időpontot.
 
-A régi lövöldözős és autós játékok továbbra is népszerűek az ilyen projektekben. Idén egy modder a [Carmageddont is bemutatta path tracinggel](/hu/articles/carmageddon-rtx-remix/).
+A régi lövöldözős és autós játékok továbbra is népszerűek az ilyen projektekben. Idén egy modder a Carmageddont is bemutatta path tracinggel.
 
 Források: [DSOGaming](https://www.dsogaming.com/news/duke-nukem-3d-path-tracing-rtx-remix-mod-v0-7-0-released/), [TechSpot](https://www.techspot.com/news/112151-duke-rt-adds-ray-traced-rendering-duke-nukem.html), [GitHub](https://github.com/postmemetic/Duke-RT)

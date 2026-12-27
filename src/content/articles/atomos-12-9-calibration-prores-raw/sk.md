@@ -54,6 +54,6 @@ Zlepšilo sa aj spracovanie obrazu raw z kamery Fujifilm GFX ETERNA 55, bližši
 
 Ak máte niektorú z podporovaných sond, kalibrácia na nakrúcaní bude oveľa jednoduchšia, pretože nebudete potrebovať notebook. Ak ju nemáte, samotná aktualizácia nič neskalibruje. Pred platenou zákazkou ju nainštalujte s časovou rezervou a urobte skúšobný záznam presne v režime, ktorý chcete použiť. Návod na inštaláciu nájdete na stránkach produktovej podpory Atomos.
 
-V júni firma pridala podporu troch iných kamier vo verzii [AtomOS 12.7](/sk/articles/atomos-12-7-prores-raw/).
+V júni firma pridala podporu troch iných kamier vo verzii AtomOS 12.7.
 
 Zdroje: [Poznámky k vydaniu Atomos](https://www.atomos.com/wp-content/uploads/2026/12/AtomOS_12_9_0_Release_Notes_NINJATX_TXGO_RAW.html), [CineD](https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/)

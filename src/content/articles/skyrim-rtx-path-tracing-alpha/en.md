@@ -37,7 +37,7 @@ It cannot run together with ENB, Community Shaders or PureDark's upscaler. These
 
 ## Part of a series
 
-Kim2091 ported the technology from an RTX mod for Fallout 4, which entered paid early access in mid-December, according to DSOGaming. The modder earlier made a [path tracing mod for Fallout: New Vegas](/articles/fallout-new-vegas-path-tracing-mod/) that ended up free. DSOGaming says the same is planned for the Fallout 4 version.
+Kim2091 ported the technology from an RTX mod for Fallout 4, which entered paid early access in mid-December, according to DSOGaming. The modder earlier made a path tracing mod for Fallout: New Vegas that ended up free. DSOGaming says the same is planned for the Fallout 4 version.
 
 ## What it means for you
 

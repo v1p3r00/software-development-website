@@ -41,7 +41,7 @@ Ha felmerül a feltörés gyanúja, el kell indítani az incidenskezelést, majd
 
 ## A második hullám néhány hónapon belül
 
-Rövid időn belül ez a második MI-vel segített támadássorozat a PaperCut ügyfelei ellen. Augusztusban arról írtunk, hogy a támadók [távelérési eszközöket telepítettek a PaperCut szerverekre](/hu/articles/papercut-servers-remote-access/). A GreyNoise később arról számolt be, hogy egy feltehetően orosz ajkú szereplő több száz MI-ügynökkel legalább 440 PaperCut-telepítést tört fel 48 országban. Azt nem tudni, összefügg-e a két hullám.
+Rövid időn belül ez a második MI-vel segített támadássorozat a PaperCut ügyfelei ellen. Augusztusban arról írtunk, hogy a támadók távelérési eszközöket telepítettek a PaperCut szerverekre. A GreyNoise később arról számolt be, hogy egy feltehetően orosz ajkú szereplő több száz MI-ügynökkel legalább 440 PaperCut-telepítést tört fel 48 országban. Azt nem tudni, összefügg-e a két hullám.
 
 A megjelenés után is sietni kell. A PaperCut szerint az iparági tapasztalat az, hogy automata botok 24-48 órán belül visszafejtik a javításokat, és támadást építenek rájuk.
 

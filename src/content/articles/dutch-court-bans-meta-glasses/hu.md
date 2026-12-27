@@ -40,7 +40,7 @@ A szemüvegeket a Meta a Ray-Ban és az Oakley márkával közösen gyártja. Az
 
 Az ítélet szigorúbb annál, amit a holland hatóságok eddig képviseltek. A kormány szeptemberben nem támogatta a kamerás szemüvegek általános betiltását, az adatvédelmi hatóság pedig korábban azt közölte, hogy az egyszerű betiltás nem megoldás.
 
-A Metát máshol is támadják a termék miatt. Márciusban [az Egyesült Államokban perelték be](/hu/articles/meta-glasses-privacy-lawsuit/), miután sajtóhírek szerint alvállalkozók a felhasználók privát felvételeit is átnézték.
+A Metát máshol is támadják a termék miatt. Márciusban az Egyesült Államokban perelték be, miután sajtóhírek szerint alvállalkozók a felhasználók privát felvételeit is átnézték.
 
 ## Mit jelent ez a vállalkozásodnak
 
