@@ -41,7 +41,7 @@ Pri podozrení na napadnutie treba spustiť riešenie incidentu, aplikačný ser
 
 ## Druhá vlna za pár mesiacov
 
-Ide už o druhú sériu útokov s pomocou AI na zákazníkov PaperCutu v posledných mesiacoch. V auguste sme písali, ako útočníci [inštalovali na servery PaperCut nástroje na vzdialený prístup](/sk/articles/papercut-servers-remote-access/). Spoločnosť GreyNoise neskôr oznámila, že pravdepodobne rusky hovoriaci aktér použil stovky AI agentov a napadol najmenej 440 inštalácií v 48 krajinách. Či obe vlny súvisia, nie je jasné.
+Ide už o druhú sériu útokov s pomocou AI na zákazníkov PaperCutu v posledných mesiacoch. V auguste sme písali, ako útočníci inštalovali na servery PaperCut nástroje na vzdialený prístup. Spoločnosť GreyNoise neskôr oznámila, že pravdepodobne rusky hovoriaci aktér použil stovky AI agentov a napadol najmenej 440 inštalácií v 48 krajinách. Či obe vlny súvisia, nie je jasné.
 
 Ponáhľať sa treba aj po vydaní opravy. Automatizované boty podľa PaperCutu dokážu záplatu spätne rozobrať a zneužiť do 24 až 48 hodín.
 

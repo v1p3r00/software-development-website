@@ -40,7 +40,7 @@ Meta makes the glasses together with the Ray-Ban and Oakley brands. They cost be
 
 The decision is stricter than the line Dutch authorities had taken so far. In September the government did not support a general ban on camera glasses, and the Dutch data protection authority had earlier said that a simple ban was not the solution.
 
-Meta's glasses are under legal pressure elsewhere too. In March the company was [sued in the United States](/articles/meta-glasses-privacy-lawsuit/) after reports that subcontractors reviewed private footage from users.
+Meta's glasses are under legal pressure elsewhere too. In March the company was sued in the United States after reports that subcontractors reviewed private footage from users.
 
 ## Why it matters for your business
 

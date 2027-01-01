@@ -10,7 +10,7 @@ date: 2026-12-27 07:27
 image: /articles/dark-souls-3-path-tracing-mod-released/share-hu.jpg
 ---
 
-Ganaboy modder kiadta a DS3LightingEngine-t, amely valós idejű path tracingre cseréli a Dark Souls 3 megvilágítását. A mod a Nexus Modsról tölthető le, írta december 25-én a DSOGaming. A megjelenést [hónapokig tartó előzetesek](/hu/articles/dark-souls-3-path-tracing-mod/) előzték meg, és a mod a játék összes területére kiterjed, a kiegészítőkkel együtt.
+Ganaboy modder kiadta a DS3LightingEngine-t, amely valós idejű path tracingre cseréli a Dark Souls 3 megvilágítását. A mod a Nexus Modsról tölthető le, írta december 25-én a DSOGaming. A megjelenést hónapokig tartó előzetesek előzték meg, és a mod a játék összes területére kiterjed, a kiegészítőkkel együtt.
 
 A path tracing kiszámolja, hogyan halad és verődik vissza a fény egy jelenetben. A 2016-os eredeti játék ennél egyszerűbb, régebbi módszereket használ.
 

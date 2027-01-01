@@ -43,6 +43,6 @@ NVIDIA cards can use DLSS Super Resolution and Ray Reconstruction. AMD support i
 
 According to DSOGaming, the developer is experimenting with reading the point lights that the World Tour edition uses, and is planning a visual pass for fluids. No date has been given for either.
 
-Old shooters remain a popular target for this kind of project. Earlier this year a modder also showed [Carmageddon with path tracing](/articles/carmageddon-rtx-remix/).
+Old shooters remain a popular target for this kind of project. Earlier this year a modder also showed Carmageddon with path tracing.
 
 Sources: [DSOGaming](https://www.dsogaming.com/news/duke-nukem-3d-path-tracing-rtx-remix-mod-v0-7-0-released/), [TechSpot](https://www.techspot.com/news/112151-duke-rt-adds-ray-traced-rendering-duke-nukem.html), [GitHub](https://github.com/postmemetic/Duke-RT)

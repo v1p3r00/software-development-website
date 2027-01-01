@@ -37,7 +37,7 @@ Nem fut együtt az ENB-vel, a Community Shadersszel és PureDark felskálázój�
 
 ## Egy sorozat része
 
-Kim2091 a Fallout 4-hez készült RTX-modból vette át a technikát, amely a DSOGaming szerint december közepén került fizetős korai hozzáférésbe. A moddertől származik a [Fallout: New Vegas path tracing modja](/hu/articles/fallout-new-vegas-path-tracing-mod/) is, amely végül ingyenes lett. A DSOGaming szerint a Fallout 4-es változattal is ez a terv.
+Kim2091 a Fallout 4-hez készült RTX-modból vette át a technikát, amely a DSOGaming szerint december közepén került fizetős korai hozzáférésbe. A moddertől származik a Fallout: New Vegas path tracing modja is, amely végül ingyenes lett. A DSOGaming szerint a Fallout 4-es változattal is ez a terv.
 
 ## Mit jelent ez neked
 

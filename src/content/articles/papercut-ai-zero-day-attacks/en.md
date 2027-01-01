@@ -41,7 +41,7 @@ If a compromise is suspected, the advice is to start incident response, wipe the
 
 ## Second wave in a few months
 
-This is the second series of AI-assisted attacks on PaperCut customers in recent months. We covered the first one when attackers [planted remote access tools on PaperCut servers](/articles/papercut-servers-remote-access/) in August. GreyNoise later reported that a suspected Russian-speaking actor used hundreds of AI agents in a campaign that compromised at least 440 PaperCut instances in 48 countries. It is not clear whether the two waves are connected.
+This is the second series of AI-assisted attacks on PaperCut customers in recent months. We covered the first one when attackers planted remote access tools on PaperCut servers in August. GreyNoise later reported that a suspected Russian-speaking actor used hundreds of AI agents in a campaign that compromised at least 440 PaperCut instances in 48 countries. It is not clear whether the two waves are connected.
 
 Speed is a concern after the release too. "The industry is finding that within 24 to 48 hours automated bots are reverse engineering and weaponizing fixes," PaperCut says.
 

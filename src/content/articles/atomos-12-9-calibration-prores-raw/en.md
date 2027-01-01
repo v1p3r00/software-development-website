@@ -54,6 +54,6 @@ Raw image processing for the Fujifilm GFX ETERNA 55 has been improved too, witho
 
 If you own one of the supported probes, calibrating on set becomes much simpler, because the laptop can stay at home. If you do not, the update alone will not calibrate anything. Before a paid shoot, install it with time to spare and make a test recording in the exact mode you plan to use. Installation instructions are on the product support pages of Atomos.
 
-In June the company added three other cameras with [AtomOS 12.7](/articles/atomos-12-7-prores-raw/).
+In June the company added three other cameras with AtomOS 12.7.
 
 Sources: [Atomos release notes](https://www.atomos.com/wp-content/uploads/2026/12/AtomOS_12_9_0_Release_Notes_NINJATX_TXGO_RAW.html), [CineD](https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/)
