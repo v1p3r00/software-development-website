@@ -232,7 +232,6 @@ function pages(root: string, c: Catalog, now: string): Page[] {
     list.push({ path: at('/cv-maker/'), lang, alternates: both('/cv-maker/'), title: t.seo.cvTitle, description: t.seo.cvDescription, ...ogTool('cv-maker') });
     list.push({ path: at('/modernization/'), lang, alternates: both('/modernization/'), title: t.seo.modernTitle, description: t.seo.modernDescription, ...ogTool('modernization') });
     list.push({ path: at('/garage-designer/'), lang, alternates: both('/garage-designer/'), title: t.seo.garageTitle, description: t.seo.garageDescription, ...ogTool('garage-designer') });
-    list.push({ path: at('/shirt-designer/'), lang, alternates: both('/shirt-designer/'), title: t.seo.shirtTitle, description: t.seo.shirtDescription, ...ogTool('shirt-designer') });
     list.push({ path: at('/camera-study/'), lang, alternates: both('/camera-study/'), title: t.seo.cameraTitle, description: t.seo.cameraDescription, ...ogTool('camera-study') });
     list.push({ path: at('/effects/'), lang, alternates: both('/effects/'), title: EFFECTS_SEO[lang].title, description: EFFECTS_SEO[lang].description });
     // the IT job listings (scripts/jobs/fetch-jobs.mjs refreshes them every morning)
@@ -484,6 +483,14 @@ export function seoPages(): Plugin {
           fs.mkdirSync(path.dirname(file), { recursive: true });
           fs.writeFileSync(file, redirectPage(to));
         }
+      }
+
+      // the T-shirt designer is now an app of its own (apps/polotervezo, built to /polotervezo/):
+      // its old address sends the visitor there, in the language of the page they came from
+      for (const lang of LANGS) {
+        const file = path.join(outDir, localePath('/shirt-designer/', lang), 'index.html');
+        fs.mkdirSync(path.dirname(file), { recursive: true });
+        fs.writeFileSync(file, redirectPage(`/polotervezo/?lang=${lang}`));
       }
 
       // GitHub Pages serves this for any unknown URL (with a 404 status); the
